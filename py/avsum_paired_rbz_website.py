@@ -11,6 +11,7 @@ import argparse
 import html
 import math
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -27,7 +28,6 @@ _FASTA = (
 _SITE = _ROOT / "big_avsum_thumbs" / "website"
 _DRAW = _SITE / "draw.tsv"
 _SVG_DIR = _SITE / "svg"
-_PNG_DIR = _SITE / "png"
 _JUP_DIR = _SITE / "jupiter"
 
 # Jupiter figure is displayed 1:1 at this size.
@@ -37,9 +37,11 @@ _CX = 270.0
 _CY = 255.0
 _RADIUS = 118.0
 _FONT = 12.0
-_R_IN = 1.1
-_R_OUT = 1.175
-_LABEL_R = 1.22
+_PLUS_IN = 1.1
+_PLUS_OUT = 1.175
+_MINUS_IN = 1.21
+_MINUS_OUT = 1.285
+_LABEL_R = 1.34
 _BEND = 1.0
 _HANDLE_B = 1.0
 _TWOPI = 2.0 * math.pi
@@ -88,34 +90,41 @@ nav.jump span {
 p.crumb { margin: 0 16px 8px; }
 p.crumb a { color: #0645ad; text-decoration: none; }
 p.crumb a:hover { text-decoration: underline; }
-.families {
+.columns {
   display: flex;
-  flex-wrap: wrap;
-  gap: 12px 16px;
+  gap: 28px;
   margin: 0 16px 24px;
-  align-items: end;
+  align-items: flex-start;
 }
-.families .rowbreak {
-  flex-basis: 100%;
-  height: 0;
+.column h2 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  font-weight: 600;
 }
-.families a {
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 176px);
+  gap: 12px 10px;
+}
+.thumbs a {
+  box-sizing: border-box;
   display: block;
-  width: 172px;
+  width: 176px;
   border: 1px solid #888;
   padding: 3px;
   color: inherit;
   text-decoration: none;
 }
-.families a.vle { background: #d8f3d8; }
-.families a.sra { background: #ffe4c4; }
-.families img {
-  width: 100%;
-  height: auto;
+.column.vle .thumbs a { background: #d8f3d8; }
+.column.sra .thumbs a { background: #ffe4c4; }
+.thumbs img {
+  width: 168px;
+  height: 162px;
+  object-fit: contain;
   display: block;
-  mix-blend-mode: multiply;
+  background: #fff;
 }
-.families .name {
+.thumbs .name {
   display: block;
   margin-top: 2px;
   font-size: 11px;
@@ -139,6 +148,28 @@ body.svg .figures img {
   width: 540px;
   height: 520px;
   object-fit: contain;
+  background: #fff;
+}
+body.svg .fasta {
+  margin: 0 16px 24px;
+  width: 1096px;
+}
+body.svg .fasta button {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 2px 10px;
+}
+body.svg .fasta textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 8px;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.35;
+  white-space: pre;
+  resize: none;
+  color: #111;
   background: #fff;
 }
 """.strip()
@@ -165,9 +196,6 @@ NAV_SCRIPT = """
     } else if (event.key === "ArrowRight") {
       event.preventDefault();
       go("next");
-    } else if (event.key === "ArrowUp") {
-      event.preventDefault();
-      go("up");
     } else if (event.key === "ArrowDown") {
       event.preventDefault();
       go("down");
@@ -458,27 +486,54 @@ def _pairs(db, label):
     return pairs
 
 
-def _band_path(start, end, length):
-    lo = start - 1
-    hi = end - 1
+def _arrow_bases(start, end, length, r_in, r_out):
+    span = float(end - start)
+    mid_r = _RADIUS * (r_in + r_out) / 2.0
+    arrow = 14.0 * float(length) / (_TWOPI * mid_r)
+    if arrow > span / 3.0:
+        arrow = span / 3.0
+    if arrow < 0.0:
+        arrow = 0.0
+    return arrow
+
+
+def _band_path(start, end, length, downstream, r_in, r_out):
+    lo = float(start - 1)
+    hi = float(end - 1)
+    arrow = _arrow_bases(start, end, length, r_in, r_out)
+    mid = (r_in + r_out) / 2.0
     commands = []
 
     def add(index, scale, verb):
         x, y = _xy(index, length, _RADIUS * scale)
         commands.append("%s %.2f %.2f" % (verb, x, y))
 
-    add(lo, _R_OUT, "M")
-    pos = lo
-    while pos <= hi:
-        add(pos, _R_OUT, "L")
-        pos += 10
-    add(hi, _R_OUT, "L")
-    add(hi, _R_IN, "L")
-    pos = hi
-    while pos >= lo:
-        add(pos, _R_IN, "L")
-        pos -= 10
-    add(lo, _R_IN, "L")
+    def arc(begin, finish, scale, step):
+        pos = begin
+        if step > 0:
+            while pos <= finish:
+                add(pos, scale, "L")
+                pos += step
+        else:
+            while pos >= finish:
+                add(pos, scale, "L")
+                pos += step
+        add(finish, scale, "L")
+
+    if downstream == "hi":
+        neck = hi - arrow
+        add(lo, r_out, "M")
+        arc(lo, neck, r_out, 10.0)
+        add(hi, mid, "L")
+        add(neck, r_in, "L")
+        arc(neck, lo, r_in, -10.0)
+    else:
+        neck = lo + arrow
+        add(lo, mid, "M")
+        add(neck, r_out, "L")
+        arc(neck, hi, r_out, 10.0)
+        add(hi, r_in, "L")
+        arc(hi, neck, r_in, -10.0)
     commands.append("Z")
     return " ".join(commands)
 
@@ -520,7 +575,7 @@ def _hits_disk(rect, radius):
 
 
 def _place_labels(labels, length):
-    band = _RADIUS * _R_OUT + 4.0
+    band = _RADIUS * _MINUS_OUT + 4.0
     placed = []
     for name, evalue, index in labels:
         theta = _TWOPI * float(index) / float(length)
@@ -568,9 +623,16 @@ def _jupiter_svg(db, hit):
             % (xi, yi, hx1, hy1, hx2, hy2, xj, yj)
         )
     labels = []
-    for name, interval, evalue in (hit.plus, hit.minus):
+    for downstream, color, r_in, r_out, strand in (
+        ("hi", "tomato", _PLUS_IN, _PLUS_OUT, hit.plus),
+        ("lo", "limegreen", _MINUS_IN, _MINUS_OUT, hit.minus),
+    ):
+        name, interval, evalue = strand
         start, end = interval
-        parts.append('<path d="%s" fill="lightgray" stroke="none"/>' % _band_path(start, end, length))
+        parts.append(
+            '<path d="%s" fill="%s" stroke="none"/>'
+            % (_band_path(start, end, length, downstream, r_in, r_out), color)
+        )
         midpoint = ((start - 1) + (end - 1)) / 2.0
         labels.append((name, evalue, midpoint))
     for name, evalue, rect in _place_labels(labels, length):
@@ -600,10 +662,11 @@ def _jupiter_svg(db, hit):
     ) % (_FIG_W, _FIG_H, _FIG_W, _FIG_H, "\n".join(parts))
 
 
-def _load_brackets():
+def _load_draw():
     if not _DRAW.is_file():
         _die("ERROR: missing %s" % _DRAW)
     brackets = {}
+    sequences = {}
     with _DRAW.open("r", encoding="utf-8", newline="") as handle:
         for line_number, raw in enumerate(handle, start=1):
             line = raw.rstrip("\r\n")
@@ -612,16 +675,54 @@ def _load_brackets():
             fields = line.split("\t")
             if len(fields) != 3:
                 _die("ERROR: %s:%d expected label, sequence, dotbracket" % (_DRAW, line_number))
-            label, _seq, db = fields
+            label, seq, db = fields
             if label in brackets:
                 _die("ERROR: duplicate label %s in %s" % (label, _DRAW))
             brackets[label] = db
-    return brackets
+            sequences[label] = seq
+    return brackets, sequences
+
+
+_TEXT_RE = re.compile(r'<text x="([-0-9.]+)" y="([-0-9.]+)"')
+_STROKE_RE = re.compile(r'stroke="#212121" stroke-width="([0-9.]+)"')
+_RBZ_RE = re.compile(r'\s*<g id="rbz">.*?</g>', re.DOTALL)
+
+
+def _color_naview(path, hit):
+    if not path.is_file():
+        _die("ERROR: missing %s" % path)
+    text = path.read_text(encoding="utf-8")
+    text = _RBZ_RE.sub("", text)
+    coords = [(float(x), float(y)) for x, y in _TEXT_RE.findall(text)]
+    if len(coords) != hit.length:
+        _die("ERROR: %s has %d bases, expected %d" % (path, len(coords), hit.length))
+    stroke = _STROKE_RE.search(text)
+    if stroke is None:
+        _die("ERROR: %s has no backbone stroke" % path)
+    width = 9.0 * float(stroke.group(1))
+    parts = ['<g id="rbz">']
+    for color, strand in (("tomato", hit.plus), ("limegreen", hit.minus)):
+        start, end = strand[1]
+        points = coords[start - 1 : end]
+        if len(points) < 2:
+            _die("ERROR: %s %s ribozyme is shorter than two bases" % (hit.label, color))
+        drawn = " ".join("%.2f,%.2f" % point for point in points)
+        parts.append(
+            '<polyline points="%s" fill="none" stroke="%s" stroke-width="%.2f" '
+            'stroke-linecap="round" stroke-linejoin="round"/>' % (drawn, color, width)
+        )
+    parts.append("</g>")
+    close = text.rfind("</g>")
+    if close < 0:
+        _die("ERROR: %s has no naview group" % path)
+    text = text[:close] + "\n" + "\n".join(parts) + "\n" + text[close:]
+    with path.open("w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text)
 
 
 def write_jupiter():
     hits = load_hits()
-    brackets = _load_brackets()
+    brackets, _sequences = _load_draw()
     _JUP_DIR.mkdir(parents=True, exist_ok=True)
     for hit in hits:
         db = brackets.get(hit.label)
@@ -632,6 +733,7 @@ def write_jupiter():
         path = _JUP_DIR / ("%s.svg" % hit.stem)
         with path.open("w", encoding="utf-8", newline="\n") as handle:
             handle.write(_jupiter_svg(db, hit))
+        _color_naview(_SVG_DIR / ("%s.svg" % hit.stem), hit)
     sys.stdout.write("wrote %d jupiter plots to %s\n" % (len(hits), _JUP_DIR))
 
 
@@ -699,11 +801,10 @@ def _neighbors(names, index):
     return prev_href, next_href
 
 
-def _page_nav(up_href, prev_href, next_href, home_href="index.html", down_href=None):
+def _page_nav(prev_href, next_href, home_href="index.html", down_href=None):
     buttons = [
         _nav_button("prev", prev_href, "Prev", "Left arrow"),
         _nav_button("next", next_href, "Next", "Right arrow"),
-        _nav_button("up", up_href, "Up", "Up arrow"),
         _nav_button("home", home_href, "Home", "Home"),
     ]
     parts = ['<nav class="jump">%s</nav>' % "".join(buttons)]
@@ -718,6 +819,67 @@ def _page_name(stem):
     return "%s.html" % stem
 
 
+COPY_SCRIPT = """
+document.getElementById("copy-fasta").addEventListener("click", function () {
+  var box = document.getElementById("fasta");
+  var text = box.value;
+  box.focus();
+  box.select();
+  var copied = false;
+  try {
+    copied = document.execCommand("copy");
+  } catch (err) {
+    copied = false;
+  }
+  if (!copied && navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text);
+  }
+});
+""".strip()
+
+
+def _fasta(label, sequence):
+    lines = [">%s" % label]
+    for start in range(0, len(sequence), 60):
+        lines.append(sequence[start : start + 60])
+    return "\n".join(lines) + "\n"
+
+
+def _fasta_block(label, sequence):
+    text = _fasta(label, sequence)
+    rows = text.count("\n")
+    return "\n".join(
+        [
+            '<div class="fasta">',
+            '<button type="button" id="copy-fasta">Copy</button>',
+            '<textarea id="fasta" readonly rows="%d">%s</textarea>' % (rows, html.escape(text)),
+            "<script>\n%s\n</script>" % COPY_SCRIPT,
+            "</div>",
+        ]
+    )
+
+
+def _card(hit):
+    src = _src(_JUP_DIR / ("%s.svg" % hit.stem))
+    return (
+        '<a href="%s"><img src="%s" alt="%s"><span class="name">%s</span></a>'
+        % (
+            html.escape(_page_name(hit.stem), quote=True),
+            html.escape(src, quote=True),
+            html.escape(hit.label, quote=True),
+            html.escape(hit.label),
+        )
+    )
+
+
+def _column(kind, title, hits):
+    return '<section class="column %s"><h2>%s</h2><div class="thumbs">%s</div></section>' % (
+        kind,
+        html.escape(title),
+        "".join(_card(hit) for hit in hits),
+    )
+
+
 def write_html():
     hits = load_hits()
     vles = [hit for hit in hits if hit.kind == "vle"]
@@ -725,61 +887,48 @@ def write_html():
     ordered = vles + sras
     for hit in ordered:
         svg = _SVG_DIR / ("%s.svg" % hit.stem)
-        png = _PNG_DIR / ("%s.png" % hit.stem)
         jupiter = _JUP_DIR / ("%s.svg" % hit.stem)
         if not svg.is_file():
             _die("ERROR: missing %s" % svg)
-        if not png.is_file():
-            _die("ERROR: missing %s" % png)
         if not jupiter.is_file():
             _die("ERROR: missing %s" % jupiter)
     _SITE.mkdir(parents=True, exist_ok=True)
     _clear_html()
+    sequences = _load_draw()[1]
     pages = [_page_name(hit.stem) for hit in ordered]
-    cards = []
-    started_sra = False
-    for hit in ordered:
-        if hit.kind == "sra" and not started_sra:
-            cards.append('<div class="rowbreak"></div>')
-            started_sra = True
-        src = _src(_PNG_DIR / ("%s.png" % hit.stem))
-        cards.append(
-            '<a class="%s" href="%s"><img src="%s" alt="%s"><span class="name">%s</span></a>'
-            % (
-                hit.kind,
-                html.escape(_page_name(hit.stem), quote=True),
-                html.escape(src, quote=True),
-                html.escape(hit.label, quote=True),
-                html.escape(hit.label),
-            )
-        )
     index_body = "\n".join(
         [
             '<div class="head">',
-            _page_nav(None, None, None, home_href=None, down_href=pages[0]),
-            "<h1>Paired ribozymes</h1>",
+            _page_nav(None, None, home_href=None, down_href=pages[0]),
+            "<h1>Avsun spikonomics</h1>",
             "</div>",
-            '<div class="families">%s</div>' % "".join(cards),
+            '<div class="columns">%s%s</div>' % (_column("vle", "Avsun", vles), _column("sra", "SRA", sras)),
         ]
     )
-    _write_html("index.html", _document("Paired ribozymes", index_body))
+    _write_html("index.html", _document("Avsun spikonomics", index_body))
     for index, hit in enumerate(ordered):
         prev_href, next_href = _neighbors(pages, index)
         naview_src = _src(_SVG_DIR / ("%s.svg" % hit.stem))
         jupiter_src = _src(_JUP_DIR / ("%s.svg" % hit.stem))
+        sequence = sequences.get(hit.label)
+        if sequence is None:
+            _die("ERROR: no sequence for %s" % hit.label)
+        if len(sequence) != hit.length:
+            _die("ERROR: %s sequence length disagrees with paired table" % hit.label)
         body = "\n".join(
             [
                 '<div class="head">',
-                _page_nav("index.html", prev_href, next_href),
+                _page_nav(prev_href, next_href),
                 "<h1>%s</h1>" % html.escape(hit.label),
                 "</div>",
-                '<p class="crumb"><a href="index.html">Paired ribozymes</a></p>',
+                '<p class="crumb"><a href="index.html">Avsun spikonomics</a></p>',
                 '<div class="figures">',
                 '<img src="%s" alt="%s">'
                 % (html.escape(naview_src, quote=True), html.escape("naview " + hit.label, quote=True)),
                 '<img src="%s" alt="%s">'
                 % (html.escape(jupiter_src, quote=True), html.escape("jupiter " + hit.label, quote=True)),
                 "</div>",
+                _fasta_block(hit.label, sequence),
             ]
         )
         _write_html(_page_name(hit.stem), _document(hit.label, body, body_class="svg"))
