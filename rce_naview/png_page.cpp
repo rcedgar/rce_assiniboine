@@ -391,8 +391,9 @@ bool write_png(FILE* f, const std::vector<unsigned char>& bits, int width, int h
 
 }  // namespace
 
-bool write_naview_png(const char* path, const NavLayout* layout, bool circular, int width, int height) {
-    asserta(path && layout);
+void render_naview_bits(const NavLayout* layout, bool circular, int width, int height,
+                        std::vector<unsigned char>* bits, int* stride_out) {
+    asserta(layout && bits && stride_out);
     asserta(width >= 1 && width <= kMaxSide);
     asserta(height >= 1 && height <= kMaxSide);
     int n = static_cast<int>(layout->x.size());
@@ -406,25 +407,31 @@ bool write_naview_png(const char* path, const NavLayout* layout, bool circular, 
     fit_pixels(placed, width, height, &pix);
 
     int stride = (width + 7) / 8;
-    std::vector<unsigned char> bits(static_cast<size_t>(stride) * static_cast<size_t>(height), 0xFF);
+    bits->assign(static_cast<size_t>(stride) * static_cast<size_t>(height), 0xFF);
     for (int i = 0; i + 1 < n; ++i) {
-        draw_line(&bits, width, height, stride, pix[static_cast<size_t>(i)].x,
-                  pix[static_cast<size_t>(i)].y, pix[static_cast<size_t>(i + 1)].x,
-                  pix[static_cast<size_t>(i + 1)].y);
+        draw_line(bits, width, height, stride, pix[static_cast<size_t>(i)].x, pix[static_cast<size_t>(i)].y,
+                  pix[static_cast<size_t>(i + 1)].x, pix[static_cast<size_t>(i + 1)].y);
     }
     if (circular && n > 1) {
-        draw_line(&bits, width, height, stride, pix[static_cast<size_t>(n - 1)].x,
+        draw_line(bits, width, height, stride, pix[static_cast<size_t>(n - 1)].x,
                   pix[static_cast<size_t>(n - 1)].y, pix[0].x, pix[0].y);
     }
     for (int i = 0; i < n; ++i) {
         int j = layout->mate[static_cast<size_t>(i)];
         if (j > i) {
-            draw_line(&bits, width, height, stride, pix[static_cast<size_t>(i)].x,
-                      pix[static_cast<size_t>(i)].y, pix[static_cast<size_t>(j)].x,
-                      pix[static_cast<size_t>(j)].y);
+            draw_line(bits, width, height, stride, pix[static_cast<size_t>(i)].x, pix[static_cast<size_t>(i)].y,
+                      pix[static_cast<size_t>(j)].x, pix[static_cast<size_t>(j)].y);
         }
     }
-    clear_padding(&bits, width, height, stride);
+    clear_padding(bits, width, height, stride);
+    *stride_out = stride;
+}
+
+bool write_naview_png(const char* path, const NavLayout* layout, bool circular, int width, int height) {
+    asserta(path && layout);
+    std::vector<unsigned char> bits;
+    int stride = 0;
+    render_naview_bits(layout, circular, width, height, &bits, &stride);
 
     FILE* f = std::fopen(path, "wb");
     if (!f) {

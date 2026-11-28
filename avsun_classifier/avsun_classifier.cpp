@@ -18,6 +18,10 @@
 #include <mutex>
 #include <string>
 #include <thread>
+
+#include "../image_ascii/image_ascii.hpp"
+
+#include <sys/stat.h>
 #include <utility>
 #include <vector>
 
@@ -43,8 +47,10 @@ static void die(const char* message) {
     std::exit(1);
 }
 
-static const float kClip = 8.f;
-static const float kLink = 2.f;
+static float g_px_scale = 1.f;
+static float g_clip = 8.f;
+static float g_link = 2.f;
+static float g_shift = 4.f;
 static const int kOccW = 25;
 static const int kOccH = 12;
 static const int kOccN = kOccW * kOccH;
@@ -332,8 +338,8 @@ static void build_dt(const unsigned char* ink, int w, int h, std::vector<float>*
         edt_1d(f.data(), d.data(), w, v.data(), z.data());
         for (int x = 0; x < w; ++x) {
             float dist = std::sqrt(d[static_cast<size_t>(x)]);
-            if (dist > kClip) {
-                dist = kClip;
+            if (dist > g_clip) {
+                dist = g_clip;
             }
             grid[static_cast<size_t>(y * w + x)] = dist;
         }
@@ -468,19 +474,9 @@ static void list_pngs(const char* dir, std::vector<std::string>* out) {
     }
 }
 
-static void load_image(const char* path, Image* image) {
-    std::vector<unsigned char> file;
-    if (!read_file(path, &file)) {
-        std::fprintf(stderr, "avsun_classifier: cannot read %s\n", path);
-        std::exit(1);
-    }
-    std::vector<unsigned char> ink;
-    int w = 0;
-    int h = 0;
-    if (!decode_png(file, &ink, &w, &h)) {
-        std::fprintf(stderr, "avsun_classifier: bad png %s\n", path);
-        std::exit(1);
-    }
+static int g_image_col = 0;
+
+static void image_from_ink(const unsigned char* ink, int w, int h, Image* image) {
     if (g_w == 0) {
         g_w = w;
         g_h = h;
@@ -499,9 +495,144 @@ static void load_image(const char* path, Image* image) {
         }
     }
     image->npts = static_cast<int>(image->xs.size());
-    build_dt(ink.data(), w, h, &image->dt);
+    build_dt(ink, w, h, &image->dt);
     fill_occ(image->xs.data(), image->ys.data(), image->npts, w, h, image->occ);
     fill_polar(image->xs.data(), image->ys.data(), image->npts, image->polar);
+}
+
+static void load_image(const char* path, Image* image) {
+    std::vector<unsigned char> file;
+    if (!read_file(path, &file)) {
+        std::fprintf(stderr, "avsun_classifier: cannot read %s\n", path);
+        std::exit(1);
+    }
+    std::vector<unsigned char> ink;
+    int w = 0;
+    int h = 0;
+    if (!decode_png(file, &ink, &w, &h)) {
+        std::fprintf(stderr, "avsun_classifier: bad png %s\n", path);
+        std::exit(1);
+    }
+    image_from_ink(ink.data(), w, h, image);
+}
+
+static bool path_is_dir(const char* path) {
+#if defined(_WIN32)
+    struct _stat st;
+    if (_stat(path, &st) != 0) {
+        std::fprintf(stderr, "avsun_classifier: cannot open %s\n", path);
+        std::exit(1);
+    }
+    return (st.st_mode & _S_IFDIR) != 0;
+#else
+    struct stat st;
+    if (stat(path, &st) != 0) {
+        std::fprintf(stderr, "avsun_classifier: cannot open %s\n", path);
+        std::exit(1);
+    }
+    return S_ISDIR(st.st_mode) != 0;
+#endif
+}
+
+static bool read_tsv_line(FILE* f, std::string* out) {
+    out->clear();
+    int c = std::fgetc(f);
+    if (c == EOF) {
+        return false;
+    }
+    while (c != EOF && c != '\n') {
+        out->push_back(static_cast<char>(c));
+        c = std::fgetc(f);
+    }
+    if (!out->empty() && out->back() == '\r') {
+        out->pop_back();
+    }
+    return true;
+}
+
+static void load_tsv(const char* path, int* begin) {
+    FILE* f = std::fopen(path, "rb");
+    if (!f) {
+        std::fprintf(stderr, "avsun_classifier: cannot open %s\n", path);
+        std::exit(1);
+    }
+    *begin = static_cast<int>(g_im.size());
+    std::string line;
+    int line_no = 0;
+    int kept = 0;
+    while (read_tsv_line(f, &line)) {
+        line_no += 1;
+        size_t i = 0;
+        while (i < line.size() && (line[i] == ' ' || line[i] == '\t')) {
+            i += 1;
+        }
+        if (i == line.size() || line[i] == '#') {
+            continue;
+        }
+        std::vector<std::string> fields;
+        std::string cur;
+        for (size_t k = 0; k < line.size(); ++k) {
+            if (line[k] == '\t') {
+                fields.push_back(cur);
+                cur.clear();
+            } else {
+                cur.push_back(line[k]);
+            }
+        }
+        fields.push_back(cur);
+        int col = g_image_col == 0 ? static_cast<int>(fields.size()) : g_image_col;
+        if (col < 1 || col > static_cast<int>(fields.size())) {
+            std::fclose(f);
+            std::fprintf(stderr, "avsun_classifier: %s:%d: image column is missing\n", path, line_no);
+            std::exit(1);
+        }
+        const std::string& field = fields[static_cast<size_t>(col - 1)];
+        if (field == "image") {
+            continue;
+        }
+        std::vector<unsigned char> bits;
+        int w = 0;
+        int h = 0;
+        int stride = 0;
+        if (!image_ascii_decode(field.data(), field.size(), &bits, &w, &h, &stride)) {
+            std::fclose(f);
+            std::fprintf(stderr, "avsun_classifier: %s:%d: bad image field\n", path, line_no);
+            std::exit(1);
+        }
+        std::vector<unsigned char> ink(static_cast<size_t>(w) * static_cast<size_t>(h), 0);
+        for (int y = 0; y < h; ++y) {
+            const unsigned char* row = bits.data() + static_cast<size_t>(y) * static_cast<size_t>(stride);
+            for (int x = 0; x < w; ++x) {
+                int bit = (row[x >> 3] >> (7 - (x & 7))) & 1;
+                if (bit == 0) {
+                    ink[static_cast<size_t>(y * w + x)] = 1;
+                }
+            }
+        }
+        Image image;
+        image_from_ink(ink.data(), w, h, &image);
+        g_im.push_back(std::move(image));
+        kept += 1;
+        if (kept % 1000 == 0) {
+            std::fprintf(stderr, "loaded %s %d\n", path, kept);
+        }
+        line.clear();
+    }
+    std::fclose(f);
+    std::fprintf(stderr, "loaded %s %d\n", path, kept);
+    if (kept < 1) {
+        die("tsv has no images");
+    }
+}
+
+static void load_dir(const char* dir, int* begin);
+
+static void load_source(const char* path, int* begin) {
+    if (path_is_dir(path)) {
+        load_dir(path, begin);
+    } else {
+        load_tsv(path, begin);
+    }
 }
 
 static void load_dir(const char* dir, int* begin) {
@@ -522,7 +653,7 @@ static void load_dir(const char* dir, int* begin) {
 
 static float mean_id(const Image& src, const float* dt) {
     if (src.npts <= 0) {
-        return kClip;
+        return g_clip;
     }
     float sum = 0.f;
     const int w = g_w;
@@ -682,8 +813,8 @@ static void edt_buffer(Work* work) {
         edt_1d(work->f.data(), work->d.data(), w, work->v.data(), work->z.data());
         for (int x = 0; x < w; ++x) {
             float dist = std::sqrt(work->d[static_cast<size_t>(x)]);
-            if (dist > kClip) {
-                dist = kClip;
+            if (dist > g_clip) {
+                dist = g_clip;
             }
             work->grid[static_cast<size_t>(y * w + x)] = dist;
         }
@@ -692,7 +823,7 @@ static void edt_buffer(Work* work) {
 
 static float mean_posed(const Work& work, int npts, const float* dt) {
     if (npts <= 0) {
-        return kClip;
+        return g_clip;
     }
     float sum = 0.f;
     for (int i = 0; i < npts; ++i) {
@@ -700,7 +831,7 @@ static float mean_posed(const Work& work, int npts, const float* dt) {
         int y = work.py[static_cast<size_t>(i)];
         if (static_cast<unsigned>(x) >= static_cast<unsigned>(g_w) ||
             static_cast<unsigned>(y) >= static_cast<unsigned>(g_h)) {
-            sum += kClip;
+            sum += g_clip;
         } else {
             sum += dt[y * g_w + x];
         }
@@ -710,7 +841,7 @@ static float mean_posed(const Work& work, int npts, const float* dt) {
 
 static float mean_proto_on_query(const Image& proto, const float* query_dt) {
     if (proto.npts <= 0) {
-        return kClip;
+        return g_clip;
     }
     float sum = 0.f;
     for (int i = 0; i < proto.npts; ++i) {
@@ -1163,7 +1294,7 @@ static std::vector<int> farthest_prototypes(Method method, const std::vector<int
 
 static void make_poses(int trans, int rot180, int scale, std::vector<Pose>* poses) {
     poses->clear();
-    float shifts[3] = {0.f, -4.f, 4.f};
+    float shifts[3] = {0.f, -g_shift, g_shift};
     int nshift = trans ? 3 : 1;
     float rots[2] = {0.f, 180.f};
     int nrot = rot180 ? 2 : 1;
@@ -1182,6 +1313,43 @@ static void make_poses(int trans, int rot180, int scale, std::vector<Pose>* pose
                 }
             }
         }
+    }
+}
+
+static void score_list_skip_self(const std::vector<int>& ids, const std::vector<int>& protos,
+                                 const std::vector<char>& is_proto, const std::vector<Pose>& poses,
+                                 Method method, std::vector<float>* scores) {
+    scores->assign(ids.size(), 0.f);
+    int threads = thread_count(static_cast<int>(ids.size()));
+    if (threads < 1) {
+        return;
+    }
+    std::vector<std::thread> pool;
+    for (int t = 0; t < threads; ++t) {
+        pool.emplace_back([&, t]() {
+            Work work;
+            prepare_work(&work);
+            std::vector<int> others;
+            others.reserve(protos.size());
+            for (size_t i = static_cast<size_t>(t); i < ids.size(); i += static_cast<size_t>(threads)) {
+                int id = ids[i];
+                const std::vector<int>* use = &protos;
+                if (id >= 0 && static_cast<size_t>(id) < is_proto.size() && is_proto[static_cast<size_t>(id)] != 0) {
+                    others.clear();
+                    for (size_t p = 0; p < protos.size(); ++p) {
+                        if (protos[p] != id) {
+                            others.push_back(protos[p]);
+                        }
+                    }
+                    asserta(others.size() + 1 == protos.size());
+                    use = &others;
+                }
+                (*scores)[i] = score_query(id, *use, poses, method, &work);
+            }
+        });
+    }
+    for (size_t t = 0; t < pool.size(); ++t) {
+        pool[t].join();
     }
 }
 
@@ -1398,19 +1566,115 @@ static void ensure_dir(const char* path) {
 #endif
 }
 
+static double precision_at(const std::vector<float>& av_sorted, const std::vector<float>& de_sorted,
+                           float score) {
+    asserta(!av_sorted.empty() && !de_sorted.empty());
+    size_t a_n = static_cast<size_t>(std::upper_bound(av_sorted.begin(), av_sorted.end(), score) -
+                                     av_sorted.begin());
+    size_t d_n = static_cast<size_t>(std::upper_bound(de_sorted.begin(), de_sorted.end(), score) -
+                                     de_sorted.begin());
+    double a = static_cast<double>(a_n) / static_cast<double>(av_sorted.size());
+    double d = static_cast<double>(d_n) / static_cast<double>(de_sorted.size());
+    if (a + d == 0.0) {
+        return 1.0;
+    }
+    return a / (a + d);
+}
+
+static std::string file_stem(const std::string& path) {
+    size_t slash = path.find_last_of("/\\");
+    size_t start = slash == std::string::npos ? 0 : slash + 1;
+    std::string name = path.substr(start);
+    if (name.size() >= 4 && name.compare(name.size() - 4, 4, ".png") == 0) {
+        name.resize(name.size() - 4);
+    }
+    return name;
+}
+
+static void run_score_queries(const std::vector<int>& train, int decoy_begin, int n_decoy,
+                              const char* query_dir, const char* score_out) {
+    std::vector<int> protos = farthest_prototypes(kChamfer, train, 32);
+    std::vector<Pose> poses;
+    make_poses(1, 0, 0, &poses);
+    std::fprintf(stderr, "score queries chamfer k=%zu trans=1 poses=%zu\n", protos.size(), poses.size());
+    std::vector<char> is_proto(g_im.size(), 0);
+    for (size_t i = 0; i < protos.size(); ++i) {
+        int id = protos[i];
+        asserta(id >= 0 && static_cast<size_t>(id) < is_proto.size());
+        is_proto[static_cast<size_t>(id)] = 1;
+    }
+    std::vector<float> av_scores;
+    score_list_skip_self(train, protos, is_proto, poses, kChamfer, &av_scores);
+    std::vector<int> decoys(static_cast<size_t>(n_decoy));
+    for (int i = 0; i < n_decoy; ++i) {
+        decoys[static_cast<size_t>(i)] = decoy_begin + i;
+    }
+    std::vector<float> de_scores;
+    score_list(decoys, protos, poses, kChamfer, &de_scores);
+    std::sort(av_scores.begin(), av_scores.end());
+    std::sort(de_scores.begin(), de_scores.end());
+    std::fprintf(stderr, "precision fit avsun %zu decoy %zu\n", av_scores.size(), de_scores.size());
+
+    std::vector<std::string> paths;
+    list_pngs(query_dir, &paths);
+    FILE* out = std::fopen(score_out, "wb");
+    if (!out) {
+        die("cannot write score output");
+    }
+    int base = static_cast<int>(g_im.size());
+    const size_t batch = 256;
+    for (size_t start = 0; start < paths.size(); start += batch) {
+        size_t end = start + batch;
+        if (end > paths.size()) {
+            end = paths.size();
+        }
+        std::vector<int> ids;
+        ids.reserve(end - start);
+        for (size_t i = start; i < end; ++i) {
+            Image image;
+            load_image(paths[i].c_str(), &image);
+            ids.push_back(static_cast<int>(g_im.size()));
+            g_im.push_back(std::move(image));
+        }
+        std::vector<float> scores;
+        score_list(ids, protos, poses, kChamfer, &scores);
+        for (size_t i = 0; i < ids.size(); ++i) {
+            double prec = precision_at(av_scores, de_scores, scores[i]);
+            std::string stem = file_stem(paths[start + i]);
+            std::fprintf(out, "%s\t%.8g\t%.6f\n", stem.c_str(), static_cast<double>(scores[i]), prec);
+        }
+        std::fflush(out);
+        g_im.resize(static_cast<size_t>(base));
+        std::fprintf(stderr, "scored queries %zu/%zu\n", end, paths.size());
+    }
+    std::fclose(out);
+}
+
 static void usage() {
     std::fprintf(stdout,
-                 "usage: avsun_classifier --avsun DIR --decoy DIR --out DIR\n"
+                 "usage: avsun_classifier --avsun DIR --decoy DIR --out DIR [--px-scale S]\n"
+                 "                       [--image-col N]\n"
+                 "       avsun_classifier --avsun DIR --decoy DIR --score-queries DIR\n"
+                 "                       --score-out TSV [--px-scale S] [--image-col N]\n"
                  "\n"
                  "Search one-class thumbnail designs on the largest avsun shape cluster.\n"
                  "A low score matches a prototype from that cluster. The chosen design\n"
-                 "has the highest validation recall at a 1%% decoy false-positive rate.\n");
+                 "has the highest validation recall at a 1%% decoy false-positive rate.\n"
+                 "S scales pixel distances. The default is 1, matching a 200x100 thumbnail.\n"
+                 "--avsun and --decoy accept a PNG directory or a TSV with an image field.\n"
+                 "--image-col N is the 1-based field (default: the last field).\n"
+                 "--score-queries scores every PNG with the frozen chamfer design\n"
+                 "(k=32, translation by 4 px) and writes stem, score, estimated_precision.\n"
+                 "estimated_precision is the 50-50 precision of accepting training\n"
+                 "drawings whose score is at or below that row.\n");
 }
 
 int main(int argc, char** argv) {
     const char* avsun_dir = 0;
     const char* decoy_dir = 0;
     const char* out_dir = 0;
+    const char* score_queries = 0;
+    const char* score_out = 0;
     for (int i = 1; i < argc; ++i) {
         const char* arg = argv[i];
         if (std::strcmp(arg, "--help") == 0) {
@@ -1418,12 +1682,42 @@ int main(int argc, char** argv) {
             return 0;
         }
         const char** slot = 0;
+        if (std::strcmp(arg, "--px-scale") == 0) {
+            if (i + 1 >= argc) {
+                die("missing option value");
+            }
+            const char* text = argv[++i];
+            char* end = 0;
+            double value = std::strtod(text, &end);
+            if (end == text || *end != '\0' || !(value > 0.0) || value > 100.0) {
+                die("px-scale must be a positive number");
+            }
+            g_px_scale = static_cast<float>(value);
+            continue;
+        }
+        if (std::strcmp(arg, "--image-col") == 0) {
+            if (i + 1 >= argc) {
+                die("missing option value");
+            }
+            const char* text = argv[++i];
+            char* end = 0;
+            long value = std::strtol(text, &end, 10);
+            if (end == text || *end != '\0' || value < 1 || value > 1000000L) {
+                die("image column must be an integer >= 1");
+            }
+            g_image_col = static_cast<int>(value);
+            continue;
+        }
         if (std::strcmp(arg, "--avsun") == 0) {
             slot = &avsun_dir;
         } else if (std::strcmp(arg, "--decoy") == 0) {
             slot = &decoy_dir;
         } else if (std::strcmp(arg, "--out") == 0) {
             slot = &out_dir;
+        } else if (std::strcmp(arg, "--score-queries") == 0) {
+            slot = &score_queries;
+        } else if (std::strcmp(arg, "--score-out") == 0) {
+            slot = &score_out;
         } else {
             std::fprintf(stderr, "avsun_classifier: unknown argument %s\n", arg);
             return 1;
@@ -1433,16 +1727,26 @@ int main(int argc, char** argv) {
         }
         *slot = argv[++i];
     }
-    if (!avsun_dir || !decoy_dir || !out_dir) {
+    bool scoring = score_queries != 0 || score_out != 0;
+    if (scoring) {
+        if (!avsun_dir || !decoy_dir || !score_queries || !score_out) {
+            usage();
+            return 1;
+        }
+    } else if (!avsun_dir || !decoy_dir || !out_dir) {
         usage();
         return 1;
     }
+    g_clip = 8.f * g_px_scale;
+    g_link = 2.f * g_px_scale;
+    g_shift = 4.f * g_px_scale;
     self_test_edt();
+    image_ascii_self_test();
     int avsun_begin = 0;
-    load_dir(avsun_dir, &avsun_begin);
+    load_source(avsun_dir, &avsun_begin);
     int n_avsun = static_cast<int>(g_im.size());
     int decoy_begin = 0;
-    load_dir(decoy_dir, &decoy_begin);
+    load_source(decoy_dir, &decoy_begin);
     int n_decoy = static_cast<int>(g_im.size()) - decoy_begin;
     if (n_avsun < 4 || n_decoy < 4) {
         die("need at least 4 avsun and 4 decoy thumbnails");
@@ -1452,11 +1756,11 @@ int main(int argc, char** argv) {
         all_ids[static_cast<size_t>(i)] = i;
     }
     std::vector<Link> links;
-    collect_links(all_ids, kLink, &links);
+    collect_links(all_ids, g_link, &links);
     std::vector<int> group_of;
     int n_groups = 0;
     int largest = 0;
-    groups_at(n_avsun, links, kLink, &group_of, &n_groups, &largest);
+    groups_at(n_avsun, links, g_link, &group_of, &n_groups, &largest);
     std::fprintf(stderr, "clusters %d\n", n_groups);
     std::fprintf(stderr, "largest cluster %d of %d\n", largest, n_avsun);
     std::vector<std::vector<int>> shape_clusters;
@@ -1471,7 +1775,7 @@ int main(int argc, char** argv) {
     links.clear();
     const float kCuts[] = {0.f, 0.05f, 0.10f, 0.25f, 0.50f, 0.75f, 1.00f, 1.25f, 1.50f, 1.75f};
     const int n_cuts = static_cast<int>(sizeof(kCuts) / sizeof(kCuts[0]));
-    collect_links(kept, kCuts[n_cuts - 1], &links);
+    collect_links(kept, kCuts[n_cuts - 1] * g_px_scale, &links);
     int kept_n = static_cast<int>(kept.size());
     int train_cap = (kept_n + 1) / 2;
     std::vector<int> train;
@@ -1483,8 +1787,9 @@ int main(int argc, char** argv) {
     for (int c = 0; c < n_cuts; ++c) {
         int sub_groups = 0;
         int sub_largest = 0;
-        groups_at(kept_n, links, kCuts[c], &group_of, &sub_groups, &sub_largest);
-        std::fprintf(stderr, "subcluster cut %.2f groups %d largest %d\n", kCuts[c], sub_groups, sub_largest);
+        float cut = kCuts[c] * g_px_scale;
+        groups_at(kept_n, links, cut, &group_of, &sub_groups, &sub_largest);
+        std::fprintf(stderr, "subcluster cut %.2f groups %d largest %d\n", cut, sub_groups, sub_largest);
         if (sub_largest > train_cap) {
             break;
         }
@@ -1492,10 +1797,10 @@ int main(int argc, char** argv) {
         std::vector<int> try_val;
         std::vector<int> try_test;
         if (!split_groups(kept, group_of, &try_train, &try_val, &try_test)) {
-            std::fprintf(stderr, "subcluster cut %.2f leaves an empty fold\n", kCuts[c]);
+            std::fprintf(stderr, "subcluster cut %.2f leaves an empty fold\n", cut);
             break;
         }
-        chosen_cut = kCuts[c];
+        chosen_cut = cut;
         chosen_groups = sub_groups;
         chosen_largest = sub_largest;
         train.swap(try_train);
@@ -1509,6 +1814,10 @@ int main(int argc, char** argv) {
                  chosen_largest);
     std::fprintf(stderr, "split avsun train %zu val %zu test %zu discarded %zu\n", train.size(), val_av.size(),
                  test_av.size(), dropped.size());
+    if (score_queries) {
+        run_score_queries(train, decoy_begin, n_decoy, score_queries, score_out);
+        return 0;
+    }
     float radius = medoid_radius(kept);
     std::fprintf(stderr, "medoid radius %.4f\n", radius);
     std::vector<int> val_de;
@@ -1634,7 +1943,8 @@ int main(int argc, char** argv) {
     }
     std::fprintf(summary, "winner %s k=%d trans=%d rot180=%d scale=%d\n", method_name(best.method), best.k,
                  best.trans, best.rot180, best.scale);
-    std::fprintf(summary, "positive avsuns %d of %d at chamfer <= %.0f\n", kept_n, n_avsun, kLink);
+    std::fprintf(summary, "px-scale %.4g\n", g_px_scale);
+    std::fprintf(summary, "positive avsuns %d of %d at chamfer <= %.4g\n", kept_n, n_avsun, g_link);
     std::fprintf(summary, "subclusters at chamfer <= %.2f: %d groups, largest %d\n", chosen_cut, chosen_groups,
                  chosen_largest);
     std::fprintf(summary, "avsun train %d val %d test %d\n", static_cast<int>(train.size()),

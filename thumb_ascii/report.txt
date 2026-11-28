@@ -1,0 +1,9 @@
+images 10966
+winner row_rle
+row_rle mean 906.24 median 1000 max 1824
+black_runs mean 1016.32 median 1116 max 2324
+xor_rle mean 1270.34 median 1312 max 2432
+packed mean 3340.00 median 3340 max 3340
+golden VLE_avsunviroid_gb260921_AB181857.1.png chars 932
+golden VLE_avsunviroid_gb260921_AB181858.1.png chars 760
+golden VLE_avsunviroid_gb260921_AB181859.1.png chars 920

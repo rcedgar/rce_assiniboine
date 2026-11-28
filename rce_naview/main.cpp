@@ -4,12 +4,15 @@
 //            [--out-dir DIR] [--wrap N] [--graph-width F]
 //            [--rainbow | --colors LIST | --color-window N] [--threads N]
 //            [--circular] [--header] [--naview-only] [--png WIDTH,HEIGHT]
+//            [--image-tsv PATH]
 //            input.tsv
 
 #include "filename.hpp"
 #include "naview.hpp"
 #include "png_page.hpp"
 #include "svg_page.hpp"
+
+#include "../image_ascii/image_ascii.hpp"
 
 #include <algorithm>
 #include <cerrno>
@@ -45,6 +48,7 @@ static void usage(void) {
                  "                  [--out-dir DIR] [--wrap N] [--graph-width F]\n"
                  "                  [--rainbow | --colors LIST | --color-window N] [--threads N]\n"
                  "                  [--circular] [--header] [--naview-only] [--png WIDTH,HEIGHT]\n"
+                 "                  [--image-tsv PATH]\n"
                  "                  input.tsv\n"
                  "\n"
                  "Read label, sequence, and dot-bracket columns (1-based; default 1 2 3)\n"
@@ -58,7 +62,9 @@ static void usage(void) {
                  "--naview-only writes the structure alone, still scaled to the\n"
                  "dot-bracket width. --png WIDTH,HEIGHT writes that structure as a 1-bit\n"
                  "PNG instead of an SVG. WIDTH and HEIGHT are pixels from 1 to 8192.\n"
-                 "Palette and color options do not change the PNG. The file stem keeps\n"
+                 "--image-tsv PATH requires --png and writes each input row plus an image\n"
+                 "column, in batches, instead of one file per structure. Palette and color\n"
+                 "options do not change the PNG. The file stem keeps\n"
                  "[A-Za-z0-9._], replaces every other byte with '_', and is truncated\n"
                  "to 80 characters.\n");
 }
@@ -312,6 +318,198 @@ static void run_ranges(const std::vector<Range>& ranges, Fn fn) {
     }
 }
 
+static int stream_image_tsv(const char* input, const char* output, int label_col, int seq_col, int db_col,
+                            bool header, bool circular, int threads, int png_w, int png_h) {
+    FILE* in = std::fopen(input, "rb");
+    if (!in) {
+        std::fprintf(stderr, "rce_naview: cannot open %s: %s\n", input, std::strerror(errno));
+        return 1;
+    }
+    FILE* out = std::fopen(output, "wb");
+    if (!out) {
+        int err = errno;
+        std::fclose(in);
+        std::fprintf(stderr, "rce_naview: cannot write %s: %s\n", output, std::strerror(err));
+        return 1;
+    }
+    image_ascii_self_test();
+    struct Item {
+        std::string raw;
+        std::string db;
+        int line_no;
+        NavLayout layout;
+        std::string image;
+    };
+    int batch_n = 256;
+    if (threads > batch_n) {
+        batch_n = threads;
+    }
+    std::vector<Item> batch;
+    batch.reserve(static_cast<size_t>(batch_n));
+    int line_no = 0;
+    int written = 0;
+    bool skipped_header = false;
+    std::string line;
+    while (read_line(in, &line)) {
+        line_no += 1;
+        if (is_blank_or_comment(line)) {
+            std::fwrite(line.data(), 1, line.size(), out);
+            std::fputc('\n', out);
+            continue;
+        }
+        if (header && !skipped_header) {
+            skipped_header = true;
+            std::fwrite(line.data(), 1, line.size(), out);
+            std::fputs("\timage\n", out);
+            continue;
+        }
+        std::vector<std::string> fields = split_tabs(line);
+        int need = label_col;
+        if (seq_col > need) {
+            need = seq_col;
+        }
+        if (db_col > need) {
+            need = db_col;
+        }
+        if (static_cast<int>(fields.size()) < need) {
+            std::fclose(in);
+            std::fclose(out);
+            die_line(input, line_no, "not enough columns");
+        }
+        const std::string& sequence = fields[static_cast<size_t>(seq_col - 1)];
+        const std::string& db = fields[static_cast<size_t>(db_col - 1)];
+        if (sequence.empty() || db.empty()) {
+            std::fclose(in);
+            std::fclose(out);
+            die_line(input, line_no, "empty sequence or structure");
+        }
+        if (sequence.size() != db.size()) {
+            std::fclose(in);
+            std::fclose(out);
+            die_line(input, line_no, "sequence and structure lengths differ");
+        }
+        Item item;
+        item.raw = line;
+        item.db = db;
+        item.line_no = line_no;
+        batch.push_back(std::move(item));
+        if (static_cast<int>(batch.size()) < batch_n) {
+            continue;
+        }
+        struct Fail {
+            int line_no;
+            const char* message;
+        };
+        std::vector<Range> ranges = make_ranges(batch.size(), threads);
+        std::vector<Fail> fails(ranges.size());
+        for (size_t i = 0; i < fails.size(); ++i) {
+            fails[i].line_no = 0;
+            fails[i].message = 0;
+        }
+        run_ranges(ranges, [&](int worker, size_t begin, size_t end) {
+            for (size_t i = begin; i < end; ++i) {
+                const char* err = 0;
+                if (!naview_layout(batch[i].db.c_str(), static_cast<int>(batch[i].db.size()), circular,
+                                   &batch[i].layout, &err)) {
+                    fails[static_cast<size_t>(worker)].line_no = batch[i].line_no;
+                    fails[static_cast<size_t>(worker)].message = err ? err : "invalid structure";
+                    return;
+                }
+                std::vector<unsigned char> bits;
+                int stride = 0;
+                render_naview_bits(&batch[i].layout, circular, png_w, png_h, &bits, &stride);
+                if (!image_ascii_encode(bits.data(), stride, png_w, png_h, &batch[i].image)) {
+                    fails[static_cast<size_t>(worker)].line_no = batch[i].line_no;
+                    fails[static_cast<size_t>(worker)].message = "image encode failed";
+                    return;
+                }
+            }
+        });
+        int bad_line = 0;
+        const char* bad_msg = 0;
+        for (size_t i = 0; i < fails.size(); ++i) {
+            if (fails[i].line_no != 0 && (bad_line == 0 || fails[i].line_no < bad_line)) {
+                bad_line = fails[i].line_no;
+                bad_msg = fails[i].message;
+            }
+        }
+        if (bad_line != 0) {
+            std::fclose(in);
+            std::fclose(out);
+            die_line(input, bad_line, bad_msg ? bad_msg : "invalid structure");
+        }
+        for (size_t i = 0; i < batch.size(); ++i) {
+            std::fwrite(batch[i].raw.data(), 1, batch[i].raw.size(), out);
+            std::fputc('\t', out);
+            std::fwrite(batch[i].image.data(), 1, batch[i].image.size(), out);
+            std::fputc('\n', out);
+        }
+        written += static_cast<int>(batch.size());
+        std::fprintf(stderr, "image-tsv %d\n", written);
+        std::fflush(out);
+        batch.clear();
+    }
+    if (!batch.empty()) {
+        struct Fail {
+            int line_no;
+            const char* message;
+        };
+        std::vector<Range> ranges = make_ranges(batch.size(), threads);
+        std::vector<Fail> fails(ranges.size());
+        for (size_t i = 0; i < fails.size(); ++i) {
+            fails[i].line_no = 0;
+            fails[i].message = 0;
+        }
+        run_ranges(ranges, [&](int worker, size_t begin, size_t end) {
+            for (size_t i = begin; i < end; ++i) {
+                const char* err = 0;
+                if (!naview_layout(batch[i].db.c_str(), static_cast<int>(batch[i].db.size()), circular,
+                                   &batch[i].layout, &err)) {
+                    fails[static_cast<size_t>(worker)].line_no = batch[i].line_no;
+                    fails[static_cast<size_t>(worker)].message = err ? err : "invalid structure";
+                    return;
+                }
+                std::vector<unsigned char> bits;
+                int stride = 0;
+                render_naview_bits(&batch[i].layout, circular, png_w, png_h, &bits, &stride);
+                if (!image_ascii_encode(bits.data(), stride, png_w, png_h, &batch[i].image)) {
+                    fails[static_cast<size_t>(worker)].line_no = batch[i].line_no;
+                    fails[static_cast<size_t>(worker)].message = "image encode failed";
+                    return;
+                }
+            }
+        });
+        int bad_line = 0;
+        const char* bad_msg = 0;
+        for (size_t i = 0; i < fails.size(); ++i) {
+            if (fails[i].line_no != 0 && (bad_line == 0 || fails[i].line_no < bad_line)) {
+                bad_line = fails[i].line_no;
+                bad_msg = fails[i].message;
+            }
+        }
+        if (bad_line != 0) {
+            std::fclose(in);
+            std::fclose(out);
+            die_line(input, bad_line, bad_msg ? bad_msg : "invalid structure");
+        }
+        for (size_t i = 0; i < batch.size(); ++i) {
+            std::fwrite(batch[i].raw.data(), 1, batch[i].raw.size(), out);
+            std::fputc('\t', out);
+            std::fwrite(batch[i].image.data(), 1, batch[i].image.size(), out);
+            std::fputc('\n', out);
+        }
+        written += static_cast<int>(batch.size());
+        std::fprintf(stderr, "image-tsv %d\n", written);
+        std::fflush(out);
+    }
+    std::fclose(in);
+    if (std::fclose(out) != 0) {
+        std::fprintf(stderr, "rce_naview: cannot write %s: %s\n", output, std::strerror(errno));
+        return 1;
+    }
+    return 0;
+}
+
 int main(int argc, char** argv) {
     int label_col = 1;
     int seq_col = 2;
@@ -330,6 +528,7 @@ int main(int argc, char** argv) {
     bool write_png = false;
     int png_w = 0;
     int png_h = 0;
+    const char* image_tsv = 0;
     const char* input = 0;
 
     for (int i = 1; i < argc; ++i) {
@@ -359,7 +558,8 @@ int main(int argc, char** argv) {
             std::strcmp(arg, "--db-col") == 0 || std::strcmp(arg, "--out-dir") == 0 ||
             std::strcmp(arg, "--wrap") == 0 || std::strcmp(arg, "--graph-width") == 0 ||
             std::strcmp(arg, "--colors") == 0 || std::strcmp(arg, "--threads") == 0 ||
-            std::strcmp(arg, "--color-window") == 0 || std::strcmp(arg, "--png") == 0) {
+            std::strcmp(arg, "--color-window") == 0 || std::strcmp(arg, "--png") == 0 ||
+            std::strcmp(arg, "--image-tsv") == 0) {
             if (i + 1 >= argc) {
                 die("missing option value");
             }
@@ -428,6 +628,13 @@ int main(int argc, char** argv) {
             write_png = true;
             continue;
         }
+        if (std::strcmp(arg, "--image-tsv") == 0) {
+            if (!value || !value[0]) {
+                die("image-tsv path is empty");
+            }
+            image_tsv = value;
+            continue;
+        }
         if (arg[0] == '-' && arg[1] == '-') {
             std::fprintf(stderr, "rce_naview: unknown option %s\n", arg);
             return 1;
@@ -446,6 +653,13 @@ int main(int argc, char** argv) {
     }
     if ((rainbow && colors_set) || (rainbow && color_window > 0) || (colors_set && color_window > 0)) {
         die("use only one of --rainbow, --colors, and --color-window");
+    }
+    if (image_tsv && !write_png) {
+        die("--image-tsv requires --png");
+    }
+    if (image_tsv) {
+        return stream_image_tsv(input, image_tsv, label_col, seq_col, db_col, header, circular, threads, png_w,
+                                png_h);
     }
     std::vector<const char*> color_ptrs;
     color_ptrs.reserve(color_list.size());

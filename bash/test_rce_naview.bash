@@ -145,6 +145,47 @@ if not black or not white:
 if ((raw[1] >> 7) & 1) != 1:
     sys.exit("expected a white corner")
 PY
+"$root/build-linux/rce_naview" --png 48,32 \
+	--image-tsv "$root/build-linux/naview_test_out/images.tsv" \
+	"$root/build-linux/naview_test_out/in.tsv"
+test ! -e "$root/build-linux/naview_test_out/hairpin.png"
+python3 - "$root/build-linux/naview_test_out/png/hairpin.png" \
+	"$root/build-linux/naview_test_out/images.tsv" <<'PY'
+import sys
+
+sys.path.insert(0, "py")
+import thumb_ascii
+
+png_w, png_h, png_rows = thumb_ascii.decode_png(open(sys.argv[1], "rb").read())
+line = open(sys.argv[2], "r", encoding="utf-8").read().strip("\n")
+fields = line.split("\t")
+if len(fields) != 4:
+    sys.exit("expected label, sequence, structure, image")
+payload = thumb_ascii.base64.b64decode(fields[3])
+got_w, got_h, got_rows = thumb_ascii.decode_row_rle(payload)
+if (got_w, got_h, got_rows) != (png_w, png_h, png_rows):
+    sys.exit("image field does not match the png")
+PY
+if "$root/build-linux/rce_naview" --image-tsv "$root/build-linux/naview_test_out/images.tsv" \
+	"$root/build-linux/naview_test_out/in.tsv"; then
+	echo "expected --image-tsv without --png to fail"
+	exit 1
+fi
+printf 'label\tseq\tss\n# note\nhairpin\tGGGAAACCC\t(((...)))\n' \
+	> "$root/build-linux/naview_test_out/header_in.tsv"
+"$root/build-linux/rce_naview" --header --png 48,32 \
+	--image-tsv "$root/build-linux/naview_test_out/header_out.tsv" \
+	"$root/build-linux/naview_test_out/header_in.tsv"
+python3 - "$root/build-linux/naview_test_out/header_out.tsv" <<'PY'
+import sys
+lines = open(sys.argv[1], encoding="utf-8").read().splitlines()
+if lines[0] != "label\tseq\tss\timage":
+    sys.exit("header was not extended")
+if lines[1] != "# note":
+    sys.exit("comment was not copied")
+if len(lines[2].split("\t")) != 4:
+    sys.exit("data row is missing the image field")
+PY
 for bad in 0,10 10 10,10,10 no 8193,1; do
 	if "$root/build-linux/rce_naview" --png "$bad" \
 		--out-dir "$root/build-linux/naview_test_out/png" \
