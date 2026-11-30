@@ -1,0 +1,13 @@
+Rediscovered known controls:
+
+SRR5413683_412940_circle_412940	= VLE_avsunviroid_gb260921:KF867200.1 (100% id)
+SRR6332208_9663_circle_9663		= VLE_avsunviroid_gb260921:LC333096.1 (100% id)
+SRR6821040_3796_circle_3796		= DECOY_satellite_gb260921:NC_003971.1 (90% id)
+
+No control hits, no NCBI blast hits, complementary paired dvr_rdva2:
+
+https://drive5.com/avsun_spikonomics/SRR8549995_60332_circle_60332.html
+
+No control hits, not NCBI blast hits, paired hairpin-meta evalues 5e-8, 5e-5, not complementary:
+
+https://drive5.com/avsun_spikonomics/SRR8549914_1305_circle_1305.html
