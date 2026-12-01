@@ -1,0 +1,63 @@
+Input files:
+
+~/assiniboine/meta/ROD_v1.1_dotbracket.tsv
+~/rce_assiniboine/big_output/ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd90.centroid.labels
+~/rce_assiniboine/big_output/ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd70.centroid.labels
+
+ROD_v1.1_dotbracket.tsv first field is contig label, fourth field is RNA secondary structure in dot-bracket notation
+
+centroid.labels are formatted like this, contig label up to the first space:
+>ERR2281803_25708_circle_25708 ka:f:11.562 L:-:25708:- L:+:25708:+ centroid28;
+
+centroids are a subset of the dot-brackets.
+
+Write and execute python script rotate_centroid_dotbracket.py to calculate the canonical rotation
+according to the rules below.
+
+Output to stdout is TSV contig_label,rotation where rotation is an integer specifying
+the 0-based position of the rotated sequence in the original sequence, so
+e.g. rotation=0 means no change, rotation=2 means move three letters from the
+beginning of the sequence to the end to accomplish the rotation.
+
+Save stdout to
+~/rce_assiniboine/big_output/ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd70.centroid.dotbracket_rotate.tsv
+~/rce_assiniboine/big_output/ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd90.centroid.dotbracket_rotate.tsv
+
+## Convention: canonical rotation of circular dot-brackets for circular (chord) plots
+
+Goal: given a circular RNA secondary structure as a dot-bracket string of length n,
+choose a rotation r so that the maximum number of paired residues lie on
+approximately horizontal chords in a circular plot where position 1 is at the
+north pole and positions run clockwise.
+
+### Geometry
+- Positions are 1-based. Position p sits at angle theta = 2*pi*(p-1)/n from north.
+- A chord (i, j) is horizontal iff its endpoints are mirror images across the
+  N-S axis, i.e. i + j == 2 (mod n).
+- Tilt from horizontal: phi = 180 * d / n degrees, where
+  d = ((i + j - 2) mod n), wrapped into (-n/2, n/2].
+- Rotating the sequence by r (new position = old position - r, mod n) changes
+  the sum to i + j - 2r. So under rotation r, d = ((i + j - 2 - 2r) mod n), wrapped.
+- All pairs in a stacked helix (i,j), (i+1,j-1), ... share the same sum i+j, so
+  helices are exactly parallel chords. Score pairs directly; no helix collapsing
+  is needed for scoring.
+
+### Rotation rule
+1. Parse pairs from the dot-bracket (support ()[]{}<> if present; at minimum ()).
+2. For each r in 0..n-1, compute phi for every pair and
+   score(r) = sum over pairs of max(0, 1 - |phi| / phi0), with phi0 = 15 degrees
+   (make phi0 a parameter).
+3. Choose r maximizing score(r). Brute force is fine (O(n * pairs)).
+4. Tie-breaks, in order:
+   a. Higher smooth score: sum over pairs of cos(phi)^2.
+   b. Right side up: r and r + n/2 (even n) give the same horizontal chords with
+      the plot upside down. Choose the one where the mean height, sum of cos(theta)
+      over the pairs with |phi| <= phi0 (using both endpoints), is positive,
+      so the dominant stems sit in the northern half.
+   c. Lexicographically smallest rotated dot-bracket string.
+5. Output the rotated dot-bracket AND r (offset such that rotated[k] = original[(k + r) mod n]),
+   so the rotation is reversible.
+
+Note: for even n and odd i+j, a perfectly horizontal chord is impossible; the
+residual tilt is 90/n degrees, which is negligible.
+

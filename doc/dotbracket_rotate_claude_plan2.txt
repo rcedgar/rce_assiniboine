@@ -1,0 +1,29 @@
+Write and execute python script rotate_circuclust_dotbracket.py to apply these rotations
+
+Input FASTAs are
+ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd70.fa
+ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd90.fa
+
+Input rotations are those you just generated, i.e.
+ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd70.centroid.dotbracket_rotate.tsv
+ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd90.centroid.dotbracket_rotate.tsv
+
+Output FASTAs are
+ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd70.dotbracket_rotate.fa
+ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd90.dotbracket_rotate.fa
+
+FASTA labels are like this:
+SRR2132800_6308_circle_6308 ka:f:43.164 L:-:6308:- L:+:6308:+ centroid4;
+SRR23829179_1999_circle_1999 ka:f:25.541 L:+:1999:- member3;rotated=4;strand=+;pctid=100.0;
+
+centroid4 is centroid of 1-based cluster number 4.
+member3 is member of cluster 3, rotated=4 means that the sequence is rotated to align with the centroid, 4
+is the start position of this rotated sequence in the original sequence.
+
+For each cluster, apply the dotbracket rotation of the centroid to the centroid sequence and the same
+rotation to all member sequences so that alignment to the centroid is preserved.
+Add rotated= annotation to centroids.
+Add cluster_size=NNN annotation to centroids, where NNN includes centroid.
+Adjust rotated= annotation of members so to given start position of the twice-rotated
+sequence in the original sequence.
+Sort FASTA output by cluster number, centroid first.
