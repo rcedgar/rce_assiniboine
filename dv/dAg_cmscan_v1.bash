@@ -10,3 +10,7 @@ cmscan \
 	$cm \
 	$fna \
 	> /dev/null
+
+python ../py/dv_find_ambisense_rbzs.py \
+	dAg_cmscan_v1.tbl \
+	dAg_cmscan_v1.ambisense.tsv
