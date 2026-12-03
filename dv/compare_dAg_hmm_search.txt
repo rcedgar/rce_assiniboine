@@ -1,0 +1,20 @@
+A=../dv/rce_dAg_search.tsv (595 labels)
+B=../dv/dAg_v210114_search.tsv (614 labels)
+Only in A 7, only in B 26 (absent treated as insignificant)
+Significant E<1e-06, insignificant E>0.001
+
+Total labels    621
+Both sig        523
+Both insig      36
+Ambiguous       62
+
+Breakdown (A x B):
+  A=sig   B=sig   523
+  A=sig   B=grey  0
+  A=sig   B=insig 0
+  A=grey  B=sig   31
+  A=grey  B=grey  17
+  A=grey  B=insig 2
+  A=insig B=sig   5
+  A=insig B=grey  7
+  A=insig B=insig 36
