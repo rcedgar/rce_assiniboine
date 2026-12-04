@@ -1,0 +1,13 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ../ambi/orf_b.hmm
+# Target file:     rdrp.fa
+# Option settings: hmmsearch --tblout rdrp_orf_b.tbl -E 10 ../ambi/orf_b.hmm rdrp.fa 
+# Current dir:     /watson/rnalab/robedgar/rce_assiniboine/rdrp
+# Date:            Thu Dec  3 16:26:30 2026
+# [ok]
