@@ -1,0 +1,200 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  ../dAg_plus_hmm_cluster_seed2/seed2.hmm
+# target sequence database:        ../dAg_plus_hmm_cluster_seed2/seqs2.fa
+# per-seq hits tabular output:     ../dAg_plus_hmm_cluster_seed2/seed2.tbl
+# sequence reporting threshold:    E-value <= 10
+# number of worker threads:        16
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       seed2  [M=122]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence                                              Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------                                              -----------
+    2.7e-72  235.3   6.9    2.9e-72  235.2   6.9    1.0  1  SRR10904364;NODE_7397_length_1442_cov_7.284149_1_orf1  
+      6e-72  234.2   5.7    6.6e-72  234.0   5.7    1.0  1  SRR10904364;NODE_7177_length_1455_cov_6.623010_1_orf1  
+    1.1e-68  223.7   6.0    1.2e-68  223.5   6.0    1.0  1  SRR6943126;NODE_9102_length_1455_cov_131.606368_orf3   
+    1.2e-07   26.5   0.3    1.6e-07   26.2   0.3    1.2  1  SRR6943136_461060_orf3                                 
+    6.8e-06   20.9   1.8      8e-06   20.6   1.8    1.1  1  SRR25337253_253316_orf2                                
+    8.5e-05   17.3   0.1    8.5e-05   17.3   0.1    1.0  1  SRR10904364;NODE_7177_length_1455_cov_6.623010_1_orf4  
+     0.0015   13.3   0.5     0.0015   13.3   0.5    1.0  1  SRR6943126;NODE_9102_length_1455_cov_131.606368_orf4   
+     0.0033   12.2   4.1     0.0085   10.9   4.1    1.8  1  SRR8840828_99951_orf3                                  
+     0.0047   11.7   4.4     0.0034   12.1   2.4    1.8  2  SRR6943136;NODE_6007_length_1375_cov_4.869432_orf6     
+
+
+Domain annotation for each sequence (and alignments):
+>> SRR10904364;NODE_7397_length_1442_cov_7.284149_1_orf1  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  235.2   6.9   6.5e-74   2.9e-72       1     122 []       1     122 []       1     122 [] 0.99
+
+  Alignments for each domain:
+  == domain 1  score: 235.2 bits;  conditional E-value: 6.5e-74
+                                                  seed2   1 mdanrrldlinawtenenrieklvkeleeakklkekieeeipslGetGkweikfis 56 
+                                                            mdan+rl+lin+wtenenri+klv+eleeak+lkekieeeipslG+tGkweikfis
+  SRR10904364;NODE_7397_length_1442_cov_7.284149_1_orf1   1 MDANKRLELINTWTENENRIQKLVNELEEAKRLKEKIEEEIPSLGQTGKWEIKFIS 56 
+                                                            9******************************************************* PP
+
+                                                  seed2  57 pkkpseaklvvlpkGeevskskkrkikqeealrkklsklkeeGGdtilkdtgkald 112
+                                                            pk+ps+ak+vvlp+G+evskskkrkikqeea+rkk+s+l++eGG+til+dtgk+ld
+  SRR10904364;NODE_7397_length_1442_cov_7.284149_1_orf1  57 PKTPSQAKMVVLPSGQEVSKSKKRKIKQEEAMRKKMSQLRSEGGGTILQDTGKRLD 112
+                                                            ******************************************************** PP
+
+                                                  seed2 113 ssqnfnplkd 122
+                                                            +sq+fnp+++
+  SRR10904364;NODE_7397_length_1442_cov_7.284149_1_orf1 113 QSQLFNPPNN 122
+                                                            *******986 PP
+
+>> SRR10904364;NODE_7177_length_1455_cov_6.623010_1_orf1  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  234.0   5.7   1.5e-73   6.6e-72       1     120 [.       1     120 [.       1     121 [] 0.99
+
+  Alignments for each domain:
+  == domain 1  score: 234.0 bits;  conditional E-value: 1.5e-73
+                                                  seed2   1 mdanrrldlinawtenenrieklvkeleeakklkekieeeipslGetGkweikfis 56 
+                                                            mdanrrldlin+wtenen+i+klv++leeakk+kekieeeipslGetGkweikf+s
+  SRR10904364;NODE_7177_length_1455_cov_6.623010_1_orf1   1 MDANRRLDLINMWTENENLIQKLVRDLEEAKKRKEKIEEEIPSLGETGKWEIKFVS 56 
+                                                            9******************************************************* PP
+
+                                                  seed2  57 pkkpseaklvvlpkGeevskskkrkikqeealrkklsklkeeGGdtilkdtgkald 112
+                                                            pkkp++akl+vlp+G++vskskkrkikqeea+rkk++++k++GG+tilkdtgkald
+  SRR10904364;NODE_7177_length_1455_cov_6.623010_1_orf1  57 PKKPAPAKLAVLPDGQTVSKSKKRKIKQEEAMRKKMTAMKGTGGSTILKDTGKALD 112
+                                                            ******************************************************** PP
+
+                                                  seed2 113 ssqnfnpl 120
+                                                            ssqnfnp+
+  SRR10904364;NODE_7177_length_1455_cov_6.623010_1_orf1 113 SSQNFNPP 120
+                                                            ******98 PP
+
+>> SRR6943126;NODE_9102_length_1455_cov_131.606368_orf3  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  223.5   6.0   2.6e-70   1.2e-68       1     122 []       1     122 []       1     122 [] 0.99
+
+  Alignments for each domain:
+  == domain 1  score: 223.5 bits;  conditional E-value: 2.6e-70
+                                                 seed2   1 mdanrrldlinawtenenrieklvkeleeakklkekieeeipslGetGkweikfisp 57 
+                                                           mda+rr+dlinawt+nenrie+l+kel+ea+k+kekie+eipslGetGkwe+kfisp
+  SRR6943126;NODE_9102_length_1455_cov_131.606368_orf3   1 MDAQRRIDLINAWTTNENRIEELLKELGEANKIKEKIEKEIPSLGETGKWEMKFISP 57 
+                                                           9******************************************************** PP
+
+                                                 seed2  58 kkpseaklvvlpkGeevskskkrkikqeealrkklsklkeeGGdtilkdtgkaldss 114
+                                                           kkpsea++++++kGe+vskskkrk+k+eealr+klskl+e+GGd+++++++++lds+
+  SRR6943126;NODE_9102_length_1455_cov_131.606368_orf3  58 KKPSEAQKTTTYKGESVSKSKKRKLKTEEALRRKLSKLNESGGDALGLRPQPGLDST 114
+                                                           ********************************************************* PP
+
+                                                 seed2 115 qnfnplkd 122
+                                                           qnf++lkd
+  SRR6943126;NODE_9102_length_1455_cov_131.606368_orf3 115 QNFANLKD 122
+                                                           *****986 PP
+
+>> SRR6943136_461060_orf3  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   26.2   0.3   3.5e-09   1.6e-07       6     121 ..       4     122 ..       1     123 [] 0.75
+
+  Alignments for each domain:
+  == domain 1  score: 26.2 bits;  conditional E-value: 3.5e-09
+                   seed2   6 rldlinawtenenrieklvkeleeakklkekieeeipslGetGkweik.fispkkpseaklvvlpkGeevskskkrki.kqeealrk 90 
+                             + dl+  w++ + ++e     l +   +++ ie+  p l + G   +    sp  ps      +         kkrk   +e+ +r 
+  SRR6943136_461060_orf3   4 KYDLVKEWADLNAKLEAGWAPLRDLVARRDEIEKTFPFLKNQGASPFPpKTSPPAPSSGLSPSMGTMLISPTDKKRKKeGTEKVIRS 90 
+                             5799***************************************87663145676666654444433333334566654158999*** PP
+
+                   seed2  91 klsklkeeGGdtilkdtgk.aldssqnfnplk 121
+                             k+ kl+++G +     t+k +ld+sq f+  k
+  SRR6943136_461060_orf3  91 KMNKLEGQGKGEKTSGTEKmSLDESQTFQGRK 122
+                             ********9666665555428*******8765 PP
+
+>> SRR25337253_253316_orf2  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   20.6   1.8   1.8e-07     8e-06       6     118 ..       6     127 ..       1     130 [] 0.79
+
+  Alignments for each domain:
+  == domain 1  score: 20.6 bits;  conditional E-value: 1.8e-07
+                    seed2   6 rldlinawtenenrieklvkeleeakklkekieeeipslGetGk..weikfispkkpseaklvvlpkGeevsks.....kkrkikq 84 
+                               ldl+  w e + ++e     l e    ++ ie+ +p l + G   +  k + p k s +  ++l +    +k      kk     
+  SRR25337253_253316_orf2   6 ELDLVAKWVEINKKLEAGWAPLRELAGERDAIEKTLPFLKNKGVspYPPKPVPPEKTSSSSSTILIESPPPAKKprveeKKTPGPS 91 
+                              69***************************************99633778*********9999999877655543111114444567 PP
+
+                    seed2  85 eealrkklsklkeeGGdti..lkdtgkaldssqnfn 118
+                              e+ l+kk+  l+e+G        d g + d+sq f+
+  SRR25337253_253316_orf2  92 EKDLKKKMKSLQEKGKTEDrsKSDMGLNEDQSQSFQ 127
+                              99***********99765500455566668999997 PP
+
+>> SRR10904364;NODE_7177_length_1455_cov_6.623010_1_orf4  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   17.3   0.1   1.9e-06   8.5e-05      38      64 ..       5      31 ..       1      36 [. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 17.3 bits;  conditional E-value: 1.9e-06
+                                                  seed2 38 eeeipslGetGkweikfispkkpseak 64
+                                                            ++i s Get k e k++s kkp  a+
+  SRR10904364;NODE_7177_length_1455_cov_6.623010_1_orf4  5 IDKISSRGETRKRETKLVSSKKPVLAN 31
+                                                           3579*******************9886 PP
+
+>> SRR6943126;NODE_9102_length_1455_cov_131.606368_orf4  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   13.3   0.5   3.4e-05    0.0015      79     107 ..       2      30 ..       1      34 [. 0.86
+
+  Alignments for each domain:
+  == domain 1  score: 13.3 bits;  conditional E-value: 3.4e-05
+                                                 seed2  79 krkikqeealrkklsklkeeGGdtilkdt 107
+                                                           k+  k+e++lrk ls+l ++GG    +++
+  SRR6943126;NODE_9102_length_1455_cov_131.606368_orf4   2 KKESKTEKTLRKELSRLIKSGGTPRTRRP 30 
+                                                           6778******************9777666 PP
+
+>> SRR8840828_99951_orf3  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   10.9   4.1   0.00019    0.0085      70     119 ..      69     119 ..       4     122 .] 0.81
+
+  Alignments for each domain:
+  == domain 1  score: 10.9 bits;  conditional E-value: 0.00019
+                  seed2  70 kGeevskskkrkikqeealrkklsklkeeGGdtil.kdtgkaldssqnfnp 119
+                            k  + s sk++k   e  l+ k++klk++  +     +t  + d++qnf  
+  SRR8840828_99951_orf3  69 KPSSSSGSKRKKSGSEVKLKEKIAKLKSSESSVTSpSETPISKDQTQNFPG 119
+                            445678899999999************9887755416778899*****975 PP
+
+>> SRR6943136;NODE_6007_length_1375_cov_4.869432_orf6  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   12.1   2.4   7.7e-05    0.0034      10      47 ..      20      57 ..      12      80 .. 0.79
+   2 ?   -1.9   0.1       1.7        75      81     106 ..      64      88 ..      61     104 .. 0.57
+
+  Alignments for each domain:
+  == domain 1  score: 12.1 bits;  conditional E-value: 7.7e-05
+                                               seed2 10 inawtenenrieklvkeleeakklkekieeeipslGet 47
+                                                        + ++ en   + +l ++++e +k   k+e+e psl e 
+  SRR6943136;NODE_6007_length_1375_cov_4.869432_orf6 20 LSTYEENLANLTELQEQVQEIQKKLAKVEKEYPSLSEI 57
+                                                        345666666789***********************985 PP
+
+  == domain 2  score: -1.9 bits;  conditional E-value: 1.7
+                                               seed2  81 kikqeealrkklsklkeeGGdtilkd 106
+                                                         k k ++alr  l k k e    i++d
+  SRR6943136;NODE_6007_length_1375_cov_4.869432_orf6  64 KAKAKKALRGILKKRK-EPETVIGED 88 
+                                                         4555666665555433.333444444 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (122 nodes)
+Target sequences:                        405  (30263 residues searched)
+Passed MSV filter:                        44  (0.108642); expected 8.1 (0.02)
+Passed bias filter:                       21  (0.0518519); expected 8.1 (0.02)
+Passed Vit filter:                        11  (0.0271605); expected 0.4 (0.001)
+Passed Fwd filter:                         9  (0.0222222); expected 0.0 (1e-05)
+Initial search space (Z):                405  [actual number of targets]
+Domain search space  (domZ):               9  [number of targets reported over threshold]
+# CPU time: 0.00u 0.00s 00:00:00.00 Elapsed: 00:00:00.01
+# Mc/sec: 343.26
+//
+[ok]

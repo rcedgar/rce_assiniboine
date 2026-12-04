@@ -1,0 +1,72 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  ../dAg_plus_hmm_cluster_seed2/seed10.hmm
+# target sequence database:        ../dAg_plus_hmm_cluster_seed2/seqs10.fa
+# per-seq hits tabular output:     ../dAg_plus_hmm_cluster_seed2/seed10.tbl
+# sequence reporting threshold:    E-value <= 10
+# number of worker threads:        16
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       seed10  [M=61]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence                                            Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------                                            -----------
+    7.4e-41  132.9  13.1    8.1e-41  132.7  13.1    1.0  1  SRR5829936;NODE_4768_length_1377_cov_16.105061_orf3  
+    9.4e-41  132.5  13.0      1e-40  132.4  13.0    1.0  1  SRR5829934;NODE_5208_length_1375_cov_27.596774_orf4  
+
+
+Domain annotation for each sequence (and alignments):
+>> SRR5829936;NODE_4768_length_1377_cov_16.105061_orf3  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  132.7  13.1   4.2e-43   8.1e-41       1      61 []       1      61 []       1      61 [] 1.00
+
+  Alignments for each domain:
+  == domain 1  score: 132.7 bits;  conditional E-value: 4.2e-43
+                                               seed10  1 mscqGlllvivelleillkfPnvllaGkesaGeGevllkGlrGisvlGGGiGhGGkkllf 60
+                                                         mscqGlllvivellei+lkfPn+llaG+esaGeGevll+GlrGi+vlGGGiGhGGkkllf
+  SRR5829936;NODE_4768_length_1377_cov_16.105061_orf3  1 MSCQGLLLVIVELLEIFLKFPNFLLAGEESAGEGEVLLEGLRGIGVLGGGIGHGGKKLLF 60
+                                                         9*********************************************************** PP
+
+                                               seed10 61 f 61
+                                                         f
+  SRR5829936;NODE_4768_length_1377_cov_16.105061_orf3 61 F 61
+                                                         9 PP
+
+>> SRR5829934;NODE_5208_length_1375_cov_27.596774_orf4  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  132.4  13.0   5.3e-43     1e-40       1      61 []       1      61 []       1      61 [] 1.00
+
+  Alignments for each domain:
+  == domain 1  score: 132.4 bits;  conditional E-value: 5.3e-43
+                                               seed10  1 mscqGlllvivelleillkfPnvllaGkesaGeGevllkGlrGisvlGGGiGhGGkkllf 60
+                                                         m+cqGlllvivelleill+fPnvllaGke+aGeGevllkGlrGisvlGGGiGhGGkkllf
+  SRR5829934;NODE_5208_length_1375_cov_27.596774_orf4  1 MGCQGLLLVIVELLEILLEFPNVLLAGKEPAGEGEVLLKGLRGISVLGGGIGHGGKKLLF 60
+                                                         9*********************************************************** PP
+
+                                               seed10 61 f 61
+                                                         f
+  SRR5829934;NODE_5208_length_1375_cov_27.596774_orf4 61 F 61
+                                                         9 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (61 nodes)
+Target sequences:                        386  (28585 residues searched)
+Passed MSV filter:                         8  (0.0207254); expected 7.7 (0.02)
+Passed bias filter:                        6  (0.015544); expected 7.7 (0.02)
+Passed Vit filter:                         3  (0.00777202); expected 0.4 (0.001)
+Passed Fwd filter:                         2  (0.00518135); expected 0.0 (1e-05)
+Initial search space (Z):                386  [actual number of targets]
+Domain search space  (domZ):               2  [number of targets reported over threshold]
+# CPU time: 0.00u 0.01s 00:00:00.01 Elapsed: 00:00:00.00
+# Mc/sec: 288.95
+//
+[ok]

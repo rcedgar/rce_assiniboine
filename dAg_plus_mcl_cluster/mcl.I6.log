@@ -1,0 +1,23 @@
+[mclIO] reading <../dAg_plus_mcl_cluster/seq.mci>
+.......................................
+[mclIO] read native interchange 718x718 matrix with 76702 entries
+[mcl] pid 31813
+ ite   chaos  time hom(avg,lo,hi) m-ie m-ex i-ex fmv
+  1    31.96  0.01 1.03/0.17/6.15 1.54 1.31 1.31  49
+  2    55.12  0.02 0.84/0.10/8.38 1.34 0.66 0.87  51
+  3    21.72  0.01 0.70/0.19/2.26 1.10 0.58 0.50  48
+  4     0.64  0.01 0.97/0.55/1.00 1.01 0.04 0.02  37
+  5     0.03  0.00 1.00/0.97/1.00 1.00 0.56 0.01   0
+  6     0.00  0.00 1.00/1.00/1.00 1.00 0.97 0.01   0
+[mcl] jury pruning marks: <99,99,99>, out of 100
+[mcl] jury pruning synopsis: <99.0 or perfect> (cf -scheme, -do log)
+[mclIO] writing <../dAg_plus_mcl_cluster/out.seq.mci.I6>
+......................................
+[mclIO] wrote native interchange 718x344 matrix with 718 entries to stream <../dAg_plus_mcl_cluster/out.seq.mci.I6>
+[mcl] 344 clusters found
+[mcl] output is in ../dAg_plus_mcl_cluster/out.seq.mci.I6
+
+Please cite:
+    Stijn van Dongen, Graph Clustering Via a Discrete Uncoupling Process,
+    SIAM Journal on Matrix Analysis and Applications, 30(1):121-141, 2008.
+    ( http://link.aip.org/link/?SJMAEL/30/121/1 )

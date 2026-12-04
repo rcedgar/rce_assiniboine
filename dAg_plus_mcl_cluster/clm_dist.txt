@@ -1,0 +1,4 @@
+d=63	d1=60	d2=3	nn=718	c1=325	c2=332	n1=../dAg_plus_mcl_cluster/out.seq.mci.I14	n2=../dAg_plus_mcl_cluster/out.seq.mci.I2	
+d=24	d1=16	d2=8	nn=718	c1=332	c2=335	n1=../dAg_plus_mcl_cluster/out.seq.mci.I2	n2=../dAg_plus_mcl_cluster/out.seq.mci.I3	
+d=14	d1=14	d2=0	nn=718	c1=335	c2=340	n1=../dAg_plus_mcl_cluster/out.seq.mci.I3	n2=../dAg_plus_mcl_cluster/out.seq.mci.I4	
+d=11	d1=9	d2=2	nn=718	c1=340	c2=344	n1=../dAg_plus_mcl_cluster/out.seq.mci.I4	n2=../dAg_plus_mcl_cluster/out.seq.mci.I6	

@@ -1,0 +1,22 @@
+#                                                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name                                         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#                                 ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+SRR10904364;NODE_7397_length_1442_cov_7.284149_1_orf1 -          seed2                -            2.7e-72  235.3   6.9   2.9e-72  235.2   6.9   1.0   1   0   0   1   1   1   1 -
+SRR10904364;NODE_7177_length_1455_cov_6.623010_1_orf1 -          seed2                -              6e-72  234.2   5.7   6.6e-72  234.0   5.7   1.0   1   0   0   1   1   1   1 -
+SRR6943126;NODE_9102_length_1455_cov_131.606368_orf3  -          seed2                -            1.1e-68  223.7   6.0   1.2e-68  223.5   6.0   1.0   1   0   0   1   1   1   1 -
+SRR6943136_461060_orf3                                -          seed2                -            1.2e-07   26.5   0.3   1.6e-07   26.2   0.3   1.2   1   0   0   1   1   1   1 -
+SRR25337253_253316_orf2                               -          seed2                -            6.8e-06   20.9   1.8     8e-06   20.6   1.8   1.1   1   0   0   1   1   1   1 -
+SRR10904364;NODE_7177_length_1455_cov_6.623010_1_orf4 -          seed2                -            8.5e-05   17.3   0.1   8.5e-05   17.3   0.1   1.0   1   0   0   1   1   1   1 -
+SRR6943126;NODE_9102_length_1455_cov_131.606368_orf4  -          seed2                -             0.0015   13.3   0.5    0.0015   13.3   0.5   1.0   1   0   0   1   1   1   1 -
+SRR8840828_99951_orf3                                 -          seed2                -             0.0033   12.2   4.1    0.0085   10.9   4.1   1.8   1   1   0   1   1   1   1 -
+SRR6943136;NODE_6007_length_1375_cov_4.869432_orf6    -          seed2                -             0.0047   11.7   4.4    0.0034   12.1   2.4   1.8   1   1   1   2   2   2   1 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ../dAg_plus_hmm_cluster_seed2/seed2.hmm
+# Target file:     ../dAg_plus_hmm_cluster_seed2/seqs2.fa
+# Option settings: /home/bob/miniconda3/envs/std/bin/hmmsearch --tblout ../dAg_plus_hmm_cluster_seed2/seed2.tbl -E 10 --cpu 16 ../dAg_plus_hmm_cluster_seed2/seed2.hmm ../dAg_plus_hmm_cluster_seed2/seqs2.fa 
+# Current dir:     /mnt/c/src/rce_assiniboine/bash
+# Date:            Wed Dec  2 19:27:41 2026
+# [ok]

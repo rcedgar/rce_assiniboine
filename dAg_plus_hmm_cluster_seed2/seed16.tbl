@@ -1,0 +1,15 @@
+#                                                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name                                        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#                                ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+SRR11060988;NODE_12595_length_1352_cov_6.743550_orf2 -          seed16               -            4.9e-57  184.8   2.4   5.4e-57  184.7   2.4   1.0   1   0   0   1   1   1   1 -
+SRR10849309;NODE_9625_length_1352_cov_5.286943_orf3  -          seed16               -              5e-46  149.5   1.5   5.9e-46  149.3   1.5   1.0   1   0   0   1   1   1   1 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ../dAg_plus_hmm_cluster_seed2/seed16.hmm
+# Target file:     ../dAg_plus_hmm_cluster_seed2/seqs16.fa
+# Option settings: /home/bob/miniconda3/envs/std/bin/hmmsearch --tblout ../dAg_plus_hmm_cluster_seed2/seed16.tbl -E 10 --cpu 16 ../dAg_plus_hmm_cluster_seed2/seed16.hmm ../dAg_plus_hmm_cluster_seed2/seqs16.fa 
+# Current dir:     /mnt/c/src/rce_assiniboine/bash
+# Date:            Wed Dec  2 19:27:48 2026
+# [ok]

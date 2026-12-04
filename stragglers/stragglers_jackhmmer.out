@@ -1,0 +1,4 @@
+adding 310 stragglers to DB
+331 queries, NPAR=80 CPU=4 ITERS=5
+unmerged HMMs: 331
+331 queries with HMMs, 33 edges, 313 clusters (9 merged, 304 singletons)

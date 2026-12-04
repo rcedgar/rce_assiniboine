@@ -1,0 +1,36 @@
+#                                                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name                                        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#                                ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+SRR11649133;NODE_4513_length_1294_cov_5.955774_orf4  -          seed15               -            9.3e-66  214.6  12.9     1e-65  214.4  12.9   1.0   1   0   0   1   1   1   1 -
+SRR11648176;NODE_11352_length_1293_cov_5.557377_orf3 -          seed15               -            1.1e-62  204.7  12.6   1.1e-62  204.6  12.6   1.0   1   0   0   1   1   1   1 -
+SRR8820784_198427_orf1                               -          seed15               -              9e-61  198.4  15.4     1e-60  198.3  15.4   1.0   1   0   0   1   1   1   1 -
+SRR10482244;NODE_14619_length_1482_cov_5.086586_orf3 -          seed15               -            9.5e-55  178.9  13.4     1e-54  178.8  13.4   1.0   1   0   0   1   1   1   1 -
+SRR22366012_872557_orf2                              -          seed15               -            2.7e-15   51.2  11.7   1.5e-14   48.9  11.7   1.8   1   1   0   1   1   1   1 -
+SRR7286070_199130_orf2                               -          seed15               -            7.4e-14   46.6  12.5   2.1e-13   45.1  12.5   1.7   1   1   0   1   1   1   1 -
+SRR14039864_455561_orf2                              -          seed15               -            7.1e-13   43.4   6.5   4.9e-12   40.7   6.5   1.9   1   1   0   1   1   1   1 -
+SRR8820783_74954_orf8                                -          seed15               -              1e-12   42.9  11.7     1e-08   29.9   5.2   2.1   1   1   1   2   2   2   2 -
+SRR8820784;NODE_5852_length_1242_cov_8.730930_orf2   -          seed15               -            1.5e-11   39.1   7.0   4.4e-10   34.4   7.0   2.0   1   1   0   1   1   1   1 -
+SRR21130501_512636_orf2                              -          seed15               -            2.4e-11   38.4   6.7   2.3e-10   35.3   6.7   1.9   1   1   0   1   1   1   1 -
+SRR10482244_44359_orf1                               -          seed15               -            1.4e-10   36.0   1.4   1.6e-10   35.8   1.4   1.1   1   0   0   1   1   1   1 -
+SRR11241196;NODE_4206_length_1351_cov_5.955399_orf2  -          seed15               -            2.3e-08   28.8  13.0   1.8e-07   25.9  13.0   2.0   1   1   0   1   1   1   1 -
+SRR11674785_139544_orf3                              -          seed15               -            5.6e-08   27.6   6.3   7.4e-08   27.2   6.3   1.1   1   0   0   1   1   1   1 -
+SRR12685680;NODE_6519_length_1422_cov_23.056338_orf1 -          seed15               -            6.9e-08   27.3   1.5   6.9e-08   27.3   1.5   2.1   2   0   0   2   2   2   1 -
+SRR8820970;NODE_1978_length_1261_cov_10.089934_orf8  -          seed15               -            1.4e-07   26.3   9.9   1.4e-07   26.3   9.9   1.6   1   1   1   2   2   2   1 -
+SRR8820861_200378_orf1                               -          seed15               -            2.1e-07   25.7  14.5   4.8e-06   21.3  14.5   2.1   1   1   0   1   1   1   1 -
+SRR5435950_7804_orf2                                 -          seed15               -            2.4e-07   25.5   5.3   2.8e-07   25.3   5.3   1.0   1   0   0   1   1   1   1 -
+SRR10080825_84623_orf5                               -          seed15               -            2.8e-07   25.3  18.6   0.00022   15.9  11.8   2.1   1   1   0   2   2   2   2 -
+SRR25824391_118576_orf8                              -          seed15               -            7.2e-06   20.7  11.4   0.00018   16.2  11.1   2.3   1   1   0   1   1   1   1 -
+SRR22366012_629354_orf3                              -          seed15               -            1.8e-05   19.5   5.5   2.8e-05   18.8   5.5   1.4   1   1   0   1   1   1   1 -
+SRR7286070;NODE_3111_length_1481_cov_8.186080_orf3   -          seed15               -            0.00017   16.3  14.3    0.0011   13.7  14.1   2.0   1   1   0   1   1   1   1 -
+SRR10482244_176010_orf4                              -          seed15               -            0.00062   14.5   7.7   0.00072   14.3   7.7   1.1   1   0   0   1   1   1   1 -
+SRR18770918_98866_orf2                               -          seed15               -             0.0009   13.9  10.6    0.0035   12.0  10.6   2.0   1   1   0   1   1   1   1 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ../dAg_plus_hmm_cluster_seed2/seed15.hmm
+# Target file:     ../dAg_plus_hmm_cluster_seed2/seqs15.fa
+# Option settings: /home/bob/miniconda3/envs/std/bin/hmmsearch --tblout ../dAg_plus_hmm_cluster_seed2/seed15.tbl -E 10 --cpu 16 ../dAg_plus_hmm_cluster_seed2/seed15.hmm ../dAg_plus_hmm_cluster_seed2/seqs15.fa 
+# Current dir:     /mnt/c/src/rce_assiniboine/bash
+# Date:            Wed Dec  2 19:27:47 2026
+# [ok]

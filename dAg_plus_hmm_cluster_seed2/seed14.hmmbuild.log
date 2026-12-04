@@ -1,0 +1,16 @@
+# hmmbuild :: profile HMM construction from multiple sequence alignments
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# input alignment file:             ../dAg_plus_hmm_cluster_seed2/seed14.afa
+# output HMM file:                  ../dAg_plus_hmm_cluster_seed2/seed14.hmm
+# name (the single) HMM:            seed14
+# number of worker threads:         16
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+# idx name                  nseq  alen  mlen eff_nseq re/pos description
+#---- -------------------- ----- ----- ----- -------- ------ -----------
+1     seed14                   2    95    95     0.68  0.599 
+
+# CPU time: 0.01u 0.00s 00:00:00.01 Elapsed: 00:00:00.02

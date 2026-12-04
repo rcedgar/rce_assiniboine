@@ -1,0 +1,67 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  ../dAg_plus_hmm_cluster_seed2/seed7.hmm
+# target sequence database:        ../dAg_plus_hmm_cluster_seed2/seqs7.fa
+# per-seq hits tabular output:     ../dAg_plus_hmm_cluster_seed2/seed7.tbl
+# sequence reporting threshold:    E-value <= 10
+# number of worker threads:        16
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       seed7  [M=65]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence                                             Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------                                             -----------
+      3e-48  156.6   4.2    3.2e-48  156.5   4.2    1.0  1  SRR5249014;NODE_47331_length_1096_cov_4.399804_orf2   
+    1.7e-19   64.5   2.5    1.8e-19   64.4   2.5    1.0  1  SRR5249015;NODE_43330_length_1092_cov_11.458292_orf1  
+
+
+Domain annotation for each sequence (and alignments):
+>> SRR5249014;NODE_47331_length_1096_cov_4.399804_orf2  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  156.5   4.2   1.7e-50   3.2e-48       1      65 []       1      65 []       1      65 [] 0.99
+
+  Alignments for each domain:
+  == domain 1  score: 156.5 bits;  conditional E-value: 1.7e-50
+                                                seed7  1 miLfhlfLLdleGvnsGlkrtLLsaDLevvlkdglgqvllrifhpfsllvslrlhfehwm 60
+                                                         miLfhlfLLdleGvnsG++rtLLsaDLevvlkdglgqvllrifhpfsllvslrlhfehwm
+  SRR5249014;NODE_47331_length_1096_cov_4.399804_orf2  1 MILFHLFLLDLEGVNSGFQRTLLSADLEVVLKDGLGQVLLRIFHPFSLLVSLRLHFEHWM 60
+                                                         9*********************************************************** PP
+
+                                                seed7 61 npeta 65
+                                                         npeta
+  SRR5249014;NODE_47331_length_1096_cov_4.399804_orf2 61 NPETA 65
+                                                         ****8 PP
+
+>> SRR5249015;NODE_43330_length_1092_cov_11.458292_orf1  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   64.4   2.5   9.1e-22   1.8e-19       1      31 [.       1      31 []       1      31 [] 0.99
+
+  Alignments for each domain:
+  == domain 1  score: 64.4 bits;  conditional E-value: 9.1e-22
+                                                 seed7  1 miLfhlfLLdleGvnsGlkrtLLsaDLevvl 31
+                                                          miLfh+fLL++eGv+sGlk++LLsaDLevvl
+  SRR5249015;NODE_43330_length_1092_cov_11.458292_orf1  1 MILFHCFLLEFEGVESGLKVALLSADLEVVL 31
+                                                          9*****************************8 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (65 nodes)
+Target sequences:                        392  (28956 residues searched)
+Passed MSV filter:                         6  (0.0153061); expected 7.8 (0.02)
+Passed bias filter:                        5  (0.0127551); expected 7.8 (0.02)
+Passed Vit filter:                         4  (0.0102041); expected 0.4 (0.001)
+Passed Fwd filter:                         2  (0.00510204); expected 0.0 (1e-05)
+Initial search space (Z):                392  [actual number of targets]
+Domain search space  (domZ):               2  [number of targets reported over threshold]
+# CPU time: 0.00u 0.01s 00:00:00.01 Elapsed: 00:00:00.00
+# Mc/sec: 281.73
+//
+[ok]

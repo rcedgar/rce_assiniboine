@@ -1,0 +1,24 @@
+usearch v11.1.i86linux64, 32.6Gb RAM, 128 cores
+(C) Copyright 2013-18 Robert C. Edgar, all rights reserved.
+https://drive5.com/usearch
+
+** THIS COPY IS NOT LICENSED **
+
+[cluster_fast ../dAg_plus_hmm_cluster_seed2/seqs1.fa]
+00:00 39Mb    0.1% Reading ../dAg_plus_hmm_cluster_seed2/seqs1.fa00:00 44Mb    100% Reading ../dAg_plus_hmm_cluster_seed2/seqs1.fa
+00:00 606Mb   2.041% DF                                          00:00 1.1Gb   100% DF  
+00:00 1.1Gb  718 seqs, 718 uniques, 718 singletons (100.0%)
+00:00 1.1Gb  Min size 1, median 1, max 1, avg 1.00
+00:00 1.1Gb   0.1393% DB00:00 1.1Gb   100% DB   
+00:00 1.2Gb   0.1391% Clustering00:00 1.2Gb   0.1391% 0 clusters, max size 0, avg 0.000:00 1.2Gb   100% 456 clusters, max size 217, avg 1.6
+                                                      
+      Seqs  718
+  Clusters  456
+  Max size  217
+  Avg size  1.6
+  Min size  1
+Singletons  422, 58.8% of seqs, 92.5% of clusters
+   Max mem  1.2Gb
+      Time  1.00s
+Throughput  718.0 seqs/sec.
+

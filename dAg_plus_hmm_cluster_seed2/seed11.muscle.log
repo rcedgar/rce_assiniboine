@@ -1,0 +1,15 @@
+
+muscle-aa 6.0.linux64-native [e1bc437-dirty]  32.6Gb RAM, 64 cores
+Built Nov 14 2026 08:33:58
+(C) Copyright 2004-2021 Robert C. Edgar.
+https://drive5.com
+
+[align ../dAg_plus_hmm_cluster_seed2/seed11.fa]
+Input: 2 seqs, avg length 142, max 214, min 71
+
+00:00 4.2Mb   50.0% Derep 1 uniques, 0 dupes00:00 4.2Mb  100.0% Derep 2 uniques, 0 dupes
+00:00 4.2Mb Starting 16 threads (64 CPU cores)
+00:00 4.2Mb  100.0% Calc posteriors
+00:00 4.2Mb  100.0% UPGMA5         
+                          
+00:00 4.2Mb (max 4.2Mb) finished

@@ -1,0 +1,9 @@
+eff=0.77349 mod=0.00246 mf=0.98754 af=0.20095  src=../dAg_plus_mcl_cluster/out.seq.mci.I14 ncl=325 max=321  ctr=145.1 avg=2.2 min=1 DGI=307 TWI=4 TWL=6 sgl=292 qrt=319
+===
+eff=0.40634 mod=0.00811 mf=0.52997 af=0.14677  src=../dAg_plus_mcl_cluster/out.seq.mci.I2 ncl=332 max=273  ctr=106.2 avg=2.2 min=1 DGI=273 TWI=9 TWL=4 sgl=292 qrt=323
+===
+eff=0.41730 mod=0.00885 mf=0.52194 af=0.13849  src=../dAg_plus_mcl_cluster/out.seq.mci.I3 ncl=335 max=265  ctr=100.3 avg=2.1 min=1 DGI=265 TWI=10 TWL=3 sgl=292 qrt=326
+===
+eff=0.41502 mod=0.00820 mf=0.51333 af=0.13775  src=../dAg_plus_mcl_cluster/out.seq.mci.I4 ncl=340 max=265  ctr=99.8 avg=2.1 min=1 DGI=265 TWI=13 TWL=3 sgl=296 qrt=330
+===
+eff=0.41655 mod=0.00813 mf=0.50818 af=0.13653  src=../dAg_plus_mcl_cluster/out.seq.mci.I6 ncl=344 max=264  ctr=98.9 avg=2.1 min=1 DGI=264 TWI=16 TWL=2 sgl=296 qrt=337
