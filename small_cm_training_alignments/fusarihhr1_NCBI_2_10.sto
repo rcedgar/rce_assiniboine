@@ -1,0 +1,601 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.4
+
+#=GS MT955613.1/4671-4721  DE Setosphaeria turcica fusarivirus 1 isolate JZ01, complete genome
+#=GS MW489565.1/4673-4723  DE Setosphaeria turcica fusarivirus 1 strain YC11 RNA dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS MT955614.1/4676-4726  DE Setosphaeria turcica fusarivirus 1 isolate SNJ01, complete genome
+#=GS MW489564.1/4674-4724  DE Setosphaeria turcica fusarivirus 1 strain XY01 RNA dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS ON746392.1/4657-4707  DE MAG: Baoding Fusar tick virus 1 isolate TIGMIC 1 genomic sequence
+#=GS ON009339.1/38-92      DE Botryosphaeria dothidea fusarivirus 2 strain JZ-3, complete genome
+#=GS MW489563.1/4674-4724  DE Setosphaeria turcica fusarivirus 1 strain HG01 RNA dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS MW455095.1/251-310    DE Diaporthe pseudophoenicicola chrysovirus 1 segment RNA2 hypothetical protein and putative coat protein (CP) genes, complete cds
+#=GS KU980909.1/5007-5065  DE Nigrospora oryzae fusarivirus 1 isolate HN-19 RNA-dependent RNA polymerase (RdRp) and hypothetical protein genes, complete cds
+#=GS NC_031960.1/5007-5065 DE Nigrospora oryzae fusarivirus 1 isolate HN-19 RNA-dependent RNA polymerase (RdRp) and hypothetical protein genes, complete cds
+#=GS KP842791.1/5102-5157  DE Sclerotinia sclerotiorum fusarivirus 1 strain JMTJ14, complete genome
+#=GS NC_027208.1/5102-5157 DE Sclerotinia sclerotiorum fusarivirus 1 strain JMTJ14, complete genome
+#=GS KP900887.2/3280-3341  DE Macrophomina phaseolina chrysovirus 1 isolate TN263 capsid protein gene, complete cds
+#=GS NC_043664.1/3280-3341 DE Macrophomina phaseolina chrysovirus 1 isolate TN263 capsid protein gene, complete cds
+#=GS KY906213.1/33-90      DE Neofusicoccum luteum fusarivirus 1 isolate CAP037, complete genome
+#=GS KY906214.1/33-90      DE Neofusicoccum luteum fusarivirus 1 isolate CBS110299, complete genome
+#=GS NC_040791.1/33-90     DE Neofusicoccum luteum fusarivirus 1 isolate CAP037, complete genome
+#=GS OK524195.1/4593-4643  DE Fusarium poae fusarivirus 2 strain F.242, complete genome
+#=GS OK032550.1/18-63      DE Penicillium chrysogenum virus isolate D18 segment 4, complete sequence
+#=GS MK558258.1/167-218    DE Rhizoctonia solani fusarivirus 3 isolate BR19 RNA-dependent RNA polymerase gene, complete cds
+#=GS MW455097.1/825-887    DE Diaporthe pseudophoenicicola chrysovirus 1 segment RNA4 hypothetical protein and P4 genes, complete cds
+#=GS OL456888.1/4596-4647  DE Corynespora cassiicola fusarivirus 1, complete genome
+#=GS MW863558.1/1558-1503  DE Botryosphaeria dothidea fusarivirus 3 strain sdau11-71, complete genome
+#=GS KX898419.1/17-66      DE Isaria javanica chrysovirus 1 isolate IjCV-1 putative protease gene, complete cds
+#=GS NC_033278.1/17-66     DE Isaria javanica chrysovirus 1 isolate IjCV-1 putative protease gene, complete cds
+#=GS MN034494.1/4524-4472  DE MAG: Fusariviridae sp. isolate H4_Bulk_47_scaffold_147 sequence
+#=GS MN617764.1/30-85      DE Botrytis cinerea fusarivirus 5 isolate BCS3_DN2128, complete genome
+#=GS MW863557.1/1643-1588  DE Botryosphaeria dothidea fusarivirus 2 strain sdau12-93, complete genome
+#=GS KP900889.2/106-167    DE Macrophomina phaseolina chrysovirus 1 isolate TN263 P4 gene, complete cds
+#=GS NC_043665.1/106-167   DE Macrophomina phaseolina chrysovirus 1 isolate TN263 P4 gene, complete cds
+#=GS KP900886.1/110-171    DE Macrophomina phaseolina chrysovirus 1 isolate TN263 RNA-dependent RNA polymerase gene, complete cds
+#=GS NC_043662.1/110-171   DE Macrophomina phaseolina chrysovirus 1 isolate TN263 RNA-dependent RNA polymerase gene, complete cds
+#=GS MN627479.1/4707-4767  DE Erysiphe necator associated fusarivirus 3 isolate PMS5_DN29549, complete genome
+#=GS KY357496.1/5124-5177  DE Agaricus bisporus virus 11 isolate AbV11-003, partial sequence
+#=GS JX658567.1/6-54       DE Grapevine chrysovirus isolate 3138-03-3959 putative protease gene, complete cds
+#=GS MN560974.1/4657-4712  DE Botryosphaeria dothidea fusarivirus 1 strain SDAU11-86, complete genome
+#=GS KT601107.1/4694-4742  DE Pleospora typhicola fusarivirus 1 175 kDa protein and 59 kDa protein genes, complete cds
+#=GS NC_028470.1/4694-4742 DE Pleospora typhicola fusarivirus 1 175 kDa protein and 59 kDa protein genes, complete cds
+#=GS KX898418.1/17-65      DE Isaria javanica chrysovirus 1 isolate IjCV-1 hypothetical protein gene, complete cds
+#=GS NC_033318.1/17-65     DE Isaria javanica chrysovirus 1 isolate IjCV-1 hypothetical protein gene, complete cds
+#=GS MN617785.1/6-54       DE Erysiphe necator associated chrysovirus 3 isolate PMS4_DN5719 segment RNA3, complete sequence
+#=GS MW544173.1/4697-4746  DE Alternaria solani fusarivirus 1 RNA-dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS KX898417.1/16-64      DE Isaria javanica chrysovirus 1 isolate IjCV-1 capsid protein (CP) gene, complete cds
+#=GS NC_033317.1/16-64     DE Isaria javanica chrysovirus 1 isolate IjCV-1 capsid protein (CP) gene, complete cds
+#=GS MK279501.1/4622-4669  DE Gaeumannomyces tritici fusarivirus 1 strain GtFv1GGT-007, complete genome
+#=GS LC062731.1/529-588    DE Cryphonectria nitschkei chrysovirus 1 Cys-Pro gene for cysteine protease, complete cds, segment: 3, strain: 105
+#=GS AB915829.1/4653-4707  DE Rosellinia necatrix fusarivirus 1 genomic RNA, complete genome, strain: NW10
+#=GS NC_024485.1/4653-4707 DE Rosellinia necatrix fusarivirus 1 genomic RNA, complete genome, strain: NW10
+#=GS AF296442.1/18-63      DE Penicillium chrysogenum virus segment 4 unknown gene
+#=GS NC_007542.1/18-63     DE Penicillium chrysogenum virus segment 4, complete genome
+#=GS MK214383.1/19-64      DE Penicillium italicum chrysovirus isolate PiCV1 segment RNA4, complete sequence
+#=GS MW713065.1/97-150     DE Rhizoctonia solani fusarivirus 5 isolate ZJ-2H hypothetical protein genes, complete cds; and polyprotein gene, partial cds
+#=GS MN627464.1/4660-4714  DE Erysiphe necator associated fusarivirus 2 isolate PMS3_152, partial genome
+#=GS MK231080.1/4746-4803  DE Monilinia barnavirus J isolate Won, partial genome
+#=GS MN617785.1/584-630    DE Erysiphe necator associated chrysovirus 3 isolate PMS4_DN5719 segment RNA3, complete sequence
+#=GS MK279505.1/5288-5342  DE Sclerotinia homoeocarpa fusarivirus 1 strain ShFvLT11, complete genome
+#=GS OM837791.1/25-82      DE Diplodia seriata chrysovirus 1 isolate DsCV1, complete genome
+#=GS ON746378.1/738-785    DE MAG: Zhangzhou Chrys tick virus 3 isolate TIGMIC 1 genomic sequence
+#=GS HM004070.2/2892-2832  DE Verticillium dahliae chrysovirus 1 segment 4, complete sequence
+#=GS NC_038783.1/2892-2832 DE Verticillium dahliae chrysovirus 1 segment 4, complete sequence
+#=GS MH766491.1/5244-5293  DE Sclerotium rolfsii fusarivirus 1 strain BLH-1-10 RNA-dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS KX898416.1/17-62      DE Isaria javanica chrysovirus 1 isolate IjCV-1 RNA-dependent RNA polymerase (RdRp) gene, complete cds
+#=GS NC_033277.1/17-62     DE Isaria javanica chrysovirus 1 isolate IjCV-1 RNA-dependent RNA polymerase (RdRp) gene, complete cds
+#=GS HM004068.2/38-98      DE Verticillium dahliae chrysovirus 1 segment 2, complete sequence
+#=GS NC_038782.1/38-98     DE Verticillium dahliae chrysovirus 1 segment 2, complete sequence
+#=GS MT232758.1/246-303    DE Auricularia heimuer fusarivirus 1 isolate CCMJ1296, complete genome
+#=GS MN617784.1/12-58      DE Erysiphe necator associated chrysovirus 3 isolate PMS4_DN4193 segment RNA2, complete sequence
+#=GS LC062730.1/52-110     DE Cryphonectria nitschkei chrysovirus 1 CP gene for capsid protein, complete cds, segment: 2, strain: 105
+#=GS AF296440.1/18-61      DE Penicillium chrysogenum virus segment 2 major capsid protein gene, complete cds
+#=GS NC_007540.1/18-61     DE Penicillium chrysogenum virus segment 2, complete genome
+#=GS OK032548.1/18-61      DE Penicillium chrysogenum virus isolate D18 segment 2, complete sequence
+#=GS MK214381.1/18-61      DE Penicillium italicum chrysovirus isolate PiCV1 segment RNA2, complete sequence
+#=GS GQ290645.2/78-136     DE Cryphonectria nitschkei chrysovirus 1 from Cryphonectria nitschkei BS122 capsid protein gene, complete cds
+#=GS NC_038779.1/78-136    DE Cryphonectria nitschkei chrysovirus 1 from Cryphonectria nitschkei BS122 capsid protein gene, complete cds
+#=GS HM004067.2/3556-3496  DE Verticillium dahliae chrysovirus 1 segment 1, complete sequence
+#=GS NC_038784.1/3556-3496 DE Verticillium dahliae chrysovirus 1 segment 1, complete sequence
+#=GS ON038404.1/4197-4254  DE Monilinia fructicola fusarivirus 3 polyprotein and hypothetical protein genes, partial cds
+#=GS MN627479.1/29-86      DE Erysiphe necator associated fusarivirus 3 isolate PMS5_DN29549, complete genome
+#=GS MN744720.1/108-158    DE Lentinula edodes fusarivirus 1 isolate Le14HNZMD RNA-dependent RNA polymerase gene, complete cds
+#=GS MN032784.1/5681-5729  DE MAG: Fusariviridae sp. isolate H1_Bulk_Litter_4_scaffold_18 RNA-dependent RNA polymerase (H1BulkLitter418_000001) and hypothetical protein (H1BulkLitter418_000002) genes, complete cds
+#=GS FN178515.1/17-66      DE Aspergillus fumigatus chrysovirus segment 4, complete sequence, isolate A-56, genomic RNA
+#=GS NC_038874.1/17-66     DE Aspergillus fumigatus chrysovirus segment 4, complete sequence, isolate A-56, genomic RNA
+#=GS MK279503.1/4589-4645  DE Neurospora discreta fusarivirus 1 strain NdFv1FGSC8579, complete genome
+#=GS LC586029.1/4590-4646  DE Neurospora discreta fusarivirus 1 NdFV1-W683 RNA, complete genome
+#=GS MK279435.1/5-50       DE Beauveria bassiana chrysovirus 1 strain BbCv1GXsk1011 segment 3, complete sequence
+#=GS LC553683.1/18-67      DE Aspergillus fumigatus chrysovirus J-YC genomic RNA, segment 4, complete sequence
+#=GS MK231043.1/5119-5176  DE Monilinia fusarivirus B isolate Won, partial genome
+#=GS DQ865188.1/127-189    DE Cryphonectria nitschkei chrysovirus 1 clone 3 OTU proteinase gene, partial cds
+#=GS ON038402.1/5074-5128  DE Monilinia fructicola fusarivirus 1 polyprotein and hypothetical protein genes, complete cds
+#=GS MW648444.1/2628-2676  DE MAG: Grapevine-associated fusarivirus 1 RNA-dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS MZ448623.1/104-153    DE Phlebiopsis gigantea fusarivirus 2 strain PgFV2/15667 RNA-dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS LC062732.1/734-793    DE Cryphonectria nitschkei chrysovirus 1 RepAsoc gene for replicase associated protein, complete cds, segment: 4, strain: 105
+#=GS HM013826.1/625-684    DE Cryphonectria nitschkei chrysovirus 1 strain BS122 putative replication associated protein gene, complete cds
+#=GS NC_038780.1/625-684   DE Cryphonectria nitschkei chrysovirus 1 strain BS122 putative replication associated protein gene, complete cds
+#=GS LC553681.1/18-67      DE Aspergillus fumigatus chrysovirus J-YC genomic RNA, segment 2, complete sequence
+#=GS LC150611.1/4587-4637  DE Fusarium poae fusarivirus 1 genomic RNA, complete genome
+#=GS NC_030868.1/4587-4637 DE Fusarium poae fusarivirus 1 genomic RNA, complete genome
+#=GS MN630182.1/436-482    DE Erysiphe necator associated chryso-like virus 1 isolate PMS4_150 putative protease gene, complete cds
+#=GS KP900890.1/4814-4866  DE Macrophomina phaseolina single-stranded RNA virus 1 isolate Tn408 RNA-dependent RNA polymerase and gp2 genes, complete cds
+#=GS ON033147.1/151-199    DE Aspergillus pseudoglaucus chrysovirus 1 RdRP gene, complete cds
+#=GS ON746377.1/129-177    DE MAG: Hulunbuir Chrys tick virus 1 isolate TIGMIC 1 genomic sequence
+#=GS OM837790.1/26-85      DE Diplodia seriata chrysovirus 1 isolate L3 segment 1, complete genome
+#=GS MK279434.1/5-53       DE Beauveria bassiana chrysovirus 1 strain BbCv1GXsk1011 segment 2, complete sequence
+#=GS FN178513.2/18-67      DE Aspergillus fumigatus chrysovirus segment 2, complete sequence, isolate A-56, genomic RNA
+#=GS NC_038873.1/18-67     DE Aspergillus fumigatus chrysovirus segment 2, complete sequence, isolate A-56, genomic RNA
+#=GS ON038403.1/5107-5164  DE Monilinia fructicola fusarivirus 2 polyprotein and hypothetical protein genes, complete cds
+#=GS MZ448622.1/104-153    DE Phlebiopsis gigantea fusarivirus 1 strain PgFV1/15889 RNA-dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS ON811745.1/4649-4697  DE MAG: Fusariviridae sp. isolate TIGMIC_2, complete genome
+#=GS ON811750.1/2756-2804  DE MAG: Fusariviridae sp. isolate TIGMIC_4 genomic sequence
+#=GS KU291934.1/1303-1358  DE Ceratobasidium hypovirus-like isolate contig 2 ORF1 and ORF2 genes, partial cds
+#=GS MW455096.1/589-651    DE Diaporthe pseudophoenicicola chrysovirus 1 segment RNA3 hypothetical protein and P3 genes, complete cds
+#=GS OL694620.1/35-93      DE UNVERIFIED: Botryosphaeria dothidea chrysovirus 2 strain ZM200551-1 sequence
+#=GS FN178514.1/25-73      DE Aspergillus fumigatus chrysovirus segment 3, complete sequence, isolate A-56, genomic RNA
+#=GS NC_038871.1/25-73     DE Aspergillus fumigatus chrysovirus segment 3, complete sequence, isolate A-56, genomic RNA
+#=GS MH766492.1/5261-5314  DE Sclerotium rolfsii fusarivirus 2 strain BLH-1-11 putative RNA-dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS OM837793.1/351-408    DE Diplodia seriata chrysovirus 1 isolate DsCV1 segment 4, complete genome
+#=GS OL694619.1/37-99      DE UNVERIFIED: Botryosphaeria dothidea chrysovirus 2 strain ZM200551-1 sequence
+#=GS LC553682.1/26-74      DE Aspergillus fumigatus chrysovirus J-YC genomic RNA, segment 3, complete sequence
+#=GS MK249745.1/4671-4726  DE Phaseolina single-stranded RNA virus RNA-dependent RNA polymerase gene, complete cds
+#=GS MK279436.1/5-53       DE Beauveria bassiana chrysovirus 1 strain BbCv1GXsk1011 segment 4, complete sequence
+#=GS MK214380.1/17-64      DE Penicillium italicum chrysovirus isolate PiCV1 segment RNA1, complete sequence
+#=GS JQ045335.1/16-64      DE Raphanus sativas chrysovirus 1 segment RNA1 putative RNA-dependent RNA polymerase gene, complete cds
+#=GS NC_043657.1/16-64     DE Raphanus sativas chrysovirus 1 segment RNA1 putative RNA-dependent RNA polymerase gene, complete cds
+#=GS LC075494.1/151-209    DE Red clover powdery mildew-associated totivirus 9 gene for polyprotein, complete cds, isolate: RPaTV9_85-21
+#=GS NC_028490.1/151-209   DE Red clover powdery mildew-associated totivirus 9 gene for polyprotein, complete cds, isolate: RPaTV9_85-21
+#=GS MN617766.1/5134-5189  DE Botrytis cinerea fusarivirus 7 isolate BCS13_13, complete genome
+#=GS KY817861.1/4429-4484  DE Sodiomyces alkalinus fusarivirus 1 isolate F18 RNA-dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS KY817860.1/4429-4484  DE Sodiomyces alkalinus fusarivirus 1 isolate F13 RNA-dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS MH271211.1/6-56       DE Penicillium roseopurpureum chrysovirus 1 isolate MUT2146 segment RNA4 hypothetical protein gene, complete cds
+#=GS ON811744.1/90-138     DE MAG: Fusariviridae sp. isolate TIGMIC_2, complete genome
+#=GS MW656211.1/145-204    DE Alternaria solani chrysovirus 1 strain DT-10 putative capsid protein gene, complete cds
+#=GS MK231080.1/60-119     DE Monilinia barnavirus J isolate Won, partial genome
+#=GS AF296439.1/18-67      DE Penicillium chrysogenum virus segment 1 RNA-dependent RNA polymerase gene, complete cds
+#=GS NC_007539.1/18-67     DE Penicillium chrysogenum virus segment 1, complete genome
+#=GS OK032547.1/18-67      DE Penicillium chrysogenum virus isolate D18 segment 1, complete sequence
+#=GS MK231044.1/5159-5212  DE Monilinia fusarivirus G isolate Won, partial genome
+#=GS MN617764.1/4709-4769  DE Botrytis cinerea fusarivirus 5 isolate BCS3_DN2128, complete genome
+#=GS LC553680.1/18-68      DE Aspergillus fumigatus chrysovirus J-YC genomic RNA, segment 1, complete sequence
+#=GS FN178512.1/18-68      DE Aspergillus fumigatus chrysovirus segment 1, complete sequence, isolate A-56, genomic RNA
+#=GS NC_038872.1/18-68     DE Aspergillus fumigatus chrysovirus segment 1, complete sequence, isolate A-56, genomic RNA
+#=GS MG887762.1/7-56       DE Penicillium roseopurpureum chrysovirus 1 isolate MUT2146 segment RNA3 hypothetical protein gene, complete cds
+#=GS KT983618.1/4602-4658  DE Sodiomyces alkalinus fusarivirus 1, complete genome
+#=GS NC_040529.1/4602-4658 DE Sodiomyces alkalinus fusarivirus 1, complete genome
+#=GS MK279506.1/4508-4561  DE Zymoseptoria tritici fusarivirus 1 strain ZtFv1IPO323, complete genome
+#=GS ON811751.1/1957-2005  DE MAG: Fusariviridae sp. isolate TIGMIC_5 genomic sequence
+#=GS MT774523.1/4590-4642  DE Nigrospora sphaerica fusarivirus 1 isolate Ns2-3 RNA-dependent RNA polymerase and hypothetical protein genes, complete cds
+#=GS MK279433.1/5-53       DE Beauveria bassiana chrysovirus 1 strain BbCv1GXsk1011 segment 1, complete sequence
+#=GS KY906213.1/4721-4787  DE Neofusicoccum luteum fusarivirus 1 isolate CAP037, complete genome
+#=GS KY906214.1/4721-4787  DE Neofusicoccum luteum fusarivirus 1 isolate CBS110299, complete genome
+#=GS NC_040791.1/4721-4787 DE Neofusicoccum luteum fusarivirus 1 isolate CAP037, complete genome
+#=GS JQ045337.1/19-65      DE Raphanus sativas chrysovirus 1 segment RNA3 putative protease gene, complete cds
+#=GS NC_043658.1/19-65     DE Raphanus sativas chrysovirus 1 segment RNA3 putative protease gene, complete cds
+#=GS MT232758.1/5242-5297  DE Auricularia heimuer fusarivirus 1 isolate CCMJ1296, complete genome
+#=GS ON746390.1/88-137     DE MAG: Luoyang Fusar tick virus 1 isolate TIGMIC 1 genomic sequence
+#=GS OL694622.1/35-94      DE UNVERIFIED: Botryosphaeria dothidea chrysovirus 2 strain ZM200551-1 sequence
+#=GS MN033047.1/190-243    DE MAG: Fusariviridae sp. isolate H4_Rhizo_Litter_20_scaffold_765 sequence
+#=GS MW713065.1/4009-4062  DE Rhizoctonia solani fusarivirus 5 isolate ZJ-2H hypothetical protein genes, complete cds; and polyprotein gene, partial cds
+#=GS MK279506.1/42-94      DE Zymoseptoria tritici fusarivirus 1 strain ZtFv1IPO323, complete genome
+#=GS MN551105.1/26-85      DE Plasmopara viticola lesion associated fusarivirus 2 isolate DMG-A-DN22538 RdRp and ORF2 genes, complete cds
+#=GS MN617783.1/4-47       DE Erysiphe necator associated chrysovirus 3 isolate PMS4_DN11454 segment RNA1, complete sequence
+#=GS MG887761.1/35-85      DE Penicillium roseopurpureum chrysovirus 1 isolate MUT2146 segment RNA2 capsid protein gene, partial cds
+#=GS MN630182.1/1-45       DE Erysiphe necator associated chryso-like virus 1 isolate PMS4_150 putative protease gene, complete cds
+#=GS MK279501.1/48-105     DE Gaeumannomyces tritici fusarivirus 1 strain GtFv1GGT-007, complete genome
+#=GS ON033148.1/74-120     DE Aspergillus pseudoglaucus chrysovirus 1 capsid protein gene, complete cds
+#=GS JQ045336.1/16-64      DE Raphanus sativas chrysovirus 1 segment RNA2 putative coat protein gene, complete cds
+#=GS NC_043656.1/16-64     DE Raphanus sativas chrysovirus 1 segment RNA2 putative coat protein gene, complete cds
+#=GS MW656210.1/128-187    DE Alternaria solani chrysovirus 1 strain DT-10 RNA-dependent RNA polymerase gene, complete cds
+#=GS MW656212.1/159-218    DE Alternaria solani chrysovirus 1 strain DT-10 protein3 gene, complete cds
+#=GS MW656213.1/159-218    DE Alternaria solani chrysovirus 1 strain DT-10 protein4 gene, complete cds
+#=GS MG887760.1/8-53       DE Penicillium roseopurpureum chrysovirus 1 isolate MUT2146 segment RNA1 RNA-dependent RNA polymerase gene, complete cds
+#=GS KP900890.1/153-207    DE Macrophomina phaseolina single-stranded RNA virus 1 isolate Tn408 RNA-dependent RNA polymerase and gp2 genes, complete cds
+#=GS MK279500.1/4705-4770  DE Aspergillus ellipticus fusarivirus 1 strain AeFv1CBS 707.79, complete genome
+#=GS HM004069.2/544-602    DE Verticillium dahliae chrysovirus 1 segment 3, complete sequence
+#=GS NC_038785.1/544-602   DE Verticillium dahliae chrysovirus 1 segment 3, complete sequence
+#=GS MN551102.1/4662-4712  DE Plasmopara viticola lesion associated fusarivirus 1 isolate DMG-B-DN53634 RdRp and ORF2 genes, complete cds
+#=GS MN558695.1/4661-4711  DE Erysiphe necator associated fusarivirus 1 isolate PMS-18_DN57271 RdRp, ORF-B, and ORF-C genes, complete cds
+#=GS MT646393.1/4725-4780  DE MAG: Sclerotinia sclerotiorum fusarivirus 2, partial genome
+#=GS KJ817266.1/4580-4647  DE Penicillium roqueforti ssRNA mycovirus 1 strain PRG42-7 RNA-dependent RNA polymerase and ORF2 genes, complete cds
+#=GS NC_024699.1/4580-4647 DE Penicillium roqueforti ssRNA mycovirus 1 strain PRG42-7 RNA-dependent RNA polymerase and ORF2 genes, complete cds
+#=GS OP019897.1/14-82      DE MAG: Utsjoki toti-like virus isolate FIN/L-2018/88, complete genome
+#=GS MN630185.1/7-52       DE Erysiphe necator associated chryso-like virus 2 isolate PMS5_121 putative protease gene, complete cds
+#=GS MN551107.1/4657-4707  DE Plasmopara viticola lesion associated fusarivirus 3 isolate DMG-B-DN52217 RdRp and ORF2 genes, complete cds
+#=GS KU291938.1/3486-3536  DE Ceratobasidium virus B isolate Murdoch-5 hypothetical protein and RNA-dependent RNA polymerase genes, partial cds
+#=GS ON033149.1/94-146     DE Aspergillus pseudoglaucus chrysovirus 1 hypothetical protein gene, complete cds
+#=GS AF297177.1/124-183    DE Helminthosporium victoriae 145S virus segment 2 putative capsid protein mRNA, complete cds
+#=GS NC_005979.1/124-183   DE Helminthosporium victoriae 145S virus
+#=GS KY489955.1/130-189    DE Bipolaris maydis chrysovirus 1 strain SS01 segment RNA2, complete sequence
+#=GS KY489956.1/137-196    DE Bipolaris maydis chrysovirus 1 strain SS01 segment RNA3, complete sequence
+#=GS AF297178.1/130-189    DE Helminthosporium victoriae 145S virus segment 3 Hv145SV-protein 3 mRNA, complete cds
+#=GS NC_005980.1/130-189   DE Helminthosporium victoriae 145S virus
+#=GS KY489957.1/147-206    DE Bipolaris maydis chrysovirus 1 strain SS01 segment RNA4, complete sequence
+#=GS AF297179.1/210-269    DE Helminthosporium victoriae 145S virus segment 4 Hv145SV-protein 4 mRNA, complete cds
+#=GS NC_005981.1/210-269   DE Helminthosporium victoriae 145S virus
+#=GS ON746394.1/2108-2162  DE MAG: Dali Fusar tick virus 1 isolate TIGMIC 1 genomic sequence
+#=GS MN033975.1/4754-4810  DE MAG: Fusariviridae sp. isolate H3_Rhizo_Litter_15_scaffold_56 RNA-dependent RNA polymerase (H3RhizoLitter1556_000001) and hypothetical protein (H3RhizoLitter1556_000002) genes, complete cds
+#=GS KP782029.1/26-67      DE Brassica campestris chrysovirus 1 isolate Hubei segment RNA3, complete sequence
+#=GS NC_043661.1/26-67     DE Brassica campestris chrysovirus 1 isolate Hubei segment RNA3, complete sequence
+#=GS MW258947.1/272-326    DE Caloscypha fulgens fusagravirus 1 isolate ANK VIR-100, complete genome
+
+MT955613.1/4671-4721          UG.UUA.AUCACCUGA.UGA.GU.......gCA......C.........................GCGAAACAUGU....uCUGC.......................AUGUCGUGAU-.-.CA
+#=GR MT955613.1/4671-4721  PP **.***.*********.***.*9.......955......6.........................8**********....*****.......................**********....**
+MW489565.1/4673-4723          UG.UGG.AUCACCUGA.AGA.GU.......gCA......C.........................GCGAAACAUGU....aUUGC.......................AUGUCGUGAU-.-.CA
+#=GR MW489565.1/4673-4723  PP **.***.*********.***.*9.......955......6.........................8**********....*****.......................**********....**
+MT955614.1/4676-4726          UG.UGG.GUCACCUGA.AGA.GC.......gCA......C.........................GCGAAACAUGU....uCUGC.......................AUGUCGUGAU-.-.CA
+#=GR MT955614.1/4676-4726  PP **.***.*********.***.**.......965......7.........................9**********....*****.......................**********....**
+MW489564.1/4674-4724          UG.UGG.AUCACCUGA.AGA.GU.......gCA......C.........................GCGAAACAUGU....aCUGC.......................AUGUCGUGAU-.-.CA
+#=GR MW489564.1/4674-4724  PP **.***.*********.***.*9.......955......6.........................8**********....*****.......................**********....**
+ON746392.1/4657-4707          AU.UUA.AGCACCCGA.UGA.GG.......aUC......C.........................GCGAAACACGU....uUUGC.......................GUGUCGUGCU-.-.AU
+#=GR ON746392.1/4657-4707  PP **.***.*********.***.*9.......977......8.........................9**********....*****.......................**********....**
+ON009339.1/38-92              AU.UGUuUUGGUCUGA.UGA.GGgag..uuc--.....c-......................gucCCGAAACACUU.....--GC.......................GUGUCACCAA-.-.AU
+#=GR ON009339.1/38-92      PP **.*************.***.88898..654.......3.......................346**********9.......**.......................**********....**
+MW489563.1/4674-4724          UG.UGG.AUCACCUGA.UGA.GU.......gCA......C.........................GCGAAACAUGU....uCUGC.......................AUGUUGUGAU-.-.CA
+#=GR MW489563.1/4674-4724  PP **.***.*********.***.*9.......955......6.........................8**********....*****.......................**********....**
+MW455095.1/251-310            GC.UGA.GGAGCCUGA.UGA.GUauc.ccuc--ag..gg-......................g.aACGAAACACCU.....--AG.......................GUGUCGCUCCAgG.GC
+#=GR MW455095.1/251-310    PP **.***.*********.***.**987.7654..44..43.......................4.69*********9.......99.......................*************.**
+KU980909.1/5007-5065          GA.UAG.CCCACCUGA.UGA.GAcc...uau--a...gg-......................g.gUCGAAACAUCC.....UAGG.......................AUGUCGUGGGAgG.AU
+#=GR KU980909.1/5007-5065  PP **.***.*********.***.***8...764..3...33.......................4.69*********9.....****.......................*************.**
+NC_031960.1/5007-5065         GA.UAG.CCCACCUGA.UGA.GAcc...uau--a...gg-......................g.gUCGAAACAUCC.....UAGG.......................AUGUCGUGGGAgG.AU
+#=GR NC_031960.1/5007-5065 PP **.***.*********.***.***8...764..3...33.......................4.69*********9.....****.......................*************.**
+KP842791.1/5102-5157          AC.CCAaCCACCCUGA.GGA.GAug...aga--.....a-......................c.aUCGAAAUCGCU.....--GG.......................CGAUAGGUGGUaU.GU
+#=GR KP842791.1/5102-5157  PP **.8888*********.***.***8...653.......3.......................3.59*********9.......**.......................*************.**
+NC_027208.1/5102-5157         AC.CCAaCCACCCUGA.GGA.GAug...aga--.....a-......................c.aUCGAAAUCGCU.....--GG.......................CGAUAGGUGGUaU.GU
+#=GR NC_027208.1/5102-5157 PP **.8888*********.***.***8...653.......3.......................3.59*********9.......**.......................*************.**
+KP900887.2/3280-3341          CU.CAA.CCACCCUGA.GGA.GUacccugaa--a...ug-......................g.gACGAAACGCGC.....UGGC.......................GCGUCGGUGGAaA.AG
+#=GR KP900887.2/3280-3341  PP **.***.*********.***.**98876544..4...33.......................4.69*********9.....****.......................*************.**
+NC_043664.1/3280-3341         CU.CAA.CCACCCUGA.GGA.GUacccugaa--a...ug-......................g.gACGAAACGCGC.....UGGC.......................GCGUCGGUGGAaA.AG
+#=GR NC_043664.1/3280-3341 PP **.***.*********.***.**98876544..4...33.......................4.69*********9.....****.......................*************.**
+KY906213.1/33-90              AC.UGUuUUGGUCUGA.UGA.GGgag..uuc--.....c-......................aucCCGAAACAUUG.....--AC.......................AUGUCACCAAAuG.GU
+#=GR KY906213.1/33-90      PP **.*************.***.88898..653.......3.......................346**********6.......99.......................*************.**
+KY906214.1/33-90              AC.UGUuUUGGUCUGA.UGA.GGgag..uuc--.....c-......................aucCCGAAACAUUG.....--AC.......................AUGUCACCAAAuG.GU
+#=GR KY906214.1/33-90      PP **.*************.***.88898..653.......3.......................346**********6.......99.......................*************.**
+NC_040791.1/33-90             AC.UGUuUUGGUCUGA.UGA.GGgag..uuc--.....c-......................aucCCGAAACAUUG.....--AC.......................AUGUCACCAAAuG.GU
+#=GR NC_040791.1/33-90     PP **.*************.***.88898..653.......3.......................346**********6.......99.......................*************.**
+OK524195.1/4593-4643          CA.ACUaUGGCACUGA.UGA.GG........-C......C.........................CCGAAACUUGUu...uAGGC.......................AAGUCUGCCA-.-.UG
+#=GR OK524195.1/4593-4643  PP **.8888*********.***.*9.........6......9.........................9***********...99999.......................**********....**
+OK032550.1/18-63              UC.CUA.GCAGCCUGA.GGA.GA........--......A.........................UCGAAACAGCU.....-GGC.......................CUGUAGCUGC-.-.GA
+#=GR OK032550.1/18-63      PP **.***.*********.***.*9................5.........................8**********......9**.......................**********....**
+MK558258.1/167-218            CC.UGG.GCCAGCUGA.UGA.GCu......gGG......G.........................CCGAAACUGCU.....--GG.......................CAGUCCUGGCGuU.GG
+#=GR MK558258.1/167-218    PP **.***.*********.***.*99......644......5.........................8*********9.......**.......................*************.**
+MW455097.1/825-887            UG.UGAaCACCACUGA.GGA.GUacccugaa--a...ug-......................g.gACGAAACACGC.....UGGC.......................GUGUCUGGUGAaA.CA
+#=GR MW455097.1/825-887    PP **.*************.***.**98876544..4...33.......................4.69*********9.....****.......................*************.**
+OL456888.1/4596-4647          CA.UUUcAAUCCCUGA.UGA.G-g......cCC......A.........................-CGAAACAGCU....uAGGG.......................CUGUCGGAUUA.-.UG
+#=GR OL456888.1/4596-4647  PP **.*************.***.9.4......654......5..........................**********....*****.......................**********8...**
+MW863558.1/1558-1503          GG.UCAaUAGCCCUGA.UGA.GAuc...uua--c....g-......................g.gUCGAAACACU-.....--CA.......................GUGUCGGCUAUgU.CU
+#=GR MW863558.1/1558-1503  PP **.9999*********.***.***8...654..3....3.......................4.69********9........67.......................*************.**
+KX898419.1/17-66              UC.CUU.UCGGCCUGA.GGA.GC........-C......C.........................GCGAAACCCCU.....-GGA.......................GGGUAGCCGAAaG.GU
+#=GR KX898419.1/17-66      PP **.***.*********.***.*9.........6......9.........................9**********......999.......................*************.**
+NC_033278.1/17-66             UC.CUU.UCGGCCUGA.GGA.GC........-C......C.........................GCGAAACCCCU.....-GGA.......................GGGUAGCCGAAaG.GU
+#=GR NC_033278.1/17-66     PP **.***.*********.***.*9.........6......9.........................9**********......999.......................*************.**
+MN034494.1/4524-4472          UU.UAU.GCAGUCUGA.UGA.GAcc....au--.....uC......................g.g-CGAAACAUCC.....UUAG.......................AUGUCACUGC-.-.AA
+#=GR MN034494.1/4524-4472  PP **.***.*********.***.*998....74.......22......................4.5.*********9.....9999.......................**********....**
+MN617764.1/30-85              UU.UAGuUUGCUCUGA.AGAaGCcu...cgaA-......-......................u.gGCGAAACUGGU.....UUGC.......................CAGUCAGCAA-.-.AA
+#=GR MN617764.1/30-85      PP **.*************.*******7...6433..............................4.6***********.....****.......................**********....**
+MW863557.1/1643-1588          GG.UCAaUAGCCCUGA.UGA.GAcu....uu--a...cg-......................a.gUCGAAACACC-.....--AG.......................GUGUUGGCUAUgU.CU
+#=GR MW863557.1/1643-1588  PP **.9999*********.***.***8....64..3...33.......................4.79*********........77.......................*************.**
+KP900889.2/106-167            AU.CAA.CCACCCUGA.GGA.GUacccugaa--a...ug-......................g.gACGAAACGCGC.....UGGC.......................GCGUCGGUGGAaA.AG
+#=GR KP900889.2/106-167    PP **.***.*********.***.**98876544..4...33.......................4.69*********9.....****.......................*************.**
+NC_043665.1/106-167           AU.CAA.CCACCCUGA.GGA.GUacccugaa--a...ug-......................g.gACGAAACGCGC.....UGGC.......................GCGUCGGUGGAaA.AG
+#=GR NC_043665.1/106-167   PP **.***.*********.***.**98876544..4...33.......................4.69*********9.....****.......................*************.**
+KP900886.1/110-171            AU.CAA.CCACCCUGA.GGA.GUacc.uuga--aa..ua-......................g.gACGAAACGUGC.....UGGC.......................ACGUCGGUGGAaA.AG
+#=GR KP900886.1/110-171    PP **.***.*********.***.**988.6554..44..43.......................4.69*********9.....****.......................*************.**
+NC_043662.1/110-171           AU.CAA.CCACCCUGA.GGA.GUacc.uuga--aa..ua-......................g.gACGAAACGUGC.....UGGC.......................ACGUCGGUGGAaA.AG
+#=GR NC_043662.1/110-171   PP **.***.*********.***.**988.6554..44..43.......................4.69*********9.....****.......................*************.**
+MN627479.1/4707-4767          UC.UAGuUUAACCUGA.UGA.GGccu.agua--u....u-......................g.gGCGAAACUGCU.....UUGG.......................CAGUAGUUAUGgA.GU
+#=GR MN627479.1/4707-4767  PP **.9999*********.***.77798.7654..3....3.......................4.6***********.....****.......................*************.**
+KY357496.1/5124-5177          UC.AUG.AGGGCCUGA.UGA.GCcg....gc--.....a-......................c.gUCGAAACUGCU.....--GG.......................CAGUAGCCCUCuG.GG
+#=GR KY357496.1/5124-5177  PP **.***.*********.***.***8....53.......2.......................3.69*********9.......**.......................*************.**
+JX658567.1/6-54               CC.CUU.GCGCCCUGA.GGA.GA........--......A.........................UCGAAACCCCU.....-GGU.......................GGGUAGGCGCGuU.GG
+#=GR JX658567.1/6-54       PP **.***.*********.***.*9................5.........................8**********......999.......................*************.**
+MN560974.1/4657-4712          GG.UCAaUAGCCCUGA.UGA.GAcc...uua--c....g-......................g.gUCGAAACACC-.....--UU.......................GUGUUGGCUAUgU.CU
+#=GR MN560974.1/4657-4712  PP **.9999*********.***.***8...654..3....3.......................4.69*********........66.......................*************.**
+KT601107.1/4694-4742          UG.U--.ACCACCUGA.AGA.GG.......cUU......C.........................GCGAAACAAGU....gACGC.......................UUGUCGUGGG-.-.UA
+#=GR KT601107.1/4694-4742  PP **.8...*********.***.99.......987......8.........................9**********....*****.......................**********....**
+NC_028470.1/4694-4742         UG.U--.ACCACCUGA.AGA.GG.......cUU......C.........................GCGAAACAAGU....gACGC.......................UUGUCGUGGG-.-.UA
+#=GR NC_028470.1/4694-4742 PP **.8...*********.***.99.......987......8.........................9**********....*****.......................**********....**
+KX898418.1/17-65              UC.CUA.GCGGCCUGA.GGA.GA........--......A.........................UCGAAACCCCU.....-GUG.......................GGGUAGCCGCAaG.GU
+#=GR KX898418.1/17-65      PP **.***.*********.***.*9................5.........................8**********......777.......................*************.**
+NC_033318.1/17-65             UC.CUA.GCGGCCUGA.GGA.GA........--......A.........................UCGAAACCCCU.....-GUG.......................GGGUAGCCGCAaG.GU
+#=GR NC_033318.1/17-65     PP **.***.*********.***.*9................5.........................8**********......777.......................*************.**
+MN617785.1/6-54               CC.CUA.GCACCCUGA.GGA.GA........--.....aC.........................-CGAAACCCCU.....-GGU.......................GGGUAGGUGCUuU.GG
+#=GR MN617785.1/6-54       PP **.***.*********.***.*4...............46..........................**********......999.......................*************.**
+MW544173.1/4697-4746          GA.A--.GUCACCUGA.GGA.GU.......aCC......C.........................GCGAAACACUUu...aCAGG.......................GUGUCGUGAC-.-.UA
+#=GR MW544173.1/4697-4746  PP **.5...*********.***.**.......976......7.........................8***********...*****.......................**********....**
+KX898417.1/16-64              UC.CAA.CCGGCCUGA.GGA.GA........--......U.........................UCGAAACCCCU.....-GUG.......................GGGUAGCCGGAaG.GU
+#=GR KX898417.1/16-64      PP **.***.*********.***.*8................4.........................7**********......777.......................*************.**
+NC_033317.1/16-64             UC.CAA.CCGGCCUGA.GGA.GA........--......U.........................UCGAAACCCCU.....-GUG.......................GGGUAGCCGGAaG.GU
+#=GR NC_033317.1/16-64     PP **.***.*********.***.*8................4.........................7**********......777.......................*************.**
+MK279501.1/4622-4669          AG.U--.AGGGACUGA.UGA.GG.......gUC......A.........................CCGAAACGCUU.....AACA.......................GCGUCUCCCU-.-.UU
+#=GR MK279501.1/4622-4669  PP **.8...*********.***.**.......987......8.........................**********9.....9999.......................**********....**
+LC062731.1/529-588            GC.UGA.GGGGCCUGA.UGA.GUacc.ucuc--ag..ga-......................g.gACGAAACGCCA.....--AU.......................GCGUCGCCCCGgG.GC
+#=GR LC062731.1/529-588    PP **.***.*********.***.**988.6644..44..43.......................4.69*********7.......99.......................*************.**
+AB915829.1/4653-4707          UG.UAAaGUGCCCUGA.UGA.GU.......cAC......U.........................-CGAAACAGCAgcuucG---................g....cgCUGUCGGCAU-.-.CA
+#=GR AB915829.1/4653-4707  PP **.*************.***.*7.......865......6..........................********98655433...................3....45**********....**
+NC_024485.1/4653-4707         UG.UAAaGUGCCCUGA.UGA.GU.......cAC......U.........................-CGAAACAGCAgcuucG---................g....cgCUGUCGGCAU-.-.CA
+#=GR NC_024485.1/4653-4707 PP **.*************.***.*7.......865......6..........................********98655433...................3....45**********....**
+AF296442.1/18-63              UC.CUA.GCAGCCUGA.GGA.GG........--.....a-.........................UCGAAACAGCU.....-GGU.......................CUGUAGCUGC-.-.GA
+#=GR AF296442.1/18-63      PP **.***.*********.***.84...............3..........................4**********......999.......................**********....**
+NC_007542.1/18-63             UC.CUA.GCAGCCUGA.GGA.GG........--.....a-.........................UCGAAACAGCU.....-GGU.......................CUGUAGCUGC-.-.GA
+#=GR NC_007542.1/18-63     PP **.***.*********.***.84...............3..........................4**********......999.......................**********....**
+MK214383.1/19-64              UC.CUA.GCAGCCUGA.GGA.GG........--.....a-.........................UCGAAACAGCU.....-GGU.......................CUGUAGCUGC-.-.GA
+#=GR MK214383.1/19-64      PP **.***.*********.***.84...............3..........................4**********......999.......................**********....**
+MW713065.1/97-150             AA.UUA.GGACAUUGA.UGA.GU.......aGU......C.........................ACGAAACCCCUgu.agUUGA.......................GGGUCUGUCC-.-.UU
+#=GR MW713065.1/97-150     PP **.***.*********.***.**.......976......7.........................8**********98.777777.......................**********....**
+MN627464.1/4660-4714          AG.UGC.GCCACCUGAaUGA.GC.......cUC......C.........................GCGAAACAAGU....cCAGC.......................UUGUCGUGGUUaA.UU
+#=GR MN627464.1/4660-4714  PP **.***.*********99**.**.......987......8.........................***********....*****.......................*************.**
+MK231080.1/4746-4803          AG.UAA.--AACCUGA.AGAuGCcua..guu--u....u-......................g.gGCGAAACACGU.....UAGC.......................GUGUCGUUAUGgA.UG
+#=GR MK231080.1/4746-4803  PP **.*99...*******.*******98..764..3....3.......................4.6***********.....****.......................*************.**
+MN617785.1/584-630            AG.UAA.CCACCCUGA.GGA.GA........--......A.........................UCGAAACCCCC.....-GUG.......................GGGUAGGUGGA.-.CU
+#=GR MN617785.1/584-630    PP **.***.*********.***.*9................5.........................8*********9......777.......................**********7...**
+MK279505.1/5288-5342          AG.UCAgCCACCCUGA.GGAuGCug...ggu--.....a-......................c.aGCGAAACCGCA.....-GGU.......................CGGUAGGUGG-.-.UU
+#=GR MK279505.1/5288-5342  PP **.*************.*******8...753.......3.......................3.6**********9......898.......................**********....**
+OM837791.1/25-82              CU.CCAaCACCCCUGA.GGA.GCcguugcaa--u...ua-......................c.gGCGAAACGUUU.....--CG.......................ACGUCGGGUG-.-.AG
+#=GR OM837791.1/25-82      PP **.9999*********.***.***9876554..4...43.......................4.7**********9.......99.......................**********....**
+ON746378.1/738-785            AUg---.CGGCCCUGA.UGA.GG.......aCU......U.........................CCGAAACGGCG.....CGAG.......................CCGUCGGCCG-.-.AG
+#=GR ON746378.1/738-785    PP **8....*********.***.**.......977......8.........................9*********8.....8888.......................**********....**
+HM004070.2/2892-2832          GC.CGA.GGGGCCUGA.GGA.GUacu..cuu--cc.gag-......................a.gACGAAACAGCU.....-GGU.......................CUGUAGCCCUGgA.GC
+#=GR HM004070.2/2892-2832  PP **.***.*********.***.**987..754..44.443.......................4.79**********......999.......................*************.**
+NC_038783.1/2892-2832         GC.CGA.GGGGCCUGA.GGA.GUacu..cuu--cc.gag-......................a.gACGAAACAGCU.....-GGU.......................CUGUAGCCCUGgA.GC
+#=GR NC_038783.1/2892-2832 PP **.***.*********.***.**987..754..44.443.......................4.79**********......999.......................*************.**
+MH766491.1/5244-5293          UC.AAA.GGGGACUGA.UGA.GUc.....uuG-......-......................g.cACGAAACUCUU.....--CG.......................GAGUUUCCCC-.-.GU
+#=GR MH766491.1/5244-5293  PP **.***.*********.***.***.....643..............................3.59*********9.......99.......................**********....**
+KX898416.1/17-62              UC.CUU.UCGGCCUGA.GGA.GA........--......A.........................UCGAAACCCCU.....-GUG.......................GGGUAGCCGA-.-.GA
+#=GR KX898416.1/17-62      PP **.***.*********.***.*9................5.........................8**********......777.......................**********....**
+NC_033277.1/17-62             UC.CUU.UCGGCCUGA.GGA.GA........--......A.........................UCGAAACCCCU.....-GUG.......................GGGUAGCCGA-.-.GA
+#=GR NC_033277.1/17-62     PP **.***.*********.***.*9................5.........................8**********......777.......................**********....**
+HM004068.2/38-98              GC.CGA.GGGGCCUGA.GGA.GUacu..ucu--ca.gga-......................a.gACGAAACAGCU.....-GGU.......................CUGUAGCCCUGgA.GC
+#=GR HM004068.2/38-98      PP **.***.*********.***.**987..654..44.443.......................4.79**********......999.......................*************.**
+NC_038782.1/38-98             GC.CGA.GGGGCCUGA.GGA.GUacu..ucu--ca.gga-......................a.gACGAAACAGCU.....-GGU.......................CUGUAGCCCUGgA.GC
+#=GR NC_038782.1/38-98     PP **.***.*********.***.**987..654..44.443.......................4.79**********......999.......................*************.**
+MT232758.1/246-303            CU.ACU.UGACCCUGA.UGA.GCa......aGG......A.........................GCGAAACACGAcu.gcCAUC.......................GUGUUGGUUAUgA.AG
+#=GR MT232758.1/246-303    PP **.***.*********.***.**9......654......6.........................*********9865.555555.......................*************.**
+MN617784.1/12-58              UC.CCUuGCGCCCUGA.GGA.GA........--......A.........................UCGAAACCCCU.....-GGU.......................GGGUAGGCGC-.-.GU
+#=GR MN617784.1/12-58      PP **.9999*********.***.*9................5.........................8**********......999.......................**********....**
+LC062730.1/52-110             GC.UGA.GGGGCCUGA.UGA.GUuug.cuuc--ag..gg-......................c.aACGAAACGCA-.....--UG.......................GCGUCGCCCCGgG.GC
+#=GR LC062730.1/52-110     PP **.***.*********.***.**988.7654..44..43.......................4.69********9........55.......................*************.**
+AF296440.1/18-61              UC.C--.GCAGCCUGA.GGA.GG........--.....uU.........................-CGAAACAGCU.....-GGC.......................CUGUAGCUGC-.-.GA
+#=GR AF296440.1/18-61      PP **.6...*********.***.83...............34..........................**********......9**.......................**********....**
+NC_007540.1/18-61             UC.C--.GCAGCCUGA.GGA.GG........--.....uU.........................-CGAAACAGCU.....-GGC.......................CUGUAGCUGC-.-.GA
+#=GR NC_007540.1/18-61     PP **.6...*********.***.83...............34..........................**********......9**.......................**********....**
+OK032548.1/18-61              UC.C--.GCAGCCUGA.GGA.GG........--.....uU.........................-CGAAACAGCU.....-GGC.......................CUGUAGCUGC-.-.GA
+#=GR OK032548.1/18-61      PP **.6...*********.***.83...............34..........................**********......9**.......................**********....**
+MK214381.1/18-61              UC.C--.GCAGCCUGA.GGA.GG........--.....uU.........................-CGAAACAGCU.....-GGC.......................CUGUAGCUGC-.-.GA
+#=GR MK214381.1/18-61      PP **.6...*********.***.83...............34..........................**********......9**.......................**********....**
+GQ290645.2/78-136             GC.UGA.GGGGCCUGA.UGA.GUaug.cuuc--ag..gg-......................c.aACGAAACGCA-.....--UG.......................GCGUCGCCCCGgG.GC
+#=GR GQ290645.2/78-136     PP **.***.*********.***.**988.7654..44..43.......................4.69********9........55.......................*************.**
+NC_038779.1/78-136            GC.UGA.GGGGCCUGA.UGA.GUaug.cuuc--ag..gg-......................c.aACGAAACGCA-.....--UG.......................GCGUCGCCCCGgG.GC
+#=GR NC_038779.1/78-136    PP **.***.*********.***.**988.7654..44..43.......................4.69********9........55.......................*************.**
+HM004067.2/3556-3496          GC.CGA.GGGGCCUGA.GGA.GUacu..ucu--ca.gga-......................a.gACGAAACAGCU.....-GGA.......................CUGUAGCCCUGgA.GC
+#=GR HM004067.2/3556-3496  PP **.***.*********.***.**987..654..44.443.......................4.79**********......999.......................*************.**
+NC_038784.1/3556-3496         GC.CGA.GGGGCCUGA.GGA.GUacu..ucu--ca.gga-......................a.gACGAAACAGCU.....-GGA.......................CUGUAGCCCUGgA.GC
+#=GR NC_038784.1/3556-3496 PP **.***.*********.***.**987..654..44.443.......................4.79**********......999.......................*************.**
+ON038404.1/4197-4254          AG.UAA.--AACCUGA.AGAuGCcua..guu--u....u-......................g.gGCGAAACACGU.....UCGC.......................GUGUCGUUAUGgA.UG
+#=GR ON038404.1/4197-4254  PP **.*99...*******.*******98..764..3....3.......................4.6***********.....****.......................*************.**
+MN627479.1/29-86              UG.UGU.GUGCUCUGA.UGA.GGcc...uuu--a....u-......................g.gGCGAAACUGGU.....UCGC.......................CAGUCAGCAAAaU.GU
+#=GR MN627479.1/29-86      PP **.***.*********.***.7779...754..3....3.......................4.6***********.....****.......................*************.**
+MN744720.1/108-158            CC.UGG.AUCACCUGA.GGA.GC.......uGG......G.........................UCGAAACCUUU....uGAUA.......................AGGUCGUGAU-.-.AG
+#=GR MN744720.1/108-158    PP **.***.*********.***.*9.......966......7.........................9*********9....88888.......................**********....**
+MN032784.1/5681-5729          AU.UGAgCACCCCUGA.GGA.G-g......gCC......A.........................-CGAAACCGCU.....--GG.......................CGGUCGGGUGC.-.GU
+#=GR MN032784.1/5681-5729  PP **.*************.***.9.4......654......5..........................*********9.......**.......................**********8...**
+FN178515.1/17-66              UC.CUA.CUGGCCUGA.GGA.GG........U-.....aA.........................CCGAAACGGCA.....--GG.......................CCGUAGCCAGUaG.GC
+#=GR FN178515.1/17-66      PP **.***.*********.***.*9........3......47.........................9*********7.......**.......................*************.**
+NC_038874.1/17-66             UC.CUA.CUGGCCUGA.GGA.GG........U-.....aA.........................CCGAAACGGCA.....--GG.......................CCGUAGCCAGUaG.GC
+#=GR NC_038874.1/17-66     PP **.***.*********.***.*9........3......47.........................9*********7.......**.......................*************.**
+MK279503.1/4589-4645          AC.UUG.GACACCUGA.UGA.GA.......gGG......G.........................-CGAAACAGUGccuuaGGGC.......................CUGUAGUGUCAaU.AU
+#=GR MK279503.1/4589-4645  PP **.***.*********.***.*8.......866......7..........................********98887777777.......................*************.**
+LC586029.1/4590-4646          AC.UUG.GACACCUGA.UGA.GA.......gGG......G.........................-CGAAACAGUGccuuaGGGC.......................CUGUAGUGUCAaU.AU
+#=GR LC586029.1/4590-4646  PP **.***.*********.***.*8.......866......7..........................********98887777777.......................*************.**
+MK279435.1/5-50               UC.CUA.CCGGCCUGA.GGA.GA........--......U.........................UCGAAACCCUU.....-GAU.......................GGGUAGCCGG-.-.GA
+#=GR MK279435.1/5-50       PP **.***.*********.***.*8................4.........................7*********9......777.......................**********....**
+LC553683.1/18-67              UC.CUA.CUGGCCUGA.GGA.GG.......g--.....aA.........................CCGAAACGGCA.....--GG.......................CCGUAGCCAGUaG.GC
+#=GR LC553683.1/18-67      PP **.***.*********.***.98.......3.......47.........................9*********7.......**.......................*************.**
+MK231043.1/5119-5176          GA.UAG.CCCCCCUGA.GGA.GGcua.ugua--g....u-......................g.gCCGAAAUCUGC....uGGUC.......................AGAUAGGGGG-.-.UC
+#=GR MK231043.1/5119-5176  PP **.***.*********.***.**998.7543..3....3.......................4.6*********99....88888.......................**********....**
+DQ865188.1/127-189            GC.UGA.GGGGCCUGA.UGA.GUacc.ucuu--cacgga-......................g.gACGAAACGCCA.....-AAU.......................GCGUCGCCCCGgG.GC
+#=GR DQ865188.1/127-189    PP **.***.*********.***.*9987.7654..444443.......................4.68********98......666.......................*************.**
+ON038402.1/5074-5128          AC.CCAgGCACCCUGA.GGA.GAcg...gga--.....a-......................c.gUCGAAACCGCU.....-GGU.......................CGGUCGGUGUC.-.AU
+#=GR ON038402.1/5074-5128  PP **.9999*********.***.***8...653.......3.......................4.69**********......999.......................**********7...**
+MW648444.1/2628-2676          UA.AUU.UUGCCCUGA.UGA.GG........-C......C.........................UCGAAAUUGGC....uUAGC.......................CAAUCGGCAU-.-.UA
+#=GR MW648444.1/2628-2676  PP **.***.*********.***.96.........4......6.........................6**********....*****.......................**********....**
+MZ448623.1/104-153            UGg---.ACACCCUGA.GGA.GC.......uGG......G.........................CCGAAACGCUU.....-GAC.......................GCGUCGGUGUGuG.CA
+#=GR MZ448623.1/104-153    PP **8....*********.***.*9.......966......7.........................8**********......999.......................*************.**
+LC062732.1/734-793            CC.UGA.AGUACCUGA.UGA.GUcuc.cccc--ag..gg-......................g.aACGAAACGCUG.....--UC.......................GCGUCGUACCAgG.GG
+#=GR LC062732.1/734-793    PP **.***.*********.***.**987.6654..44..43.......................4.69*********6.......99.......................*************.**
+HM013826.1/625-684            CC.UGA.AGUACCUGA.UGA.GUcuc.cccc--ag..gg-......................g.aACGAAACGCUG.....--UC.......................GCGUCGUACCAgG.GG
+#=GR HM013826.1/625-684    PP **.***.*********.***.**987.6654..44..43.......................4.69*********6.......99.......................*************.**
+NC_038780.1/625-684           CC.UGA.AGUACCUGA.UGA.GUcuc.cccc--ag..gg-......................g.aACGAAACGCUG.....--UC.......................GCGUCGUACCAgG.GG
+#=GR NC_038780.1/625-684   PP **.***.*********.***.**987.6654..44..43.......................4.69*********6.......99.......................*************.**
+LC553681.1/18-67              UC.CUA.CUGGCCUGA.GGA.GU.......u-U......A.........................ACGAAACGGCA.....--GG.......................CCGUAGCCAGUaG.GC
+#=GR LC553681.1/18-67      PP **.***.*********.***.*9.......5.4......6.........................6*********7.......**.......................*************.**
+LC150611.1/4587-4637          CA.ACUaUGGUACUGA.CGA.GG........-C......C.........................CCGAAACUUGUu...uAGGC.......................AAGUCUACCA-.-.UG
+#=GR LC150611.1/4587-4637  PP **.8888*********.***.*9.........6......9.........................9***********...99999.......................**********....**
+NC_030868.1/4587-4637         CA.ACUaUGGUACUGA.CGA.GG........-C......C.........................CCGAAACUUGUu...uAGGC.......................AAGUCUACCA-.-.UG
+#=GR NC_030868.1/4587-4637 PP **.8888*********.***.*9.........6......9.........................9***********...99999.......................**********....**
+MN630182.1/436-482            AC.UAAcGAACCCUGA.GGA.GU........--.....aU.........................-CGAAACCCCA.....-GUG.......................GGGUAGGUUC-.-.GU
+#=GR MN630182.1/436-482    PP **.*************.***.*3...............35..........................*********9......777.......................**********....**
+KP900890.1/4814-4866          CA.AAU.UAUCCCUGA.UGA.GGc.....auUU......G.........................CCGAAACACAA.....UUGU.......................GUGUUGGAUCA.-.UG
+#=GR KP900890.1/4814-4866  PP **.***.*********.***.**9.....8544......5.........................**********9.....9999.......................**********7...**
+ON033147.1/151-199            UG.UAC.GGGGCCUGA.UGA.GCu......aGU......G.........................CCGAAACUCGA.....--GA.......................GAGUCGCCCC-.-.CC
+#=GR ON033147.1/151-199    PP **.***.*********.***.*99......755......6.........................8*********7.......99.......................**********....**
+ON746377.1/129-177            UG.UAC.GGGGCCUGA.UGA.GCu......aGU......G.........................CCGAAACUCGA.....--GA.......................GAGUCGCCCC-.-.CC
+#=GR ON746377.1/129-177    PP **.***.*********.***.*99......755......6.........................8*********7.......99.......................**********....**
+OM837790.1/26-85              UC.UAA.CAUCCCUGA.GGA.GCuguugcaa--u...ua-......................c.aGCGAAACACUU.....--CG.......................GUGUCGGGUGAgU.CA
+#=GR OM837790.1/26-85      PP **.***.*********.***.***9876554..4...43.......................4.6**********9.......99.......................*************.**
+MK279434.1/5-53               UC.CUU.GCGGCCUGA.GGA.GG........--.....uU.........................-CGAAACCCCU.....-GGU.......................GGGUAGCCGUAaG.GU
+#=GR MK279434.1/5-53       PP **.***.*********.***.83...............34..........................**********......999.......................*************.**
+FN178513.2/18-67              UC.CUA.CUGGCCUGA.GGA.GU.......uA-......G.........................ACGAAACGGCG.....--GG.......................CCGUAGCCAGUaG.GC
+#=GR FN178513.2/18-67      PP **.***.*********.***.*9.......53.......5.........................6*********6.......**.......................*************.**
+NC_038873.1/18-67             UC.CUA.CUGGCCUGA.GGA.GU.......uA-......G.........................ACGAAACGGCG.....--GG.......................CCGUAGCCAGUaG.GC
+#=GR NC_038873.1/18-67     PP **.***.*********.***.*9.......53.......5.........................6*********6.......**.......................*************.**
+ON038403.1/5107-5164          GA.CAG.CCCCCCUGA.GGA.GGcua.ugua--g....u-......................g.gCCGAAAUCUGC....uGGUC.......................AGAUAGGGGG-.-.UC
+#=GR ON038403.1/5107-5164  PP **.***.*********.***.**998.7543..3....3.......................4.6*********99....88888.......................**********....**
+MZ448622.1/104-153            UGg---.ACACCCUGA.GGA.GC.......uGG......G.........................CCGAAACGCUU.....-GAU.......................GCGUCGGUGUGuG.CA
+#=GR MZ448622.1/104-153    PP **8....*********.***.*9.......966......7.........................8*********9......777.......................*************.**
+ON811745.1/4649-4697          AAg---.UACACCUGA.CGA.GG.......aCC......C.........................GCGAAACAGGU....uCCGC.......................CUGUCGUGUC-.-.AU
+#=GR ON811745.1/4649-4697  PP **8....*********.***.*9.......976......7.........................9**********....*****.......................**********....**
+ON811750.1/2756-2804          AAg---.UACACCUGA.CGA.GG.......aCC......C.........................GCGAAACAGGU....uCCGC.......................CUGUCGUGUC-.-.AU
+#=GR ON811750.1/2756-2804  PP **8....*********.***.*9.......976......7.........................9**********....*****.......................**********....**
+KU291934.1/1303-1358          UG.AAGgACACGCUGA.GGAuGGcaa..gcc--.....a-......................augCCGAAACAGCU.....--GG.......................CUGUACGUGU-.-.CA
+#=GR KU291934.1/1303-1358  PP **.9999*********.*******97..653.......3.......................346**********9.......**.......................**********....**
+MW455096.1/589-651            UG.ACAaCACCCCUGA.UGA.GUacu.cuga--aa..ug-......................a.gACGAAACGGCAg...gCAAG.......................CCGUCGGGUGA.-.UA
+#=GR MW455096.1/589-651    PP **.9999*********.***.**987.6554..44..43.......................4.79*********98...88888.......................**********7...**
+OL694620.1/35-93              AA.CAA.CACCCCUGA.GGA.GUacccugaa--a...ug-......................g.gACGAAACGCGC.....UGGC.......................GCGUCGGGUG-.-.AG
+#=GR OL694620.1/35-93      PP **.***.*********.***.**98876544..4...33.......................4.69*********9.....****.......................**********....**
+FN178514.1/25-73              UC.UUG.CUGGCCUGA.GGA.GC........-A......A.........................GCGAAACGGCA.....--GG.......................CCGUAGUCAGCaA.GG
+#=GR FN178514.1/25-73      PP **.***.*********.***.*9.........5......8.........................9*********7.......**.......................*************.**
+NC_038871.1/25-73             UC.UUG.CUGGCCUGA.GGA.GC........-A......A.........................GCGAAACGGCA.....--GG.......................CCGUAGUCAGCaA.GG
+#=GR NC_038871.1/25-73     PP **.***.*********.***.*9.........5......8.........................9*********7.......**.......................*************.**
+MH766492.1/5261-5314          UU.AAA.CAGACCUGA.UGA.GAuc....ug--.....g-......................c.a-CGAAACCUCA.....-UUG.......................AGGUUGUCUGGuG.AC
+#=GR MH766492.1/5261-5314  PP **.***.*********.***.*997....53.......2.......................3.5.*********9......666.......................*************.**
+OM837793.1/351-408            CU.AAUaAGCCCCUGA.GGA.GCcuu.ugaa--au..ua-......................a.gGCGAAACACUU.....--CG.......................GUGUCGGGUG-.-.AG
+#=GR OM837793.1/351-408    PP **.9999*********.***.**987.6554..44..43.......................5.7**********9.......99.......................**********....**
+OL694619.1/37-99              UU.CGAaCAUACCUGA.GGA.GUacc.cuga--aa..cg-......................g.gACGAAACGCGC.....UGGC.......................GCGUCGUGUGAaG.AA
+#=GR OL694619.1/37-99      PP **.*************.***.*9987.7554..44..43.......................4.69*********9.....****.......................*************.**
+LC553682.1/26-74              UC.UCG.CUGGCCUGA.GGA.GU........-A......C.........................GCGAAACGGCA.....--GG.......................CCGUAGUCAGCgA.GG
+#=GR LC553682.1/26-74      PP **.***.*********.***.*9.........4......7.........................7*********7.......**.......................*************.**
+MK249745.1/4671-4726          GG.UCAaUAGCCCUGA.UGA.GAuc...uca--c....g-......................g.aUCGAAACACU-.....--UG.......................AUGUUGGCUAUgU.CU
+#=GR MK249745.1/4671-4726  PP **.9999*********.***.***8...654..3....3.......................4.69*******44........33.......................4************.**
+MK279436.1/5-53               UC.CUU.ACGGCCUGA.GGA.GU........-U......U.........................-CGAAACCCCA.....-GUG.......................GGGUAGCCGUAaG.GU
+#=GR MK279436.1/5-53       PP **.***.*********.***.*3.........3......6..........................*********9......777.......................*************.**
+MK214380.1/17-64              UU.CCUuUGGACCUGA.GGA.G-.......gUU......A.........................-CGAAAUGGCU.....-GGU.......................CCAUAGUCCA-.-.AA
+#=GR MK214380.1/17-64      PP **.9999*********.***.9........566......7..........................**********......999.......................**********....**
+JQ045335.1/16-64              UA.AUU.GGACCCUGA.GGA.--........--......-a...................gg...--GAAACAGUU....uCAGG.......................CUGUCGGUCCAaG.AA
+#=GR JQ045335.1/16-64      PP **.***.*********.**9....................7...................77.....*********....*****.......................*************.**
+NC_043657.1/16-64             UA.AUU.GGACCCUGA.GGA.--........--......-a...................gg...--GAAACAGUU....uCAGG.......................CUGUCGGUCCAaG.AA
+#=GR NC_043657.1/16-64     PP **.***.*********.**9....................7...................77.....*********....*****.......................*************.**
+LC075494.1/151-209            GC.CGA.GCGGCCUGA.CGA.GCuca.ccuc--a...gg-......................gugGCGAAACGCU-.....--UU.......................GCGUCGUCGCGgA.GC
+#=GR LC075494.1/151-209    PP **.***.*********.***.**998.7654..4...43.......................346*********9........56.......................*************.**
+NC_028490.1/151-209           GC.CGA.GCGGCCUGA.CGA.GCuca.ccuc--a...gg-......................gugGCGAAACGCU-.....--UU.......................GCGUCGUCGCGgA.GC
+#=GR NC_028490.1/151-209   PP **.***.*********.***.**998.7654..4...43.......................346*********9........56.......................*************.**
+MN617766.1/5134-5189          UC.UCAaCCACCCUGA.GGAuGAcg...gga--.....a-......................c.gUCGAAAUUGCU.....-GGU.......................CAAUAGGUGGU.-.AA
+#=GR MN617766.1/5134-5189  PP **.9999*********.*******8...653.......3.......................3.69**********......999.......................**********7...**
+KY817861.1/4429-4484          AC.UUA.GAGGCCUGA.AGA.GUg......u-G......A......................c.u-CGAAAUAUUCu...gCGGG.......................GUAUCGUCUCUcA.AU
+#=GR KY817861.1/4429-4484  PP **.***.*********.***.*89......5.3......3......................4.4.*********99...99999.......................*************.**
+KY817860.1/4429-4484          AC.UUA.GAGGCCUGA.AGA.GUg......u-G......A......................c.u-CGAAAUAUUCu...aCGGG.......................GUAUCGUCUCUcA.AU
+#=GR KY817860.1/4429-4484  PP **.***.*********.***.*89......5.3......3......................4.4.*********9*...99999.......................*************.**
+MH271211.1/6-56               AC.CCUuGCGGCCUGA.GGA.GU........AA......U.........................-CGAAACAGCC.....-GGU.......................CUGUAGCCCCAgG.GU
+#=GR MH271211.1/6-56       PP **.9999*********.***.*6........43......5..........................*********9......999.......................*************.**
+ON811744.1/90-138             UG.UGA.GUUGCCUGA.UGA.GC.......aUU......U.........................UCGAAAUCCAC.....----.......................GGAUAGCAACAuG.GU
+#=GR ON811744.1/90-138     PP **.***.*********.***.**.......977......8.........................9********88................................*************.**
+MW656211.1/145-204            UU.CGA.GCCACCUGA.UGA.GUagcaccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................UCGUAGUGGCGgA.AA
+#=GR MW656211.1/145-204    PP **.***.*********.***.*998876554..44..33.......................4.68******944........66.......................49***********.**
+MK231080.1/60-119             UG.UUGuUCACUCUGA.UGAaGCcca.guuu--u....u-......................g.gGUGAAACUGGU.....UCGC.......................CAGUCAGUGAU.-.UA
+#=GR MK231080.1/60-119     PP **.8888*********.***777987.7543..3....3.......................3.699*********.....****.......................**********7...**
+AF296439.1/18-67              UC.CUU.UGGACCUGA.GGA.G-.......gUU......A.........................-CGAAAUGGCU.....-GGU.......................CCAUAGUCCAAcA.GG
+#=GR AF296439.1/18-67      PP **.***.*********.***.9........566......7..........................**********......999.......................*************.**
+NC_007539.1/18-67             UC.CUU.UGGACCUGA.GGA.G-.......gUU......A.........................-CGAAAUGGCU.....-GGU.......................CCAUAGUCCAAcA.GG
+#=GR NC_007539.1/18-67     PP **.***.*********.***.9........566......7..........................**********......999.......................*************.**
+OK032547.1/18-67              UC.CUU.UGGACCUGA.GGA.G-.......gUU......A.........................-CGAAAUGGCU.....-GGU.......................CCAUAGUCCAAcA.GG
+#=GR OK032547.1/18-67      PP **.***.*********.***.9........566......7..........................**********......999.......................*************.**
+MK231044.1/5159-5212          GC.CCAaGCACCCUGA.GGA.GAcg...gga--.....a-......................c.gUCGAAAUUGCU.....-GGU.......................CAAUAGGUGU-.-.CU
+#=GR MK231044.1/5159-5212  PP **.9999*********.***.***8...653.......3.......................4.69**********......999.......................**********....**
+MN617764.1/4709-4769          UU.UAGuACAACCUGA.UGAuGCcua..guu--u....u-......................g.gGCGAAACUGUC.....UUGG.......................CAGUAGUUAUGgA.GU
+#=GR MN617764.1/4709-4769  PP **.9999*********.*******98..764..3....3.......................4.6**********9.....****.......................*************.**
+LC553680.1/18-68              UC.CACuCCGGCCUGA.GGA.GG........UG......U.........................CCGAAACGGCU.....--GG.......................UCGUCGUCGGAgG.GA
+#=GR LC553680.1/18-68      PP **.5555*********.***.*9........44......7.........................9*********9.......99.......................*************.**
+FN178512.1/18-68              UC.CACuCCGGCCUGA.GGA.GG........UG......U.........................CCGAAACGGCU.....--GG.......................UCGUCGUCGGAgG.GA
+#=GR FN178512.1/18-68      PP **.5555*********.***.*9........44......7.........................9*********9.......99.......................*************.**
+NC_038872.1/18-68             UC.CACuCCGGCCUGA.GGA.GG........UG......U.........................CCGAAACGGCU.....--GG.......................UCGUCGUCGGAgG.GA
+#=GR NC_038872.1/18-68     PP **.5555*********.***.*9........44......7.........................9*********9.......99.......................*************.**
+MG887762.1/7-56               CC.UUG.AGGGCCUGA.GGA.GC........-A......U.........................GCGAAACGGCU.....-GGU.......................ACGUAGCCCCAgG.GG
+#=GR MG887762.1/7-56       PP **.***.*********.***.*9.........4......7.........................9*********9......999.......................*************.**
+KT983618.1/4602-4658          AC.UAAaGAGGCCUGA.AGA.GUg......u-G......A......................c.u-CGAAAUAUUCu...gCGGG.......................GUAUCGUCUCUcA.AU
+#=GR KT983618.1/4602-4658  PP **.9999*********.***.*89......5.3......3......................4.4.*********99...99999.......................*************.**
+NC_040529.1/4602-4658         AC.UAAaGAGGCCUGA.AGA.GUg......u-G......A......................c.u-CGAAAUAUUCu...gCGGG.......................GUAUCGUCUCUcA.AU
+#=GR NC_040529.1/4602-4658 PP **.9999*********.***.*89......5.3......3......................4.4.*********99...99999.......................*************.**
+MK279506.1/4508-4561          GU.UAG.UUCACCUGA.AGAaGGcu...uca--c....g-......................a.gCCGAAACCCCA.....--CG.......................GGGUCGUGUC-.-.AU
+#=GR MK279506.1/4508-4561  PP **.***.*********.*******8...653..3....3.......................4.7**********7.......99.......................**********....**
+ON811751.1/1957-2005          AAg---.CACACCUGA.CGA.GG.......uCC......C.........................GCGAAACAGGU....uUCGC.......................CUGUCGUGUC-.-.AU
+#=GR ON811751.1/1957-2005  PP **8....*********.***.99.......976......8.........................9**********....*****.......................**********....**
+MT774523.1/4590-4642          UU.AAAgAGGGCCUGA.AGA.GGc.....aaUU......C.........................CCGAAAAGCCG.....CAAG.......................GCUUCGCCCC-.-.AU
+#=GR MT774523.1/4590-4642  PP **.*************.***.**9.....8655......6.........................**********8.....8888.......................**********....**
+MK279433.1/5-53               UC.CCG.UCGGCCUGA.GGA.GA........--......U.........................UCGAAACCCCU.....-GAG.......................GGGUAGCCGGCuG.GU
+#=GR MK279433.1/5-53       PP **.***.*********.***.*8................4.........................7**********......777.......................*************.**
+KY906213.1/4721-4787          AC.UAU.GUUCCCUGA.UGA.GCcu....uu--.....g-......................g.gGCGAAACAUU-.....----gaaaacuaauaauuca.......AUGUAGGAUAUgA.AU
+#=GR KY906213.1/4721-4787  PP **.***.*********.***.***7....53.......3.......................4.6*********7..........4556667777766666.......*************.**
+KY906214.1/4721-4787          AC.UAU.GUUCCCUGA.UGA.GCcu....uu--.....g-......................g.gGCGAAACAUU-.....----gaaaacuaauaauuca.......AUGUAGGAUAUgA.AU
+#=GR KY906214.1/4721-4787  PP **.***.*********.***.***7....53.......3.......................4.6*********7..........4556667777766666.......*************.**
+NC_040791.1/4721-4787         AC.UAU.GUUCCCUGA.UGA.GCcu....uu--.....g-......................g.gGCGAAACAUU-.....----gaaaacuaauaauuca.......AUGUAGGAUAUgA.AU
+#=GR NC_040791.1/4721-4787 PP **.***.*********.***.***7....53.......3.......................4.6*********7..........4556667777766666.......*************.**
+JQ045337.1/19-65              UU.U--.GGACCCUGA.GGA.--........--......-a...................gg...--GAAACAGUC....aAAGA.......................CUGUCGGUCCAaG.AA
+#=GR JQ045337.1/19-65      PP **.8...*********.**9....................7...................77.....********9....*9999.......................*************.**
+NC_043658.1/19-65             UU.U--.GGACCCUGA.GGA.--........--......-a...................gg...--GAAACAGUC....aAAGA.......................CUGUCGGUCCAaG.AA
+#=GR NC_043658.1/19-65     PP **.8...*********.**9....................7...................77.....********9....*9999.......................*************.**
+MT232758.1/5242-5297          CC.AUAuUGCCCCUGA.UGA.GCa.....au--g....g-......................a.a-CGAAACAGGG.....UGAC.......................CUGUUGGGCGUcU.CG
+#=GR MT232758.1/5242-5297  PP **.8888*********.***.*79.....74..2....2.......................4.4.*********8.....9999.......................*************.**
+ON746390.1/88-137             CC.UGAaGCUGCCUGA.AGA.GC.......uUA......G.........................UCGAAAUCUAA.....----.......................GGAUAGCAGCUaU.GG
+#=GR ON746390.1/88-137     PP **.*************.***.*9.......965......7.........................9******9766................................79***********.**
+OL694622.1/35-94              AA.CAA.CACCCCUGA.UGA.GUacccugaa--a...ug-......................g.gACGAAACGCCU.....--AG.......................GCGUCGGGAGAaA.AA
+#=GR OL694622.1/35-94      PP **.***.*********.***.**98876544..4...33.......................4.69*********9.......99.......................*************.**
+MN033047.1/190-243            GU.UCAcGCAGUCCGA.UGA.GAcc...uau--u....a-......................g.g-CGAAACACGC.....-UCA.......................GUGUCACUGC-.-.AC
+#=GR MN033047.1/190-243    PP **.*************.***.*998...753..3....3.......................5.5.********87......555.......................**********....**
+MW713065.1/4009-4062          UA.AAAuCAAACCUGA.UGA.GU........CC......U.........................-CGAAAAAGGGg...g----................agg.cccCUUUCGUUUGA.-.UA
+#=GR MW713065.1/4009-4062  PP **.9999*********.***.*6........55......6..........................********865...4....................334.566**********7...**
+MK279506.1/42-94              UC.A--.GUCACCUGA.AGAuGGca...uua--u....g-......................u.gCCGAAACUCUA.....----.......................GGGUCGUGAUGuG.GA
+#=GR MK279506.1/42-94      PP **.6...88*******.*******9...754..3....3.......................4.6*********99................................*************.**
+MN551105.1/26-85              AG.UCA.GGUUCUUGA.AGA.GCcc...uca--u....g-......................g.gGCGAAACGGCCu...gACCG.......................CCGUCGAAUCAuG.UU
+#=GR MN551105.1/26-85      PP **.***.*********.***.***8...654..3....3.......................4.7**********98...77777.......................*************.**
+MN617783.1/4-47               UC.C--.CGGCCCUGA.GGA.GC........--......U.........................UCGAAACCACU.....-GUG.......................UGGUAGGCCG-.-.GG
+#=GR MN617783.1/4-47       PP **.6...*********.***.*7................3.........................6*********9......777.......................**********....**
+MG887761.1/35-85              AU.CCU.GAGGCCUGA.GGA.GU.......gUA......U.........................-CGAAACAGCC.....-GGU.......................CUGUAGCCCCAgG.GU
+#=GR MG887761.1/35-85      PP **.***.*********.***.*7.......754......5..........................*********9......999.......................*************.**
+MN630182.1/1-45               CGg---.UCACCCUGA.GGA.GA........-U......C.........................-CGAAACCCUU.....-GAA.......................GGGUAGGUGAA.-.CG
+#=GR MN630182.1/1-45       PP **8....*********.***.*4.........3......7..........................*********9......776.......................**********8...**
+MK279501.1/48-105             AA.UGUuUGUGCUUGA.CGA.GGggu..auu--c...ga-......................c.cCCGAAACUCU-.....--UU.......................GAGUCGCACAGuA.UG
+#=GR MK279501.1/48-105     PP **.*************.***.88898..754..4...43.......................4.6*********9........56.......................*************.**
+ON033148.1/74-120             UGg---.CGGGCCUGA.UGA.GCa......gGU......A.........................CCGAAAUCCGG.....--AA.......................GGAUCGCCCG-.-.CC
+#=GR ON033148.1/74-120     PP **8....*********.***.*99......755......6.........................9********85.......77.......................**********....**
+JQ045336.1/16-64              UA.AUU.GGACCCUGA.GGA.--........--......-a...................gg...--GAAACAGCA....uUAUG.......................CUGUCGGUCCAaG.AA
+#=GR JQ045336.1/16-64      PP **.***.*********.**9....................7...................77.....********9....*9999.......................*************.**
+NC_043656.1/16-64             UA.AUU.GGACCCUGA.GGA.--........--......-a...................gg...--GAAACAGCA....uUAUG.......................CUGUCGGUCCAaG.AA
+#=GR NC_043656.1/16-64     PP **.***.*********.**9....................7...................77.....********9....*9999.......................*************.**
+MW656210.1/128-187            UU.CGA.GCCACCUGA.CGA.GUagcaccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................UCGUAGUGGCGgA.AA
+#=GR MW656210.1/128-187    PP **.***.*********.***.*998876554..44..33.......................4.68******944........66.......................49***********.**
+MW656212.1/159-218            UU.CGA.GCCACCUGA.CGA.GUagagccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................UCGUAGUGGCGgA.AA
+#=GR MW656212.1/159-218    PP **.***.*********.***.*999876654..44..33.......................4.58******944........66.......................49***********.**
+MW656213.1/159-218            UU.CGA.GCCACCUGA.CGA.GUagagccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................UCGUAGUGGCGgA.AA
+#=GR MW656213.1/159-218    PP **.***.*********.***.*999876654..44..33.......................4.58******944........66.......................49***********.**
+MG887760.1/8-53               CC.U--.GAGGCCUGA.GGA.GU........AA......U.........................-CGAAACGGCU.....-GGC.......................ACGUAGCCUCA.-.GG
+#=GR MG887760.1/8-53       PP **.8...*********.***.*6........43......5..........................**********......999.......................**********8...**
+KP900890.1/153-207            AA.ACGcGUGGCCUGA.UGA.GCu......u-A......A........................uGCGAAAGCCGA.....UUAG.......................GGCUUGCCAUGuU.UU
+#=GR KP900890.1/153-207    PP **.*************.***.**9......4.3......4........................6**********9.....8888.......................*************.**
+MK279500.1/4705-4770          AG.CAA.UGGUCCUGA.CGAuGAgu...guu--gg..ac-......................a.cUCGAAACAUUGg...c----................ucaccccAUGUUGGCCAUgU.CU
+#=GR MK279500.1/4705-4770  PP **.***.*********.******98...765..44..43.......................4.79********853...3....................4445555*************.**
+HM004069.2/544-602            UG.UGA.GCGGCCUGA.GGA.GUacc.cccc--ag..gg-......................g.gACGAAACGCU-.....--GG.......................UCGUAGCCGCGgG.CG
+#=GR HM004069.2/544-602    PP **.***.*********.***.*9987.7654..44..43.......................4.69******944........66.......................49***********.**
+NC_038785.1/544-602           UG.UGA.GCGGCCUGA.GGA.GUacc.cccc--ag..gg-......................g.gACGAAACGCU-.....--GG.......................UCGUAGCCGCGgG.CG
+#=GR NC_038785.1/544-602   PP **.***.*********.***.*9987.7654..44..43.......................4.69******944........66.......................49***********.**
+MN551102.1/4662-4712          CA.A--.GCCACCUGAaUGA.GG.......gCC......C.........................CAGAAACAUGU....aUGGC.......................AUGUCGUGGCA.-.UG
+#=GR MN551102.1/4662-4712  PP **.6...*********99*9.45.......633......4.........................44*********....*****.......................**********8...**
+MN558695.1/4661-4711          CA.A--.GCCACCUGAaUGA.GG.......gCC......C.........................CAGAAACAUGU....aUGGC.......................AUGUCGUGGCA.-.UG
+#=GR MN558695.1/4661-4711  PP **.6...*********99*9.45.......633......4.........................44*********....*****.......................**********8...**
+MT646393.1/4725-4780          UC.A--.--AACCUGA.UGAuGCcca..guu--u....u-......................g.gGUGAAACCUGU.....UCGC.......................AGGUAGUUAUGgA.GA
+#=GR MT646393.1/4725-4780  PP **.6.....*******.***999987..654..3....2.......................3.699*********.....****.......................*************.**
+KJ817266.1/4580-4647          UG.UCG.GGAGCCUGA.UGA.GC.......cU-......-uaauggccuuggauuugacaug...UCGAAACCCAU.....--UU.......................GGGUAGUUCC-.-.CU
+#=GR KJ817266.1/4580-4647  PP **.***.*********.***.*8.......62........4667777778888888887776...8********98.......88.......................**********....**
+NC_024699.1/4580-4647         UG.UCG.GGAGCCUGA.UGA.GC.......cU-......-uaauggccuuggauuugacaug...UCGAAACCCAU.....--UU.......................GGGUAGUUCC-.-.CU
+#=GR NC_024699.1/4580-4647 PP **.***.*********.***.*8.......62........4667777778888888887776...8********98.......88.......................**********....**
+OP019897.1/14-82              UGuUGAaAGGGCCUGA.UGA.GUacgcugag--a...ug-......................c.gACGAAACUGGAucuguG---................a....ucCAGUCGCCCCCgU.UA
+#=GR OP019897.1/14-82      PP **9999**********.***.**99876544..4...33.......................4.69********97654433...................4....44*************.**
+MN630185.1/7-52               CU.UCU.GCUGCCUGA.GGA.GC........--......A.........................UCGAAACCCCC.....-GGU.......................GGGUAGUGGC-.-.AG
+#=GR MN630185.1/7-52       PP **.***.*********.***.*7................5.........................7*********9......999.......................**********....**
+MN551107.1/4657-4707          CG.U--.GCCACCUGAaUGA.--........--......-gugc..............ccca...--GAAACAUGU....uUUGC.......................AUGUCGUGGCA.-.UG
+#=GR MN551107.1/4657-4707  PP **.8...*********99*9....................4444..............4444.....*********....*****.......................**********8...**
+KU291938.1/3486-3536          GU.CCC.CUCCCCUGA.UGA.GCa......gAG......A.........................UCGAAACG-CU.....-GGC.......................-CGUCGGGAGAaG.AA
+#=GR KU291938.1/3486-3536  PP **.***.*********.***.**9......654......6.........................9******8.44......444........................9***********.**
+ON033149.1/94-146             AC.CGG.UGGGCCUGA.UGA.GCa......gGU......A.........................CCGAAACCCGA.....--AU.......................GGGUCGCCCGCcAcCU
+#=GR ON033149.1/94-146     PP **.***.*********.***.*99......755......6.........................9********97.......88.......................****************
+AF297177.1/124-183            GU.CGA.GCCGUCUGA.UGA.GUagcaccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................ACGUAACGGCGgA.AC
+#=GR AF297177.1/124-183    PP **.***.*********.***.*998876554..44..33.......................4.68******955........66.......................59***********.**
+NC_005979.1/124-183           GU.CGA.GCCGUCUGA.UGA.GUagcaccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................ACGUAACGGCGgA.AC
+#=GR NC_005979.1/124-183   PP **.***.*********.***.*998876554..44..33.......................4.68******955........66.......................59***********.**
+KY489955.1/130-189            GU.CGA.GCCGUCUGA.UGA.GUagcaccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................ACGUAACGGCGgA.AC
+#=GR KY489955.1/130-189    PP **.***.*********.***.*998876554..44..33.......................4.68******955........66.......................59***********.**
+KY489956.1/137-196            GU.CGA.GCCGUCUGA.UGA.GUagcaccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................ACGUAACGGCGgA.AC
+#=GR KY489956.1/137-196    PP **.***.*********.***.*998876554..44..33.......................4.68******955........66.......................59***********.**
+AF297178.1/130-189            GU.CGA.GCCGUCUGA.UGA.GUagcaccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................ACGUAACGGCGgA.AC
+#=GR AF297178.1/130-189    PP **.***.*********.***.*998876554..44..33.......................4.68******955........66.......................59***********.**
+NC_005980.1/130-189           GU.CGA.GCCGUCUGA.UGA.GUagcaccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................ACGUAACGGCGgA.AC
+#=GR NC_005980.1/130-189   PP **.***.*********.***.*998876554..44..33.......................4.68******955........66.......................59***********.**
+KY489957.1/147-206            GU.CGA.GCCGUCUGA.UGA.GUagcaccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................ACGUAACGGCGgA.AC
+#=GR KY489957.1/147-206    PP **.***.*********.***.*998876554..44..33.......................4.68******955........66.......................59***********.**
+AF297179.1/210-269            GU.CGA.GCCGUCUGA.UGA.GUagcaccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................UCGUAACGGCGgA.AC
+#=GR AF297179.1/210-269    PP **.***.*********.***.*998876554..44..33.......................4.68******944........66.......................49***********.**
+NC_005981.1/210-269           GU.CGA.GCCGUCUGA.UGA.GUagcaccuc--ag..gg-......................u.cACGAAACGCU-.....--GG.......................UCGUAACGGCGgA.AC
+#=GR NC_005981.1/210-269   PP **.***.*********.***.*998876554..44..33.......................4.68******944........66.......................49***********.**
+ON746394.1/2108-2162          GG.CGG.ACCACCUGAaUGA.--........--......-gugc..............ccca...--GAAACGUGU....uUUGC.......................ACGUCGUGGUAuG.UC
+#=GR ON746394.1/2108-2162  PP **.***.*********99*9....................4444..............4444.....*********....*****.......................*************.**
+MN033975.1/4754-4810          UC.UUA.UGAUCCUGA.AGA.GUcu...guu--u...ua-......................c.aGCGAAACCGU-.....--CA.......................AGGUAGGUCAAcAuGA
+#=GR MN033975.1/4754-4810  PP **.***.*********.***.***9...865..3...33.......................4.69*******76........55.......................7***********88**
+KP782029.1/26-67              CU.U--.AGGGACUGA.AGAaG-........--......-.........................-CGAAACCGUU.....-AAC.......................CGGUCUCCCU-.-.AG
+#=GR KP782029.1/26-67      PP **.8...*********.**966............................................6*********......999.......................**********....**
+NC_043661.1/26-67             CU.U--.AGGGACUGA.AGAaG-........--......-.........................-CGAAACCGUU.....-AAC.......................CGGUCUCCCU-.-.AG
+#=GR NC_043661.1/26-67     PP **.8...*********.**966............................................6*********......999.......................**********....**
+MW258947.1/272-326            GG.UCUuCGCCCUUGA.CAA.GUu.....ggG-......G........................c-CGAAACAUAG....c----................ugg.ucuAUGUCGGGCG-.-.CU
+#=GR MW258947.1/272-326    PP **.*************.***.*89.....643.......3........................4.********54....3....................333.566**********....**
+#=GC SS_cons                  ((.---.(((((<___._>,.<<........__......_~~~~~~~~~~~~~~~~~~~~~~...>>,,,<<<<__.....____~~~~~~~~~~~~~~~~.......>>>>,)))))-.-.))
+#=GC RF                       au.UaA.gcgcCCUGA.UGA.Gg........uu......c~~~~~~~~~~~~~~~~~~~~~~...cCGAAACaccU.....ugGc~~~~~~~~~~~~~~~~.......guGUCGgcgca.a.au
+//

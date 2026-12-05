@@ -1,0 +1,188 @@
+Final tsvs for merging
+**********************
+
+big_output/label_circle.tsv  # DRR000836_16226   circle/invrep/star
+kitchen_sink_dAg/kitchen_dAg_strand_lo_hi.tsv # contig_label   dAg_hmm_name  dAg_hmm_evalue  dAg_hmm_hit_strand  dAg_lo  dAg_hi
+rdrp/palm_annot_label_aaseq_strand_lo_hi.tsv # label aaseq_strand aaseq_lo aaseq_hi
+big_output/ROD_v1.1_cmsearch_small-2026-11-06.tsv # cm_plus cm_plus_evalue cm_plus_lo cm_plus_hi cm_minus cm_minus_evalue cm_minus_lo cm_minus_hi 
+
+MERGE PROMPT
+************
+Merge TSVs using python script py/merge_tsvs_circles_dAg_rdrp_rbz.py
+select contigs marked as circle in big_output/label_circle.tsv and at least one record in the following TSVs
+kitchen_sink_dAg/kitchen_dAg_strand_lo_hi.tsvdAg_hi
+rdrp/palm_annot_label_aaseq_strand_lo_hi.tsv
+big_output/ROD_v1.1_cmsearch_small-2026-11-06.tsv
+output to merge_tsvs_circles_dAg_rdrp_rbz/merge_tsvs_circles_dAg_rdrp_rbz.tsv
+use * for missing record placeholder 
+
+CANDIDATE NOVEL PROMPT (same session)
+*************************************
+new python script py/report_candidate_novels.py
+input is merge_tsvs_circles_dAg_rdrp_rbz/merge_tsvs_circles_dAg_rdrp_rbz.tsv
+output 1. merge_tsvs_circles_dAg_rdrp_rbz/ambi_rbz_no_orf.tsv if cm hit on both strands and no dAg hit and no rdrp hit sort by increasing cm_plus_evalue+cm_minus_evalue
+output 2. merge_tsvs_circles_dAg_rdrp_rbz/dAg_missing_one_rbz.tsv if dAg_hmm_evalue < 1e-5 and cm hit to exactly one strand sort by increasing dAg_hmm_evalue+cm_plus/minus_evalue
+output 3. merge_tsvs_circles_dAg_rdrp_rbz/dAg_missing_both_rbzs.tsv if dAg_hmm_evalue < 1e-5 and no cm hit sort by increasing dAg_hmm_evalue
+output 4. merge_tsvs_circles_dAg_rdrp_rbz/rdrp_missing_one_rbz.tsv if rdrp hit and cm hit to exactly one strand sort by increasing dAg_hmm_evalue+cm_plus/minus_evalue
+output 5. merge_tsvs_circles_dAg_rdrp_rbz/rdrp_missing_both_rbzs.tsv if rdrp hit and no cm hit
+
+
+nucleotide FASTA
+================
+ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd90.dotbracket_rotate.fa
+
+na ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd90.dotbracket_rotate.fa
+11308939
+
+# falabels ROD_v1.1.len100to6k.sortedbylength.circuclust_pctd90.dotbracket_rotate.fa | head
+SRR11352951_85109_circle_85109 ka:f:65.147 L:-:85109:- L:+:85109:+ centroid1;rotated=3244;cluster_size=2;
+SRR6143867_25679_circle_25679 ka:f:42.663 L:-:25679:- L:+:25679:+ member1;rotated=3613;strand=-;pctid=99.3;
+ERR5883812_43914_circle_43914 ka:f:9.175 L:-:43914:+ centroid2;rotated=4076;cluster_size=2;
+
+dAg hits
+========
+kitchen_sink_dAg/kitchen_sink_orf_dAg.tbl     # no coordinates
+kitchen_sink_dAg/kitchen_sink_orf_dAg.domtbl  # with coordinates
+
+# domtblout cols    meaning
+# 16–17 hmm from/to — position on the model
+# 18–19 ali from/to — aligned region on the target sequence
+# 20–21 env from/to — envelope on the target (a slightly wider, more reliable bound for extraction)
+
+PROMPT#1
+kitchen_sink_dAg/kitchen_sink_orf_dAg.domtbl is hmmsearch --domtbl.
+HMM library is highly redundant, most of the HMMs probably hit homologous domains.
+write python script py/hmmsearch_domtbl_resolve_hits.py DOMTBL OUTPUT
+Goal is to resolve hits to the same domain by multiple HMMs.
+Output is TSV with label,hmmname,from,to,E-value
+Use cols 20-21 env from/to for hit coordinates.
+A pair of hits which overlaps by >25% is merged min(from),max(to),min(evalue),hmm_with_lowest_evalue
+Run on kitchen_sink_dAg/kitchen_sink_orf_dAg.domtbl, output to kitchen_sink_dAg/kitchen_sink_orf_dAg_resolved.tsv.
+
+PROMPT#2
+kitchen_sink_dAg/kitchen_sink_orf_dAg_resolved.tsv has coordinates and E-value of HMM hits to FASTA ../big_output/ROD_v1.1_all_reorf_fixed_labels.faa.
+contigs FASTA ~/assiniboine/rod/ROD_v1.1.fa
+write python script py/orf_hmm_hits_to_nt_coords.py convert coordinates to lo-hi nt coordinates 0-based relative to start of + or - strand.
+output TSV with header fields contig_label dAg_hmm_hit_strand dAg_lo dAg_hi
+kitchen_sink_dAg/kitchen_dAg_strand_lo_hi.tsv
+verify nt coordinates by extracting lo-hi segment to kitchen_sink_dAg/kitchen_dAg_nt_hits.fna, revcomp if - strand,
+translate to aa FASTA kitchen_sink_dAg/kitchen_dAg_nt_hits_xlat.faa
+search rce_dAg_kitchen_sink_hmmlib/rce_dAg_kitchen_sink.hmm
+
+# head kitchen_dAg_strand_lo_hi.tsv | columns.py
+     contig_label   dAg_hmm_name  dAg_hmm_evalue  dAg_hmm_hit_strand  dAg_lo  dAg_hi
+  DRR046065_72103  jackhmmer_220             7.6                   +      17     100
+DRR090565_1254948  jackhmmer_303             6.6                   +     168     242
+ DRR090568_576349  jackhmmer_303             6.6                   +      27     101
+ DRR090570_697819  jackhmmer_303             3.3                   -     156     230
+ DRR171566_338775      mcl_big15             3.9                   +       3     155
+   DRR171722_7569  jackhmmer_219             6.2                   -    1286    1396
+ DRR171778_154125  jackhmmer_303             7.3                   -     237     341
+  DRR171817_90993       mcl_big1             7.8                   -     195     329
+DRR174736_1480623   jackhmmer_61             7.3                   +     110     202
+
+RdRp hits
+=========
+rdrp/palm_annot.fev
+
+python $py/fev2tsv.py --input palm_annot.fev > palm_annot.tsv
+rdrp/palm_annot.tsv
+
+# tf palm_annot.tsv  | grep evalue
+     8  hmm_rdrp_plus_evalue
+    13  motif_hmm_evalue
+    26  dmnd_evalue
+
+# wc -l palm_annot.tsv
+3569 palm_annot.tsv
+
+PROMPT
+rdrp/palm_annot.tsv has ORF labels e.g. DRR000836_66877_orf1 where DRR000836_66877 is contig, field 12 is aaseq.
+~/assiniboine/rod/ROD_v1.1.fa has contigs with labels like DRR000836_16226_circle_16226 ka:f:2.016 L:+:16226:-
+write python script py/align_palm_annot_aaseq_to_rods.py
+for each record in palm_annot.tsv, retrieve nt contig and align aaseq to contig (6-frame translation), output
+rdrp/palm_annot_with_nt_coordinates.tsv with new columns
+aaseq_strand, aaseq_lo, aaseq_hi
+where lo,hi are 0-based nt coordinates
+of aaseq relative to 0=first base in the strand. Failure to find the aaseq is not fatal, write
+rdrp/align_palm_annot_aaseq_to_rods_report.txt with summary statistics and failure details giving
+contig label, aaseq and translations in all frames.
+
+RESPONSE
+I wrote py/align_palm_annot_aaseq_to_rods.py and ran it on the full data. All 3568 aaseqs were found on their contigs, so there were no failures to report. As a separate check, I
+  re-translated every reported (strand, lo, hi) region from the contig and compared it to the aaseq: all 3568 matched.
+
+  Running it: from bash/, run python3 ../py/align_palm_annot_aaseq_to_rods.py. You can optionally give the TSV, FASTA, output and report paths as arguments. The whole 4.7 GB ROD file takes
+  about 10 seconds.
+
+  Outputs:
+  - rdrp/palm_annot_with_nt_coordinates.tsv is the original table with strand, lo and hi added.
+  - rdrp/align_palm_annot_aaseq_to_rods_report.txt has the summary statistics. If any record fails, the report gives its contig label, aaseq and all six frame translations.
+
+  How the matching works:
+  - Contig names: DRR000836_66877_orf1 becomes DRR000836_66877, and in the FASTA DRR000836_66877_circle_66877 ... becomes DRR000836_66877.
+  - Coordinates are 0-based and inclusive, counted from the first base of the given strand. For -, that means the first base of the reverse complement.
+  - Wrapping: the contigs are circular, so the search runs on the sequence joined to copies of itself. lo is always less than the contig length. When hi is at or above the contig length,
+    the ORF wraps past the origin. That's true of 2803 of the 3568 records, and some ORFs (up to 3720 nt) go round the circle more than once. Take hi % len if you want the position on the
+    circle.
+  - Fallback: if an exact match fails, the script retries without the first residue, to allow for an alternative start codon read as M. It never needed this: all 3568 matched exactly.
+
+  Multiple hits: 8 records match two places, one on each strand at the same position (for example ERR2576051_46075 orf1 and orf3 both hit +:36-323 and -:6-293). Those contigs appear to be
+  inverted repeats. The script reports the first hit, which is always on +, so the orf1/orf3 pair gets identical coordinates. The report lists all hits for these records if you want to give
+  each ORF its own strand by hand.
+
+cut -f1,53,54,55 palm_annot_with_nt_coordinates.tsv | sed "-es/_orf//" > palm_annot_label_aaseq_strand_lo_hi.tsv
+
+# head palm_annot_label_aaseq_strand_lo_hi.tsv | columns.py
+             Label  aaseq_strand  aaseq_lo  aaseq_hi
+ DRR088404_2776111             +       311       823
+ DRR198121_2024802             +        58       351
+ DRR198121_2024803             -       113       406
+ DRR297448_1207910             -        88      2079
+DRR314460_12260023             -       485      1033
+ DRR314460_7221173             -       371      1249
+   DRR317917_17771             +       194       712
+DRR395944_11031371             +         4       654
+  DRR482620_495122             -      4003      6099
+
+rbz hits
+========
+big_output/ROD_v1.1_cmsearch_small-2026-11-06.tbl
+
+/watson/rnalab/robedgar/rce_assiniboine/bin/cmsearch --cpu 64 --tblout ROD_v1.1_cmsearch_small-2026-11-06.tbl -o /dev/null /watson/rnalab/robedgar/rce_assiniboine/data/small-2026-11-06.cm /watson/rnalab/robedgar/assiniboine/rod/ROD_v1.1.fa
+
+PROMPT
+big_output/ROD_v1.1_cmsearch_small-2026-11-06.tbl is cmsearch output from bash/cmsearch_small_rods.bash
+python script py/cmsearch_small2tsv.py, convert tbl to 
+big_output/ROD_v1.1_cmsearch_small-2026-11-06.tsv
+with header, fields:
+contig_label SRR7286070_199130 (strip _circle_199130)
+cm_plus CM name for best + strand hit
+cm_plus_evalue E-value for best + strand hit
+cm_plus_lo 0-based position hit start
+cm_plus_hi 0-based position hit end
+cm_minus_evalue E-value for best - strand hit
+cm_minus_lo 0-based position hit start relative to start of - strand
+cm_minus_hi 0-based position hit end relative to start of - strand
+Use "*" for placeholders when no hit
+
+# head ../big_output/ROD_v1.1_cmsearch_small-2026-11-06.tsv |  columns.py
+        contig_label  cm_plus  cm_plus_evalue  cm_plus_lo  cm_plus_hi  cm_minus  cm_minus_evalue  cm_minus_lo  cm_minus_hi
+   SRR7286070_199130     DVR4         2.7e-05         299         372      DVR4           0.0027          695          767
+    SRR18573502_9271     DVR4         3.1e-05         515         605      DVR4          5.4e-05          938         1025
+ SRR21875703_3922005     DVR4         5.7e-05          77         182         *                *            *            *
+SRR21875704_10709042        *               *           *           *      DVR4          5.7e-05           31          136
+ SRR22000248_5774752        *               *           *           *      DVR4          5.7e-05          113          218
+ SRR25018294_2074769        *               *           *           *      DVR4          5.7e-05           63          168
+ ERR11024598_1215314     DVR4         0.00016          70         174         *                *            *            *
+SRR12684587_15245140     DVR4         0.00016          51         155         *                *            *            *
+ SRR13076520_1107981     DVR4         0.00016         117         221         *                *            *            *
+
+Contig headers
+==============
+contigs ~/assiniboine/rod/ROD_v1.1.fa labels like DRR000836_16226_circle_16226 ka:f:2.016 L:+:16226:-
+There are 3 classes of contigs in our data
+circle L:-:46075:- L:+:46075:+  Proper circular contig, end points to start
+invrep L:-:46075:+ or L:+:46075:- Inverted Repeat, the end points to the revc of the start
+star L:-:46075:+ L:-:46075:- L:+:46075:+ L:+:46075:- All ends point to all ends
+make tsv big_output/label_circle.tsv with contig label DRR000836_16226,circle/invrep/star
