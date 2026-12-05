@@ -1,0 +1,28 @@
+Input TSV      ../rdrp/palm_annot.tsv
+Input FASTA    /watson/rnalab/robedgar/assiniboine/rod/ROD_v1.1.fa
+Output TSV     ../rdrp/palm_annot_with_nt_coordinates.tsv
+
+Records        3568
+Contigs needed 3546, found 3546
+Aligned        3568 (100.0%)
+  exact            3568
+  strand +       1781
+  strand -       1787
+  wraps origin   2803
+  multiple hits  8 (first reported)
+No aaseq       0
+No contig      0
+Not found      0 (0.0%)
+
+Method exact_but_first: first residue mismatched (e.g. alt start codon read as M).
+Coordinates: 0-based inclusive; hi >= contig length means ORF wraps origin.
+
+==== Multiple hits ====
+ERR2576051_46075_orf1	+:36-323 -:6-293
+ERR2576051_46075_orf3	+:36-323 -:6-293
+SRR5924461_236838_orf3	+:23-208 -:325-510
+SRR5924461_236838_orf6	+:23-208 -:325-510
+SRR7598815_4958534_orf1	+:17-280 -:295-558
+SRR7598815_4958534_orf2	+:17-280 -:295-558
+SRR8812717_4931823_orf1	+:17-280 -:295-558
+SRR8812717_4931823_orf2	+:17-280 -:295-558

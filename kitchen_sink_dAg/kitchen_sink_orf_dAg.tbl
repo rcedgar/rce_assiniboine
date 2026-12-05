@@ -6276,7 +6276,7 @@ SRR22383270_277631_orf2   -          rce_dAg              -                9.6  
 # Pipeline mode:   SEARCH
 # Query file:      ../rce_dAg_kitchen_sink_hmmlib/rce_dAg_kitchen_sink.hmm
 # Target file:     ../big_output/ROD_v1.1_all_reorf_fixed_labels.faa
-# Option settings: hmmsearch --tblout kitchen_sink_orf_dAg.tbl -E 10 --cpu 64 ../rce_dAg_kitchen_sink_hmmlib/rce_dAg_kitchen_sink.hmm ../big_output/ROD_v1.1_all_reorf_fixed_labels.faa 
+# Option settings: hmmsearch --tblout kitchen_sink_orf_dAg.tbl --domtblout kitchen_sink_orf_dAg.domtbl -E 10 --cpu 64 ../rce_dAg_kitchen_sink_hmmlib/rce_dAg_kitchen_sink.hmm ../big_output/ROD_v1.1_all_reorf_fixed_labels.faa 
 # Current dir:     /watson/rnalab/robedgar/rce_assiniboine/kitchen_sink_dAg
-# Date:            Thu Dec  3 19:26:42 2026
+# Date:            Fri Dec  4 16:27:09 2026
 # [ok]
