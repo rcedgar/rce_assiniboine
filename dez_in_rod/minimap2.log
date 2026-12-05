@@ -1,0 +1,17 @@
+[M::mm_idx_gen::0.523*1.01] collected minimizers
+[M::mm_idx_gen::0.668*4.42] sorted minimizers
+[M::main::0.668*4.42] loaded/built the index for 9931 target sequence(s)
+[M::mm_mapopt_update::0.763*3.99] mid_occ = 50
+[M::mm_idx_stat] kmer size: 19; skip: 10; is_hpc: 0; #seq: 9931
+[M::mm_idx_stat::0.808*3.82] distinct minimizers: 1489712 (2.53% are singletons); average occurrences: 2.084; average spacing: 5.573; total length: 17304156
+[M::worker_pipeline::3.356*15.23] mapped 1384068 sequences
+[M::worker_pipeline::5.210*22.69] mapped 1379127 sequences
+[M::worker_pipeline::6.029*23.39] mapped 1360634 sequences
+[M::worker_pipeline::7.234*27.85] mapped 1425153 sequences
+[M::worker_pipeline::8.005*28.10] mapped 1447576 sequences
+[M::worker_pipeline::9.304*31.52] mapped 1452996 sequences
+[M::worker_pipeline::9.987*30.59] mapped 1481313 sequences
+[M::worker_pipeline::11.218*30.63] mapped 1378072 sequences
+[M::main] Version: 2.31-r1302
+[M::main] CMD: minimap2 -c -x asm20 -t 64 ../dez_in_rod/dez_doubled.fa /watson/rnalab/robedgar/assiniboine/rod/ROD_v1.1.fa
+[M::main] Real time: 11.404 sec; CPU: 343.820 sec; Peak RSS: 1.747 GB

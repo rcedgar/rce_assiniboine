@@ -36,14 +36,12 @@ bash bash/build_cpp_generate_fasta_grid.bash
 bash bash/run_mfe_binning_pytest.bash    # pytest py/mfe_binning_test.py
 ```
 
-To run a single pytest test: `/home/bob/miniconda3/envs/std/bin/python -m pytest py/mfe_binning_test.py -k NAME`
-
 `image_ascii/image_ascii.cpp` is shared by `rce_naview` and `avsun_classifier`. `rce_naview/asserta.hpp` is shared by `vleness`.
 
 ## Rules (from .cursor/rules)
 
 - **Experiments:** when asked to run an experiment, always create `bash/EXPERIMENT_NAME.bash` to run it. Write outputs directly to their final file under the repo root, not to a temp file that gets renamed, so progress can be watched (e.g. with `wc -l`).
-- **Python:** run under WSL. Prefer core Python. If numpy, pandas or similar are needed, use the conda env `std` (`/home/bob/miniconda3/envs/std/bin/python`). The system `python` does not have them.
+- **Python:** run under WSL. Prefer core Python. If numpy, pandas or similar are needed, use the conda env `std`. The system `python` does not have them.
 - **C++:** new code must not use exceptions (`throw`, `try` or `catch`). Avoid STL calls that can throw unless the alternative has a real performance cost. When a call may throw, guard it first with `asserta`, except in hot inner loops.
 - **Portability:** code must be portable to Linux and Windows now, and to macOS later.
 - **Testing:** run all tests under WSL and build the Linux binary in `build-linux/`, not a Windows exe.
@@ -53,3 +51,4 @@ To run a single pytest test: `/home/bob/miniconda3/envs/std/bin/python -m pytest
 Claude has permission to add, commit and push to the default branch (probably main).
 Write plans to `claude_plans/DESCRIPTIVE_NAME.md`.
 Write scripts assuming current directory is bash/, so repo paths are ../DIRNAME.
+Do not commit unless prompted, never push
