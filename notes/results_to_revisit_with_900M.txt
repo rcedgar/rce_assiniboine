@@ -1,0 +1,12 @@
+Ambivirus
+=========
+# aws s3 ls s3://assiniboine/rce/ | grep -i rdrp
+2026-12-03 14:32:50     807507 rdrp.fa
+2026-12-03 15:45:10     550608 rdrp.uclust_pctid90.fa
+2026-12-03 14:32:33      92805 rdrp_ambisense.tsv
+2026-12-03 15:05:55    5154520 rdrp_rod.fna
+palm_annot.fev
+
+Binivirus
+=========
+novel_circ_virus_candidates-2026-12-04.tz
