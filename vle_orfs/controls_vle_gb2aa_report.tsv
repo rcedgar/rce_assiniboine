@@ -1,0 +1,1135 @@
+record_acc	feature_type	feature_index	protein_id	parent_protein_id	product	gene	location	strand	partial_5	partial_3	codon_start	transl_table	source_of_aa	given_vs_translated	flags	length_aa	mol_type	topology
+NC_076411.1	CDS	1	YP_010798315.1		HDAg-like protein		794..1312	+	0	0	1	1	given	na		172	genomic RNA	circular
+MK962760.1	CDS	1	QED55974.1		HDAg-like protein		794..1312	+	0	0	1	1	given	na		172	genomic RNA	circular
+NC_076410.1	CDS	1	YP_010798314.1		HDAg-like protein		426..980	+	0	0	1	1	given	na		184	genomic RNA	circular
+MK962759.1	CDS	1	QED55973.1		HDAg-like protein		426..980	+	0	0	1	1	given	na		184	genomic DNA	circular
+MT583791.1	CDS	1	QND75903.1		small hepatitis delta antigen		complement(932..1519)	-	0	0	1	1	given	na		195	genomic RNA	linear
+NC_076418.1	CDS	1	YP_010798339.1		HDAg-like protein		complement(672..1214)	-	0	0	1	1	given	na		180	genomic RNA	circular
+MN031240.1	CDS	1	QED55976.1		HDAg-like protein		complement(672..1214)	-	0	0	1	1	given	na		180	genomic DNA	circular
+AY261458.1	CDS	1	AAP86461.1		mutant delta antigen		complement(1189..1539)	-	0	0	1	1	given	na		116	genomic DNA	circular
+KY861355.1	CDS	1	AUG90017.1		large delta antigen		complement(join(1327..1631,1..292))	-	0	0	1	1	given	na		198	genomic RNA	circular
+PP271989.1	CDS	1	XCG44814.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT583794.1	CDS	1	QND75904.1		large hepatitis delta antigen		complement(916..1560)	-	0	0	1	1	given	na		214	genomic RNA	linear
+MT583796.1	CDS	1	QND75906.1		small hepatitis delta antigen		complement(974..1561)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MG711714.1	CDS	1	AXF50944.1		large delta antigen		complement(join(1313..1646,1..284))	-	0	0	1	1	given	na		205	genomic RNA	circular
+MG711689.1	CDS	1	AXF50922.1		large delta antigen		complement(join(1317..1648,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711722.1	CDS	1	AXF50950.1		large delta antigen		complement(join(1320..1650,1..287))	-	0	0	1	1	given	na		205	genomic RNA	circular
+MG711721.1	CDS	1	AXF50949.1		large delta antigen		complement(join(1317..1652,1..285))	-	0	0	1	1	given	na		206	genomic RNA	circular
+MG711778.1	CDS	1	AXF51005.1		large delta antigen		complement(join(1306..1653,1..276))	-	0	0	1	1	given	na		207	genomic RNA	circular
+MG711713.1	CDS	1	AXF50943.1		large delta antigen		complement(join(1322..1652,1..287))	-	0	0	1	1	given	na		205	genomic RNA	circular
+OR613558.1	CDS	1	XIT98818.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KY861351.1	CDS	1	AUG90013.1		large delta antigen		complement(221..865)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KY463678.1	CDS	1	ASN65338.1		large delta antigen		complement(933..1577)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+KY463678.1	CDS	2	ASN65339.1		small delta antigen		complement(990..1577)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PX619211.1	CDS	1	YCJ20650.1		small delta antigen-like protein		complement(1018..1599)	-	0	0	1	1	given	na		193	genomic RNA	circular
+OR613542.1	CDS	1	XIT98802.1		large delta antigen	L-HDAg	complement(937..1581)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PZ211793.1	CDS	1	YFW54385.1		small delta antigen		complement(996..1583)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211793.1	CDS	2	YFW54386.1		truncated large delta antigen		complement(996..1583)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613693.1	CDS	1	XIT98953.1		large delta antigen	L-HDAg	complement(944..1585)	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711791.1	CDS	1	AXF51017.1		large delta antigen		complement(join(1307..1665,1..277))	-	0	0	1	1	given	na		211	genomic RNA	circular
+PZ211837.1	CDS	1	YFW54465.1		small delta antigen		complement(998..1585)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211837.1	CDS	2	YFW54466.1		truncated large delta antigen		complement(998..1585)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613689.1	CDS	1	XIT98949.1		large delta antigen	L-HDAg	complement(945..1586)	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711673.1	CDS	1	AXF50907.1		large delta antigen		complement(join(1311..1667,1..285))	-	0	0	1	1	given	na		213	genomic RNA	circular
+KM110804.1	CDS	1	AKA64728.1		large delta antigen		complement(946..1587)	-	0	0	1	1	given	na		213	genomic RNA	circular
+KM110804.1	CDS	2	AKA64729.1		small delta antigen		complement(1003..1587)	-	0	0	1	1	given	na		194	genomic RNA	circular
+PQ673674.1	CDS	1	XSG21273.1		small delta antigen	s-HDAg	complement(998..1585)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613687.1	CDS	1	XIT98947.1		large delta antigen	L-HDAg	complement(946..1587)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613690.1	CDS	1	XIT98950.1		large delta antigen	L-HDAg	complement(946..1587)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OK349685.1	CDS	1	UXD20270.1		large HD antigen	L-HDAg	complement(943..1587)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711723.1	CDS	1	AXF50951.1		large delta antigen		complement(join(1337..1668,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711741.1	CDS	1	AXF50969.1		large delta antigen		complement(join(1304..1668,1..277))	-	0	0	1	1	given	na		213	genomic RNA	circular
+KM110802.1	CDS	1	AKA64724.1		large delta antigen		complement(946..1587)	-	0	0	1	1	given	na		213	genomic RNA	circular
+KM110802.1	CDS	2	AKA64725.1		small delta antigen		complement(1003..1587)	-	0	0	1	1	given	na		194	genomic RNA	circular
+OR613685.1	CDS	1	XIT98945.1		large delta antigen	L-HDAg	complement(947..1588)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613691.1	CDS	1	XIT98951.1		large delta antigen	L-HDAg	complement(947..1588)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613696.1	CDS	1	XIT98956.1		large delta antigen	L-HDAg	complement(947..1588)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613701.1	CDS	1	XIT98961.1		large delta antigen	L-HDAg	complement(947..1588)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OM169229.1	CDS	1	WON00839.1		delta antigen	HDAg	complement(1001..1588)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613517.1	CDS	1	XIT98777.1		large delta antigen	L-HDAg	complement(944..1588)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OK349686.1	CDS	1	UXD20271.1		large HD antigen	L-HDAg	complement(946..1587)	-	0	0	1	1	given	na		213	genomic RNA	circular
+MK598004.2	CDS	1	QJD13555.1		delta antigen		1..591	+	0	0	1	1	given	na		196	viral cRNA	circular
+MK598005.2	CDS	1	QJD13556.1		delta antigen		1..591	+	0	0	1	1	given	na		196	viral cRNA	circular
+MK598006.2	CDS	1	QJD13557.1		delta antigen		1..591	+	0	0	1	1	given	na		196	viral cRNA	circular
+MK598007.2	CDS	1	QJD13558.1		delta antigen		1..591	+	0	0	1	1	given	na		196	viral cRNA	circular
+MK598008.2	CDS	1	QJD13559.1		delta antigen		1..591	+	0	0	1	1	given	na		196	viral cRNA	circular
+MK598009.2	CDS	1	QJD13560.1		delta antigen		1..591	+	0	0	1	1	given	na		196	viral cRNA	circular
+MK598012.2	CDS	1	QJD13563.1		delta antigen		1..591	+	0	0	1	1	given	na		196	viral cRNA	circular
+MG711679.1	CDS	1	AXF50912.1		large delta antigen		complement(join(1299..1669,1..268))	-	0	0	1	1	given	na		212	genomic RNA	circular
+MG711739.1	CDS	1	AXF50967.1		large delta antigen		complement(join(1305..1669,1..277))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711740.1	CDS	1	AXF50968.1		large delta antigen		complement(944..1588)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711776.1	CDS	1	AXF51003.1		large delta antigen		complement(join(1301..1669,1..276))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711790.1	CDS	1	AXF51016.1		large delta antigen		complement(join(1305..1669,1..277))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711799.1	CDS	1	AXF51023.1		large delta antigen		complement(join(1227..1669,1..199))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711804.1	CDS	1	AXF51028.1		large delta antigen		complement(join(1321..1669,1..293))	-	0	0	1	1	given	na		213	genomic RNA	circular
+KM110803.1	CDS	1	AKA64726.1		large delta antigen		complement(947..1588)	-	0	0	1	1	given	na		213	genomic RNA	circular
+KM110803.1	CDS	2	AKA64727.1		small delta antigen		complement(1004..1588)	-	0	0	1	1	given	na		194	genomic RNA	circular
+KM110805.1	CDS	1	AKA64730.1		large delta antigen		complement(947..1588)	-	0	0	1	1	given	na		213	genomic RNA	circular
+KM110805.1	CDS	2	AKA64731.1		small delta antigen		complement(1004..1588)	-	0	0	1	1	given	na		194	genomic RNA	circular
+PZ211823.1	CDS	1	YFW54439.1		small delta antigen		complement(1001..1588)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211823.1	CDS	2	YFW54440.1		truncated large delta antigen		complement(1001..1588)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PP271994.1	CDS	1	XCG44819.1		large delta antigen	L-HDAg	complement(947..1591)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PV609804.1	CDS	1	XTP86194.1		large delta antigen	L-HDAg	complement(945..1589)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PV609804.1	CDS	2	XTP86193.1		small delta antigen	S-HDAg	complement(1002..1589)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PX056658.1	CDS	1	XYR84350.1		large delta antigen		complement(642..1589)	-	0	0	1	1	given	na		315	genomic RNA	circular
+OR613684.1	CDS	1	XIT98944.1		large delta antigen	L-HDAg	complement(948..1589)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613705.1	CDS	1	XIT98965.1		large delta antigen	L-HDAg	complement(948..1589)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613706.1	CDS	1	XIT98966.1		large delta antigen	L-HDAg	complement(948..1589)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OM169250.1	CDS	1	WON00860.1		delta antigen	HDAg	complement(947..1591)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613504.1	CDS	1	XIT98764.1		large delta antigen	L-HDAg	complement(942..1586)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MN984440.1	CDS	1	QNQ17967.1		large hepatitis delta antigen	HDAg	complement(944..1588)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984440.1	CDS	2	QNQ17968.1		small hepatitis delta antigen	HDAg-s	complement(1001..1588)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711670.1	CDS	1	AXF50904.1		large delta antigen		complement(949..1590)	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711687.1	CDS	1	AXF50920.1		large delta antigen		complement(join(1336..1670,1..310))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711711.1	CDS	1	AXF50941.1		large delta antigen		complement(join(1322..1670,1..293))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711729.1	CDS	1	AXF50957.1		large delta antigen		complement(join(1339..1670,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711754.1	CDS	1	AXF50981.1		large delta antigen		complement(join(1296..1670,1..264))	-	0	0	1	1	given	na		212	genomic RNA	circular
+MG711768.1	CDS	1	AXF50995.1		large delta antigen		complement(join(1339..1670,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711781.1	CDS	1	AXF51008.1		large delta antigen		complement(join(1304..1670,1..275))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MH457146.1	CDS	1	QBK17291.1		small hepatitis delta antigen		complement(1001..1588)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613688.1	CDS	1	XIT98948.1		large delta antigen	L-HDAg	complement(949..1590)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613697.1	CDS	1	XIT98957.1		large delta antigen	L-HDAg	complement(949..1590)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613698.1	CDS	1	XIT98958.1		large delta antigen	L-HDAg	complement(949..1590)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613703.1	CDS	1	XIT98963.1		large delta antigen	L-HDAg	complement(949..1590)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613707.1	CDS	1	XIT98967.1		large delta antigen	L-HDAg	complement(949..1590)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613516.1	CDS	1	XIT98776.1		large delta antigen	L-HDAg	complement(946..1590)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613541.1	CDS	1	XIT98801.1		large delta antigen	L-HDAg	complement(945..1589)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613549.1	CDS	1	XIT98809.1		large delta antigen	L-HDAg	complement(945..1589)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_076395.1	CDS	1	YP_010798258.1		delta antigen		1..591	+	0	0	1	1	given	na		196	genomic RNA	circular
+MZ671219.1	CDS	1	UBY12346.1		large hepatitis delta antigen	HDAg	complement(946..1590)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671219.1	CDS	2	UBY12347.1		small hepatitis delta antigen	HDAg-s	complement(1003..1590)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671220.1	CDS	1	UBY12348.1		large hepatitis delta antigen	HDAg	complement(946..1590)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671220.1	CDS	2	UBY12349.1		small hepatitis delta antigen	HDAg-s	complement(1003..1590)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671221.1	CDS	1	UBY12350.1		large hepatitis delta antigen	HDAg	complement(946..1590)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671221.1	CDS	2	UBY12351.1		small hepatitis delta antigen	HDAg-s	complement(1003..1590)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MK598003.2	CDS	1	QJD13554.1		delta antigen		1..591	+	0	0	1	1	given	na		196	viral cRNA	circular
+MK598010.2	CDS	1	QJD13561.1		delta antigen		1..591	+	0	0	1	1	given	na		196	viral cRNA	circular
+MK598011.2	CDS	1	QJD13562.1		delta antigen		1..591	+	0	0	1	1	given	na		196	viral cRNA	circular
+MN984426.1	CDS	1	QNQ17939.1		large hepatitis delta antigen	HDAg	complement(946..1590)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984426.1	CDS	2	QNQ17940.1		small hepatitis delta antigen	HDAg-s	complement(1003..1590)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711685.1	CDS	1	AXF50918.1		large delta antigen		complement(join(1343..1671,1..310))	-	0	0	1	1	given	na		212	genomic RNA	circular
+MG711724.1	CDS	1	AXF50952.1		large delta antigen		complement(join(1340..1671,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711733.1	CDS	1	AXF50961.1		large delta antigen		complement(join(1340..1671,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711735.1	CDS	1	AXF50963.1		large delta antigen		complement(join(1340..1671,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711751.1	CDS	1	AXF50978.1		large delta antigen		complement(join(1340..1671,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711758.1	CDS	1	AXF50985.1		large delta antigen		complement(join(1340..1671,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711773.1	CDS	1	AXF51000.1		large delta antigen		complement(join(1340..1671,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711783.1	CDS	1	AXF51009.1		large delta antigen		complement(join(1305..1671,1..275))	-	0	0	1	1	given	na		213	genomic RNA	circular
+KF660601.1	CDS	1	AHB60714.1		delta antigen		complement(1003..1590)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KF660602.1	CDS	1	AHB60715.1		delta antigen		complement(1003..1590)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673661.1	CDS	1	XSG21260.1		small delta antigen	s-HDAg	complement(1001..1588)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673679.1	CDS	1	XSG21278.1		small delta antigen	s-HDAg	complement(1003..1590)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613692.1	CDS	1	XIT98952.1		large delta antigen	L-HDAg	complement(950..1591)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613694.1	CDS	1	XIT98954.1		large delta antigen	L-HDAg	complement(950..1591)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613699.1	CDS	1	XIT98959.1		large delta antigen	L-HDAg	complement(950..1591)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613702.1	CDS	1	XIT98962.1		large delta antigen	L-HDAg	complement(950..1591)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613704.1	CDS	1	XIT98964.1		large delta antigen	L-HDAg	complement(950..1591)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613540.1	CDS	1	XIT98800.1		large delta antigen	L-HDAg	complement(949..1590)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613544.1	CDS	1	XIT98804.1		large delta antigen	L-HDAg	complement(946..1590)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613550.1	CDS	1	XIT98810.1		large delta antigen	L-HDAg	complement(946..1590)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613591.1	CDS	1	XIT98851.1		large delta antigen	L-HDAg	complement(945..1589)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OK349699.1	CDS	1	UXD20284.1		large HD antigen	L-HDAg	complement(950..1591)	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711676.1	CDS	1	AXF50910.1		large delta antigen		complement(join(1299..1672,43..268))	-	0	0	1	1	given	na		199	genomic RNA	circular
+MG711682.1	CDS	1	AXF50915.1		large delta antigen		complement(948..1589)	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711695.1	CDS	1	AXF50928.1		large delta antigen		complement(950..1591)	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711772.1	CDS	1	AXF50999.1		large delta antigen		complement(join(1341..1672,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711779.1	CDS	1	AXF51006.1		large delta antigen		complement(join(1308..1672,1..277))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711786.1	CDS	1	AXF51012.1		large delta antigen		complement(join(1283..1672,1..252))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711788.1	CDS	1	AXF51014.1		large delta antigen		complement(join(1341..1672,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+KJ744242.1	CDS	1	AJO72427.1		small HD antigen		complement(1003..1590)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AB037947.1	CDS	1	BAB68379.1		small hepatitis D antigen	HDAg	complement(1007..1591)	-	0	0	1	1	given	na		194	genomic RNA	circular
+PZ211791.1	CDS	1	YFW54381.1		small delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211791.1	CDS	2	YFW54382.1		truncated large delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PP271987.1	CDS	1	XCG44812.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PP271990.1	CDS	1	XCG44815.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PQ673666.1	CDS	1	XSG21265.1		small delta antigen	s-HDAg	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613686.1	CDS	1	XIT98946.1		large delta antigen	L-HDAg	complement(948..1592)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613695.1	CDS	1	XIT98955.1		large delta antigen	L-HDAg	complement(951..1592)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613700.1	CDS	1	XIT98960.1		large delta antigen	L-HDAg	complement(951..1592)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613708.1	CDS	1	XIT98968.1		large delta antigen	L-HDAg	complement(951..1592)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613709.1	CDS	1	XIT98969.1		large delta antigen	L-HDAg	complement(951..1592)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613710.1	CDS	1	XIT98970.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613502.1	CDS	1	XIT98762.1		large delta antigen	L-HDAg	complement(947..1591)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613503.1	CDS	1	XIT98763.1		large delta antigen	L-HDAg	complement(946..1590)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613543.1	CDS	1	XIT98803.1		large delta antigen	L-HDAg	complement(947..1591)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613545.1	CDS	1	XIT98805.1		large delta antigen	L-HDAg	complement(948..1592)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613593.1	CDS	1	XIT98853.1		large delta antigen	L-HDAg	complement(947..1591)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_076103.1	CDS	1	YP_010796941.1		small hepatitis D antigen	HDAg	complement(1008..1592)	-	0	0	1	1	given	na		194	genomic RNA	circular
+MZ671214.1	CDS	1	UBY12336.1		large hepatitis delta antigen	HDAg	complement(948..1592)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671214.1	CDS	2	UBY12337.1		small hepatitis delta antigen	HDAg-s	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671215.1	CDS	1	UBY12338.1		large hepatitis delta antigen	HDAg	complement(948..1592)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671215.1	CDS	2	UBY12339.1		small hepatitis delta antigen	HDAg-s	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671217.1	CDS	1	UBY12342.1		large hepatitis delta antigen	HDAg	complement(948..1592)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671217.1	CDS	2	UBY12343.1		small hepatitis delta antigen	HDAg-s	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671225.1	CDS	1	UBY12358.1		large hepatitis delta antigen	HDAg	complement(948..1592)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671225.1	CDS	2	UBY12359.1		small hepatitis delta antigen	HDAg-s	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984420.1	CDS	1	QNQ17927.1		large hepatitis delta antigen	HDAg	complement(948..1592)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984420.1	CDS	2	QNQ17928.1		small hepatitis delta antigen	HDAg-s	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984439.1	CDS	1	QNQ17965.1		large hepatitis delta antigen	HDAg	complement(948..1592)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984439.1	CDS	2	QNQ17966.1		small hepatitis delta antigen	HDAg-s	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984451.1	CDS	1	QNQ17989.1		large hepatitis delta antigen	HDAg	complement(948..1592)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984451.1	CDS	2	QNQ17990.1		small hepatitis delta antigen	HDAg-s	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984458.1	CDS	1	QNQ18003.1		large hepatitis delta antigen	HDAg	complement(948..1592)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984458.1	CDS	2	QNQ18004.1		small hepatitis delta antigen	HDAg-s	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984469.1	CDS	1	QNQ18023.1		large hepatitis delta antigen	HDAg	complement(948..1592)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984469.1	CDS	2	QNQ18024.1		small hepatitis delta antigen	HDAg-s	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711680.1	CDS	1	AXF50913.1		large delta antigen		complement(join(1310..1673,1..278))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711696.1	CDS	1	AXF50929.1		large delta antigen		complement(947..1591)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711699.1	CDS	1	AXF50932.1		large delta antigen		complement(join(1308..1673,1..273))	-	0	0	1	1	given	na		212	genomic RNA	circular
+MG711738.1	CDS	1	AXF50966.1		large delta antigen		complement(join(1317..1673,1..285))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711760.1	CDS	1	AXF50987.1		large delta antigen		complement(join(1309..1673,1..277))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711765.1	CDS	1	AXF50992.1		large delta antigen		complement(join(1342..1673,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711785.1	CDS	1	AXF51011.1		large delta antigen		complement(join(1299..1673,1..270))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711795.1	CDS	1	AXF51020.1		large delta antigen		complement(951..1592)	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG926377.1	CDS	1	AVV65242.1		LHDAg		complement(948..1592)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KF660600.1	CDS	1	AHB60713.1		delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+HF679406.1	CDS	1	CCU64152.1		small delta antigen	sHD	complement(1010..1594)	-	0	0	1	1	given	na		194	genomic RNA	circular
+HQ005372.1	CDS	1	ADN94646.1		HDAg-S		complement(774..1361)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KC590319.1	CDS	1	AGI51675.1		small delta antigen		complement(1010..1594)	-	0	0	1	1	given	na		194	genomic RNA	circular
+AB037948.1	CDS	1	BAB68380.1		small hepatitis D antigen	HDAg	complement(1008..1592)	-	0	0	1	1	given	na		194	genomic RNA	circular
+PZ211792.1	CDS	1	YFW54383.1		small delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211792.1	CDS	2	YFW54384.1		truncated large delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211799.1	CDS	1	YFW54396.1		small delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211799.1	CDS	2	YFW54397.1		truncated large delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211814.1	CDS	1	YFW54421.1		small delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211814.1	CDS	2	YFW54422.1		truncated large delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211816.1	CDS	1	YFW54425.1		small delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211816.1	CDS	2	YFW54426.1		truncated large delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211818.1	CDS	1	YFW54429.1		small delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211818.1	CDS	2	YFW54430.1		truncated large delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+U81988.1	CDS	1	AAB39884.1		delta antigen	HDAg	complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673658.1	CDS	1	XSG21257.1		small delta antigen	s-HDAg	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673665.1	CDS	1	XSG21264.1		small delta antigen	s-HDAg	complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673669.1	CDS	1	XSG21268.1		small delta antigen	s-HDAg	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613683.1	CDS	1	XIT98943.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613715.1	CDS	1	XIT98975.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169230.1	CDS	1	WON00840.1		delta antigen	HDAg	complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OM169232.1	CDS	1	WON00842.1		delta antigen	HDAg	complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613574.1	CDS	1	XIT98834.1		large delta antigen	L-HDAg	complement(948..1592)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613576.1	CDS	1	XIT98836.1		large delta antigen	L-HDAg	complement(947..1591)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613579.1	CDS	1	XIT98839.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_076108.1	CDS	1	YP_010796946.1		large HD antigen	LHD	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OK349704.1	CDS	1	UXD20289.1		large HD antigen	L-HDAg	complement(945..1589)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MN984444.1	CDS	1	QNQ17975.1		large hepatitis delta antigen	HDAg	complement(949..1593)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984444.1	CDS	2	QNQ17976.1		small hepatitis delta antigen	HDAg-s	complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984446.1	CDS	1	QNQ17979.1		large hepatitis delta antigen	HDAg	complement(949..1593)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984446.1	CDS	2	QNQ17980.1		small hepatitis delta antigen	HDAg-s	complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649261.1	CDS	1	QNB92997.1		large delta antigen	L-HDAg	complement(953..1594)	-	0	0	1	1	given	na		213	genomic RNA	circular
+MT649261.1	CDS	2	QNB92998.1		small delta antigen	S-HDAg	complement(1010..1594)	-	0	0	1	1	given	na		194	genomic RNA	circular
+MT649263.1	CDS	1	QNB93001.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649263.1	CDS	2	QNB93002.1		small delta antigen	S-HDAg	complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649265.1	CDS	1	QNB93005.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649265.1	CDS	2	QNB93006.1		small delta antigen	S-HDAg	complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649269.1	CDS	1	QNB93013.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649269.1	CDS	2	QNB93014.1		small delta antigen	S-HDAg	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649281.1	CDS	1	QNB93037.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649281.1	CDS	2	QNB93038.1		small delta antigen	S-HDAg	complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649282.1	CDS	1	QNB93039.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649282.1	CDS	2	QNB93040.1		small delta antigen	S-HDAg	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649283.1	CDS	1	QNB93041.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649283.1	CDS	2	QNB93042.1		small delta antigen	S-HDAg	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649285.1	CDS	1	QNB93045.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649285.1	CDS	2	QNB93046.1		small delta antigen	S-HDAg	complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711732.1	CDS	1	AXF50960.1		large delta antigen		complement(join(1343..1674,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711771.1	CDS	1	AXF50998.1		large delta antigen		complement(join(1315..1674,1..279))	-	0	0	1	1	given	na		212	genomic RNA	circular
+AM183333.1	CDS	1	CAJ66097.1		large HD antigen	LHD	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+AY648958.1	CDS	1	AAV65724.1		HDAg small form		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic DNA	linear
+AY648959.1	CDS	1	AAV65725.1		HDAg small form		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic DNA	linear
+AF425644.1	CDS	1	AAN32761.1		delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	linear
+AB037949.1	CDS	1	BAB68381.1		small hepatitis D antigen	HDAg	complement(1009..1593)	-	0	0	1	1	given	na		194	genomic RNA	linear
+PZ211790.1	CDS	1	YFW54379.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211790.1	CDS	2	YFW54380.1		truncated large delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211794.1	CDS	1	YFW54387.1		small delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211794.1	CDS	2	YFW54388.1		truncated large delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211800.1	CDS	1	YFW54398.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211800.1	CDS	2	YFW54399.1		truncated large delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211810.1	CDS	1	YFW54415.1		large delta antigen		complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PZ211815.1	CDS	1	YFW54423.1		small delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211815.1	CDS	2	YFW54424.1		truncated large delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211820.1	CDS	1	YFW54433.1		small delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211820.1	CDS	2	YFW54434.1		truncated large delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211830.1	CDS	1	YFW54452.1		small delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211830.1	CDS	2	YFW54453.1		truncated large delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211833.1	CDS	1	YFW54458.1		small delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211833.1	CDS	2	YFW54459.1		truncated large delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PP271988.1	CDS	1	XCG44813.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PP271991.1	CDS	1	XCG44816.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PP271993.1	CDS	1	XCG44818.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PQ673676.1	CDS	1	XSG21275.1		small delta antigen	s-HDAg	complement(1004..1591)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OM169228.1	CDS	1	WON00838.1		delta antigen	HDAg	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OM169231.1	CDS	1	WON00841.1		delta antigen	HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613496.1	CDS	1	XIT98756.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613498.1	CDS	1	XIT98758.1		large delta antigen	L-HDAg	complement(948..1592)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613500.1	CDS	1	XIT98760.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613539.1	CDS	1	XIT98799.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613546.1	CDS	1	XIT98806.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613547.1	CDS	1	XIT98807.1		large delta antigen	L-HDAg	complement(947..1591)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613548.1	CDS	1	XIT98808.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613569.1	CDS	1	XIT98829.1		large delta antigen	L-HDAg	complement(948..1592)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613592.1	CDS	1	XIT98852.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OK349697.1	CDS	1	UXD20282.1		large HD antigen	L-HDAg	complement(952..1593)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OK349700.1	CDS	1	UXD20285.1		large HD antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MW556201.1	CDS	1	URH29168.1		large delta antigen	HDAg	complement(947..1591)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MW556201.1	CDS	2	URH29169.1		small delta antigen	HDAg-s	complement(1004..1591)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671211.1	CDS	1	UBY12330.1		large hepatitis delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671211.1	CDS	2	UBY12331.1		small hepatitis delta antigen	HDAg-s	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671212.1	CDS	1	UBY12332.1		large hepatitis delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671212.1	CDS	2	UBY12333.1		small hepatitis delta antigen	HDAg-s	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671213.1	CDS	1	UBY12334.1		large hepatitis delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671213.1	CDS	2	UBY12335.1		small hepatitis delta antigen	HDAg-s	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671216.1	CDS	1	UBY12340.1		large hepatitis delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671216.1	CDS	2	UBY12341.1		small hepatitis delta antigen	HDAg-s	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671218.1	CDS	1	UBY12344.1		large hepatitis delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671218.1	CDS	2	UBY12345.1		small hepatitis delta antigen	HDAg-s	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671226.1	CDS	1	UBY12360.1		large hepatitis delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671226.1	CDS	2	UBY12361.1		small hepatitis delta antigen	HDAg-s	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671228.1	CDS	1	UBY12364.1		large hepatitis delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671228.1	CDS	2	UBY12365.1		small hepatitis delta antigen	HDAg-s	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984433.1	CDS	1	QNQ17953.1		large hepatitis delta antigen	HDAg	complement(949..1593)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984433.1	CDS	2	QNQ17954.1		small hepatitis delta antigen	HDAg-s	complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984434.1	CDS	1	QNQ17955.1		large hepatitis delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984434.1	CDS	2	QNQ17956.1		small hepatitis delta antigen	HDAg-s	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984438.1	CDS	1	QNQ17963.1		large hepatitis delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984438.1	CDS	2	QNQ17964.1		small hepatitis delta antigen	HDAg-s	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT583802.1	CDS	1	QND75912.1		small hepatitis delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MT583804.1	CDS	1	QND75914.1		small hepatitis delta antigen		complement(1004..1591)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MT649266.1	CDS	1	QNB93007.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649266.1	CDS	2	QNB93008.1		small delta antigen	S-HDAg	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649279.1	CDS	1	QNB93033.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649279.1	CDS	2	QNB93034.1		small delta antigen	S-HDAg	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649284.1	CDS	1	QNB93043.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649284.1	CDS	2	QNB93044.1		small delta antigen	S-HDAg	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649287.1	CDS	1	QNB93049.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649287.1	CDS	2	QNB93050.1		small delta antigen	S-HDAg	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649288.1	CDS	1	QNB93051.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649288.1	CDS	2	QNB93052.1		small delta antigen	S-HDAg	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711665.1	CDS	1	AXF50900.1		large delta antigen		complement(join(1344..1675,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711674.1	CDS	1	AXF50908.1		large delta antigen		complement(join(1319..1675,1..288))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711686.1	CDS	1	AXF50919.1		large delta antigen		complement(join(1344..1675,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711720.1	CDS	1	AXF50948.1		large delta antigen		complement(join(1319..1675,1..285))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711756.1	CDS	1	AXF50983.1		large delta antigen		complement(join(1344..1675,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711757.1	CDS	1	AXF50984.1		large delta antigen		complement(join(1311..1675,1..280))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711769.1	CDS	1	AXF50996.1		large delta antigen		complement(join(1311..1675,1..280))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711789.1	CDS	1	AXF51015.1		large delta antigen		complement(join(1344..1675,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+KF660598.1	CDS	1	AHB60711.1		delta antigen		complement(1000..1587)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744218.1	CDS	1	AJO72403.1		small HD antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744226.1	CDS	1	AJO72411.1		large HD antigen		complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KJ744243.1	CDS	1	AJO72428.1		small HD antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KM110796.1	CDS	1	AKA64712.1		large delta antigen		complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110796.1	CDS	2	AKA64713.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KY463679.1	CDS	1	ASN65340.1		large delta antigen		complement(949..1593)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+KY463679.1	CDS	2	ASN65341.1		small delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+HF679405.1	CDS	1	CCU64151.1		small delta antigen	sHD	complement(1011..1595)	-	0	0	1	1	given	na		194	genomic RNA	circular
+AY648956.1	CDS	1	AAV65722.1		HDAg small form		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic DNA	linear
+AY648957.1	CDS	1	AAV65723.1		HDAg small form		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic DNA	linear
+AB118840.1	CDS	1	BAD02968.1		delta antigen		complement(953..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118849.1	CDS	1	BAD02977.1		delta antigen		complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+PZ211802.1	CDS	1	YFW54400.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211802.1	CDS	2	YFW54401.1		truncated large delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211804.1	CDS	1	YFW54404.1		small delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211804.1	CDS	2	YFW54405.1		truncated large delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211811.1	CDS	1	YFW54416.1		large delta antigen		complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PZ211812.1	CDS	1	YFW54417.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211812.1	CDS	2	YFW54418.1		truncated large delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211813.1	CDS	1	YFW54419.1		small delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211813.1	CDS	2	YFW54420.1		truncated large delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211821.1	CDS	1	YFW54435.1		small delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211821.1	CDS	2	YFW54436.1		truncated large delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211829.1	CDS	1	YFW54450.1		small delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211829.1	CDS	2	YFW54451.1		truncated large delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211832.1	CDS	1	YFW54456.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211832.1	CDS	2	YFW54457.1		truncated large delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211835.1	CDS	1	YFW54462.1		large delta antigen		complement(948..1592)	-	0	0	1	1	given	na		214	genomic RNA	circular
+X85253.1	CDS	1	CAA59509.1		hepatitis delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	linear
+PP271986.1	CDS	1	XCG44811.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PQ673659.1	CDS	1	XSG21258.1		small delta antigen	s-HDAg	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673660.1	CDS	1	XSG21259.1		small delta antigen	s-HDAg	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673671.1	CDS	1	XSG21270.1		small delta antigen	s-HDAg	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613666.1	CDS	1	XIT98926.1		large delta antigen	L-HDAg	complement(954..1595)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OM169248.1	CDS	1	WON00858.1		delta antigen	HDAg	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OQ200691.1	CDS	1	WGU42319.1		large delta antigen		complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613499.1	CDS	1	XIT98759.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613509.1	CDS	1	XIT98769.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613510.1	CDS	1	XIT98770.1		large delta antigen	L-HDAg	complement(948..1592)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613556.1	CDS	1	XIT98816.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_059681.1	CDS	1	YP_010229228.1		large delta antigen		complement(951..1595)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+NC_059681.1	CDS	2	YP_010229229.1		small delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OK349687.1	CDS	1	UXD20272.1		large HD antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OK349698.1	CDS	1	UXD20283.1		large HD antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MW556202.1	CDS	1	URH29170.1		large delta antigen	HDAg	complement(948..1592)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MW556202.1	CDS	2	URH29171.1		small delta antigen	HDAg-s	complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671227.1	CDS	1	UBY12362.1		large hepatitis delta antigen	HDAg	complement(951..1595)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671227.1	CDS	2	UBY12363.1		small hepatitis delta antigen	HDAg-s	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MK890230.1	CDS	1	QGQ76711.1		large delta antigen	HDAg	complement(951..1595)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890230.1	CDS	2	QGQ76712.1		small delta antigen	HDAg-s	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MN984407.1	CDS	1	QNQ17903.1		large hepatitis delta antigen	HDAg	complement(951..1595)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984407.1	CDS	2	QNQ17904.1		small hepatitis delta antigen	HDAg-s	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984423.1	CDS	1	QNQ17933.1		large hepatitis delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984423.1	CDS	2	QNQ17934.1		small hepatitis delta antigen	HDAg-s	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984429.1	CDS	1	QNQ17945.1		large hepatitis delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984429.1	CDS	2	QNQ17946.1		small hepatitis delta antigen	HDAg-s	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT583798.1	CDS	1	QND75908.1		small hepatitis delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MT649264.1	CDS	1	QNB93003.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649264.1	CDS	2	QNB93004.1		small delta antigen	S-HDAg	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649271.1	CDS	1	QNB93017.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649271.1	CDS	2	QNB93018.1		small delta antigen	S-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649272.1	CDS	1	QNB93019.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649272.1	CDS	2	QNB93020.1		small delta antigen	S-HDAg	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649274.1	CDS	1	QNB93023.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649274.1	CDS	2	QNB93024.1		small delta antigen	S-HDAg	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711663.1	CDS	1	AXF50898.1		large delta antigen		complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711692.1	CDS	1	AXF50925.1		large delta antigen		complement(join(1311..1675,1..280))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711746.1	CDS	1	AXF50973.1		large delta antigen		complement(join(1311..1676,1..279))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711761.1	CDS	1	AXF50988.1		large delta antigen		complement(join(1328..1676,1..296))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711802.1	CDS	1	AXF51026.1		large delta antigen		complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG926380.1	CDS	1	AVV65244.1		LHDAg		complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MH457152.1	CDS	1	QBK17297.1		small hepatitis delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MH457153.1	CDS	1	QBK17298.1		small hepatitis delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744224.1	CDS	1	AJO72409.1		small HD antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744227.1	CDS	1	AJO72412.1		small HD antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+HF679404.1	CDS	1	CCU64150.1		small delta antigen	sHD	complement(1012..1596)	-	0	0	1	1	given	na		194	genomic RNA	circular
+EF514903.1	CDS	1	ABP57199.1		large delta antigen	LHDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+EF514903.1	CDS	2	ABP58674.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	linear
+EF514904.1	CDS	1	ABP57200.1		large delta antigen	LHDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+EF514904.1	CDS	2	ABP58675.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	linear
+EF514905.2	CDS	1	ABP57201.1		large delta antigen	LHDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+EF514905.2	CDS	2	ABP87998.1		small delta antigen	LHDAg	complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	linear
+EF514906.1	CDS	1	ABP57202.1		large delta antigen	LHDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+EF514906.1	CDS	2	ABP58676.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	linear
+EF514907.1	CDS	1	ABP57203.1		large delta antigen	LHDAg	complement(950..1594)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+EF514907.1	CDS	2	ABP58677.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	linear
+AY633627.1	CDS	1	AAU93913.1		small HD antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	linear
+AF104263.1	CDS	1	AAG26087.1		large delta antigen		complement(951..1595)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+AF104263.1	CDS	2	AAG26086.1		small delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211789.1	CDS	1	YFW54377.1		small delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211789.1	CDS	2	YFW54378.1		truncated large delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211809.1	CDS	1	YFW54413.1		small delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211809.1	CDS	2	YFW54414.1		truncated large delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211824.1	CDS	1	YFW54441.1		large delta antigen		complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PZ211826.1	CDS	1	YFW54444.1		small delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211826.1	CDS	2	YFW54445.1		truncated large delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PP271996.1	CDS	1	XCG44821.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613716.1	CDS	1	XIT98976.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613721.1	CDS	1	XIT98981.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613495.1	CDS	1	XIT98755.1		large delta antigen	L-HDAg	complement(949..1593)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613497.1	CDS	1	XIT98757.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613567.1	CDS	1	XIT98827.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613572.1	CDS	1	XIT98832.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613594.1	CDS	1	XIT98854.1		large delta antigen	L-HDAg	complement(951..1592)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OK349684.1	CDS	1	UXD20269.1		large HD antigen	L-HDAg	complement(953..1594)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OK349701.1	CDS	1	UXD20286.1		large HD antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MN984424.1	CDS	1	QNQ17935.1		large hepatitis delta antigen	HDAg	complement(951..1595)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984424.1	CDS	2	QNQ17936.1		small hepatitis delta antigen	HDAg-s	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984428.1	CDS	1	QNQ17943.1		large hepatitis delta antigen	HDAg	complement(951..1595)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984428.1	CDS	2	QNQ17944.1		small hepatitis delta antigen	HDAg-s	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984437.1	CDS	1	QNQ17961.1		large hepatitis delta antigen	HDAg	complement(951..1595)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984437.1	CDS	2	QNQ17962.1		small hepatitis delta antigen	HDAg-s	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984453.1	CDS	1	QNQ17993.1		large hepatitis delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984453.1	CDS	2	QNQ17994.1		small hepatitis delta antigen	HDAg-s	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984460.1	CDS	1	QNQ18007.1		large hepatitis delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984460.1	CDS	2	QNQ18008.1		small hepatitis delta antigen	HDAg-s	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT583805.1	CDS	1	QND75915.1		large hepatitis delta antigen		complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	linear
+MT583806.1	CDS	1	QND75916.1		small hepatitis delta antigen		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MT649262.1	CDS	1	QNB92999.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649262.1	CDS	2	QNB93000.1		small delta antigen	S-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649268.1	CDS	1	QNB93011.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649268.1	CDS	2	QNB93012.1		small delta antigen	S-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649270.1	CDS	1	QNB93015.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649270.1	CDS	2	QNB93016.1		small delta antigen	S-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649273.1	CDS	1	QNB93021.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649273.1	CDS	2	QNB93022.1		small delta antigen	S-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649275.1	CDS	1	QNB93025.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649275.1	CDS	2	QNB93026.1		small delta antigen	S-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649276.1	CDS	1	QNB93027.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649276.1	CDS	2	QNB93028.1		small delta antigen	S-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649277.1	CDS	1	QNB93029.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649277.1	CDS	2	QNB93030.1		small delta antigen	S-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649280.1	CDS	1	QNB93035.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649280.1	CDS	2	QNB93036.1		small delta antigen	S-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649289.1	CDS	1	QNB93053.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649289.1	CDS	2	QNB93054.1		small delta antigen	S-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG557659.1	CDS	1	AXT99880.1		delta antigen large form		complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711675.1	CDS	1	AXF50909.1		large delta antigen		complement(join(1329..1677,1..296))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711691.1	CDS	1	AXF50924.1		large delta antigen		complement(join(1346..1677,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711718.1	CDS	1	AXF50947.1		large delta antigen		complement(join(1349..1677,1..313))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711737.1	CDS	1	AXF50965.1		large delta antigen		complement(join(1346..1677,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711744.1	CDS	1	AXF50971.1		large delta antigen		complement(join(1346..1677,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711745.1	CDS	1	AXF50972.1		large delta antigen		complement(join(1346..1677,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711766.1	CDS	1	AXF50993.1		large delta antigen		complement(join(1346..1677,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711787.1	CDS	1	AXF51013.1		large delta antigen		complement(join(1308..1677,1..275))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG926381.1	CDS	1	AVV65245.1		LHDAg		complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MH457145.1	CDS	1	QBK17290.1		small hepatitis delta antigen		complement(1006..1593)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MH457147.1	CDS	1	QBK17292.1		small hepatitis delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744217.1	CDS	1	AJO72402.1		small HD antigen		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744225.1	CDS	1	AJO72410.1		small HD antigen		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744228.1	CDS	1	AJO72413.1		large HD antigen		complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KJ744232.1	CDS	1	AJO72417.1		small HD antigen		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744237.1	CDS	1	AJO72422.1		small HD antigen		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744238.1	CDS	1	AJO72423.1		small HD antigen		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744240.1	CDS	1	AJO72425.1		small HD antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744244.1	CDS	1	AJO72429.1		small HD antigen		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744247.1	CDS	1	AJO72432.1		small HD antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+HM046802.1	CDS	1	ADI24878.1		large delta antigen	LHDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+HM046802.1	CDS	2	ADI24879.1		small delta antigen	HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AM183332.1	CDS	1	CAJ66096.1		large HD antigen	LHD	complement(951..1592)	-	0	0	1	1	given	na		213	genomic RNA	circular
+AB118818.1	CDS	1	BAD02946.1		delta antigen		complement(955..1596)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118827.1	CDS	1	BAD02955.1		delta antigen		complement(955..1596)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118841.1	CDS	1	BAD02969.1		delta antigen		complement(956..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118843.1	CDS	1	BAD02971.1		delta antigen		complement(956..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118844.1	CDS	1	BAD02972.1		delta antigen		complement(956..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118845.1	CDS	1	BAD02973.1		delta antigen		complement(955..1596)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+PZ211795.1	CDS	1	YFW54389.1		truncated large delta antigen		complement(1446..1595)	-	0	0	1	1	given	na		49	genomic RNA	circular
+PZ211806.1	CDS	1	YFW54407.1		small delta antigen		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211806.1	CDS	2	YFW54408.1		truncated large delta antigen		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211808.1	CDS	1	YFW54411.1		small delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211808.1	CDS	2	YFW54412.1		truncated large delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211827.1	CDS	1	YFW54446.1		small delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211827.1	CDS	2	YFW54447.1		truncated large delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211828.1	CDS	1	YFW54448.1		small delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211828.1	CDS	2	YFW54449.1		truncated large delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ514005.1	CDS	1	XRN79882.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673662.1	CDS	1	XSG21261.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PQ673664.1	CDS	1	XSG21263.1		small delta antigen	s-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673677.1	CDS	1	XSG21276.1		small delta antigen	s-HDAg	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613667.1	CDS	1	XIT98927.1		large delta antigen	L-HDAg	complement(956..1597)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613668.1	CDS	1	XIT98928.1		large delta antigen	L-HDAg	complement(956..1597)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613670.1	CDS	1	XIT98930.1		large delta antigen	L-HDAg	complement(956..1597)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613671.1	CDS	1	XIT98931.1		large delta antigen	L-HDAg	complement(956..1597)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613672.1	CDS	1	XIT98932.1		large delta antigen	L-HDAg	complement(956..1597)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613673.1	CDS	1	XIT98933.1		large delta antigen	L-HDAg	complement(956..1597)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613677.1	CDS	1	XIT98937.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613678.1	CDS	1	XIT98938.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613680.1	CDS	1	XIT98940.1		large delta antigen	L-HDAg	complement(955..1596)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613712.1	CDS	1	XIT98972.1		large delta antigen	L-HDAg	complement(948..1595)	-	0	0	1	1	given	na		215	genomic RNA	circular
+OR613713.1	CDS	1	XIT98973.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613714.1	CDS	1	XIT98974.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613720.1	CDS	1	XIT98980.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613489.1	CDS	1	XIT98749.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613492.1	CDS	1	XIT98752.1		large delta antigen	L-HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613501.1	CDS	1	XIT98761.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613507.1	CDS	1	XIT98767.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613508.1	CDS	1	XIT98768.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613532.1	CDS	1	XIT98792.1		large delta antigen	L-HDAg	complement(949..1596)	-	0	0	1	1	given	na		215	genomic RNA	circular
+OR613538.1	CDS	1	XIT98798.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613551.1	CDS	1	XIT98811.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613554.1	CDS	1	XIT98814.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613559.1	CDS	1	XIT98819.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613568.1	CDS	1	XIT98828.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613573.1	CDS	1	XIT98833.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OL825606.1	CDS	1	UGY71091.1		large hepatitis delta antigen		complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	linear
+MZ671222.1	CDS	1	UBY12352.1		large hepatitis delta antigen	HDAg	complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671222.1	CDS	2	UBY12353.1		small hepatitis delta antigen	HDAg-s	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671224.1	CDS	1	UBY12356.1		large hepatitis delta antigen	HDAg	complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671224.1	CDS	2	UBY12357.1		small hepatitis delta antigen	HDAg-s	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MK890234.1	CDS	1	QGQ76719.1		large delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890234.1	CDS	2	QGQ76720.1		small delta antigen	HDAg-s	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MN401236.1	CDS	1	QJD20816.1		delta antigen		complement(1013..1597)	-	0	0	1	1	given	na		194	genomic RNA	linear
+MN984410.1	CDS	1	QNQ17909.1		large hepatitis delta antigen	HDAg	complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984410.1	CDS	2	QNQ17910.1		small hepatitis delta antigen	HDAg-s	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984431.1	CDS	1	QNQ17949.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984431.1	CDS	2	QNQ17950.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984435.1	CDS	1	QNQ17957.1		large hepatitis delta antigen	HDAg	complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984435.1	CDS	2	QNQ17958.1		small hepatitis delta antigen	HDAg-s	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984441.1	CDS	1	QNQ17969.1		large hepatitis delta antigen	HDAg	complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984441.1	CDS	2	QNQ17970.1		small hepatitis delta antigen	HDAg-s	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984454.1	CDS	1	QNQ17995.1		large hepatitis delta antigen	HDAg	complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984454.1	CDS	2	QNQ17996.1		small hepatitis delta antigen	HDAg-s	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984466.1	CDS	1	QNQ18019.1		large hepatitis delta antigen	HDAg	complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984466.1	CDS	2	QNQ18020.1		small hepatitis delta antigen	HDAg-s	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649259.1	CDS	1	QNB92993.1		large delta antigen	L-HDAg	complement(950..1597)	-	0	0	1	1	given	na		215	genomic RNA	circular
+MT649259.1	CDS	2	QNB92994.1		small delta antigen	S-HDAg	complement(1007..1597)	-	0	0	1	1	given	na		196	genomic RNA	circular
+MT649278.1	CDS	1	QNB93031.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649278.1	CDS	2	QNB93032.1		small delta antigen	S-HDAg	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711664.1	CDS	1	AXF50899.1		large delta antigen		complement(join(1347..1678,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711705.1	CDS	1	AXF50937.1		large delta antigen		complement(join(1350..1678,1..313))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711728.1	CDS	1	AXF50956.1		large delta antigen		complement(join(1347..1678,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711736.1	CDS	1	AXF50964.1		large delta antigen		complement(join(1347..1678,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711743.1	CDS	1	AXF50970.1		large delta antigen		complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711759.1	CDS	1	AXF50986.1		large delta antigen		complement(join(1347..1678,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG926382.1	CDS	1	AVV65246.1		sHDAg		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744215.1	CDS	1	AJO72400.1		small HD antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744222.1	CDS	1	AJO72407.1		small HD antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744223.1	CDS	1	AJO72408.1		small HD antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744231.1	CDS	1	AJO72416.1		small HD antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744250.1	CDS	1	AJO72435.1		small HD antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KM110793.1	CDS	1	AKA64706.1		large delta antigen		complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110793.1	CDS	2	AKA64707.1		small delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KM110794.1	CDS	1	AKA64708.1		large delta antigen		complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110794.1	CDS	2	AKA64709.1		small delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KM110798.1	CDS	1	AKA64716.1		large delta antigen		complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110798.1	CDS	2	AKA64717.1		small delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KY463681.1	CDS	1	ASN65344.1		large delta antigen		complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+KY463681.1	CDS	2	ASN65345.1		small delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AY648952.1	CDS	1	AAV65718.1		HDAg small form		complement(1014..1598)	-	0	0	1	1	given	na		194	genomic DNA	linear
+AY648953.1	CDS	1	AAV65719.1		HDAg small form		complement(1014..1598)	-	0	0	1	1	given	na		194	genomic DNA	linear
+AY648954.1	CDS	1	AAV65720.1		HDAg small form		complement(1014..1598)	-	0	0	1	1	given	na		194	genomic DNA	linear
+AY648955.1	CDS	1	AAV65721.1		HDAg small form		complement(1014..1598)	-	0	0	1	1	given	na		194	genomic DNA	linear
+AJ000558.1	CDS	1	CAA04189.1		large delta antigen		complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+AB118826.1	CDS	1	BAD02954.1		delta antigen		complement(956..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118828.1	CDS	1	BAD02956.1		delta antigen		complement(955..1596)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118836.1	CDS	1	BAD02964.1		delta antigen		complement(957..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118837.1	CDS	1	BAD02965.1		delta antigen		complement(956..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118846.1	CDS	1	BAD02974.1		delta antigen		complement(952..1596)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+AB118847.1	CDS	1	BAD02975.1		delta antigen		complement(957..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118848.1	CDS	1	BAD02976.1		delta antigen		complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+PZ211796.1	CDS	1	YFW54390.1		small delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211796.1	CDS	2	YFW54391.1		truncated large delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211797.1	CDS	1	YFW54392.1		small delta antigen		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211797.1	CDS	2	YFW54393.1		truncated large delta antigen		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211803.1	CDS	1	YFW54402.1		small delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211803.1	CDS	2	YFW54403.1		truncated large delta antigen		complement(1007..1594)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211807.1	CDS	1	YFW54409.1		small delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211807.1	CDS	2	YFW54410.1		truncated large delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211817.1	CDS	1	YFW54427.1		small delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211817.1	CDS	2	YFW54428.1		truncated large delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211831.1	CDS	1	YFW54454.1		small delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211831.1	CDS	2	YFW54455.1		truncated large delta antigen		complement(1005..1592)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ280004.1	CDS	1	YGA30633.1		large delta antigen		complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+PZ280004.1	CDS	2	YGA30634.1		small delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+U81989.1	CDS	1	AAB39885.1		delta antigen	HDAg	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PP209532.1	CDS	1	WVH71884.1		delta antigen	HD	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PP271992.1	CDS	1	XCG44817.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PQ673670.1	CDS	1	XSG21269.1		small delta antigen	s-HDAg	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673675.1	CDS	1	XSG21274.1		small delta antigen	s-HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673678.1	CDS	1	XSG21277.1		small delta antigen	s-HDAg	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613669.1	CDS	1	XIT98929.1		large delta antigen	L-HDAg	complement(957..1598)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613674.1	CDS	1	XIT98934.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613681.1	CDS	1	XIT98941.1		large delta antigen	L-HDAg	complement(956..1597)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613682.1	CDS	1	XIT98942.1		large delta antigen	L-HDAg	complement(956..1597)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613491.1	CDS	1	XIT98751.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613494.1	CDS	1	XIT98754.1		large delta antigen	L-HDAg	complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613511.1	CDS	1	XIT98771.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613526.1	CDS	1	XIT98786.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613536.1	CDS	1	XIT98796.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613553.1	CDS	1	XIT98813.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613564.1	CDS	1	XIT98824.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613575.1	CDS	1	XIT98835.1		large delta antigen	L-HDAg	complement(949..1596)	-	0	0	1	1	given	na		215	genomic RNA	circular
+OR613577.1	CDS	1	XIT98837.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613578.1	CDS	1	XIT98838.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613580.1	CDS	1	XIT98840.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613582.1	CDS	1	XIT98842.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613585.1	CDS	1	XIT98845.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613586.1	CDS	1	XIT98846.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613587.1	CDS	1	XIT98847.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613588.1	CDS	1	XIT98848.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MZ671223.1	CDS	1	UBY12354.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671223.1	CDS	2	UBY12355.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671229.1	CDS	1	UBY12366.1		large hepatitis delta antigen	HDAg	complement(951..1595)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671229.1	CDS	2	UBY12367.1		small hepatitis delta antigen	HDAg-s	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MK890227.1	CDS	1	QGQ76705.1		large delta antigen	HDAg	complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890227.1	CDS	2	QGQ76706.1		small delta antigen	HDAg-s	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MK890232.1	CDS	1	QGQ76715.1		large delta antigen	HDAg	complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890232.1	CDS	2	QGQ76716.1		small delta antigen	HDAg-s	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MN984409.1	CDS	1	QNQ17907.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984409.1	CDS	2	QNQ17908.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984412.1	CDS	1	QNQ17913.1		large hepatitis delta antigen	HDAg	complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984412.1	CDS	2	QNQ17914.1		small hepatitis delta antigen	HDAg-s	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984414.1	CDS	1	QNQ17915.1		large hepatitis delta antigen	HDAg	complement(953..1597)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984414.1	CDS	2	QNQ17916.1		small hepatitis delta antigen	HDAg-s	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984425.1	CDS	1	QNQ17937.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984425.1	CDS	2	QNQ17938.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984432.1	CDS	1	QNQ17951.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984432.1	CDS	2	QNQ17952.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984436.1	CDS	1	QNQ17959.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984436.1	CDS	2	QNQ17960.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984443.1	CDS	1	QNQ17973.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984443.1	CDS	2	QNQ17974.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984449.1	CDS	1	QNQ17985.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984449.1	CDS	2	QNQ17986.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984450.1	CDS	1	QNQ17987.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984450.1	CDS	2	QNQ17988.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984452.1	CDS	1	QNQ17991.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984452.1	CDS	2	QNQ17992.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984459.1	CDS	1	QNQ18005.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984459.1	CDS	2	QNQ18006.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT050453.1	CDS	1	QPG55507.1		delta antigen		complement(1014..1598)	-	0	0	1	1	given	na		194	genomic RNA	circular
+MG711672.1	CDS	1	AXF50906.1		large delta antigen		complement(join(1321..1679,1..286))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711694.1	CDS	1	AXF50927.1		large delta antigen		complement(join(1319..1679,1..284))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711697.1	CDS	1	AXF50930.1		large delta antigen		complement(join(1316..1679,1..281))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711727.1	CDS	1	AXF50955.1		large delta antigen		complement(join(1348..1679,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711755.1	CDS	1	AXF50982.1		large delta antigen		complement(join(1312..1679,1..277))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711770.1	CDS	1	AXF50997.1		large delta antigen		complement(join(1348..1679,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MH457143.1	CDS	1	QBK17288.1		small hepatitis delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MH457149.1	CDS	1	QBK17294.1		small hepatitis delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MH791027.1	CDS	1	QCB64893.1		small delta antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MH791028.1	CDS	1	QCB64894.1		small delta antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MH791029.1	CDS	1	QCB64895.1		small delta antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MH791030.1	CDS	1	QCB64896.1		small delta antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MK124579.1	CDS	1	QAT92859.1		delta antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+M21012.1	CDS	1	AAA45723.1				complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744214.1	CDS	1	AJO72399.1		small HD antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744221.1	CDS	1	AJO72406.1		small HD antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744234.1	CDS	1	AJO72419.1		small HD antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744235.1	CDS	1	AJO72420.1		small HD antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744248.1	CDS	1	AJO72433.1		small HD antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744256.1	CDS	1	AJO72441.1		small HD antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KM110791.1	CDS	1	AKA64702.1		large delta antigen		complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110791.1	CDS	2	AKA64703.1		small delta antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KM110792.1	CDS	1	AKA64704.1		large delta antigen		complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110792.1	CDS	2	AKA64705.1		small delta antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KY861350.1	CDS	1	AUG90012.1		large delta antigen		complement(join(1332..1679,1..297))	-	0	0	1	1	given	na		214	genomic RNA	circular
+KY861353.1	CDS	1	AUG90015.1		large delta antigen		complement(join(1317..1679,1..273))	-	0	0	1	1	given	na		211	genomic RNA	circular
+GU177114.1	CDS	1	ADR56049.1		large delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+HQ005370.1	CDS	1	ADN94644.1		HDAg-S		complement(785..1372)	-	0	0	1	1	given	na		195	genomic RNA	circular
+HQ005371.1	CDS	1	ADN94645.1		HDAg-S		complement(785..1372)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AJ307077.1	CDS	1	CAC32838.1		p27 protein		complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+AJ307077.1	CDS	2	CAC32837.1		p24 protein		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AB118820.1	CDS	1	BAD02948.1		delta antigen		complement(957..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118823.1	CDS	1	BAD02951.1		delta antigen		complement(957..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118831.1	CDS	1	BAD02959.1		delta antigen		complement(957..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118832.1	CDS	1	BAD02960.1		delta antigen		complement(958..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118833.1	CDS	1	BAD02961.1		delta antigen		complement(957..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118842.1	CDS	1	BAD02970.1		delta antigen		complement(958..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+PZ211798.1	CDS	1	YFW54394.1		small delta antigen		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211798.1	CDS	2	YFW54395.1		truncated large delta antigen		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211819.1	CDS	1	YFW54431.1		small delta antigen		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211819.1	CDS	2	YFW54432.1		truncated large delta antigen		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211834.1	CDS	1	YFW54460.1		small delta antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211834.1	CDS	2	YFW54461.1		truncated large delta antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211836.1	CDS	1	YFW54463.1		small delta antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211836.1	CDS	2	YFW54464.1		truncated large delta antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613675.1	CDS	1	XIT98935.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613676.1	CDS	1	XIT98936.1		large delta antigen	L-HDAg	complement(953..1597)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613711.1	CDS	1	XIT98971.1		large delta antigen	L-HDAg	complement(950..1597)	-	0	0	1	1	given	na		215	genomic RNA	circular
+OM169246.1	CDS	1	WON00856.1		delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169247.1	CDS	1	WON00857.1		delta antigen	HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169249.1	CDS	1	WON00859.1		delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169251.1	CDS	1	WON00861.1		delta antigen	HDAg	complement(950..1594)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613512.1	CDS	1	XIT98772.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613520.1	CDS	1	XIT98780.1		large delta antigen	L-HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613527.1	CDS	1	XIT98787.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613535.1	CDS	1	XIT98795.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613560.1	CDS	1	XIT98820.1		large delta antigen	L-HDAg	complement(951..1598)	-	0	0	1	1	given	na		215	genomic RNA	circular
+OR613570.1	CDS	1	XIT98830.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613571.1	CDS	1	XIT98831.1		large delta antigen	L-HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MW556200.1	CDS	1	URH29167.1		mutant large delta antigen	HDAg	complement(441..1598)	-	0	0	1	1	given	na		385	genomic RNA	circular
+MZ671232.1	CDS	1	UBY12372.1		large hepatitis delta antigen	HDAg	complement(951..1595)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671232.1	CDS	2	UBY12373.1		small hepatitis delta antigen	HDAg-s	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MZ671233.1	CDS	1	UBY12374.1		large hepatitis delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671233.1	CDS	2	UBY12375.1		small hepatitis delta antigen	HDAg-s	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MK890228.1	CDS	1	QGQ76707.1		large delta antigen	HDAg	complement(955..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890228.1	CDS	2	QGQ76708.1		small delta antigen	HDAg-s	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MK890231.1	CDS	1	QGQ76713.1		large delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890231.1	CDS	2	QGQ76714.1		small delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MN984416.1	CDS	1	QNQ17919.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984416.1	CDS	2	QNQ17920.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984417.1	CDS	1	QNQ17921.1		large hepatitis delta antigen	HDAg	complement(955..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984417.1	CDS	2	QNQ17922.1		small hepatitis delta antigen	HDAg-s	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984430.1	CDS	1	QNQ17947.1		large hepatitis delta antigen	HDAg	complement(955..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984430.1	CDS	2	QNQ17948.1		small hepatitis delta antigen	HDAg-s	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984447.1	CDS	1	QNQ17981.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984447.1	CDS	2	QNQ17982.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984455.1	CDS	1	QNQ17997.1		large hepatitis delta antigen	HDAg	complement(955..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984455.1	CDS	2	QNQ17998.1		small hepatitis delta antigen	HDAg-s	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984461.1	CDS	1	QNQ18009.1		large hepatitis delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984461.1	CDS	2	QNQ18010.1		small hepatitis delta antigen	HDAg-s	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649267.1	CDS	1	QNB93009.1		large delta antigen	L-HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649267.1	CDS	2	QNB93010.1		small delta antigen	S-HDAg	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG557658.1	CDS	1	AXT99879.1		delta antigen large form		complement(951..1595)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711681.1	CDS	1	AXF50914.1		large delta antigen		complement(join(1313..1680,1..283))	-	0	0	1	1	given	na		216	genomic RNA	circular
+MG711698.1	CDS	1	AXF50931.1		large delta antigen		complement(join(1314..1680,1..278))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711703.1	CDS	1	AXF50935.1		large delta antigen		complement(join(1349..1680,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711706.1	CDS	1	AXF50938.1		large delta antigen		complement(join(1317..1680,1..281))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711716.1	CDS	1	AXF50945.1		large delta antigen		complement(join(1349..1680,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711726.1	CDS	1	AXF50954.1		large delta antigen		complement(join(1349..1680,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711731.1	CDS	1	AXF50959.1		large delta antigen		complement(join(1349..1680,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711749.1	CDS	1	AXF50976.1		large delta antigen		complement(join(1317..1680,1..281))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711763.1	CDS	1	AXF50990.1		large delta antigen		complement(join(1310..1680,1..274))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711775.1	CDS	1	AXF51002.1		large delta antigen		complement(join(1299..1680,1..263))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711794.1	CDS	1	AXF51019.1		large delta antigen		complement(join(1260..1680,1..224))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711798.1	CDS	1	AXF51022.1		large delta antigen		complement(join(1260..1680,1..224))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711801.1	CDS	1	AXF51025.1		large delta antigen		complement(join(1262..1680,1..226))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711803.1	CDS	1	AXF51027.1		large delta antigen		complement(join(1311..1680,1..275))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG926378.1	CDS	1	AVV65243.1		sHDAg		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MK234591.1	CDS	1	QDC33392.1		delta antigen large form		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MK234592.1	CDS	1	QDC33393.1		delta antigen large form		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MK234593.1	CDS	1	QDC33394.1		delta antigen large form		complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KF660599.1	CDS	1	AHB60712.1		delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744216.1	CDS	1	AJO72401.1		small HD antigen		complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744220.1	CDS	1	AJO72405.1		small HD antigen		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744229.1	CDS	1	AJO72414.1		large HD antigen		complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KJ744233.1	CDS	1	AJO72418.1		large HD antigen		complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KJ744249.1	CDS	1	AJO72434.1		small HD antigen		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744254.1	CDS	1	AJO72439.1		small HD antigen		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KM110800.1	CDS	1	AKA64720.1		large delta antigen		complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110800.1	CDS	2	AKA64721.1		small delta antigen		complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KT722840.1	CDS	1	ALK24041.1		small delta antigen	HDAg	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KY495779.1	CDS	1	ARB43917.1		large delta antigen	HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	linear
+KY861354.1	CDS	1	AUG90016.1		large delta antigen		complement(1036..1680)	-	0	0	1	1	given	na		214	genomic RNA	circular
+AM183329.1	CDS	1	CAJ66093.1		large HD antigen	LHD	complement(956..1597)	-	0	0	1	1	given	na		213	genomic RNA	circular
+AY261457.1	CDS	1	AAP86460.1		small delta antigen		complement(1008..1595)	-	0	0	1	1	given	na		195	genomic DNA	circular
+AY261460.1	CDS	1	AAP86463.1		mutant delta antigen		complement(1189..1596)	-	0	0	1	1	given	na		135	genomic DNA	circular
+AB118822.1	CDS	1	BAD02950.1		delta antigen		complement(958..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118829.1	CDS	1	BAD02957.1		delta antigen		complement(958..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+PZ211805.1	CDS	1	YFW54406.1		large delta antigen		complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PQ673663.1	CDS	1	XSG21262.1		small delta antigen	s-HDAg	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673668.1	CDS	1	XSG21267.1		small delta antigen	s-HDAg	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673672.1	CDS	1	XSG21271.1		small delta antigen	s-HDAg	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PQ673673.1	CDS	1	XSG21272.1		small delta antigen	s-HDAg	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613679.1	CDS	1	XIT98939.1		large delta antigen	L-HDAg	complement(958..1599)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613718.1	CDS	1	XIT98978.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613719.1	CDS	1	XIT98979.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169234.1	CDS	1	WON00844.1		delta antigen	HDAg	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OM169245.1	CDS	1	WON00855.1		delta antigen	HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OM169252.1	CDS	1	WON00862.1		delta antigen	HDAg	complement(1008..1595)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR428250.1	CDS	1	WNN93007.1		HDAg	HD	complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613513.1	CDS	1	XIT98773.1		large delta antigen	L-HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613519.1	CDS	1	XIT98779.1		large delta antigen	L-HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613522.1	CDS	1	XIT98782.1		large delta antigen	L-HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613523.1	CDS	1	XIT98783.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613531.1	CDS	1	XIT98791.1		large delta antigen	L-HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613534.1	CDS	1	XIT98794.1		large delta antigen	L-HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613537.1	CDS	1	XIT98797.1		large delta antigen	L-HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613552.1	CDS	1	XIT98812.1		large delta antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613563.1	CDS	1	XIT98823.1		large delta antigen	L-HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613566.1	CDS	1	XIT98826.1		large delta antigen	L-HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613583.1	CDS	1	XIT98843.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613589.1	CDS	1	XIT98849.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613590.1	CDS	1	XIT98850.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_076106.1	CDS	1	YP_010796944.1		small HD antigen	sHD	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OK349703.1	CDS	1	UXD20288.1		large HD antigen	L-HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MK890229.1	CDS	1	QGQ76709.1		large delta antigen	HDAg	complement(956..1600)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890229.1	CDS	2	QGQ76710.1		small delta antigen	HDAg-s	complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MN984418.1	CDS	1	QNQ17923.1		large hepatitis delta antigen	HDAg	complement(955..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984418.1	CDS	2	QNQ17924.1		small hepatitis delta antigen	HDAg-s	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984427.1	CDS	1	QNQ17941.1		large hepatitis delta antigen	HDAg	complement(956..1600)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984427.1	CDS	2	QNQ17942.1		small hepatitis delta antigen	HDAg-s	complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT649260.1	CDS	1	QNB92995.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649260.1	CDS	2	QNB92996.1		small delta antigen	S-HDAg	complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711667.1	CDS	1	AXF50902.1		large delta antigen		complement(join(1315..1681,1..278))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711668.1	CDS	1	AXF50903.1		large delta antigen		complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711684.1	CDS	1	AXF50917.1		large delta antigen		complement(join(1350..1681,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711693.1	CDS	1	AXF50926.1		large delta antigen		complement(join(1262..1681,1..225))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711712.1	CDS	1	AXF50942.1		large delta antigen		complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711725.1	CDS	1	AXF50953.1		large delta antigen		complement(join(1350..1681,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711747.1	CDS	1	AXF50974.1		large delta antigen		complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711750.1	CDS	1	AXF50977.1		large delta antigen		complement(join(1266..1681,1..229))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711752.1	CDS	1	AXF50979.1		large delta antigen		complement(join(1333..1681,1..296))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711762.1	CDS	1	AXF50989.1		large delta antigen		complement(join(1350..1681,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711764.1	CDS	1	AXF50991.1		large delta antigen		complement(join(1303..1681,1..266))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MH844625.1	CDS	1	QCC89118.1		large delta antigen	HDAg	complement(955..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MH844625.1	CDS	2	QCC89119.1		small delta antigen	HDAg-s	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	linear
+KJ744257.1	CDS	1	AJO72442.1		small HD antigen		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KM110797.1	CDS	1	AKA64714.1		large delta antigen		complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110797.1	CDS	2	AKA64715.1		small delta antigen		complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KM110799.1	CDS	1	AKA64718.1		large delta antigen		complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110799.1	CDS	2	AKA64719.1		small delta antigen		complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+HQ005364.1	CDS	1	ADM64586.1		HDAg-L		complement(730..1374)	-	0	0	1	1	given	na		214	genomic RNA	circular
+HQ005368.1	CDS	1	ADN94642.1		HDAg-S		complement(786..1373)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AM183327.1	CDS	1	CAJ66091.1		large HD antigen	LHD	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+AM183330.1	CDS	1	CAJ66094.1		small HD antigen	sHD	complement(1011..1598)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AB118824.1	CDS	1	BAD02952.1		delta antigen		complement(959..1600)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+PZ211822.1	CDS	1	YFW54437.1		small delta antigen		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211822.1	CDS	2	YFW54438.1		truncated large delta antigen		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211838.1	CDS	1	YFW54467.1		large delta antigen		complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+PQ673667.1	CDS	1	XSG21266.1		small delta antigen	s-HDAg	complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OM169233.1	CDS	1	WON00843.1		delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169235.1	CDS	1	WON00845.1		delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169236.1	CDS	1	WON00846.1		delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169238.1	CDS	1	WON00848.1		delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169239.1	CDS	1	WON00849.1		delta antigen	HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OM169241.1	CDS	1	WON00851.1		delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169243.1	CDS	1	WON00853.1		delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169244.1	CDS	1	WON00854.1		delta antigen	HDAg	complement(952..1596)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169253.1	CDS	1	WON00863.1		delta antigen	HDAg	complement(1009..1596)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613505.1	CDS	1	XIT98765.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613506.1	CDS	1	XIT98766.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613514.1	CDS	1	XIT98774.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613518.1	CDS	1	XIT98778.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613525.1	CDS	1	XIT98785.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613528.1	CDS	1	XIT98788.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613530.1	CDS	1	XIT98790.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613555.1	CDS	1	XIT98815.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613581.1	CDS	1	XIT98841.1		large delta antigen	L-HDAg	complement(957..1601)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_001653.2	CDS	1	NP_597693.2		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_001653.2	CDS	2	NP_077804.1		delta antigen	S-HDAg	complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OK349702.1	CDS	1	UXD20287.1		large HD antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MW556198.1	CDS	1	URH29163.1		large delta antigen	HDAg	complement(959..1600)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+MW556198.1	CDS	2	URH29164.1		small delta antigen	HDAg-s	complement(1016..1600)	-	0	0	1	1	given	na		194	genomic RNA	circular
+MW556199.1	CDS	1	URH29165.1		mutant large delta antigen	HDAg	complement(959..1369)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	136	genomic RNA	circular
+MW556199.1	CDS	2	URH29166.1		mutant small delta antigen	HDAg-s	complement(1016..1369)	-	0	0	1	1	given	na		117	genomic RNA	circular
+MK890233.1	CDS	1	QGQ76717.1		large delta antigen	HDAg	complement(955..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890233.1	CDS	2	QGQ76718.1		small delta antigen	HDAg-s	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MN984408.1	CDS	1	QNQ17905.1		large hepatitis delta antigen	HDAg	complement(956..1600)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984408.1	CDS	2	QNQ17906.1		small hepatitis delta antigen	HDAg-s	complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984411.1	CDS	1	QNQ17911.1		large hepatitis delta antigen	HDAg	complement(956..1600)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984411.1	CDS	2	QNQ17912.1		small hepatitis delta antigen	HDAg-s	complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984415.1	CDS	1	QNQ17917.1		large hepatitis delta antigen	HDAg	complement(956..1600)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984415.1	CDS	2	QNQ17918.1		small hepatitis delta antigen	HDAg-s	complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984464.1	CDS	1	QNQ18015.1		large hepatitis delta antigen	HDAg	complement(957..1601)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984464.1	CDS	2	QNQ18016.1		small hepatitis delta antigen	HDAg-s	complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711666.1	CDS	1	AXF50901.1		large delta antigen		complement(join(1351..1682,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711683.1	CDS	1	AXF50916.1		large delta antigen		complement(join(1351..1682,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711688.1	CDS	1	AXF50921.1		large delta antigen		complement(join(1351..1682,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711690.1	CDS	1	AXF50923.1		large delta antigen		complement(join(1351..1682,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711701.1	CDS	1	AXF50934.1		large delta antigen		complement(join(1351..1658,1..313))	-	0	0	1	1	given	na		206	genomic RNA	circular
+MG711704.1	CDS	1	AXF50936.1		large delta antigen		complement(join(1351..1682,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711734.1	CDS	1	AXF50962.1		large delta antigen		complement(join(1351..1682,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711793.1	CDS	1	AXF51018.1		large delta antigen		complement(join(1312..1682,1..274))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MH457144.1	CDS	1	QBK17289.1		small hepatitis delta antigen		complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MH457151.1	CDS	1	QBK17296.1		small hepatitis delta antigen		complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744230.1	CDS	1	AJO72415.1		small HD antigen		complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744255.1	CDS	1	AJO72440.1		large HD antigen		complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110790.1	CDS	1	AKA64700.1		large delta antigen		complement(957..1601)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110790.1	CDS	2	AKA64701.1		small delta antigen		complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KY463680.1	CDS	1	ASN65342.1		large delta antigen		complement(955..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+KY463680.1	CDS	2	ASN65343.1		small delta antigen		complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+HQ005365.1	CDS	1	ADM64587.1		HDAg-L		complement(729..1373)	-	0	0	1	1	given	na		214	genomic RNA	circular
+AY261459.1	CDS	1	AAP86462.1		mutant delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic DNA	circular
+D01075.1	CDS	1	BAA00874.1		delta antigen		complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AF425645.1	CDS	1	AAN32762.1		delta antigen		complement(1010..1597)	-	0	0	1	1	given	na		195	genomic RNA	linear
+OR613604.1	CDS	1	XIT98864.1		large delta antigen	L-HDAg	complement(958..1599)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613606.1	CDS	1	XIT98866.1		large delta antigen	L-HDAg	complement(958..1599)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613609.1	CDS	1	XIT98869.1		large delta antigen	L-HDAg	complement(958..1599)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613717.1	CDS	1	XIT98977.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613493.1	CDS	1	XIT98753.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613521.1	CDS	1	XIT98781.1		large delta antigen	L-HDAg	complement(957..1601)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613533.1	CDS	1	XIT98793.1		large delta antigen	L-HDAg	complement(957..1601)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613562.1	CDS	1	XIT98822.1		large delta antigen	L-HDAg	complement(957..1601)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613565.1	CDS	1	XIT98825.1		large delta antigen	L-HDAg	complement(957..1601)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613584.1	CDS	1	XIT98844.1		large delta antigen	L-HDAg	complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OK349694.1	CDS	1	UXD20279.1		large HD antigen	L-HDAg	complement(958..1599)	-	0	0	1	1	given	na		213	genomic RNA	circular
+MN984419.1	CDS	1	QNQ17925.1		large hepatitis delta antigen	HDAg	complement(957..1601)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984419.1	CDS	2	QNQ17926.1		small hepatitis delta antigen	HDAg-s	complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984448.1	CDS	1	QNQ17983.1		large hepatitis delta antigen	HDAg	complement(957..1601)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984448.1	CDS	2	QNQ17984.1		small hepatitis delta antigen	HDAg-s	complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984457.1	CDS	1	QNQ18001.1		large hepatitis delta antigen	HDAg	complement(957..1601)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984457.1	CDS	2	QNQ18002.1		small hepatitis delta antigen	HDAg-s	complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MT583808.1	CDS	1	QND75918.1		small hepatitis delta antigen		complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MT583812.1	CDS	1	QND75922.1		small hepatitis delta antigen		complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MT649286.1	CDS	1	QNB93047.1		large delta antigen	L-HDAg	complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MT649286.1	CDS	2	QNB93048.1		small delta antigen	S-HDAg	complement(1015..1602)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711700.1	CDS	1	AXF50933.1		large delta antigen		complement(join(1326..1683,1..287))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711717.1	CDS	1	AXF50946.1		large delta antigen		complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711753.1	CDS	1	AXF50980.1		large delta antigen		complement(join(1318..1683,1..279))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MH457142.1	CDS	1	QBK17287.1		small hepatitis delta antigen		complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MH457148.1	CDS	1	QBK17293.1		small hepatitis delta antigen		complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MH457150.1	CDS	1	QBK17295.1		small hepatitis delta antigen		complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KJ744245.1	CDS	1	AJO72430.1		large HD antigen		complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KJ744253.1	CDS	1	AJO72438.1		small HD antigen		complement(1015..1602)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KM110795.1	CDS	1	AKA64710.1		large delta antigen		complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110795.1	CDS	2	AKA64711.1		small delta antigen		complement(1015..1602)	-	0	0	1	1	given	na		195	genomic RNA	circular
+HQ005366.1	CDS	1	ADN94641.1		HDAg-S		complement(786..1373)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AB118819.1	CDS	1	BAD02947.1		delta antigen		complement(960..1601)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118830.1	CDS	1	BAD02958.1		delta antigen		complement(958..1599)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118839.1	CDS	1	BAD02967.1		delta antigen		complement(959..1600)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+OR613598.1	CDS	1	XIT98858.1		large delta antigen	L-HDAg	complement(960..1601)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613627.1	CDS	1	XIT98887.1		large delta antigen	L-HDAg	complement(956..1600)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169237.1	CDS	1	WON00847.1		delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169240.1	CDS	1	WON00850.1		delta antigen	HDAg	complement(954..1598)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613490.1	CDS	1	XIT98750.1		large delta antigen	L-HDAg	complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613515.1	CDS	1	XIT98775.1		large delta antigen	L-HDAg	complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613529.1	CDS	1	XIT98789.1		large delta antigen	L-HDAg	complement(955..1599)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613561.1	CDS	1	XIT98821.1		large delta antigen	L-HDAg	complement(957..1601)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_059682.1	CDS	1	YP_010229230.1		large delta antigen		complement(956..1600)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+NC_059682.1	CDS	2	YP_010229231.1		small delta antigen		complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OK349695.1	CDS	1	UXD20280.1		large HD antigen	L-HDAg	complement(958..1599)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OK349696.1	CDS	1	UXD20281.1		large HD antigen	L-HDAg	complement(958..1599)	-	0	0	1	1	given	na		213	genomic RNA	circular
+MK890225.1	CDS	1	QGQ76701.1		large delta antigen	HDAg	complement(958..1602)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890225.1	CDS	2	QGQ76702.1		small delta antigen	HDAg-s	complement(1015..1602)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MK890226.1	CDS	1	QGQ76703.1		large delta antigen	HDAg	complement(958..1602)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890226.1	CDS	2	QGQ76704.1		small delta antigen	HDAg-s	complement(1015..1602)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MK890235.1	CDS	1	QGQ76721.1		large delta antigen	HDAg	complement(957..1601)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890235.1	CDS	2	QGQ76722.1		small delta antigen	HDAg-s	complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MN984421.1	CDS	1	QNQ17929.1		large hepatitis delta antigen	HDAg	complement(958..1602)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984421.1	CDS	2	QNQ17930.1		small hepatitis delta antigen	HDAg-s	complement(1015..1602)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984445.1	CDS	1	QNQ17977.1		large hepatitis delta antigen	HDAg	complement(957..1601)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984445.1	CDS	2	QNQ17978.1		small hepatitis delta antigen	HDAg-s	complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984465.1	CDS	1	QNQ18017.1		large hepatitis delta antigen	HDAg	complement(958..1602)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984465.1	CDS	2	QNQ18018.1		small hepatitis delta antigen	HDAg-s	complement(1015..1602)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711678.1	CDS	1	AXF50911.1		large delta antigen		complement(join(1314..1684,1..277))	-	0	0	1	1	given	na		215	genomic RNA	circular
+MG711709.1	CDS	1	AXF50939.1		large delta antigen		complement(join(1338..1684,1..313))	-	0	0	1	1	given	na		219	genomic RNA	circular
+MG711784.1	CDS	1	AXF51010.1		large delta antigen		complement(join(1353..1684,1..316))	-	0	0	1	1	given	na		215	genomic RNA	circular
+MG711797.1	CDS	1	AXF51021.1		large delta antigen		complement(join(1316..1684,1..276))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711805.1	CDS	1	AXF51029.1		large delta antigen		complement(join(1316..1684,1..276))	-	0	0	1	1	given	na		214	genomic RNA	circular
+KJ744241.1	CDS	1	AJO72426.1		small HD antigen		complement(1015..1602)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KM110801.1	CDS	1	AKA64722.1		large delta antigen		complement(959..1603)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KM110801.1	CDS	2	AKA64723.1		small delta antigen		complement(1016..1603)	-	0	0	1	1	given	na		195	genomic RNA	circular
+KY463682.1	CDS	1	ASN65346.1		large delta antigen		complement(959..1603)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+KY463682.1	CDS	2	ASN65347.1		small delta antigen		complement(1016..1603)	-	0	0	1	1	given	na		195	genomic RNA	circular
+HQ005369.1	CDS	1	ADN94643.1		HDAg-S		complement(786..1373)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AF104264.1	CDS	1	AAG26088.1		large delta antigen		complement(956..1600)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+AF104264.1	CDS	2	AAG26089.1		small delta antigen		complement(1013..1600)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AB118821.1	CDS	1	BAD02949.1		delta antigen		complement(961..1602)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118825.1	CDS	1	BAD02953.1		delta antigen		complement(961..1602)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118838.1	CDS	1	BAD02966.1		delta antigen		complement(959..1600)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+PZ211825.1	CDS	1	YFW54442.1		small delta antigen		complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PZ211825.1	CDS	2	YFW54443.1		truncated large delta antigen		complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613599.1	CDS	1	XIT98859.1		large delta antigen	L-HDAg	complement(961..1602)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613602.1	CDS	1	XIT98862.1		large delta antigen	L-HDAg	complement(960..1601)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613607.1	CDS	1	XIT98867.1		large delta antigen	L-HDAg	complement(959..1600)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613613.1	CDS	1	XIT98873.1		large delta antigen	L-HDAg	complement(959..1603)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613663.1	CDS	1	XIT98923.1		large delta antigen	L-HDAg	complement(957..1601)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OM169242.1	CDS	1	WON00852.1		delta antigen	HDAg	complement(1012..1599)	-	0	0	1	1	given	na		195	genomic RNA	circular
+OR613524.1	CDS	1	XIT98784.1		large delta antigen	L-HDAg	complement(957..1601)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613557.1	CDS	1	XIT98817.1		large delta antigen	L-HDAg	complement(955..1602)	-	0	0	1	1	given	na		215	genomic RNA	circular
+MZ671230.1	CDS	1	UBY12368.1		large hepatitis delta antigen	HDAg	complement(957..1601)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671230.1	CDS	2	UBY12369.1		small hepatitis delta antigen	HDAg-s	complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984422.1	CDS	1	QNQ17931.1		large hepatitis delta antigen	HDAg	complement(959..1603)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984422.1	CDS	2	QNQ17932.1		small hepatitis delta antigen	HDAg-s	complement(1016..1603)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984442.1	CDS	1	QNQ17971.1		large hepatitis delta antigen	HDAg	complement(958..1602)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984442.1	CDS	2	QNQ17972.1		small hepatitis delta antigen	HDAg-s	complement(1015..1602)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984456.1	CDS	1	QNQ17999.1		large hepatitis delta antigen	HDAg	complement(959..1603)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984456.1	CDS	2	QNQ18000.1		small hepatitis delta antigen	HDAg-s	complement(1016..1603)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711748.1	CDS	1	AXF50975.1		large delta antigen		complement(join(1354..1685,1..316))	-	0	0	1	1	given	na		215	genomic RNA	circular
+MG711767.1	CDS	1	AXF50994.1		large delta antigen		complement(join(1354..1685,1..313))	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711774.1	CDS	1	AXF51001.1		large delta antigen		complement(join(1317..1685,1..279))	-	0	0	1	1	given	na		215	genomic RNA	circular
+MG711800.1	CDS	1	AXF51024.1		large delta antigen		complement(954..1604)	-	0	0	1	1	given	na		216	genomic RNA	circular
+MH457154.1	CDS	1	QBK17299.1		small hepatitis delta antigen		complement(1015..1602)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MK234594.1	CDS	1	QDC33395.1		delta antigen large form		complement(1014..1601)	-	0	0	1	1	given	na		195	genomic RNA	circular
+HQ005367.1	CDS	1	ADM64588.1		HDAg-L		complement(730..1374)	-	0	0	1	1	given	na		214	genomic RNA	circular
+AB118834.1	CDS	1	BAD02962.1		delta antigen		complement(962..1603)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+AB118835.1	CDS	1	BAD02963.1		delta antigen		complement(962..1603)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	213	genomic RNA	circular
+OR613608.1	CDS	1	XIT98868.1		large delta antigen	L-HDAg	complement(960..1601)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613611.1	CDS	1	XIT98871.1		large delta antigen	L-HDAg	complement(960..1601)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613628.1	CDS	1	XIT98888.1		large delta antigen	L-HDAg	complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613654.1	CDS	1	XIT98914.1		large delta antigen	L-HDAg	complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613657.1	CDS	1	XIT98917.1		large delta antigen	L-HDAg	complement(959..1603)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613595.1	CDS	1	XIT98855.1		large delta antigen	L-HDAg	complement(961..1602)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613596.1	CDS	1	XIT98856.1		large delta antigen	L-HDAg	complement(961..1602)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OK349691.1	CDS	1	UXD20276.1		large HD antigen	L-HDAg	complement(957..1601)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MG711730.1	CDS	1	AXF50958.1		large delta antigen		complement(join(1355..1686,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711780.1	CDS	1	AXF51007.1		large delta antigen		complement(join(1320..1686,1..275))	-	0	0	1	1	given	na		213	genomic RNA	circular
+PQ673680.1	CDS	1	XSG21279.1		large delta antigen	L-HDAg	complement(960..1604)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613597.1	CDS	1	XIT98857.1		large delta antigen	L-HDAg	complement(962..1603)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613600.1	CDS	1	XIT98860.1		large delta antigen	L-HDAg	complement(962..1603)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613601.1	CDS	1	XIT98861.1		large delta antigen	L-HDAg	complement(962..1603)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613618.1	CDS	1	XIT98878.1		large delta antigen	L-HDAg	complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613619.1	CDS	1	XIT98879.1		large delta antigen	L-HDAg	complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613630.1	CDS	1	XIT98890.1		large delta antigen	L-HDAg	complement(959..1603)	-	0	0	1	1	given	na		214	genomic RNA	circular
+ON082765.1	CDS	1	UUW06606.1		HDVAg-like protein		230..817	+	0	0	1	1	given	na		195	genomic DNA	circular
+NC_076107.1	CDS	1	YP_010796945.1		large HD antigen	LHD	complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_139403.1	CDS	1	YP_013610355.1		HDVAg-like protein		230..817	+	0	0	1	1	given	na		195	genomic DNA	circular
+OK349692.1	CDS	1	UXD20277.1		large HD antigen	L-HDAg	complement(960..1604)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MN984463.1	CDS	1	QNQ18013.1		large hepatitis delta antigen	HDAg	complement(961..1605)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984463.1	CDS	2	QNQ18014.1		small hepatitis delta antigen	HDAg-s	complement(1018..1605)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711710.1	CDS	1	AXF50940.1		large delta antigen		complement(join(1356..1687,1..310))	-	0	0	1	1	given	na		213	genomic RNA	circular
+MG711777.1	CDS	1	AXF51004.1		large delta antigen		complement(join(1359..1687,1..313))	-	0	0	1	1	given	na		213	genomic RNA	circular
+AM183331.1	CDS	1	CAJ66095.1		large HD antigen	LHD	complement(958..1602)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613603.1	CDS	1	XIT98863.1		large delta antigen	L-HDAg	complement(962..1603)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613605.1	CDS	1	XIT98865.1		large delta antigen	L-HDAg	complement(961..1602)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613610.1	CDS	1	XIT98870.1		large delta antigen	L-HDAg	complement(963..1604)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OR613614.1	CDS	1	XIT98874.1		large delta antigen	L-HDAg	complement(961..1605)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613621.1	CDS	1	XIT98881.1		large delta antigen	L-HDAg	complement(960..1604)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613651.1	CDS	1	XIT98911.1		large delta antigen	L-HDAg	complement(961..1605)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613660.1	CDS	1	XIT98920.1		large delta antigen	L-HDAg	complement(960..1604)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613664.1	CDS	1	XIT98924.1		large delta antigen	L-HDAg	complement(961..1605)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613665.1	CDS	1	XIT98925.1		large delta antigen	L-HDAg	complement(961..1605)	-	0	0	1	1	given	na		214	genomic RNA	circular
+MZ671231.1	CDS	1	UBY12370.1		large hepatitis delta antigen	HDAg	complement(961..1605)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MZ671231.1	CDS	2	UBY12371.1		small hepatitis delta antigen	HDAg-s	complement(1018..1605)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MK890224.1	CDS	1	QGQ76699.1		large delta antigen	HDAg	complement(960..1604)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	linear
+MK890224.1	CDS	2	QGQ76700.1		small delta antigen	HDAg-s	complement(1017..1604)	-	0	0	1	1	given	na		195	genomic RNA	linear
+MN984462.1	CDS	1	QNQ18011.1		large hepatitis delta antigen	HDAg	complement(962..1606)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984462.1	CDS	2	QNQ18012.1		small hepatitis delta antigen	HDAg-s	complement(1019..1606)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984468.1	CDS	1	QNQ18021.1		large hepatitis delta antigen	HDAg	complement(961..1605)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984468.1	CDS	2	QNQ18022.1		small hepatitis delta antigen	HDAg-s	complement(1018..1605)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MN984470.1	CDS	1	QNQ18025.1		large hepatitis delta antigen	HDAg	complement(960..1604)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+MN984470.1	CDS	2	QNQ18026.1		small hepatitis delta antigen	HDAg-s	complement(1017..1604)	-	0	0	1	1	given	na		195	genomic RNA	circular
+MG711671.1	CDS	1	AXF50905.1		large delta antigen		complement(join(1317..1688,1..270))	-	0	0	1	1	given	na		213	genomic RNA	circular
+AM183328.1	CDS	1	CAJ66092.1		small HD antigen	sHD	complement(1017..1604)	-	0	0	1	1	given	na		195	genomic RNA	circular
+PP271995.1	CDS	1	XCG44820.1		large delta antigen	L-HDAg	complement(960..1604)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613616.1	CDS	1	XIT98876.1		large delta antigen	L-HDAg	complement(960..1604)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613617.1	CDS	1	XIT98877.1		large delta antigen	L-HDAg	complement(960..1604)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613620.1	CDS	1	XIT98880.1		large delta antigen	L-HDAg	complement(960..1604)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613650.1	CDS	1	XIT98910.1		large delta antigen	L-HDAg	complement(962..1606)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613658.1	CDS	1	XIT98918.1		large delta antigen	L-HDAg	complement(960..1604)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OK349689.1	CDS	1	UXD20274.1		large HD antigen	L-HDAg	complement(965..1606)	-	0	0	1	1	given	na		213	genomic RNA	circular
+OK349693.1	CDS	1	UXD20278.1		large HD antigen	L-HDAg	complement(960..1604)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613612.1	CDS	1	XIT98872.1		large delta antigen	L-HDAg	complement(962..1606)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613622.1	CDS	1	XIT98882.1		large delta antigen	L-HDAg	complement(962..1606)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613631.1	CDS	1	XIT98891.1		large delta antigen	L-HDAg	complement(959..1606)	-	0	0	1	1	given	na		215	genomic RNA	circular
+OR613638.1	CDS	1	XIT98898.1		large delta antigen	L-HDAg	complement(963..1607)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_139532.1	CDS	1	YP_013613129.1		delta antigen	DAg	complement(1023..1607)	-	0	0	1	1	given	na		194	genomic RNA	circular
+OK349690.1	CDS	1	UXD20275.1		large HD antigen	L-HDAg	complement(962..1606)	-	0	0	1	1	given	na		214	genomic RNA	circular
+BR001662.1	CDS	1	FAA01384.1		delta antigen	DAg	complement(1023..1607)	-	0	0	1	1	given	na		194	genomic RNA	circular
+OR613615.1	CDS	1	XIT98875.1		large delta antigen	L-HDAg	complement(962..1606)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613625.1	CDS	1	XIT98885.1		large delta antigen	L-HDAg	complement(963..1607)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613626.1	CDS	1	XIT98886.1		large delta antigen	L-HDAg	complement(963..1607)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613629.1	CDS	1	XIT98889.1		large delta antigen	L-HDAg	complement(963..1607)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613655.1	CDS	1	XIT98915.1		large delta antigen	L-HDAg	complement(963..1607)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613661.1	CDS	1	XIT98921.1		large delta antigen	L-HDAg	complement(962..1606)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613662.1	CDS	1	XIT98922.1		large delta antigen	L-HDAg	complement(963..1607)	-	0	0	1	1	given	na		214	genomic RNA	circular
+KY463677.1	CDS	1	ASN65336.1		large delta antigen		complement(966..1610)	-	0	0	1	1	given	na	rna_editing;exception=RNA editing	214	genomic RNA	circular
+KY463677.1	CDS	2	ASN65337.1		small delta antigen		complement(1023..1610)	-	0	0	1	1	given	na		195	genomic RNA	circular
+AM183326.1	CDS	1	CAJ66090.1		large HD antigen	LHD	complement(963..1607)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613633.1	CDS	1	XIT98893.1		large delta antigen	L-HDAg	complement(964..1608)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613634.1	CDS	1	XIT98894.1		large delta antigen	L-HDAg	complement(964..1608)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613637.1	CDS	1	XIT98897.1		large delta antigen	L-HDAg	complement(964..1608)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_139440.1	CDS	1	YP_013610356.1		small delta antigen-like protein		complement(1015..1605)	-	0	0	1	1	given	na		196	genomic RNA	circular
+MT649206.1	CDS	1	QNJ99596.1		small delta antigen-like protein		complement(1015..1605)	-	0	0	1	1	given	na		196	genomic RNA	circular
+MT649208.1	CDS	1	QNJ99598.1		small delta antigen-like protein		complement(1016..1606)	-	0	0	1	1	given	na		196	genomic RNA	circular
+OR613635.1	CDS	1	XIT98895.1		large delta antigen	L-HDAg	complement(965..1609)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613639.1	CDS	1	XIT98899.1		large delta antigen	L-HDAg	complement(965..1609)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613649.1	CDS	1	XIT98909.1		large delta antigen	L-HDAg	complement(966..1610)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613656.1	CDS	1	XIT98916.1		large delta antigen	L-HDAg	complement(965..1609)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OQ863058.1	CDS	1	WLF85506.1		large delta antigen		1..645	+	0	0	1	1	given	na		214	viral cRNA	circular
+OQ863059.1	CDS	1	WLF85507.1		large delta antigen		1..645	+	0	0	1	1	given	na		214	viral cRNA	circular
+OK349688.1	CDS	1	UXD20273.1		large HD antigen	L-HDAg	complement(965..1609)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613623.1	CDS	1	XIT98883.1		large delta antigen	L-HDAg	complement(968..1612)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613624.1	CDS	1	XIT98884.1		large delta antigen	L-HDAg	complement(965..1609)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613636.1	CDS	1	XIT98896.1		large delta antigen	L-HDAg	complement(965..1609)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613641.1	CDS	1	XIT98901.1		large delta antigen	L-HDAg	complement(965..1609)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613644.1	CDS	1	XIT98904.1		large delta antigen	L-HDAg	complement(964..1608)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613645.1	CDS	1	XIT98905.1		large delta antigen	L-HDAg	complement(966..1610)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613648.1	CDS	1	XIT98908.1		large delta antigen	L-HDAg	complement(964..1608)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613652.1	CDS	1	XIT98912.1		large delta antigen	L-HDAg	complement(966..1610)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613653.1	CDS	1	XIT98913.1		large delta antigen	L-HDAg	complement(966..1610)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613659.1	CDS	1	XIT98919.1		large delta antigen	L-HDAg	complement(965..1609)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OQ863057.1	CDS	1	WLF85505.1		large delta antigen		1..645	+	0	0	1	1	given	na		214	viral cRNA	circular
+OQ863060.1	CDS	1	WLF85508.1		large delta antigen		1..645	+	0	0	1	1	given	na		214	viral cRNA	circular
+NC_116500.1	CDS	1	YP_013025469.1		small delta antigen-like protein		complement(1023..1607)	-	0	0	1	1	given	na		194	genomic RNA	circular
+MT649207.1	CDS	1	QNJ99597.1		small delta antigen-like protein		complement(1023..1607)	-	0	0	1	1	given	na		194	genomic RNA	circular
+MT649209.1	CDS	1	QNJ99599.1		small delta antigen-like protein		complement(1017..1607)	-	0	0	1	1	given	na		196	genomic RNA	circular
+OR613632.1	CDS	1	XIT98892.1		large delta antigen	L-HDAg	complement(967..1611)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613643.1	CDS	1	XIT98903.1		large delta antigen	L-HDAg	complement(967..1611)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR428249.1	CDS	1	WNN93006.1		HDAg	HD	complement(966..1610)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613640.1	CDS	1	XIT98900.1		large delta antigen	L-HDAg	complement(969..1613)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613642.1	CDS	1	XIT98902.1		large delta antigen	L-HDAg	complement(969..1613)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613646.1	CDS	1	XIT98906.1		large delta antigen	L-HDAg	complement(969..1613)	-	0	0	1	1	given	na		214	genomic RNA	circular
+OR613647.1	CDS	1	XIT98907.1		large delta antigen	L-HDAg	complement(971..1615)	-	0	0	1	1	given	na		214	genomic RNA	circular
+NC_040845.1	CDS	1	YP_009553679.1		HDAg-like protein		complement(1033..1590)	-	0	0	1	1	given	na		185	genomic RNA	circular
+NC_139533.1	CDS	1	YP_013613130.1		delta antigen	DAg	complement(1030..1623)	-	0	0	1	1	given	na		197	genomic RNA	circular
+MH824555.1	CDS	1	AYC81245.1		HDAg-like protein		complement(1033..1590)	-	0	0	1	1	given	na		185	genomic DNA	circular
+BR001665.1	CDS	1	FAA01387.1		delta antigen	DAg	complement(1030..1623)	-	0	0	1	1	given	na		197	genomic RNA	circular
+BR001663.1	CDS	1	FAA01385.1		delta antigen	DAg	complement(1031..1624)	-	0	0	1	1	given	na		197	genomic RNA	circular
+LC575944.1	CDS	1	BCK60272.1		delta antigen	DAg	complement(1032..1625)	-	0	0	1	1	given	na		197	genomic RNA	circular
+NC_040729.1	CDS	1	YP_009553278.1		delta antigen		complement(1028..1627)	-	0	0	1	1	given	na		199	genomic RNA	circular
+MH988742.1	CDS	1	AYF55701.1		delta antigen		complement(1028..1627)	-	0	0	1	1	given	na		199	genomic RNA	circular
+NC_139531.1	CDS	1	YP_013613128.1		delta antigen	DAg	complement(1048..1629)	-	0	0	1	1	given	na		193	genomic RNA	circular
+BR001661.1	CDS	1	FAA01383.1		delta antigen	DAg	complement(1048..1629)	-	0	0	1	1	given	na		193	genomic RNA	circular
+NC_076417.1	CDS	1	YP_010798338.1		HDAg-like protein		31..708	+	0	0	1	1	given	na		225	genomic RNA	circular
+MN031239.1	CDS	1	QED55975.1		HDAg-like protein		31..708	+	0	0	1	1	given	na		225	genomic RNA	circular
+BK014420.1	CDS	1	DAD54837.1		hypothetical protein		74..2161	+	0	0	1	1	given	na		695	genomic RNA	linear
+BK014420.1	CDS	2	DAD54838.1		hypothetical protein		complement(2684..4315)	-	0	0	1	1	given	na		543	genomic RNA	linear
+NC_138481.1	CDS	1	YP_013609619.1		hypothetical protein		74..2161	+	0	0	1	1	given	na		695	genomic RNA	linear
+NC_138481.1	CDS	2	YP_013609620.1		hypothetical protein		complement(2684..4315)	-	0	0	1	1	given	na		543	genomic RNA	linear
+BK014419.1	CDS	1	DAD54835.1		hypothetical protein		complement(74..1945)	-	0	0	1	1	given	na		623	genomic RNA	linear
+BK014419.1	CDS	2	DAD54836.1		hypothetical protein		2411..4372	+	0	0	1	1	given	na		653	genomic RNA	linear
+NC_138477.1	CDS	1	YP_013609611.1		hypothetical protein		complement(74..1945)	-	0	0	1	1	given	na		623	genomic RNA	linear
+NC_138477.1	CDS	2	YP_013609612.1		hypothetical protein		2411..4372	+	0	0	1	1	given	na		653	genomic RNA	linear
+BK014421.1	CDS	1	DAD54839.1		hypothetical protein		complement(116..2254)	-	0	0	1	1	given	na		712	genomic RNA	linear
+BK014421.1	CDS	2	DAD54840.1		hypothetical protein		2253..4115	+	0	0	1	1	given	na		620	genomic RNA	linear
+NC_138464.1	CDS	1	YP_013609583.1		hypothetical protein		complement(116..2254)	-	0	0	1	1	given	na		712	genomic RNA	linear
+NC_138464.1	CDS	2	YP_013609584.1		hypothetical protein		2253..4115	+	0	0	1	1	given	na		620	genomic RNA	linear
+BK014422.1	CDS	1	DAD54841.1		hypothetical protein		complement(15..2222)	-	0	0	1	1	given	na		735	genomic RNA	linear
+BK014422.1	CDS	2	DAD54842.1		hypothetical protein		2468..3106	+	0	0	1	1	given	na		212	genomic RNA	linear
+BK014422.1	CDS	3	DAD54843.1		hypothetical protein		3341..4450	+	0	0	1	1	given	na		369	genomic RNA	linear
+NC_138470.1	CDS	1	YP_013609595.1		hypothetical protein		complement(15..2222)	-	0	0	1	1	given	na		735	genomic RNA	linear
+NC_138470.1	CDS	2	YP_013609596.1		hypothetical protein		2468..3106	+	0	0	1	1	given	na		212	genomic RNA	linear
+NC_138470.1	CDS	3	YP_013609597.1		hypothetical protein		3341..4450	+	0	0	1	1	given	na		369	genomic RNA	linear
+MT354566.2	CDS	1	QMP84023.1		hypothetical protein		complement(334..2325)	-	0	0	1	1	given	na		663	genomic RNA	linear
+MT354566.2	CDS	2	QMP84022.1		hypothetical protein		2324..4597	+	0	0	1	1	given	na		757	genomic RNA	linear
+NC_116322.1	CDS	1	YP_013024451.1		hypothetical protein		complement(334..2325)	-	0	0	1	1	given	na		663	genomic RNA	linear
+NC_116322.1	CDS	2	YP_013024452.1		hypothetical protein		2324..4597	+	0	0	1	1	given	na		757	genomic RNA	linear
+MT354567.1	CDS	1	QMP84024.1		hypothetical protein		208..2247	+	0	0	1	1	given	na		679	genomic RNA	linear
+MT354567.1	CDS	2	QMP84025.1		hypothetical protein		complement(2632..3807)	-	0	0	1	1	given	na		391	genomic RNA	linear
+NC_131310.1	CDS	1	YP_013552918.1		hypothetical protein		208..2247	+	0	0	1	1	given	na		679	genomic RNA	linear
+NC_131310.1	CDS	2	YP_013552919.1		hypothetical protein		complement(2632..3807)	-	0	0	1	1	given	na		391	genomic RNA	linear
+NC_138474.1	CDS	1	YP_013609604.1		hypothetical protein		complement(137..1972)	-	0	0	1	1	given	na		611	genomic RNA	linear
+NC_138474.1	CDS	2	YP_013609605.1		hypothetical protein		2811..4412	+	0	0	1	1	given	na		533	genomic RNA	linear
+OR644497.1	CDS	1	WOK44140.1		hypothetical protein		complement(379..2349)	-	0	0	1	1	given	na		656	genomic RNA	linear
+OR644497.1	CDS	2	WOK44141.1		hypothetical protein		2715..4799	+	0	0	1	1	given	na		694	genomic RNA	linear
+OR607751.1	CDS	1	WOH21564.1		hypothetical protein		complement(300..2384)	-	0	0	1	1	given	na		694	genomic RNA	linear
+OR607751.1	CDS	2	WOH21565.1		hypothetical protein		2750..4720	+	0	0	1	1	given	na		656	genomic RNA	linear
+OR607752.1	CDS	1	WOH21566.1		hypothetical protein		complement(300..2384)	-	0	0	1	1	given	na		694	genomic RNA	linear
+OR607752.1	CDS	2	WOH21567.1		hypothetical protein		2750..4720	+	0	0	1	1	given	na		656	genomic RNA	linear

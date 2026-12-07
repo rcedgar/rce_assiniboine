@@ -1,0 +1,128 @@
+## Overview
+
+This is a package for "throwing the kitchen sink" at homolog recogntion using HMMs, i.e. attempting to push sensitivity as far as possible. In contrast with typical HMM library construction, where an E-value threshold has to do the heavy lifting of distinguishing family members from false positives, finding hits outside the family and "domain creep" into neighboring domains are considered desirable features, not bugs, because we assume there is an independent method of identifying TPs. In the two canonical examples used here for validation and testing, RNA dependent RNA polymerase (RdRp) and delta-antigen (dAg), verification can be achieved by folding and by finding ambi-sense ribozymes, respectively. Input to these tests is in RdRp_test/ and dAg_test/.
+
+The package is written in python (small C++ programs may be included if there is a decisive performance improvement, which seems unlikely). 
+
+## External dependencies
+
+(*) muscle for making multiple sequence alignments (MSAs)
+(*) usearch for clustering at higher identities
+(*) hmmer for making HMMs and running HMM searches
+(*) blastp for all-vs-all search
+(*) mcl for clustering the blastp similarity matrix at low identity
+
+A small dataset is included in dependency_test/, this is a minimal dataset (small subset of RdRp_test) sufficient to test all command lines for external software. When kitchen_sink is first run, it writes output to dependency_test_output/ (.gitignored) which verifies dependencies; subsequent runs check for a successful dependency test and fail early with a graceful error message explaining how to fix the problem if necessary.
+
+### Muscle and usearch command lines
+
+</pre>
+# Runs UCLUST algorithm, id is fractional identity e.g. 0.9 is 90%
+# UCFILE format https://www.drive5.com/usearch/manual/opt_uc.html
+usearch -cluster_fast INPUT_FASTA -id 0.9 -centroids OUTPUT_FASTA -uc UCFILE
+
+# Make MSA up to 500 sequences
+muscle -align INPUT_FASTA -output OUTPUT_FASTA
+
+# Make MSA with >500 sequences
+muscle -super5 INPUT_FASTA -output OUTPUT_FASTA
+</pre>
+
+## Typical usage
+
+py/kitchen_sink.py
+	--seed-seqs FASTA       # unaligned sequences assumed to be homologs (optional)
+	--searchdb FASTA        # unaligned sequences, putative homologs in this set are identified by HMM hits (required)
+	--msas DIR              # directory with pre-constructed homolog alignments (will be used unchanged as seed MSAs for HMMs, optional)
+	--hmms DIR              # directory with pre-constructed HMMs (will be included in the output library, optional)
+    --output-dir OUTPUTDIR  # Output directory (required, must be empty or not exist)
+
+At least one of --seed-seqs or --msas must be specified.
+
+In the typical use-case, searchdb is a large database which may contain previously unidentified homologs, e.g. ORFs identified in metagenomic contigs.
+
+Sequences in --msas and --seed-seqs are trusted homologs, they must propogate to the output.
+
+Input must be amino acid (aa). Output FASTA files have .faa extension if unaligned, .afa if aligned.
+
+Output directory:
+	hmms/                   # HMMs created by pipeline
+	msas/                   # MSAs created by pipeline
+	kitchen_sink.tsv        # One record per putative homolog
+	kitchen_sink.fa         # One sequence per putative homolog
+
+## Algorithm
+
+### Initialize
+
+Collect sequences from seed-seqs and msas/*, delete gaps '-' or '.', combine into round0_unclustered.faa. UCLUST 90%aa, select one representative sequence for each cluster from UCFILE: prefer longest sequence, subtracting unknown letters ('X') from length, save to round0_all.faa. Make MSA using muscle round0_all.afa, and HMM round0_all.hmm. Search searchdb with round0_all.hmm E-value threshold 1, cluster at 90%aa, select one representative cluster same rule, append representatives to seed-seqs.faa save as round0_seeds.faa.
+
+### Iterate
+
+(*) Cluster roundN_seeds.faa at 50%, extract largest cluster => roundN_big50.faa
+
+(*) MUSCLE MSA roundN_big50.afa => roundN.hmm name roundN
+
+(*) Search roundN_seeds.faa roundN.hmm E-value threshold 1e-9 (--iterate-evalue) => roundN_seed_hits.tbl
+
+(*) Remove hits in roundN_seed_hits.tbl from roundN_seeds.faa => roundN+1_seeds.faa
+	QC check: all roundN_big50.fa sequences should be in roundN_seed_hits.tbl
+
+Stop when roundN_big50.faa has <2 sequences.
+
+### Jackhmmer remaining seeds
+
+For each sequence in roundN_seeds.faa, run jackhmmer against searchdb (if specified).
+HMM names jack0, jack1... etc.
+
+### Align putative homologs to HMMs
+
+Assign and align sequences in round0_unclustered.faa to HMMs.
+Use hmmsearch to assign sequences to best HMM,
+Split by HMM, then use hmmalign to make per-HMM a2m and per-HMM faa.
+
+### MCL clustering
+
+Run blastp all-vs-all and mcl with inflation -I2 (--mcl-inflation 2) roundN_seeds.faa.
+For each cluster >2 sequences make MSA and HMM and search searchdb, name mclN where N is cluster 0,1...
+Identify new hits which are not in any previous per-HMM faa.
+Use hmmsearch to assign sequences to best HMM,
+Split by HMM, then use hmmalign to make per-HMM a2m and per-HMM faa.
+
+### Accessory domain script
+
+py/find_accessory_domains.py
+	--msa FILENAME   # aligned FASTA
+	--a2m FILENAME   # a2m from hmmalign
+	--prefix PREFIX  # Accessory aligned FASTA PREFIX0.afa, PREFIX1.afa ...
+	--first N        # Start at N (default 0)
+
+An accessory domain is identified as a subset of rows and columns in the MSA which are conserved
+within a subgroup (>4 sequences --min-subgroup-seqs and <=50% of sequences --max-subgroup-pct).
+
+Conserved columns are consecutive columns such that after deleting non-subgroup sequences 
+there are >=20 (--min-accessory-columns) which are <50% gaps (--min-accessory-gap-pct).
+
+For each accessory domain, write the MSA after removing non-subgroup sequences
+and columns which are >90% gaps.
+
+### Building HMMs for accessory domains
+
+Identify accessory domains in a2m alignments so far.
+Build hmms acc0, acc1... (use --first option to get one series from
+the combined set of accessory domains).
+Search accessory hmms against searchdb (if specified), threshold 1e-3 (--accessory-search-evalue).
+Identify new hits which are not in any previous per-HMM faa.
+Save FASTA for new hits to accessory_hits.faa.
+
+### Output TSV and FASTA
+
+OUTPUTDIR/kitchen_sink.tsv OUTPUTDIR/kitchen_sink.afa
+
+TSV one record per sequence which is in --msas or --seed-seqs or is an HMM hit to searchdb.
+Columns label, origin, E-value
+
+origin is msas, seed-seqs, searchdb, roundN, mclN, or accN (this is priority order)
+E-value 0 if origin is msas.
+
+FASTA append annotation to defline " origin=xxx;evalue=xxx;".
