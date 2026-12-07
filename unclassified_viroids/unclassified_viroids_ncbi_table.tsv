@@ -1,0 +1,13 @@
+Assembly Name	Assembly Accession	Assembly Paired Assembly Accession	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+ASM3132187v1	GCA_031321875.1		Botryosphaeria dothidea circular viroid-like RNA								Complete Genome	2022-12-06		1
+ViralProj301300	GCA_001441155.1	GCF_001441155.1	Cherry small circular viroid-like RNA 1					cscRNA1.84		Annotation submitted by Instituto de Biologia Molecular y Celular de Plantas (UPV-CSIC), Universidad Politecnica de Valencia	Complete Genome	2006-01-30		1
+ViralProj301300	GCF_001441155.1	GCA_001441155.1	Cherry small circular viroid-like RNA 1					cscRNA1.84		Annotation submitted by NCBI RefSeq	Complete Genome	2006-01-30		1
+ViralProj229823	GCA_000914955.1	GCF_000914955.1	Cherry leaf scorch small circular viroid-like RNA 1					es.10			Complete Genome	2013-11-18		1
+ViralProj229823	GCF_000914955.1	GCA_000914955.1	Cherry leaf scorch small circular viroid-like RNA 1					es.10		Annotation submitted by NCBI RefSeq	Complete Genome	2013-11-18		1
+ASM3112113v1	GCA_031121135.1		Cherry small circular viroid-like RNA 2					cscRNA2.81		Annotation submitted by Instituto de Biologia Molecular y Celular de Plantas (UPV-CSIC), Universidad Politecnica de Valencia	Complete Genome	2006-01-30		1
+ViralProj14964	GCA_000853885.1	GCF_000853885.1	Apple fruit crinkle viroid								Complete Genome	2001-02-20		1
+ViralProj14964	GCF_000853885.1	GCA_000853885.1	Apple fruit crinkle viroid								Complete Genome	2001-02-20		1
+ViralProj48423	GCA_000889915.1	GCF_000889915.1	Rubber viroid India/2009					KER2			Complete Genome	2010-04-29		1
+ViralProj48423	GCF_000889915.1	GCA_000889915.1	Rubber viroid India/2009					KER2			Complete Genome	2010-04-29		1
+ViralProj32241	GCA_000881635.1	GCF_000881635.1	Mulberry small circular viroid-like RNA 1								Complete Genome	2008-10-10		1
+ViralProj32241	GCF_000881635.1	GCA_000881635.1	Mulberry small circular viroid-like RNA 1								Complete Genome	2008-10-10		1

@@ -1,0 +1,8 @@
+Viroid-like DNA	1987726
+
+Taxon	TaxID
+unclassified viroids	265963
+Avsunviroidae	185752
+Ambiviricota	3151679
+Ribozyviria	2842242
+Ribozyviria	incertae sedis	347199

@@ -1,0 +1,12 @@
+G14 Obelisks https://hackseq-rna.slack.com/archives/C0BSF42QGE6/p1796661247215539?thread_ts=1796434220.194439&cid=C0BSF42QGE6
+G31 are ambiviruses
+G60/G70 mitoviruses
+
+Mitoviruses are a family of positive-strand RNA viruses that constitute the family Mitoviridae.
+Fungi serve as natural hosts
+Mitoviruses have nonsegmented, linear, positive-sense, single-stranded RNA genomes.
+The genome has one open reading frame which encodes the RNA-dependent RNA polymerase (RdRp).
+The genome is associated with the RdRp in the cytoplasm of the fungi host and forms a naked ribonucleoprotein complex
+
+# watson
+diamond blastp -q no_hit_45.faa -d /watson/rnalab/shared/nr/nr -o no_hit_45.tsv --outfmt 6
