@@ -1,0 +1,764 @@
+Comparison of NCBI Virus vs. Nucleotide GenBank records
+Directory: ../vle_genbank_rce/big_gb_records
+
+Categories for accessions present in both:
+  identical  full record text identical
+  same       identical after ignoring LOCUS date and whitespace layout
+  differs    substantive difference in one or more sections
+
+SUMMARY
+=======
+Nucleotide records     29019  (70 duplicate accessions across taxid files)
+Virus records          28340  (65 duplicate accessions across taxid files)
+In both                28339
+  identical            28339
+  same                     0
+  differs                  0
+Nucleotide only          680
+Virus only                 1
+
+PER TAXID FILE PAIR
+===================
+   taxid      N      V   both  ident   same differ N_only V_only V_elsewhere
+   12877   1566   1561   1561   1561      0      0      5      0           0
+  141863     30     30     30     30      0      0      0      0           0
+  185751   8636   8524   8523   8523      0      0    113      1           0
+  185752   8405   8399   8399   8399      0      0      6      0           0
+  265963    214    214    214    214      0      0      0      0           0
+  574038     33     33     33     33      0      0      0      0           0
+ 1278204      1      1      1      1      0      0      0      0           0
+ 2732892   5273   4725   4725   4725      0      0    548      0           0
+ 2788765      0      0      0      0      0      0      0      0           0
+ 2842242   4867   4867   4867   4867      0      0      0      0           0
+ 3151679     58     50     50     50      0      0      8      0           0
+ 3479681      6      1      1      1      0      0      5      0           0
+
+SECTIONS DIFFERING (count of 'differs' records)
+===============================================
+  (none)
+
+NON-SUBSTANTIVE DIFFERENCES ('same' records)
+============================================
+      0  whitespace/layout only
+
+DIFFERS DETAIL
+==============
+accession	taxids	N_length	V_length	sections	notes	definition
+
+NUCLEOTIDE ONLY
+===============
+By LOCUS division: ENV=625, VRL=33, PAT=17, SYN=3, BCT=2
+Top SOURCE organisms:
+     380  Mitoviridae (soil metagenome) ORGANISM Mitoviridae Viruses; Riboviria; Orthornavirae; Lenarviricota; Howeltoviricetes; Cryppavirales.
+      48  Hop stunt viroid (grapevine metagenome) ORGANISM Hop stunt viroid Viruses; Pospiviroidae; Hostuviroid; Hostuviroid impedihumuli.
+      24  Grapevine yellow speckle viroid 1 (grapevine metagenome) ORGANISM Grapevine yellow speckle viroid 1 Viruses; Pospiviroidae; Apscaviroid; Apscaviroid alphaflavivitis.
+      20  Rhizoctonia cerealis duamitovirus (plant metagenome) ORGANISM Rhizoctonia cerealis duamitovirus Viruses; Riboviria; Orthornavirae; Lenarviricota; Howeltoviricetes; Cryppavirales; Mitoviridae; Duamitovirus.
+      13  Mitoviridae sp. (water metagenome) ORGANISM Mitoviridae sp. Viruses; Riboviria; Orthornavirae; Lenarviricota; Howeltoviricetes; Cryppavirales; Mitoviridae.
+      13  Hebei mito-like virus 6 (tick metagenome) ORGANISM Hebei mito-like virus 6 Viruses; Riboviria; Orthornavirae; Lenarviricota; Howeltoviricetes; Cryppavirales; Mitoviridae.
+       7  Mitovirus sp. (plant metagenome) ORGANISM Mitovirus sp. Viruses; Riboviria; Orthornavirae; Lenarviricota; Howeltoviricetes; Cryppavirales; Mitoviridae; Mitovirus.
+       4  Grapevine yellow speckle viroid 1 (plant metagenome) ORGANISM Grapevine yellow speckle viroid 1 Viruses; Pospiviroidae; Apscaviroid; Apscaviroid alphaflavivitis.
+       4  Grapevine yellow speckle viroid 2 (plant metagenome) ORGANISM Grapevine yellow speckle viroid 2 Viruses; Pospiviroidae; Apscaviroid; Apscaviroid betaflavivitis.
+       4  Australian grapevine viroid (plant metagenome) ORGANISM Australian grapevine viroid Viruses; Pospiviroidae; Apscaviroid; Apscaviroid austravitis.
+       4  Hop stunt viroid (plant metagenome) ORGANISM Hop stunt viroid Viruses; Pospiviroidae; Hostuviroid; Hostuviroid impedihumuli.
+       4  Mitoviridae sp. ORGANISM Mitoviridae sp. Viruses; Riboviria; Orthornavirae; Lenarviricota; Howeltoviricetes; Cryppavirales; Mitoviridae.
+       4  Chrocacom virus (tick metagenome) ORGANISM Chrocacom virus Viruses; Riboviria; Orthornavirae; Lenarviricota; Howeltoviricetes; Cryppavirales; Mitoviridae.
+       3  Ambiviricota sp. (plant metagenome) ORGANISM Ambiviricota sp. Viruses; Riboviria; Orthornavirae; Ambiviricota.
+       3  Vibrio cholerae ORGANISM Vibrio cholerae Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria; Vibrionales; Vibrionaceae; Vibrio.
+       3  Grapevine yellow speckle viroid 1 ORGANISM Grapevine yellow speckle viroid 1 Viruses; Pospiviroidae; Apscaviroid; Apscaviroid alphaflavivitis.
+       3  Grapevine yellow speckle viroid 2 ORGANISM Grapevine yellow speckle viroid 2 Viruses; Pospiviroidae; Apscaviroid; Apscaviroid betaflavivitis.
+       3  Hop stunt viroid ORGANISM Hop stunt viroid Viruses; Pospiviroidae; Hostuviroid; Hostuviroid impedihumuli.
+       3  Grapevine yellow speckle viroid 2 (grapevine metagenome) ORGANISM Grapevine yellow speckle viroid 2 Viruses; Pospiviroidae; Apscaviroid; Apscaviroid betaflavivitis.
+       3  Grapevine latent viroid (plant metagenome) ORGANISM Grapevine latent viroid Viruses; Pospiviroidae; Apscaviroid; Apscaviroid latensvitis.
+accession	taxids	division	length	LOCUS_date	definition
+BK065014.1	2732892	VRL	2599	04-AUG-2026	TPA_asm: Thielaviopsis paradoxa RNA virus 1 strain T-189 RNA-dependent RNA polymerase gene, complete cds.
+BK065016.1	2732892	VRL	2620	04-AUG-2026	TPA_asm: Thielaviopsis ethacetica RNA virus 1 strain JCM 6961 RNA-dependent RNA polymerase gene, complete cds.
+BK065017.1	2732892	VRL	2616	04-AUG-2026	TPA_asm: Thielaviopsis ethacetica RNA virus 2 strain JCM 6961 RNA-dependent RNA polymerase gene, complete cds.
+BK065018.1	2732892	VRL	2991	04-AUG-2026	TPA_asm: Thielaviopsis ethacetica RNA virus 3 strain JCM 6961 RNA-dependent RNA polymerase gene, complete cds.
+BK065021.1	2732892	VRL	2979	04-AUG-2026	TPA_asm: Ceratocystis platani RNA virus 1 strain MS580 RNA-dependent RNA polymerase gene, complete cds.
+BK082521.1	3151679,3479681	ENV	8142	11-AUG-2026	MAG TPA: Ambiviricota sp. isolate PV_nucl_6868 genomic sequence.
+BK082522.1	3151679,3479681	ENV	5004	11-AUG-2026	MAG TPA: Ambiviricota sp. isolate PV_nucl_6869 genomic sequence.
+BK082534.1	3151679,3479681	ENV	1947	11-AUG-2026	MAG TPA: Ambiviricota sp. isolate PV_nucl_6870 genomic sequence.
+BK082537.1	2732892	ENV	4053	11-AUG-2026	MAG TPA: Mitovirus sp. isolate PV_nucl_2780 genomic sequence.
+BK082695.1	2732892	ENV	1549	11-AUG-2026	MAG TPA: Mitovirus sp. isolate PV_nucl_2678 genomic sequence.
+BK082713.1	2732892	ENV	969	11-AUG-2026	MAG TPA: Mitovirus sp. isolate PV_nucl_2755 genomic sequence.
+BK082761.1	2732892	ENV	821	11-AUG-2026	MAG TPA: Mitovirus sp. isolate PV_nucl_2753 genomic sequence.
+BK082765.1	2732892	ENV	2808	11-AUG-2026	MAG TPA: Mitovirus sp. isolate PV_nucl_2756 genomic sequence.
+BK082767.1	2732892	ENV	2742	11-AUG-2026	MAG TPA: Mitovirus sp. isolate PV_nucl_2708 genomic sequence.
+BK082814.1	2732892	ENV	2519	11-AUG-2026	MAG TPA: Mitovirus sp. isolate PV_nucl_2701 genomic sequence.
+KF664573.1	12877	SYN	2492	01-DEC-2016	Vibrio phage CTX transgenic isolate recombinant PM7 Kan Zot (zot) gene, partial cds; Kan (kan) gene, complete cds; and CtxB (ctxB) gene, partial sequence.
+KF664574.1	12877	SYN	2492	01-DEC-2016	Vibrio phage CTX transgenic isolate CTX-RS1 Kan Zot (zot) gene, partial cds; Kan (kan) gene, complete cds; and CtxB (ctxB) gene, partial sequence.
+KJ540273.1	12877	SYN	3656	01-DEC-2016	Vibrio cholerae strain PM14 phage CTX genomic sequence.
+KM816583.1	12877	BCT	2725	01-FEB-2015	Vibrio cholerae strain 81 satellite phage RS1 genomic sequence.
+KM816584.1	12877	BCT	2725	01-FEB-2015	Vibrio cholerae strain 3265 satellite phage RS1 genomic sequence.
+LC971510.1	185751	VRL	366	14-NOV-2026	Grapevine yellow speckle viroid 1 GYSVd-1_CNU26 RNA, complete genome.
+LC971511.1	185751	VRL	361	14-NOV-2026	Grapevine yellow speckle viroid 2 GYSVd-2_CNU26 RNA, complete genome.
+LC971513.1	185751	VRL	297	14-NOV-2026	Hop stunt viroid HSVd_CNU26 RNA, complete genome.
+OM908373.1	185752	ENV	399	28-JAN-2023	MAG: Chrysanthemum chlorotic mottle viroid isolate 21-0269, complete genome.
+ON408307.1	2732892	VRL	2768	01-JAN-2026	Duamitovirus wiri1 isolate 69-1, complete genome.
+ON791662.1	2732892	ENV	2570	06-SEP-2022	MAG: Ustilaginoidea virens mitovirus 1 isolate 454 RNA dependent RNA polymerase gene, complete cds.
+OP441670.1	2732892	ENV	2568	26-OCT-2022	MAG: Leptosphaeria biglobosa mitovirus 1 isolate g-1 RNA-dependent RNA polymerase gene, complete cds.
+OP441671.1	2732892	ENV	2194	26-OCT-2022	MAG: Leptosphaeria biglobosa mitovirus 2 isolate g3-5 RNA-dependent RNA polymerase gene, complete cds.
+OP441672.1	2732892	ENV	2489	26-OCT-2022	MAG: Leptosphaeria biglobosa mitovirus 3 isolate g1-9 RNA-dependent RNA polymerase gene, complete cds.
+OP441673.1	2732892	ENV	2411	26-OCT-2022	MAG: Leptosphaeria biglobosa mitovirus 4 isolate g-6 RNA-dependent RNA polymerase gene, complete cds.
+OP441674.1	2732892	ENV	2951	26-OCT-2022	MAG: Leptosphaeria biglobosa mitovirus 5 isolate g-5 RNA-dependent RNA polymerase gene, complete cds.
+OP441675.1	2732892	ENV	3050	26-OCT-2022	MAG: Leptosphaeria biglobosa mitovirus 6 isolate G5 RNA-dependent RNA polymerase gene, complete cds.
+OP441676.1	2732892	ENV	539	26-OCT-2022	MAG: Leptosphaeria biglobosa mitovirus 7 isolate g1-8 RNA-dependent RNA polymerase gene, partial cds.
+OP441677.1	2732892	ENV	1726	26-OCT-2022	MAG: Leptosphaeria biglobosa mitovirus 8 isolate g5 RNA-dependent RNA polymerase gene, partial cds.
+OP441678.1	2732892	ENV	2287	26-OCT-2022	MAG: Leptosphaeria biglobosa mitovirus 9 isolate g10-11 RNA-dependent RNA polymerase gene, partial cds.
+OP885252.1	185751	ENV	371	27-DEC-2022	MAG: Australian grapevine viroid isolate D1370a, complete genome.
+OP885253.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1454b, complete genome.
+OP885254.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1453b, complete genome.
+OP885255.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1452b, complete genome.
+OP885256.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1451b, complete genome.
+OP885257.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1427b, complete genome.
+OP885258.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1387b, complete genome.
+OP885259.1	185751	ENV	366	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1386b, complete genome.
+OP885260.1	185751	ENV	366	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1379b, complete genome.
+OP885261.1	185751	ENV	368	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1370b, complete genome.
+OP885262.1	185751	ENV	368	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1369b, complete genome.
+OP885263.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1367b, complete genome.
+OP885264.1	185751	ENV	368	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1365b, complete genome.
+OP885265.1	185751	ENV	368	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1364b, complete genome.
+OP885266.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1362b, complete genome.
+OP885267.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1359b, complete genome.
+OP885268.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1306b, complete genome.
+OP885269.1	185751	ENV	368	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1305b, complete genome.
+OP885270.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1304b, complete genome.
+OP885271.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1300b, complete genome.
+OP885272.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1299b, complete genome.
+OP885273.1	185751	ENV	366	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1296b, complete genome.
+OP885274.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1292b, complete genome.
+OP885275.1	185751	ENV	367	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1291b, complete genome.
+OP885276.1	185751	ENV	366	27-DEC-2022	MAG: Grapevine yellow speckle viroid 1 isolate D1289b, complete genome.
+OP885277.1	185751	ENV	359	27-DEC-2022	MAG: Grapevine yellow speckle viroid 2 isolate D1367r, complete genome.
+OP885278.1	185751	ENV	361	27-DEC-2022	MAG: Grapevine yellow speckle viroid 2 isolate D1365r, complete genome.
+OP885279.1	185751	ENV	363	27-DEC-2022	MAG: Grapevine yellow speckle viroid 2 isolate D1357r, complete genome.
+OP885280.1	185751	ENV	299	27-DEC-2022	MAG: Hop stunt viroid isolate D1454t, complete genome.
+OP885281.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1453t, complete genome.
+OP885282.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1452t, complete genome.
+OP885283.1	185751	ENV	298	27-DEC-2022	MAG: Hop stunt viroid isolate D1451t, complete genome.
+OP885284.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1443t, complete genome.
+OP885285.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1439t, complete genome.
+OP885286.1	185751	ENV	298	27-DEC-2022	MAG: Hop stunt viroid isolate D1435t, complete genome.
+OP885287.1	185751	ENV	299	27-DEC-2022	MAG: Hop stunt viroid isolate D1433t, complete genome.
+OP885288.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1429t, complete genome.
+OP885289.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1428t, complete genome.
+OP885290.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1425t, complete genome.
+OP885291.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1423t, complete genome.
+OP885292.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1387t, complete genome.
+OP885293.1	185751	ENV	300	27-DEC-2022	MAG: Hop stunt viroid isolate D1386t, complete genome.
+OP885294.1	185751	ENV	298	27-DEC-2022	MAG: Hop stunt viroid isolate D1385t, complete genome.
+OP885295.1	185751	ENV	298	27-DEC-2022	MAG: Hop stunt viroid isolate D1379t, complete genome.
+OP885296.1	185751	ENV	300	27-DEC-2022	MAG: Hop stunt viroid isolate D1372t, complete genome.
+OP885297.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1371t, complete genome.
+OP885298.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1370t, complete genome.
+OP885299.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1369t, complete genome.
+OP885300.1	185751	ENV	298	27-DEC-2022	MAG: Hop stunt viroid isolate D1368t, complete genome.
+OP885301.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1367t, complete genome.
+OP885302.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1366t, complete genome.
+OP885303.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1365t, complete genome.
+OP885304.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1363t, complete genome.
+OP885305.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1362t, complete genome.
+OP885306.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1361t, complete genome.
+OP885307.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1360t, complete genome.
+OP885308.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1359t, complete genome.
+OP885309.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1358t, complete genome.
+OP885310.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1357t, complete genome.
+OP885311.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1308t, complete genome.
+OP885312.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1307t, complete genome.
+OP885313.1	185751	ENV	298	27-DEC-2022	MAG: Hop stunt viroid isolate D1306t, complete genome.
+OP885314.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1305t, complete genome.
+OP885315.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1304t, complete genome.
+OP885316.1	185751	ENV	298	27-DEC-2022	MAG: Hop stunt viroid isolate D1303t, complete genome.
+OP885317.1	185751	ENV	298	27-DEC-2022	MAG: Hop stunt viroid isolate D1301t, complete genome.
+OP885318.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1300t, complete genome.
+OP885319.1	185751	ENV	301	27-DEC-2022	MAG: Hop stunt viroid isolate D1299t, complete genome.
+OP885320.1	185751	ENV	299	27-DEC-2022	MAG: Hop stunt viroid isolate D1298t, complete genome.
+OP885321.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1296t, complete genome.
+OP885322.1	185751	ENV	301	27-DEC-2022	MAG: Hop stunt viroid isolate D1293t, complete genome.
+OP885323.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1292t, complete genome.
+OP885324.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1291t, complete genome.
+OP885325.1	185751	ENV	297	27-DEC-2022	MAG: Hop stunt viroid isolate D1290t, complete genome.
+OP885326.1	185751	ENV	298	27-DEC-2022	MAG: Hop stunt viroid isolate D1289t, complete genome.
+OP885327.1	185751	ENV	298	27-DEC-2022	MAG: Hop stunt viroid isolate D1283t, complete genome.
+OQ079133.1	185751	ENV	368	06-DEC-2023	MAG: Grapevine yellow speckle viroid 1 isolate SS, complete genome.
+OQ079134.1	185751	ENV	368	06-DEC-2023	MAG: Grapevine yellow speckle viroid 1 isolate AN, complete genome.
+OQ079135.1	185751	ENV	367	06-DEC-2023	MAG: Grapevine yellow speckle viroid 1 isolate SSg, complete genome.
+OQ079136.1	185751	ENV	367	06-DEC-2023	MAG: Grapevine yellow speckle viroid 1 isolate ANg, complete genome.
+OQ079137.1	185751	ENV	364	06-DEC-2023	MAG: Grapevine yellow speckle viroid 2 isolate SS, complete genome.
+OQ079138.1	185751	ENV	363	06-DEC-2023	MAG: Grapevine yellow speckle viroid 2 isolate AN, complete genome.
+OQ079139.1	185751	ENV	366	06-DEC-2023	MAG: Grapevine yellow speckle viroid 2 isolate SSg, complete genome.
+OQ079140.1	185751	ENV	364	06-DEC-2023	MAG: Grapevine yellow speckle viroid 2 isolate ANg, complete genome.
+OQ079141.1	185751	ENV	329	06-DEC-2023	MAG: Grapevine latent viroid isolate SS, complete genome.
+OQ079142.1	185751	ENV	329	06-DEC-2023	MAG: Grapevine latent viroid isolate SSg, complete genome.
+OQ079143.1	185751	ENV	329	06-DEC-2023	MAG: Grapevine latent viroid isolate ANg, complete genome.
+OQ079144.1	185751	ENV	375	06-DEC-2023	MAG: Australian grapevine viroid isolate AN, complete genome.
+OQ079145.1	185751	ENV	369	06-DEC-2023	MAG: Australian grapevine viroid isolate SS, complete genome.
+OQ079146.1	185751	ENV	375	06-DEC-2023	MAG: Australian grapevine viroid isolate SSg, complete genome.
+OQ079147.1	185751	ENV	369	06-DEC-2023	MAG: Australian grapevine viroid isolate ANg, complete genome.
+OQ079148.1	185751	ENV	302	06-DEC-2023	MAG: Hop stunt viroid isolate SS, complete genome.
+OQ079149.1	185751	ENV	303	06-DEC-2023	MAG: Hop stunt viroid isolate AN, complete genome.
+OQ079150.1	185751	ENV	303	06-DEC-2023	MAG: Hop stunt viroid isolate SSg, complete genome.
+OQ079151.1	185751	ENV	303	06-DEC-2023	MAG: Hop stunt viroid isolate ANg, complete genome.
+OQ240445.1	185751	ENV	412	01-MAR-2023	MAG: Opuntia viroid 1 isolate CDMX-V1, complete genome.
+OQ685971.1	2732892	ENV	2471	30-SEP-2023	MAG: Fusarium oxysporum f. sp. cubense mitovirus 2 isolate FocMV2 genomic sequence.
+OQ685972.1	2732892	ENV	2378	30-SEP-2023	MAG: Fusarium oxysporum f. sp. cubense mitovirus 4 isolate FocMV4 genomic sequence.
+OQ685973.1	2732892	ENV	2388	30-SEP-2023	MAG: Fusarium oxysporum f. sp. cubense mitovirus 1 isolate FocMV1 genomic sequence.
+OQ685974.1	2732892	ENV	2356	30-SEP-2023	MAG: Fusarium oxysporum f. sp. cubense mitovirus 3 isolate FocMV3 genomic sequence.
+OQ987448.1	2732892	ENV	417	10-DEC-2023	MAG: Dracophyllum mitovirus isolate DRALON genomic sequence.
+OQ987449.1	2732892	ENV	3342	10-DEC-2023	MAG: Dracophyllum mitovirus 1 isolate DRALON genomic sequence.
+OQ987450.1	2732892	ENV	303	10-DEC-2023	MAG: Dracophyllum mitovirus 2 isolate DRALON genomic sequence.
+OQ987451.1	2732892	ENV	371	10-DEC-2023	MAG: Dracophyllum mitovirus 3 isolate DRALON genomic sequence.
+OQ987452.1	2732892	ENV	408	10-DEC-2023	MAG: Dracophyllum mitovirus 4 isolate DRALON genomic sequence.
+OQ987453.1	2732892	ENV	499	10-DEC-2023	MAG: Lwood associated mitovirus isolate PSECRA genomic sequence.
+OQ987454.1	2732892	ENV	305	10-DEC-2023	MAG: Lwood associated mitovirus 2 isolate PSECRA genomic sequence.
+OQ987455.1	2732892	ENV	1680	10-DEC-2023	MAG: Lwood associated mitovirus 3 isolate PSECRA genomic sequence.
+OQ987456.1	2732892	ENV	475	10-DEC-2023	MAG: Lwood associated mitovirus 4 isolate PSECRA genomic sequence.
+OQ987457.1	2732892	ENV	1664	10-DEC-2023	MAG: Moss associated mitovirus isolate DICBIL genomic sequence.
+OQ987458.1	2732892	ENV	591	10-DEC-2023	MAG: Moss associated mitovirus 2 isolate DICBIL genomic sequence.
+OQ987459.1	2732892	ENV	823	10-DEC-2023	MAG: Moss associated mitovirus 3 isolate DICBIL genomic sequence.
+OQ987460.1	2732892	ENV	1854	10-DEC-2023	MAG: Moss associated mitovirus 4 isolate DICBIL genomic sequence.
+OQ987461.1	2732892	ENV	666	10-DEC-2023	MAG: Moss associated mitovirus 5 isolate DICBIL genomic sequence.
+OQ987462.1	2732892	ENV	2230	10-DEC-2023	MAG: Moss associated mitovirus 7 isolate DICBIL genomic sequence.
+OQ987463.1	2732892	ENV	331	10-DEC-2023	MAG: Moss associated mitovirus 8 isolate DICBIL genomic sequence.
+OQ987464.1	2732892	ENV	1362	10-DEC-2023	MAG: Moss associated mitovirus 9 isolate DICBIL genomic sequence.
+OQ987465.1	2732892	ENV	797	10-DEC-2023	MAG: Moss associated mitovirus 10 isolate DICBIL genomic sequence.
+OQ987466.1	2732892	ENV	350	10-DEC-2023	MAG: Moss associated mitovirus 12 isolate DICBIL genomic sequence.
+OQ987467.1	2732892	ENV	992	10-DEC-2023	MAG: Moss associated mitovirus 13 isolate DICBIL genomic sequence.
+OQ987468.1	2732892	ENV	725	10-DEC-2023	MAG: Moss associated mitovirus 14 isolate DICBIL genomic sequence.
+OQ987469.1	2732892	ENV	669	10-DEC-2023	MAG: Moss associated mitovirus 15 isolate DICBIL genomic sequence.
+OQ987470.1	2732892	ENV	796	10-DEC-2023	MAG: Moss associated mitovirus 16 isolate DICBIL genomic sequence.
+OQ987471.1	2732892	ENV	711	10-DEC-2023	MAG: Moss associated mitovirus 17 isolate DICBIL genomic sequence.
+OQ987472.1	2732892	ENV	589	10-DEC-2023	MAG: Moss associated mitovirus 18 isolate DICBIL genomic sequence.
+OQ987473.1	2732892	ENV	329	10-DEC-2023	MAG: Moss associated mitovirus 19 isolate DICBIL genomic sequence.
+OQ987474.1	2732892	ENV	490	10-DEC-2023	MAG: Moss associated mitovirus 20 isolate DICBIL genomic sequence.
+OQ987475.1	2732892	ENV	2005	10-DEC-2023	MAG: Moss associated mitovirus 21 isolate DICBIL genomic sequence.
+OQ987476.1	2732892	ENV	408	10-DEC-2023	MAG: Moss associated mitovirus 23 isolate DICBIL genomic sequence.
+OQ987477.1	2732892	ENV	454	10-DEC-2023	MAG: Moss associated mitovirus 24 isolate DICBIL genomic sequence.
+OQ987478.1	2732892	ENV	355	10-DEC-2023	MAG: Moss associated mitovirus 25 isolate DICBIL genomic sequence.
+OQ987479.1	2732892	ENV	465	10-DEC-2023	MAG: Moss associated mitovirus 26 isolate DICBIL genomic sequence.
+OQ987480.1	2732892	ENV	498	10-DEC-2023	MAG: Moss associated mitovirus 27 isolate DICBIL genomic sequence.
+OQ987481.1	2732892	ENV	2380	10-DEC-2023	MAG: Moss associated mitovirus 28 isolate DICBIL genomic sequence.
+OQ987482.1	2732892	ENV	831	10-DEC-2023	MAG: Moss associated mitovirus 29 isolate DICBIL genomic sequence.
+OQ987483.1	2732892	ENV	435	10-DEC-2023	MAG: Sjack associated mitovirus isolate RIPSCA genomic sequence.
+OQ987484.1	2732892	ENV	414	10-DEC-2023	MAG: Sjack associated mitovirus 2 isolate RIPSCA genomic sequence.
+OQ987485.1	2732892	ENV	426	10-DEC-2023	MAG: Sjack associated mitovirus 3 isolate RIPSCA genomic sequence.
+OQ987486.1	2732892	ENV	396	10-DEC-2023	MAG: Yellow silver pine associated mitovirus isolate LEPINT genomic sequence.
+OQ987487.1	2732892	ENV	2415	10-DEC-2023	MAG: Yellow silver pine associated mitovirus 2 isolate LEPINT genomic sequence.
+OQ999678.1	2732892	ENV	2830	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-1084-6 genomic sequence.
+OQ999690.1	2732892	ENV	4004	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-10125-1 genomic sequence.
+OQ999692.1	2732892	ENV	3872	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-0928-2 genomic sequence.
+OQ999704.1	2732892	ENV	3871	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-0942-1 genomic sequence.
+OQ999706.1	2732892	ENV	3789	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-10125-2 genomic sequence.
+OQ999711.1	2732892	ENV	2848	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-10125-4 genomic sequence.
+OQ999716.1	2732892	ENV	3946	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-0928-1 genomic sequence.
+OQ999717.1	2732892	ENV	3948	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-1084-3 genomic sequence.
+OQ999727.1	2732892	ENV	3273	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-0942-3 genomic sequence.
+OQ999738.1	2732892	ENV	3630	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-1084-4 genomic sequence.
+OQ999743.1	2732892	ENV	3787	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-1084-2 genomic sequence.
+OQ999747.1	2732892	ENV	3737	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-0928-3 genomic sequence.
+OQ999752.1	2732892	ENV	2767	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-0928-5 genomic sequence.
+OQ999755.1	2732892	ENV	3436	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-0928-4 genomic sequence.
+OQ999762.1	2732892	ENV	2824	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-0942-5 genomic sequence.
+OQ999765.1	2732892	ENV	3244	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-1084-5 genomic sequence.
+OQ999766.1	2732892	ENV	3180	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-0942-4 genomic sequence.
+OQ999767.1	2732892	ENV	3723	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-0942-2 genomic sequence.
+OQ999771.1	2732892	ENV	2674	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-0928-6 genomic sequence.
+OQ999782.1	2732892	ENV	3347	30-AUG-2023	MAG: Rhizoctonia cerealis duamitovirus isolate RcDMV-10125-3 genomic sequence.
+OR589765.1	185751	ENV	394	21-NOV-2023	MAG: Citrus exocortis viroid isolate Aan-Saladin genomic sequence.
+OZ557095.1	2732892	ENV	2181	15-SEP-2026	Oyster-associated RNA virus (ORV) 472 genomic RNA sequence.
+OZ557135.1	2732892	ENV	2824	15-SEP-2026	Oyster-associated RNA virus (ORV) 520 genomic RNA sequence.
+OZ557136.1	2732892	ENV	1351	15-SEP-2026	Oyster-associated RNA virus (ORV) 522 genomic RNA sequence.
+OZ557140.1	2732892	ENV	2027	15-SEP-2026	Oyster-associated RNA virus (ORV) 526 genomic RNA sequence.
+PE053582.1	185752	PAT	333	04-AUG-2023	KR 1020220097982-A/7: METHOD FOR THE PRODUCTION OF DOUBLE-STRANDED RNA.
+PE053583.1	185752	PAT	247	04-AUG-2023	KR 1020220097982-A/8: METHOD FOR THE PRODUCTION OF DOUBLE-STRANDED RNA.
+PE053584.1	185752	PAT	399	04-AUG-2023	KR 1020220097982-A/9: METHOD FOR THE PRODUCTION OF DOUBLE-STRANDED RNA.
+PE053585.1	185752	PAT	337	04-AUG-2023	KR 1020220097982-A/10: METHOD FOR THE PRODUCTION OF DOUBLE-STRANDED RNA.
+PE053586.1	185752	PAT	386	04-AUG-2023	KR 1020220097982-A/11: METHOD FOR THE PRODUCTION OF DOUBLE-STRANDED RNA.
+PP626375.1	2732892	ENV	5292	10-AUG-2026	MAG: Heterobasidion mitovirus 4 RNA-dependent RNA polymerase gene, complete cds.
+PP626376.1	2732892	ENV	3715	10-AUG-2026	MAG: Heterobasidion mitovirus 5 RNA-dependent RNA polymerase gene, complete cds.
+PP626377.1	2732892	ENV	3521	10-AUG-2026	MAG: Heterobasidion mitovirus 6 RNA-dependent RNA polymerase gene, complete cds.
+PP626378.1	2732892	ENV	4314	10-AUG-2026	MAG: Heterobasidion mitovirus 7 RNA-dependent RNA polymerase and hypothetical protein genes, complete cds.
+PP744446.1	3151679	ENV	4754	10-AUG-2026	MAG: Heterobasidion ambi-like virus 1 isolate BIH1 genomic sequence.
+PP744447.1	3151679	ENV	4286	10-AUG-2026	MAG: Heterobasidion ambi-like virus 2 isolate BIH1 genomic sequence.
+PV585604.1	2732892	ENV	2757	21-DEC-2025	MAG: Egypt mitovirus-like virus 1 isolate Aswan_CPC_Pool2, complete genome.
+PV585605.1	2732892	ENV	2520	21-DEC-2025	MAG: Egypt mitovirus-like virus 2 isolate Aswan_CPC_Pool2, complete genome.
+PV806527.1	2732892	ENV	3447	01-JUL-2026	MAG: Guiyang mito-like virus 11 isolate Stamford, partial genome.
+PV806528.1	2732892	ENV	3445	01-JUL-2026	MAG: Mitovirus sp. isolate Stamford, partial genome.
+PX098673.1	2732892	ENV	2613	14-DEC-2025	MAG: Mitoviridae sp. isolate MR644-18E/641 genomic sequence.
+PX098674.1	2732892	ENV	2053	14-DEC-2025	MAG: Mitoviridae sp. isolate MR644-18E/1060 genomic sequence.
+PX098675.1	2732892	ENV	1947	14-DEC-2025	MAG: Mitoviridae sp. isolate MR644-18E/1194 genomic sequence.
+PX098676.1	2732892	ENV	1866	14-DEC-2025	MAG: Mitoviridae sp. isolate MR644-18E/1292 genomic sequence.
+PX098677.1	2732892	ENV	1701	14-DEC-2025	MAG: Mitoviridae sp. isolate MR644-18E/1564 genomic sequence.
+PX098678.1	2732892	ENV	2048	14-DEC-2025	MAG: Mitoviridae sp. isolate MR233-17E/9051 genomic sequence.
+PX098679.1	2732892	ENV	2157	14-DEC-2025	MAG: Mitoviridae sp. isolate MR233-17E/8196 genomic sequence.
+PX098680.1	2732892	ENV	1981	14-DEC-2025	MAG: Mitoviridae sp. isolate MR233-17E/9684 genomic sequence.
+PX098681.1	2732892	ENV	1807	14-DEC-2025	MAG: Mitoviridae sp. isolate MR233-17E/11616 genomic sequence.
+PX098682.1	2732892	ENV	1945	14-DEC-2025	MAG: Mitoviridae sp. isolate MR233-17E/15311 genomic sequence.
+PX098683.1	2732892	ENV	1694	14-DEC-2025	MAG: Mitoviridae sp. isolate MR233-17E/15960 genomic sequence.
+PX098684.1	2732892	ENV	2176	14-DEC-2025	MAG: Mitoviridae sp. isolate MR233-17E/18235 genomic sequence.
+PX098685.1	2732892	ENV	1124	14-DEC-2025	MAG: Mitoviridae sp. isolate MR233-17E/30091 genomic sequence.
+PX516901.1	2732892	VRL	3167	18-JAN-2026	Morchella mitovirus 1 isolate ANK VIR 135, complete genome.
+PX620811.1	2732892	VRL	3837	27-DEC-2025	Rhizoctonia solani mitovirus caf1 isolate 22533 RNA-dependent RNA polymerase gene, complete cds.
+PX620812.1	2732892	VRL	4455	27-DEC-2025	Rhizoctonia solani mitovirus caf2 isolate DN11897 RNA-dependent RNA polymerase gene, complete cds.
+PX620813.1	2732892	VRL	2085	27-DEC-2025	Mortierella alpina mitovirus 1 isolate DN115 RNA-dependent RNA polymerase gene, partial cds.
+PX620814.1	2732892	VRL	2562	27-DEC-2025	Mortierella alpina mitovirus 2 isolate 10395 RNA-dependent RNA polymerase gene, complete cds.
+PX620816.1	2732892	VRL	2382	27-DEC-2025	Fusarium equiseti mitovirus 2 isolate 3922 RNA-dependent RNA polymerase-like gene, complete sequence.
+PX620817.1	2732892	VRL	2645	27-DEC-2025	Fusarium equiseti mitovirus 3 isolate DN449 RNA-dependent RNA polymerase-like gene, complete sequence.
+PX620819.1	2732892	VRL	2716	27-DEC-2025	Fusarium avenacea mitovirus 1 isolate 6825 RNA-dependent RNA polymerase-like gene, complete sequence.
+PX620820.1	2732892	VRL	2479	27-DEC-2025	Trichothecium roseum mitovirus 1 isolate 2738 RNA-dependent RNA polymerase-like gene, complete sequence.
+PX620821.1	2732892	VRL	2753	27-DEC-2025	Trichothecium roseum mitovirus 2 isolate DN534 RNA-dependent RNA polymerase-like gene, complete sequence.
+PX620822.1	2732892	VRL	2456	27-DEC-2025	Trichothecium roseum mitovirus 3 isolate DN697 RNA-dependent RNA polymerase-like gene, complete sequence.
+PX620866.1	3151679,3479681	VRL	4817	27-DEC-2025	Rhizoctonia solani ambivirus caf1 isolate DN1566 ORFB-segment1 and ORFB-segment2 genes, complete cds; and RNA-dependent RNA polymerase partial gene, partial cds.
+PX620867.1	3151679,3479681	VRL	4508	27-DEC-2025	Rhizoctonia solani ambivirus caf2 isolate DN2685 RNA-dependent RNA polymerase gene, partial cds.
+PX680581.1	2732892	VRL	1674	25-JAN-2026	Ceratobasidium mitovirus 6 isolate CeMV6-4-4961 RNA-dependent RNA polymerase gene, partial cds.
+PX680582.1	2732892	VRL	1800	25-JAN-2026	Ceratobasidium mitovirus 8 isolate CeMV8-6-9604 RNA-dependent RNA polymerase gene, partial cds.
+PX730086.1	2732892	ENV	3191	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_31703 genomic sequence.
+PX730088.1	2732892	ENV	2610	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_34070 genomic sequence.
+PX730091.1	2732892	ENV	1440	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_37850 genomic sequence.
+PX730095.1	2732892	ENV	2512	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_45543 genomic sequence.
+PX730102.1	2732892	ENV	1149	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_54128 genomic sequence.
+PX730106.1	2732892	ENV	2519	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_58678 genomic sequence.
+PX730115.1	2732892	ENV	2694	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_73355 genomic sequence.
+PX730119.1	2732892	ENV	2804	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_76560 genomic sequence.
+PX730122.1	2732892	ENV	3478	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_78255 genomic sequence.
+PX730130.1	2732892	ENV	2811	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_82688 genomic sequence.
+PX730135.1	2732892	ENV	2137	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_84018 genomic sequence.
+PX730139.1	2732892	ENV	1811	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_93469 genomic sequence.
+PX730145.1	2732892	ENV	2803	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_99425 genomic sequence.
+PX730158.1	2732892	ENV	2838	19-JAN-2026	MAG: Mitoviridae isolate C0A_k141_122259 genomic sequence.
+PX730179.1	2732892	ENV	2602	19-JAN-2026	MAG: Mitoviridae isolate C0B_k141_21486 genomic sequence.
+PX730187.1	2732892	ENV	1864	19-JAN-2026	MAG: Mitoviridae isolate C0B_k141_39355 genomic sequence.
+PX730197.1	2732892	ENV	1271	19-JAN-2026	MAG: Mitoviridae isolate C0B_k141_53582 genomic sequence.
+PX730203.1	2732892	ENV	2135	19-JAN-2026	MAG: Mitoviridae isolate C0B_k141_60790 genomic sequence.
+PX730204.1	2732892	ENV	1487	19-JAN-2026	MAG: Mitoviridae isolate C0B_k141_62760 genomic sequence.
+PX730219.1	2732892	ENV	2441	19-JAN-2026	MAG: Mitoviridae isolate C0B_k141_90770 genomic sequence.
+PX730222.1	2732892	ENV	1700	19-JAN-2026	MAG: Mitoviridae isolate C0B_k141_97134 genomic sequence.
+PX730237.1	2732892	ENV	1055	19-JAN-2026	MAG: Mitoviridae isolate C5A_k141_22114 genomic sequence.
+PX730263.1	2732892	ENV	1070	19-JAN-2026	MAG: Mitoviridae isolate C5A_k141_73531 genomic sequence.
+PX730269.1	2732892	ENV	2219	19-JAN-2026	MAG: Mitoviridae isolate C5A_k141_94865 genomic sequence.
+PX730275.1	2732892	ENV	3226	19-JAN-2026	MAG: Mitoviridae isolate C5A_k141_109670 genomic sequence.
+PX730278.1	2732892	ENV	1864	19-JAN-2026	MAG: Mitoviridae isolate C5B_k141_13336 genomic sequence.
+PX730283.1	2732892	ENV	1996	19-JAN-2026	MAG: Mitoviridae isolate C5B_k141_21856 genomic sequence.
+PX730293.1	2732892	ENV	1207	19-JAN-2026	MAG: Mitoviridae isolate C5B_k141_53030 genomic sequence.
+PX730295.1	2732892	ENV	2194	19-JAN-2026	MAG: Mitoviridae isolate C5B_k141_57773 genomic sequence.
+PX730297.1	2732892	ENV	4111	19-JAN-2026	MAG: Mitoviridae isolate C5B_k141_59914 genomic sequence.
+PX730320.1	2732892	ENV	1864	19-JAN-2026	MAG: Mitoviridae isolate C10A_k141_16399 genomic sequence.
+PX730323.1	2732892	ENV	2213	19-JAN-2026	MAG: Mitoviridae isolate C10A_k141_24231 genomic sequence.
+PX730325.1	2732892	ENV	3779	19-JAN-2026	MAG: Mitoviridae isolate C10A_k141_28470 genomic sequence.
+PX730335.1	2732892	ENV	1550	19-JAN-2026	MAG: Mitoviridae isolate C10A_k141_44332 genomic sequence.
+PX730351.1	2732892	ENV	1270	19-JAN-2026	MAG: Mitoviridae isolate C10A_k141_89926 genomic sequence.
+PX730356.1	2732892	ENV	4279	19-JAN-2026	MAG: Mitoviridae isolate C10A_k141_105961 genomic sequence.
+PX730358.1	2732892	ENV	3121	19-JAN-2026	MAG: Mitoviridae isolate C10A_k141_109653 genomic sequence.
+PX730369.1	2732892	ENV	1869	19-JAN-2026	MAG: Mitoviridae isolate C10B_k141_633 genomic sequence.
+PX730374.1	2732892	ENV	1295	19-JAN-2026	MAG: Mitoviridae isolate C10B_k141_16224 genomic sequence.
+PX730381.1	2732892	ENV	1754	19-JAN-2026	MAG: Mitoviridae isolate C10B_k141_37141 genomic sequence.
+PX730390.1	2732892	ENV	1077	19-JAN-2026	MAG: Mitoviridae isolate C10B_k141_59347 genomic sequence.
+PX730402.1	2732892	ENV	2010	19-JAN-2026	MAG: Mitoviridae isolate C10B_k141_88486 genomic sequence.
+PX730412.1	2732892	ENV	1535	19-JAN-2026	MAG: Mitoviridae isolate C10B_k141_125158 genomic sequence.
+PX730425.1	2732892	ENV	1229	19-JAN-2026	MAG: Mitoviridae isolate C15A_k141_27997 genomic sequence.
+PX730427.1	2732892	ENV	1391	19-JAN-2026	MAG: Mitoviridae isolate C15A_k141_31946 genomic sequence.
+PX730440.1	2732892	ENV	2182	19-JAN-2026	MAG: Mitoviridae isolate C15A_k141_71488 genomic sequence.
+PX730452.1	2732892	ENV	1747	19-JAN-2026	MAG: Mitoviridae isolate C15A_k141_99135 genomic sequence.
+PX730463.1	2732892	ENV	1078	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_5616 genomic sequence.
+PX730465.1	2732892	ENV	1453	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_13125 genomic sequence.
+PX730467.1	2732892	ENV	2852	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_21172 genomic sequence.
+PX730473.1	2732892	ENV	1720	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_40433 genomic sequence.
+PX730474.1	2732892	ENV	2697	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_41128 genomic sequence.
+PX730481.1	2732892	ENV	2692	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_54200 genomic sequence.
+PX730483.1	2732892	ENV	1607	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_64545 genomic sequence.
+PX730486.1	2732892	ENV	1745	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_75893 genomic sequence.
+PX730490.1	2732892	ENV	3727	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_90789 genomic sequence.
+PX730495.1	2732892	ENV	1192	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_109185 genomic sequence.
+PX730496.1	2732892	ENV	1370	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_113014 genomic sequence.
+PX730498.1	2732892	ENV	2508	19-JAN-2026	MAG: Mitoviridae isolate C15B_k141_117849 genomic sequence.
+PX730500.1	2732892	ENV	1696	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_3679 genomic sequence.
+PX730502.1	2732892	ENV	1549	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_5690 genomic sequence.
+PX730504.1	2732892	ENV	2092	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_18177 genomic sequence.
+PX730505.1	2732892	ENV	2564	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_18951 genomic sequence.
+PX730507.1	2732892	ENV	3503	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_30553 genomic sequence.
+PX730508.1	2732892	ENV	1097	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_35196 genomic sequence.
+PX730509.1	2732892	ENV	3169	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_40853 genomic sequence.
+PX730511.1	2732892	ENV	1455	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_46373 genomic sequence.
+PX730513.1	2732892	ENV	1123	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_53360 genomic sequence.
+PX730514.1	2732892	ENV	1603	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_55837 genomic sequence.
+PX730518.1	2732892	ENV	1885	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_66769 genomic sequence.
+PX730523.1	2732892	ENV	4956	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_72788 genomic sequence.
+PX730524.1	2732892	ENV	2080	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_73686 genomic sequence.
+PX730529.1	2732892	ENV	3314	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_98287 genomic sequence.
+PX730530.1	2732892	ENV	1147	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_100660 genomic sequence.
+PX730535.1	2732892	ENV	3577	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_112058 genomic sequence.
+PX730540.1	2732892	ENV	3228	19-JAN-2026	MAG: Mitoviridae isolate E0A_k141_117972 genomic sequence.
+PX730541.1	2732892	ENV	3395	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_58 genomic sequence.
+PX730542.1	2732892	ENV	1215	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_1737 genomic sequence.
+PX730547.1	2732892	ENV	2597	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_17023 genomic sequence.
+PX730548.1	2732892	ENV	3352	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_17975 genomic sequence.
+PX730549.1	2732892	ENV	1793	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_18245 genomic sequence.
+PX730550.1	2732892	ENV	1831	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_20444 genomic sequence.
+PX730551.1	2732892	ENV	1518	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_23037 genomic sequence.
+PX730555.1	2732892	ENV	1894	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_24759 genomic sequence.
+PX730556.1	2732892	ENV	3393	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_26515 genomic sequence.
+PX730557.1	2732892	ENV	3162	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_28201 genomic sequence.
+PX730558.1	2732892	ENV	2525	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_31284 genomic sequence.
+PX730561.1	2732892	ENV	1619	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_44526 genomic sequence.
+PX730565.1	2732892	ENV	1331	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_53910 genomic sequence.
+PX730567.1	2732892	ENV	1141	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_56365 genomic sequence.
+PX730573.1	2732892	ENV	3096	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_65717 genomic sequence.
+PX730574.1	2732892	ENV	1619	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_66603 genomic sequence.
+PX730575.1	2732892	ENV	1092	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_67340 genomic sequence.
+PX730579.1	2732892	ENV	3344	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_74099 genomic sequence.
+PX730580.1	2732892	ENV	1020	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_76492 genomic sequence.
+PX730581.1	2732892	ENV	2584	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_78560 genomic sequence.
+PX730582.1	2732892	ENV	3061	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_86179 genomic sequence.
+PX730588.1	2732892	ENV	1250	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_91727 genomic sequence.
+PX730589.1	2732892	ENV	1983	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_93025 genomic sequence.
+PX730590.1	2732892	ENV	2893	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_94861 genomic sequence.
+PX730591.1	2732892	ENV	3388	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_95722 genomic sequence.
+PX730596.1	2732892	ENV	3480	19-JAN-2026	MAG: Mitoviridae isolate E0B_k141_114411 genomic sequence.
+PX730606.1	2732892	ENV	1344	19-JAN-2026	MAG: Mitoviridae isolate E5A_k141_23161 genomic sequence.
+PX730610.1	2732892	ENV	2555	19-JAN-2026	MAG: Mitoviridae isolate E5A_k141_32621 genomic sequence.
+PX730611.1	2732892	ENV	1140	19-JAN-2026	MAG: Mitoviridae isolate E5A_k141_33402 genomic sequence.
+PX730613.1	2732892	ENV	1997	19-JAN-2026	MAG: Mitoviridae isolate E5A_k141_40528 genomic sequence.
+PX730625.1	2732892	ENV	1187	19-JAN-2026	MAG: Mitoviridae isolate E5A_k141_74911 genomic sequence.
+PX730638.1	2732892	ENV	2550	19-JAN-2026	MAG: Mitoviridae isolate E5B_k141_7416 genomic sequence.
+PX730641.1	2732892	ENV	2648	19-JAN-2026	MAG: Mitoviridae isolate E5B_k141_18193 genomic sequence.
+PX730644.1	2732892	ENV	3599	19-JAN-2026	MAG: Mitoviridae isolate E5B_k141_26863 genomic sequence.
+PX730646.1	2732892	ENV	1713	19-JAN-2026	MAG: Mitoviridae isolate E5B_k141_27678 genomic sequence.
+PX730650.1	2732892	ENV	3570	19-JAN-2026	MAG: Mitoviridae isolate E5B_k141_36781 genomic sequence.
+PX730651.1	2732892	ENV	1476	19-JAN-2026	MAG: Mitoviridae isolate E5B_k141_42393 genomic sequence.
+PX730659.1	2732892	ENV	3043	19-JAN-2026	MAG: Mitoviridae isolate E5B_k141_53805 genomic sequence.
+PX730661.1	2732892	ENV	3126	19-JAN-2026	MAG: Mitoviridae isolate E5B_k141_58668 genomic sequence.
+PX730672.1	2732892	ENV	1571	19-JAN-2026	MAG: Mitoviridae isolate E5B_k141_91673 genomic sequence.
+PX730676.1	2732892	ENV	2129	19-JAN-2026	MAG: Mitoviridae isolate E5B_k141_97845 genomic sequence.
+PX730695.1	2732892	ENV	1746	19-JAN-2026	MAG: Mitoviridae isolate E10A_k141_41755 genomic sequence.
+PX730697.1	2732892	ENV	2551	19-JAN-2026	MAG: Mitoviridae isolate E10A_k141_46555 genomic sequence.
+PX730709.1	2732892	ENV	1450	19-JAN-2026	MAG: Mitoviridae isolate E10A_k141_67752 genomic sequence.
+PX730710.1	2732892	ENV	1154	19-JAN-2026	MAG: Mitoviridae isolate E10A_k141_83106 genomic sequence.
+PX730713.1	2732892	ENV	1272	19-JAN-2026	MAG: Mitoviridae isolate E10A_k141_102530 genomic sequence.
+PX730728.1	2732892	ENV	1757	19-JAN-2026	MAG: Mitoviridae isolate E10B_k141_30905 genomic sequence.
+PX730730.1	2732892	ENV	1631	19-JAN-2026	MAG: Mitoviridae isolate E10B_k141_33288 genomic sequence.
+PX730735.1	2732892	ENV	1102	19-JAN-2026	MAG: Mitoviridae isolate E10B_k141_45537 genomic sequence.
+PX730736.1	2732892	ENV	1306	19-JAN-2026	MAG: Mitoviridae isolate E10B_k141_55356 genomic sequence.
+PX730742.1	2732892	ENV	2149	19-JAN-2026	MAG: Mitoviridae isolate E10B_k141_92836 genomic sequence.
+PX730743.1	2732892	ENV	1047	19-JAN-2026	MAG: Mitoviridae isolate E10B_k141_97016 genomic sequence.
+PX730746.1	2732892	ENV	3668	19-JAN-2026	MAG: Mitoviridae isolate E10B_k141_108090 genomic sequence.
+PX730750.1	2732892	ENV	3960	19-JAN-2026	MAG: Mitoviridae isolate E10B_k141_127524 genomic sequence.
+PX730766.1	2732892	ENV	1452	19-JAN-2026	MAG: Mitoviridae isolate E15A_k141_33266 genomic sequence.
+PX730773.1	2732892	ENV	1003	19-JAN-2026	MAG: Mitoviridae isolate E15A_k141_49427 genomic sequence.
+PX730774.1	2732892	ENV	1051	19-JAN-2026	MAG: Mitoviridae isolate E15A_k141_49639 genomic sequence.
+PX730780.1	2732892	ENV	1679	19-JAN-2026	MAG: Mitoviridae isolate E15A_k141_60749 genomic sequence.
+PX730788.1	2732892	ENV	1366	19-JAN-2026	MAG: Mitoviridae isolate E15A_k141_91747 genomic sequence.
+PX730802.1	2732892	ENV	3280	19-JAN-2026	MAG: Mitoviridae isolate E15A_k141_130055 genomic sequence.
+PX730810.1	2732892	ENV	1001	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_25588 genomic sequence.
+PX730814.1	2732892	ENV	1697	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_31665 genomic sequence.
+PX730818.1	2732892	ENV	1122	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_38822 genomic sequence.
+PX730822.1	2732892	ENV	3153	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_53406 genomic sequence.
+PX730823.1	2732892	ENV	2930	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_57019 genomic sequence.
+PX730824.1	2732892	ENV	2626	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_67657 genomic sequence.
+PX730827.1	2732892	ENV	1059	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_75400 genomic sequence.
+PX730828.1	2732892	ENV	1480	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_77207 genomic sequence.
+PX730834.1	2732892	ENV	2928	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_122087 genomic sequence.
+PX730835.1	2732892	ENV	3096	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_125036 genomic sequence.
+PX730836.1	2732892	ENV	2983	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_126043 genomic sequence.
+PX730837.1	2732892	ENV	2911	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_128186 genomic sequence.
+PX730843.1	2732892	ENV	2716	19-JAN-2026	MAG: Mitoviridae isolate E15B_k141_141009 genomic sequence.
+PX730849.1	2732892	ENV	2514	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_15505 genomic sequence.
+PX730853.1	2732892	ENV	2424	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_27653 genomic sequence.
+PX730855.1	2732892	ENV	3481	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_42120 genomic sequence.
+PX730859.1	2732892	ENV	1556	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_52077 genomic sequence.
+PX730860.1	2732892	ENV	1154	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_58496 genomic sequence.
+PX730862.1	2732892	ENV	2168	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_68273 genomic sequence.
+PX730868.1	2732892	ENV	1811	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_108091 genomic sequence.
+PX730869.1	2732892	ENV	2820	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_112790 genomic sequence.
+PX730870.1	2732892	ENV	2417	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_120947 genomic sequence.
+PX730871.1	2732892	ENV	3733	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_123075 genomic sequence.
+PX730873.1	2732892	ENV	2320	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_133163 genomic sequence.
+PX730891.1	2732892	ENV	2360	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_251565 genomic sequence.
+PX730898.1	2732892	ENV	1525	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_283040 genomic sequence.
+PX730912.1	2732892	ENV	2603	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_350636 genomic sequence.
+PX730916.1	2732892	ENV	1483	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_376108 genomic sequence.
+PX730917.1	2732892	ENV	3352	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_380154 genomic sequence.
+PX730936.1	2732892	ENV	2591	19-JAN-2026	MAG: Mitoviridae isolate L2A_k141_508601 genomic sequence.
+PX730940.1	2732892	ENV	3716	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_14690 genomic sequence.
+PX730941.1	2732892	ENV	1849	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_21923 genomic sequence.
+PX730943.1	2732892	ENV	2894	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_53314 genomic sequence.
+PX730944.1	2732892	ENV	2939	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_59437 genomic sequence.
+PX730946.1	2732892	ENV	2424	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_62808 genomic sequence.
+PX730948.1	2732892	ENV	1557	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_85576 genomic sequence.
+PX730951.1	2732892	ENV	2624	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_121108 genomic sequence.
+PX730952.1	2732892	ENV	2729	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_127959 genomic sequence.
+PX730954.1	2732892	ENV	1351	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_142537 genomic sequence.
+PX730955.1	2732892	ENV	1879	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_142881 genomic sequence.
+PX730956.1	2732892	ENV	2080	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_149400 genomic sequence.
+PX730958.1	2732892	ENV	1081	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_174308 genomic sequence.
+PX730961.1	2732892	ENV	2513	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_195224 genomic sequence.
+PX730962.1	2732892	ENV	1644	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_195688 genomic sequence.
+PX730966.1	2732892	ENV	1623	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_291691 genomic sequence.
+PX730967.1	2732892	ENV	3442	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_316966 genomic sequence.
+PX730968.1	2732892	ENV	1150	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_318516 genomic sequence.
+PX730972.1	2732892	ENV	2706	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_367534 genomic sequence.
+PX730975.1	2732892	ENV	1938	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_393593 genomic sequence.
+PX730976.1	2732892	ENV	1521	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_397599 genomic sequence.
+PX730979.1	2732892	ENV	3270	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_434607 genomic sequence.
+PX730982.1	2732892	ENV	1708	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_480801 genomic sequence.
+PX730984.1	2732892	ENV	4906	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_516286 genomic sequence.
+PX730985.1	2732892	ENV	1871	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_520276 genomic sequence.
+PX730986.1	2732892	ENV	1733	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_532562 genomic sequence.
+PX730987.1	2732892	ENV	1469	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_539174 genomic sequence.
+PX730989.1	2732892	ENV	1860	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_545003 genomic sequence.
+PX730990.1	2732892	ENV	1400	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_568234 genomic sequence.
+PX730991.1	2732892	ENV	1056	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_570676 genomic sequence.
+PX730995.1	2732892	ENV	2413	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_602369 genomic sequence.
+PX730996.1	2732892	ENV	2944	19-JAN-2026	MAG: Mitoviridae isolate L2B_k141_608053 genomic sequence.
+PX730997.1	2732892	ENV	1667	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_5164 genomic sequence.
+PX730999.1	2732892	ENV	2443	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_29020 genomic sequence.
+PX731000.1	2732892	ENV	3467	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_30053 genomic sequence.
+PX731003.1	2732892	ENV	3746	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_61551 genomic sequence.
+PX731004.1	2732892	ENV	2396	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_71445 genomic sequence.
+PX731005.1	2732892	ENV	2403	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_72264 genomic sequence.
+PX731007.1	2732892	ENV	1274	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_83322 genomic sequence.
+PX731008.1	2732892	ENV	1619	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_95254 genomic sequence.
+PX731010.1	2732892	ENV	1069	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_100803 genomic sequence.
+PX731011.1	2732892	ENV	2943	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_103586 genomic sequence.
+PX731012.1	2732892	ENV	2681	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_107289 genomic sequence.
+PX731013.1	2732892	ENV	1221	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_133823 genomic sequence.
+PX731015.1	2732892	ENV	1262	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_165526 genomic sequence.
+PX731019.1	2732892	ENV	2792	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_201092 genomic sequence.
+PX731020.1	2732892	ENV	1078	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_205770 genomic sequence.
+PX731021.1	2732892	ENV	2582	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_208192 genomic sequence.
+PX731022.1	2732892	ENV	2998	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_222137 genomic sequence.
+PX731026.1	2732892	ENV	2740	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_226643 genomic sequence.
+PX731027.1	2732892	ENV	1247	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_229536 genomic sequence.
+PX731030.1	2732892	ENV	2262	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_307764 genomic sequence.
+PX731035.1	2732892	ENV	2335	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_355054 genomic sequence.
+PX731036.1	2732892	ENV	1380	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_363569 genomic sequence.
+PX731037.1	2732892	ENV	2496	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_364122 genomic sequence.
+PX731039.1	2732892	ENV	2662	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_373330 genomic sequence.
+PX731040.1	2732892	ENV	2952	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_378221 genomic sequence.
+PX731042.1	2732892	ENV	2678	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_390081 genomic sequence.
+PX731044.1	2732892	ENV	1463	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_413823 genomic sequence.
+PX731046.1	2732892	ENV	2916	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_429764 genomic sequence.
+PX731047.1	2732892	ENV	2727	19-JAN-2026	MAG: Mitoviridae isolate L4A_k141_429820 genomic sequence.
+PX731051.1	2732892	ENV	1057	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_38396 genomic sequence.
+PX731053.1	2732892	ENV	1159	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_52995 genomic sequence.
+PX731054.1	2732892	ENV	1662	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_53529 genomic sequence.
+PX731055.1	2732892	ENV	2368	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_68389 genomic sequence.
+PX731056.1	2732892	ENV	1199	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_73906 genomic sequence.
+PX731057.1	2732892	ENV	1604	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_80007 genomic sequence.
+PX731058.1	2732892	ENV	3118	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_85073 genomic sequence.
+PX731059.1	2732892	ENV	1230	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_93884 genomic sequence.
+PX731061.1	2732892	ENV	2854	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_134949 genomic sequence.
+PX731065.1	2732892	ENV	2762	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_172637 genomic sequence.
+PX731067.1	2732892	ENV	1297	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_187194 genomic sequence.
+PX731072.1	2732892	ENV	2333	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_221638 genomic sequence.
+PX731074.1	2732892	ENV	3102	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_232237 genomic sequence.
+PX731080.1	2732892	ENV	1111	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_333391 genomic sequence.
+PX731081.1	2732892	ENV	2506	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_337265 genomic sequence.
+PX731083.1	2732892	ENV	2685	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_389184 genomic sequence.
+PX731085.1	2732892	ENV	3403	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_413045 genomic sequence.
+PX731089.1	2732892	ENV	2733	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_434299 genomic sequence.
+PX731091.1	2732892	ENV	2969	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_455590 genomic sequence.
+PX731092.1	2732892	ENV	1748	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_468109 genomic sequence.
+PX731094.1	2732892	ENV	2431	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_471242 genomic sequence.
+PX731098.1	2732892	ENV	2034	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_494389 genomic sequence.
+PX731106.1	2732892	ENV	1173	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_535672 genomic sequence.
+PX731107.1	2732892	ENV	3419	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_543809 genomic sequence.
+PX731108.1	2732892	ENV	3971	19-JAN-2026	MAG: Mitoviridae isolate L4B_k141_549661 genomic sequence.
+PX731115.1	2732892	ENV	1585	19-JAN-2026	MAG: Mitoviridae isolate L8A_k141_15268 genomic sequence.
+PX731122.1	2732892	ENV	1879	19-JAN-2026	MAG: Mitoviridae isolate L8A_k141_71936 genomic sequence.
+PX731126.1	2732892	ENV	3212	19-JAN-2026	MAG: Mitoviridae isolate L8A_k141_87885 genomic sequence.
+PX731127.1	2732892	ENV	1178	19-JAN-2026	MAG: Mitoviridae isolate L8A_k141_118759 genomic sequence.
+PX731131.1	2732892	ENV	2555	19-JAN-2026	MAG: Mitoviridae isolate L8A_k141_134538 genomic sequence.
+PX731134.1	2732892	ENV	2732	19-JAN-2026	MAG: Mitoviridae isolate L8A_k141_164977 genomic sequence.
+PX731141.1	2732892	ENV	3209	19-JAN-2026	MAG: Mitoviridae isolate L8A_k141_205753 genomic sequence.
+PX731145.1	2732892	ENV	3131	19-JAN-2026	MAG: Mitoviridae isolate L8A_k141_233345 genomic sequence.
+PX731157.1	2732892	ENV	1351	19-JAN-2026	MAG: Mitoviridae isolate L8A_k141_317735 genomic sequence.
+PX731161.1	2732892	ENV	2471	19-JAN-2026	MAG: Mitoviridae isolate L8A_k141_329532 genomic sequence.
+PX731168.1	2732892	ENV	1225	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_48085 genomic sequence.
+PX731169.1	2732892	ENV	2290	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_56241 genomic sequence.
+PX731174.1	2732892	ENV	4176	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_191142 genomic sequence.
+PX731175.1	2732892	ENV	3133	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_196119 genomic sequence.
+PX731178.1	2732892	ENV	2333	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_227641 genomic sequence.
+PX731179.1	2732892	ENV	1678	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_233718 genomic sequence.
+PX731180.1	2732892	ENV	3173	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_259550 genomic sequence.
+PX731182.1	2732892	ENV	1007	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_274627 genomic sequence.
+PX731185.1	2732892	ENV	1900	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_332697 genomic sequence.
+PX731186.1	2732892	ENV	2683	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_358951 genomic sequence.
+PX731187.1	2732892	ENV	3798	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_365450 genomic sequence.
+PX731191.1	2732892	ENV	2151	19-JAN-2026	MAG: Mitoviridae isolate L8B_k141_417084 genomic sequence.
+PX731192.1	2732892	ENV	2742	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_15040 genomic sequence.
+PX731194.1	2732892	ENV	1017	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_91443 genomic sequence.
+PX731196.1	2732892	ENV	1001	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_112257 genomic sequence.
+PX731198.1	2732892	ENV	3823	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_154979 genomic sequence.
+PX731199.1	2732892	ENV	2583	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_213028 genomic sequence.
+PX731202.1	2732892	ENV	1043	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_347743 genomic sequence.
+PX731203.1	2732892	ENV	1213	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_350783 genomic sequence.
+PX731206.1	2732892	ENV	1074	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_387174 genomic sequence.
+PX731207.1	2732892	ENV	2319	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_397530 genomic sequence.
+PX731208.1	2732892	ENV	1074	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_417998 genomic sequence.
+PX731209.1	2732892	ENV	2913	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_426157 genomic sequence.
+PX731210.1	2732892	ENV	2158	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_444274 genomic sequence.
+PX731218.1	2732892	ENV	2835	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_517627 genomic sequence.
+PX731219.1	2732892	ENV	1806	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_518666 genomic sequence.
+PX731222.1	2732892	ENV	1090	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_552561 genomic sequence.
+PX731223.1	2732892	ENV	1103	19-JAN-2026	MAG: Mitoviridae isolate L12A_k141_574327 genomic sequence.
+PX731228.1	2732892	ENV	1070	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_50041 genomic sequence.
+PX731229.1	2732892	ENV	2230	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_54649 genomic sequence.
+PX731230.1	2732892	ENV	2677	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_69149 genomic sequence.
+PX731233.1	2732892	ENV	1555	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_116089 genomic sequence.
+PX731234.1	2732892	ENV	3105	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_121888 genomic sequence.
+PX731238.1	2732892	ENV	1501	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_222130 genomic sequence.
+PX731239.1	2732892	ENV	3139	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_263702 genomic sequence.
+PX731240.1	2732892	ENV	2988	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_279445 genomic sequence.
+PX731241.1	2732892	ENV	1354	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_283020 genomic sequence.
+PX731244.1	2732892	ENV	1676	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_328781 genomic sequence.
+PX731247.1	2732892	ENV	2418	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_364539 genomic sequence.
+PX731250.1	2732892	ENV	1504	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_399775 genomic sequence.
+PX731251.1	2732892	ENV	2961	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_435715 genomic sequence.
+PX731252.1	2732892	ENV	1873	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_438011 genomic sequence.
+PX731256.1	2732892	ENV	1860	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_469241 genomic sequence.
+PX731257.1	2732892	ENV	1666	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_473022 genomic sequence.
+PX731259.1	2732892	ENV	3109	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_504972 genomic sequence.
+PX731262.1	2732892	ENV	3342	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_580155 genomic sequence.
+PX731263.1	2732892	ENV	1147	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_602878 genomic sequence.
+PX731264.1	2732892	ENV	3143	19-JAN-2026	MAG: Mitoviridae isolate L12B_k141_616158 genomic sequence.
+PX731274.1	2732892	ENV	3126	19-JAN-2026	MAG: Mitoviridae isolate T0A_k141_35052 genomic sequence.
+PX731276.1	2732892	ENV	4811	19-JAN-2026	MAG: Mitoviridae isolate T0A_k141_46713 genomic sequence.
+PX731286.1	2732892	ENV	1258	19-JAN-2026	MAG: Mitoviridae isolate T0A_k141_74860 genomic sequence.
+PX731300.1	2732892	ENV	4483	19-JAN-2026	MAG: Mitoviridae isolate T0A_k141_140218 genomic sequence.
+PX731307.1	2732892	ENV	2333	19-JAN-2026	MAG: Mitoviridae isolate T0B_k141_19978 genomic sequence.
+PX731309.1	2732892	ENV	1137	19-JAN-2026	MAG: Mitoviridae isolate T0B_k141_26575 genomic sequence.
+PX731317.1	2732892	ENV	2310	19-JAN-2026	MAG: Mitoviridae isolate T0B_k141_58278 genomic sequence.
+PX731334.1	2732892	ENV	2558	19-JAN-2026	MAG: Mitoviridae isolate T0B_k141_112961 genomic sequence.
+PX731341.1	2732892	ENV	1781	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_33489 genomic sequence.
+PX731342.1	2732892	ENV	1567	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_35885 genomic sequence.
+PX731343.1	2732892	ENV	2279	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_38711 genomic sequence.
+PX731345.1	2732892	ENV	2492	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_45393 genomic sequence.
+PX731347.1	2732892	ENV	1250	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_47625 genomic sequence.
+PX731348.1	2732892	ENV	1399	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_51446 genomic sequence.
+PX731351.1	2732892	ENV	2319	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_64508 genomic sequence.
+PX731353.1	2732892	ENV	5026	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_72176 genomic sequence.
+PX731356.1	2732892	ENV	2108	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_84405 genomic sequence.
+PX731358.1	2732892	ENV	1380	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_93051 genomic sequence.
+PX731362.1	2732892	ENV	1218	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_97256 genomic sequence.
+PX731364.1	2732892	ENV	2030	19-JAN-2026	MAG: Mitoviridae isolate T5A_k141_104929 genomic sequence.
+PX731366.1	2732892	ENV	1136	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_5036 genomic sequence.
+PX731368.1	2732892	ENV	2245	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_10446 genomic sequence.
+PX731372.1	2732892	ENV	3716	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_19541 genomic sequence.
+PX731374.1	2732892	ENV	2652	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_24488 genomic sequence.
+PX731375.1	2732892	ENV	2480	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_24890 genomic sequence.
+PX731377.1	2732892	ENV	3536	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_26172 genomic sequence.
+PX731383.1	2732892	ENV	1627	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_54924 genomic sequence.
+PX731384.1	2732892	ENV	2388	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_55837 genomic sequence.
+PX731386.1	2732892	ENV	1680	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_56605 genomic sequence.
+PX731387.1	2732892	ENV	2438	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_58682 genomic sequence.
+PX731389.1	2732892	ENV	2977	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_66680 genomic sequence.
+PX731390.1	2732892	ENV	1432	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_66915 genomic sequence.
+PX731391.1	2732892	ENV	1234	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_67725 genomic sequence.
+PX731393.1	2732892	ENV	1496	19-JAN-2026	MAG: Mitoviridae isolate T5B_k141_68836 genomic sequence.
+PX731403.1	2732892	ENV	1298	19-JAN-2026	MAG: Mitoviridae isolate T10A_k141_24882 genomic sequence.
+PX731407.1	2732892	ENV	2628	19-JAN-2026	MAG: Mitoviridae isolate T10A_k141_45056 genomic sequence.
+PX731419.1	2732892	ENV	3300	19-JAN-2026	MAG: Mitoviridae isolate T10A_k141_112134 genomic sequence.
+PX731420.1	2732892	ENV	1134	19-JAN-2026	MAG: Mitoviridae isolate T10A_k141_112555 genomic sequence.
+PX731428.1	2732892	ENV	1180	19-JAN-2026	MAG: Mitoviridae isolate T10A_k141_133152 genomic sequence.
+PX731429.1	2732892	ENV	3238	19-JAN-2026	MAG: Mitoviridae isolate T10A_k141_133369 genomic sequence.
+PX731432.1	2732892	ENV	2208	19-JAN-2026	MAG: Mitoviridae isolate T10A_k141_156976 genomic sequence.
+PX731433.1	2732892	ENV	3564	19-JAN-2026	MAG: Mitoviridae isolate T10A_k141_158232 genomic sequence.
+PX731437.1	2732892	ENV	3305	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_38056 genomic sequence.
+PX731438.1	2732892	ENV	2228	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_43426 genomic sequence.
+PX731440.1	2732892	ENV	3405	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_44827 genomic sequence.
+PX731442.1	2732892	ENV	1616	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_48484 genomic sequence.
+PX731443.1	2732892	ENV	1426	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_55880 genomic sequence.
+PX731444.1	2732892	ENV	3786	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_58374 genomic sequence.
+PX731452.1	2732892	ENV	3342	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_83593 genomic sequence.
+PX731454.1	2732892	ENV	1265	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_86586 genomic sequence.
+PX731455.1	2732892	ENV	2163	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_91301 genomic sequence.
+PX731456.1	2732892	ENV	2330	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_96128 genomic sequence.
+PX731457.1	2732892	ENV	1977	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_100414 genomic sequence.
+PX731462.1	2732892	ENV	1009	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_112909 genomic sequence.
+PX731464.1	2732892	ENV	2710	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_127052 genomic sequence.
+PX731468.1	2732892	ENV	1532	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_133849 genomic sequence.
+PX731470.1	2732892	ENV	2585	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_139696 genomic sequence.
+PX731471.1	2732892	ENV	3342	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_139885 genomic sequence.
+PX731474.1	2732892	ENV	1014	19-JAN-2026	MAG: Mitoviridae isolate T10B_k141_148403 genomic sequence.
+PX731484.1	2732892	ENV	1001	19-JAN-2026	MAG: Mitoviridae isolate T15A_k141_39903 genomic sequence.
+PX731485.1	2732892	ENV	2750	19-JAN-2026	MAG: Mitoviridae isolate T15A_k141_45139 genomic sequence.
+PX731488.1	2732892	ENV	2783	19-JAN-2026	MAG: Mitoviridae isolate T15A_k141_52529 genomic sequence.
+PX731489.1	2732892	ENV	2084	19-JAN-2026	MAG: Mitoviridae isolate T15A_k141_57310 genomic sequence.
+PX731497.1	2732892	ENV	1607	19-JAN-2026	MAG: Mitoviridae isolate T15A_k141_136272 genomic sequence.
+PX731501.1	2732892	ENV	2240	19-JAN-2026	MAG: Mitoviridae isolate T15A_k141_160165 genomic sequence.
+PX731502.1	2732892	ENV	1946	19-JAN-2026	MAG: Mitoviridae isolate T15A_k141_163335 genomic sequence.
+PX731504.1	2732892	ENV	1172	19-JAN-2026	MAG: Mitoviridae isolate T15A_k141_169940 genomic sequence.
+PX731512.1	2732892	ENV	2338	19-JAN-2026	MAG: Mitoviridae isolate T15B_k141_24495 genomic sequence.
+PX731521.1	2732892	ENV	2420	19-JAN-2026	MAG: Mitoviridae isolate T15B_k141_44596 genomic sequence.
+PX731524.1	2732892	ENV	1552	19-JAN-2026	MAG: Mitoviridae isolate T15B_k141_57097 genomic sequence.
+PX731535.1	2732892	ENV	1020	19-JAN-2026	MAG: Mitoviridae isolate T15B_k141_118552 genomic sequence.
+PX745863.1	2732892	ENV	2503	11-FEB-2026	MAG: Antarcticum mito-like virus RNA-dependent RNA polymerase-like and ORF1 genes, complete sequence.
+PX745864.1	2732892	ENV	2656	11-FEB-2026	MAG: Antarcticum mito-like virus ORF1, RNA-dependent RNA polymerase-like, and ORF2 genes, complete sequence.
+PZ130115.1	2732892	ENV	1250	04-APR-2026	MAG: Hebei mito-like virus 6 isolate 1_1 genomic sequence.
+PZ130152.1	2732892	ENV	2486	04-APR-2026	MAG: Hebei mito-like virus 6 isolate 13_1 genomic sequence.
+PZ130157.1	2732892	ENV	2316	04-APR-2026	MAG: Plasmopara viticola lesion associated mitovirus 7 isolate 13_2 genomic sequence.
+PZ130162.1	2732892	ENV	2428	04-APR-2026	MAG: Chrocacom virus isolate 20_3 genomic sequence.
+PZ130168.1	2732892	ENV	2485	04-APR-2026	MAG: Hebei mito-like virus 6 isolate 20_4 genomic sequence.
+PZ130173.1	2732892	ENV	2463	04-APR-2026	MAG: Hebei mito-like virus 6 isolate 34_7 genomic sequence.
+PZ130190.1	2732892	ENV	2290	04-APR-2026	MAG: Chrocacom virus isolate 44_5 genomic sequence.
+PZ130213.1	2732892	ENV	2321	04-APR-2026	MAG: Hebei mito-like virus 6 isolate 44_6 genomic sequence.
+PZ130214.1	2732892	ENV	2312	04-APR-2026	MAG: Chrocacom virus isolate 52_6 genomic sequence.
+PZ130241.1	2732892	ENV	2476	04-APR-2026	MAG: Hebei mito-like virus 6 isolate 52_7 genomic sequence.
+PZ130245.1	2732892	ENV	2073	04-APR-2026	MAG: Hebei mito-like virus 6 isolate 53_3 genomic sequence.
+PZ130246.1	2732892	ENV	1434	04-APR-2026	MAG: Chrocacom virus isolate LX-5_1 genomic sequence.
+PZ130266.1	2732892	ENV	1495	04-APR-2026	MAG: Rubus leaf-associated mitovirus 5 isolate LX-7_1 genomic sequence.
+PZ130285.1	2732892	ENV	2399	04-APR-2026	MAG: Mitovirus sp. isolate SD2_3 genomic sequence.
+PZ130295.1	2732892	ENV	1703	04-APR-2026	MAG: Botryosphaeria dothidea mitovirus 1 isolate SD25_1 genomic sequence.
+PZ130304.1	2732892	ENV	2481	04-APR-2026	MAG: Hebei mito-like virus 6 isolate SD3_1 genomic sequence.
+PZ130373.1	2732892	ENV	2744	04-APR-2026	MAG: Hebei mito-like virus 6 isolate SD33_1 genomic sequence.
+PZ130374.1	2732892	ENV	2543	04-APR-2026	MAG: Fusarium oxysporum mitovirus 1 isolate SD50_1 genomic sequence.
+PZ130399.1	2732892	ENV	1598	04-APR-2026	MAG: Rubus leaf-associated mitovirus 5 isolate SD51_1 genomic sequence.
+PZ130403.1	2732892	ENV	2475	04-APR-2026	MAG: Hebei mito-like virus 6 isolate SD54_1 genomic sequence.
+PZ130411.1	2732892	ENV	2258	04-APR-2026	MAG: Hebei mito-like virus 7 isolate SD54_2 genomic sequence.
+PZ130412.1	2732892	ENV	2426	04-APR-2026	MAG: Hebei mito-like virus 6 isolate SD55_1 genomic sequence.
+PZ130431.1	2732892	ENV	2475	04-APR-2026	MAG: Chrocawest virus isolate SD6_1 genomic sequence.
+PZ130441.1	2732892	ENV	2470	04-APR-2026	MAG: Rubus leaf-associated mitovirus 5 isolate SD6_2 genomic sequence.
+PZ130442.1	2732892	ENV	2480	04-APR-2026	MAG: Hebei mito-like virus 6 isolate SD7_1 genomic sequence.
+PZ130445.1	2732892	ENV	2475	04-APR-2026	MAG: Hebei mito-like virus 6 isolate SD73_1 genomic sequence.
+PZ130470.1	2732892	ENV	1253	04-APR-2026	MAG: Plasmopara viticola lesion associated mitovirus 7 isolate SD-T-7_9 genomic sequence.
+PZ130471.1	2732892	ENV	2371	04-APR-2026	MAG: Mitovirus sp. isolate SD-T-9_1 genomic sequence.
+PZ206973.1	2732892	VRL	2620	14-JUN-2026	Ceratobasidium mitovirus 26 isolate YNLC-0091 RNA-dependent RNA polymerase gene, complete cds.
+PZ206974.1	2732892	VRL	3024	14-JUN-2026	Ceratobasidium mitovirus 27 isolate YNLC-0091 RNA-dependent RNA polymerase gene, complete cds.
+PZ206975.1	2732892	VRL	2812	14-JUN-2026	Ceratobasidium mitovirus 28 isolate QMLS7-1 RNA-dependent RNA polymerase gene, complete cds.
+PZ255445.1	2732892	VRL	4375	14-JUN-2026	Ceratobasidium mitovirus 29 isolate YNLC-0092 RNA-dependent RNA polymerase gene, complete cds.
+PZ351335.1	2732892	VRL	2655	17-MAY-2026	Ceratobasidium mitovirus 10 isolate CeMV10-4-5581 RNA-dependent RNA polymerase gene, complete cds.
+PZ351336.1	2732892	VRL	2521	17-MAY-2026	Ceratobasidium mitovirus 11 isolate CeMV11-3-9011 RNA-dependent RNA polymerase gene, partial cds.
+PZ518730.1	3151679	ENV	4250	30-AUG-2026	MAG: Heterobasidion ambi-like virus 2 isolate HetAlV2-ab1 hypothetical protein and RNA-dependent RNA polymerase genes, complete cds.
+PZ761744.1	2732892	ENV	3211	04-AUG-2026	MAG: Rattanakiri mito-like virus isolate CAM169 sequence.
+PZ763031.1	2732892	ENV	2324	04-AUG-2026	MAG: Mampikony mito-like virus isolate MAD1456 sequence.
+PZ763221.1	2732892	ENV	2377	04-AUG-2026	MAG: Amparafaravola mito-like virus isolate MAD1639 sequence.
+PZ763223.1	2732892	ENV	1834	04-AUG-2026	MAG: Amparafaravola mito-like virus isolate MAD1638 sequence.
+PZ823771.1	2732892	ENV	2471	08-SEP-2026	MAG: Mitoviridae sp. RNA-dependent RNA polymerase (INJKCMBH_00001) gene, complete cds.
+QB011024.1	185751	VRL	367	23-NOV-2026	Grapevine yellow speckle viroid 1 isolate Najaf1, complete sequence.
+QB011025.1	185751	VRL	361	23-NOV-2026	Grapevine yellow speckle viroid 2 isolate Najaf2, complete sequence.
+QB011026.1	185751	VRL	294	23-NOV-2026	Hop stunt viroid isolate Najaf3, complete sequence.
+QP003100.1	185751	PAT	359	28-APR-2026	JP 2025179783-A/1: Agents for controlling plant head fungus and methods for controlling plant head fungus.
+QP003103.1	185751	PAT	358	28-APR-2026	JP 2025179783-A/4: Agents for controlling plant head fungus and methods for controlling plant head fungus.
+QP003106.1	185751	PAT	354	28-APR-2026	JP 2025179783-A/7: Agents for controlling plant head fungus and methods for controlling plant head fungus.
+QP003109.1	185751	PAT	256	28-APR-2026	JP 2025179783-A/10: Agents for controlling plant head fungus and methods for controlling plant head fungus.
+QP003112.1	185751	PAT	297	28-APR-2026	JP 2025179783-A/13: Agents for controlling plant head fungus and methods for controlling plant head fungus.
+QP003115.1	185751	PAT	367	28-APR-2026	JP 2025179783-A/16: Agents for controlling plant head fungus and methods for controlling plant head fungus.
+QP003118.1	185751	PAT	369	28-APR-2026	JP 2025179783-A/19: Agents for controlling plant head fungus and methods for controlling plant head fungus.
+QP003121.1	185751	PAT	362	28-APR-2026	JP 2025179783-A/22: Agents for controlling plant head fungus and methods for controlling plant head fungus.
+QP003123.1	185751	PAT	369	28-APR-2026	JP 2025179783-A/24: Agents for controlling plant head fungus and methods for controlling plant head fungus.
+QQ442995.1	185751	PAT	405	16-MAY-2026	JP 2024163248-A/53: METHOD FOR PRODUCING RNA.
+QX827710.1	2732892	PAT	472	31-OCT-2026	JP 2026120675-A/604: CIRCULAR RNA COMPOSITIONS AND METHODS.
+QX827711.1	2732892	PAT	315	31-OCT-2026	JP 2026120675-A/605: CIRCULAR RNA COMPOSITIONS AND METHODS.
+
+VIRUS ONLY
+==========
+By LOCUS division: PAT=1
+Top SOURCE organisms:
+       1  Chrysanthemum stunt viroid ORGANISM Chrysanthemum stunt viroid Viruses; Viruses incertae sedis; Pospiviroidae; Pospiviroid.
+accession	taxids	division	length	LOCUS_date	definition
+E50939.1	185751	PAT	354	31-JAN-2002	Ribozyme and nucleic acid encoding it.
+
+SAME (identical after normalization) accessions
+===============================================
+

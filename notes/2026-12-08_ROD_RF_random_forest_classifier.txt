@@ -1,0 +1,8 @@
+@Jack Farmilo
+
+https://hackseq-rna.slack.com/archives/D0CJP303A8P/p1795138428509289
+
+It was a compilation of rod-like and non-rod-like datasets from NCBI:
+
+Rod-like: pospiviroids, ambiviruses (from serratus paper), deltaviruses
+Not rod-like: avsunviroids, circRNAs

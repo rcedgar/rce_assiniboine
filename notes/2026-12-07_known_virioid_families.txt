@@ -1,8 +1,380 @@
-Viroid-like DNA	1987726
+Taxon / informal names
+======================
+Avsun
+Ambi
+Ribozy
+Zeta
+Obelisk
+Mito
 
-Taxon	TaxID
-unclassified viroids	265963
-Avsunviroidae	185752
+NCBI TaxIDs
+===========
+DNA
+---
+Viroid-like DNA	1987726	# NOT VLE, possible decoys
+
+RNA
+---
+#######################################################
+### DUPLICATED IN
+### rce_assiniboine/rce_edit/vle_ncbi_taxids.tsv
+#######################################################
 Ambiviricota	3151679
+unclassified Ambiviricota 3479681
+Avsunviroidae	185752
+unclassified Avsunviroidae 2788765
+Pospiviroidae	185751
+unclassified Pospiviroidae 	1278204
+unclassified Pospiviroid	574038
 Ribozyviria	2842242
-Ribozyviria	incertae sedis	347199
+Mitoviridae	2732892
+Zetavirus	2842321	# NOTE two conflicting "Zetavirus" dsDNA genus, NCBI TaxId 2733222 is dsDNA, Kolmioviridae is TaxID 2842321 with DV etc.
+unclassified viroids	265963
+unclassified satellites 12877
+Circular single stranded RNA satellites 141863
+
+Artem suggested, **EXCLUDE** these are retroviruses
+https://www.ncbi.nlm.nih.gov/nuccore/?term=%22viroidlike+RNA%22
+
+txid12877[Organism:exp] # Marcos' suggested, "unclassified satellites", 1602 in GB look good
+txid141863[Organism:exp] # Marcos' suggested, "Circular single stranded RNA satellites", 41 in GB look good
+
+Families in assiniboine controls
+================================
+Serratus/RDVA(?)
+----------------
+obelisk_zheludev
+ambivirus_SerratusID90
+
+GenBank
+-------
+ambivirus_gb260921
+avsunviroid_gb260921
+pospiviroid_gb260921
+ribozyvirus_gb260921
+zetavirus_gb260921
+
+Directories in rce_assiniboine
+==============================
+rce_assiniboine/big_viroids_org/	# Files from viroids.org Zenodo mirror https://zenodo.org/records/5202946
+--------------------------------
+    cd Benjamin-Lee-viroiddb-757a9e0/db
+
+    # We don't want these
+    #####################
+    -rw-r--r-- 1 bob bob 3.8M Aug 14  2021 viroids.fasta	# redundant, sequences found in other FASTAs
+    -rw-r--r-- 1 bob bob  60K Aug 14  2021 retrozymes.fasta	# DNA
+    
+    # We do want these
+    ##################
+    -rw-r--r-- 1 bob bob  42K Aug 14  2021 unclassified.fasta
+    -rw-r--r-- 1 bob bob 4.1K Aug 14  2021 satellites.fasta
+    -rw-r--r-- 1 bob bob 1.6M Aug 14  2021 pospiviroidae.fasta
+    -rw-r--r-- 1 bob bob 772K Aug 14  2021 deltavirus.fasta
+    -rw-r--r-- 1 bob bob 2.2M Aug 14  2021 avsunviroidae.fasta
+
+    cp -v unclassified.fasta satellites.fasta deltavirus.fasta avsunviroidae.fasta ../..
+    for x in unclassified satellites deltavirus avsunviroidae
+    do
+        falabels $x.fasta | sed "-es/ .*//" > $x.genbankids
+    done
+
+    wc -l *.genb*
+     5284 avsunviroidae.genbankids
+      453 deltavirus.genbankids
+       10 satellites.genbankids
+       90 unclassified.genbankids
+
+rce_assiniboine/obelisk/
+------------------------
+From Vanya via slack
+https://hackseq-rna.slack.com/files/U012HSNCP5Z/F0CQ9BEPGH0/stable2_minus000307_062624.tsv
+    wc -l STable2_minus000307_062624.tsv # 7202
+
+From Marcos via slack
+https://hackseq-rna.slack.com/archives/C0BSF42QGE6/p1796664608029319?thread_ts=1796434220.194439&cid=C0BSF42QGE6
+s3://serratus-marcos/obelisk/
+                             FASTA   Seqs
+         ObeliskB_hhrObelisk_nt.fa  41307
+    ObeliskB_hhrObelisk_Oblin1.faa  41307
+           ObeliskC_obeliskC_nt.fa    458
+               ObeliskC_Oblin1.faa    458
+               ObeliskD_Oblin1.faa     69
+          ObeliskD_C1Obelisk_nt.fa     69
+               ObeliskE_Oblin1.faa     60
+          ObeliskE_C3Obelisk_nt.fa     60
+
+
+putative_ambivirus/
+    seq.fna
+
+rce_assiniboine/unclassified_viroids/
+-------------------------------------
+    -rw-r--r-- 1 bob bob 2.2K Dec  7 07:46 unclassified_viroids_ncbi_table.tsv
+    -rw-r--r-- 1 bob bob 108K Dec  7 07:52 uncvir_ncbi_virus.fna
+    -rw-r--r-- 1 bob bob  483 Dec  7 07:54 uncvir_ncbi_virus_protein.faa
+    -rw-r--r-- 1 bob bob  46K Dec  7 07:55 uncvir_ncbi_virus_nt_uclust_pctid70.uc
+    -rw-r--r-- 1 bob bob  15K Dec  7 07:55 uncvir_ncbi_virus_nt_uclust_pctid90.fna
+    -rw-r--r-- 1 bob bob  45K Dec  7 07:55 uncvir_ncbi_virus_nt_uclust_pctid90.uc
+    -rw-r--r-- 1 bob bob 9.5K Dec  7 07:56 uncvir_ncbi_virus_nt_uclust_pctid90.reorf.faa
+    -rw-r--r-- 1 bob bob 3.9K Dec  7 07:57 uncvir_ncbi_virus_nt_uclust_pctid90.reorf_relabel.faa
+
+    FASTA                                         Seqs
+    uncvir_ncbi_virus.fna                          214
+    uncvir_ncbi_virus_nt_uclust_pctid90.fna         28
+    ncvir_ncbi_virus_protein.faa                     3
+    uncvir_ncbi_virus_nt_uclust_pctid90.reorf.faa   58
+
+rce_assiniboine/mitovirus/
+--------------------------
+    -rw-r--r-- 1 bob bob 642K Dec  7 06:57 mito_genomes.fna
+    -rw-r--r-- 1 bob bob 2.6K Dec  7 07:28 mito_genomes.accs
+    -rw-r--r-- 1 bob bob 1.5M Dec  7 07:28 mito_genomes.gb
+    -rw-r--r-- 1 bob bob 200K Dec  7 07:29 mito_genbank_orfs.faa
+    -rw-r--r-- 1 bob bob 133K Dec  7 07:29 mito_genbank_orfs.uclust_pctid90.faa
+
+
+URLs
+====
+https://www.ncbi.nlm.nih.gov/virus/vssi/ # NCBI Virus DB
+
+Literature search
+=================
+See also: ./big_genbank/literature/possible_viroid_links.txt COPIED HERE:
+
+## TIER 1 - explicit off-GenBank sequence repository
+
+NO--small mutations of known
+    PMC11817525  Exploring RNA modifications in infectious non-coding circular RNAs (RNA Biol 2025)
+        Zenodo deposit, ONT direct-RNA reads of circular CEVd + in-vitro transcripts.
+        Reference CEVd variant is PP446493, but the Zenodo archive likely holds
+        per-read consensus / variant calls not in GenBank.
+        https://doi.org/10.5281/zenodo.14418523
+        https://www.ebi.ac.uk/ena/browser/view/PRJEB75479
+        https://doi.org/10.1080/15476286.2025.2459039   (suppl Tables S1-S9)
+
+NO--cannot access, doesn't sound very exciting
+    PMC4263765  Discovery of replicating circular RNAs by RNA-seq and computational algorithms (PLoS Pathog 2014)
+        *** Highest-value target. *** PFOR/PFOR2 paper. Reports novel viroid-like
+        circular RNAs assembled from sRNA libraries: grapevine latent viroid (GLVd),
+        an apple hammerhead viroid-like RNA (AHVd), and a 328-nt CVd-VI-like RNA
+        from grapevine (79% id to AB019508) that was below the species threshold and
+        may never have been deposited. Data Availability points at an author website,
+        not a database:
+        http://staff.ustc.edu.cn/~wuqf/resources.html      (likely dead - try Wayback)
+        https://web.archive.org/web/*/staff.ustc.edu.cn/~wuqf/resources.html
+        Source sRNA libraries if the contigs must be re-derived:
+        SRR890616 (grapevine), SRR890731 (apple), GSM458928, GSM465746, GSE18405
+        Supplemental Table 1 = primers for GLVd and the apple viroid-like RNA.
+
+
+## TIER 2 - sequence alignments / variant tables in supplementary files,
+##          where the text implies only a subset was deposited
+
+NO--Chrysanthemum stunt viroid variants, we have plenty
+    doi_10.2503_jjshs.76.333  CSVd in Japanese chrysanthemum (J Japan Soc Hort Sci 2007)
+        "Some of the nucleotide sequences were submitted to the DDBJ database, as
+        shown in Table 3" - i.e. the rest were not. Table 3 lists variants 1..n by
+        mutation position (47,49,50,64,65,103,126,248,254,298,345) with DDBJ
+        accessions only for the newly registered ones.
+        https://doi.org/10.2503/jjshs.76.333
+        https://www.jstage.jst.go.jp/browse/jjshs
+
+NO--Coleus blumei viroid 5, we have plenty
+    doi_10.5197_j.2044-0588.2015.032.007  Coleus blumei viroid 5 (New Dis Rep 2015)
+        "The major sequence variant (GenBank LC068970; 14 of 26 cDNA clones
+        sequenced)" - the other 12 clones are undeposited.
+        https://doi.org/10.5197/j.2044-0588.2015.032.007
+        http://www.ndrs.org.uk/
+
+
+NO--Avocado sunblotch viroid, we have plenty
+    PMC12423203  Small RNAs derived from avocado sunblotch viroid (Arch Virol 2025)
+        50 ASBVd cDNA clone sequences (5 clones x 10 samples); only 7 unique variants
+        from the earlier companion study carry accessions (OR359952-OR359958).
+        Supplementary Fig. S2 is the MSA of all variants incl. the U-insertion
+        pathogenic determinant; Supplementary Table S4 lists ASBVdB-sRNAs.
+        https://doi.org/10.1007/s00705-025-06360-z
+        Companion: PMC10682261, https://doi.org/10.1016/j.virusres.2023.199263
+        (raw reads PRJNA1001370)
+
+NO--Hop Stunt Viroid, we have plenty
+    PMC2793511  Cultivated grapevines as reservoir for hop stunt viroid, 15 years (PLoS ONE 2009)
+        38 major HpSVd-grapevine variants from Japan + mutants emerging over 5/10/15
+        years of persistent infection in hops. Supp. Table S1 and S2 are the multiple
+        sequence alignments (DOC); Supplementary Data Figure S2 has the per-year
+        mutant sets. Many of these transient mutants are almost certainly not in
+        GenBank.
+        https://doi.org/10.1371/journal.pone.0008386
+        s002 (Fig S2), s003 (Table S1), s004 (Table S2)
+
+NO--minor variants
+    PMC2767511  Deep sequencing of viroid-derived small RNAs from grapevine (PLoS ONE 2009)
+        HSVd and GYSVd1 variant alignments in Fig. S1/S2; only PN.9/PN.11/PN.12
+        (GQ995464-66) and GQ995473 are named. The identical-to-X06873 clones and any
+        minor variants live only in the figures.
+        https://doi.org/10.1371/journal.pone.0007686
+        s001-s011
+
+NO--minor variants
+    PMC3921208  De novo reconstruction of consensus master genomes from siRNAs (PLoS ONE 2014)
+        Dataset S1D = de novo reconstructed GYSVd-1 and HSVd genomes from Oregon
+        grapevine sRNA libraries; Dataset S3 = SNP tables. The viroid contigs appear
+        only in the datasets, not as accessions.
+        https://doi.org/10.1371/journal.pone.0088513
+
+NO--minor variants
+    PMC6706421  Virus/viroid communities in nectarine trees by NGS (2019, Sci Rep / suppl)
+        Supplementary Table S1 "sRNA sequencing, contig assembly, and virus/viroid
+        genome identification" - viroid contigs listed per sample.
+        https://doi.org/10.1038/s41598-019-48714-z
+
+NO
+    PMC3667192  Universal oligonucleotide microarray for viroids (PLoS ONE 2013)
+        Table S1 (XLSX) = annotation of all 40-mer probes, derived from 35 full-length
+        and 2659 partial viroid genomes. Text notes "5 additional viroid species were
+        deposited in NCBI as newly discovered variants" - probe set may encode
+        fragments of otherwise unpublished variants. Only KC581915 (Coleus blumei
+        viroid) is given as a new accession.
+        https://doi.org/10.1371/journal.pone.0064474
+        Microarray platform GPL16684, series GSE44334
+NO
+    PMC6266551  Innate immunity / RNAi in CEVd-tomato (Viruses 2018)
+        Table S2a built from "a set of 891 complete genome sequences of pospiviroids" -
+        useful as a curated pospiviroid genome list to diff against GenBank.
+        Small RNA + PARE reads: SRA SRP150214.
+        https://www.mdpi.com/1999-4915/10/11/587/s1
+
+NO
+    PMC3356388  Deep sequencing of small RNAs in tomato (PLoS ONE 2012)
+        Table S2 = most conserved PSTVd hotspot siRNA sequences (21-22 nt, both
+        polarities). Fragmentary but not in GenBank.
+        https://doi.org/10.1371/journal.pone.0037127
+
+
+## TIER 3 - deltavirus / HDV-like and ambivirus-adjacent, same structural class
+
+YES
+    PMC7882216  Novel avian and mammalian deltaviruses (Virus Evol 2021)
+        Six novel deltaviruses as TPA records BR001660-BR001665 (TPA, so not in the
+        plain nt release - must fetch TPA explicitly). Supplementary Table S3 lists
+        34 tgDeV-positive SRA runs from 9 BioProjects whose assembled genomes were
+        never deposited; Supplementary Fig. S1 has the dot-plot circularity evidence.
+        https://doi.org/10.1093/ve/veab003
+        Also a 1707-nt yellow-bellied-tit genome re-assembled from
+        SRR7244693, SRR7244695-SRR7244698.
+
+NO -- contigs not provided
+    PMC6628682  Novel hepatitis D-like agents in vertebrates and invertebrates (Virus Evol 2019)
+        MK962759, MK962760, MN031239, MN031240 deposited, but the supplementary
+        library table lists further HDV-like contigs (newt gut/liver, toad lung,
+        termite) with lengths and read counts and no accessions.
+        https://doi.org/10.1093/ve/vez021
+        Source: PRJNA418053, PRJNA314559, PRJ247733, PRJ355364,
+        SAMN11445145, SAMN11445146, SRR6291295, SRR6291301
+
+NO -- sequence not provided
+    PMC6315422  A divergent hepatitis D-like agent in birds (Viruses 2018)
+        Reads under PRJNA472212; duck/teal libraries.
+        https://www.mdpi.com/1999-4915/10/12/720
+
+YES -- TPA BK014418-BK014422 ambi/
+    PMC8016926  Armillaria root rot fungi host single-stranded RNA viruses (Sci Rep 2021)
+        Ambi-like viruses (ambiviruses are the rod-like/ribozyme class of interest):
+        TPA BK014417-BK014422 plus AlAlV1, AmAlV1/2, AnzAlV1, AsAlV3 (MW423811).
+        Supplementary Tables S3-S6 list "orphan" contigs with long ORFs and no
+        sequence identity to known proteins - candidate unnamed elements.
+        https://doi.org/10.1038/s41598-021-86343-7
+        Mined SRAs: PRJNA685612/SRR13259820, PRJNA568830/SRR10392772,
+        PRJNA455055/SRR7777675, PRJNA297618/SRR2545913
+
+NO -- Riboviria
+    PMC9143207  Virome of three termite species from southern Vietnam (Viruses 2022)
+        Deltaflexi-like contig 17_N1+N237 -> ON082761-ON082766; raw reads PRJNA817887.
+        https://www.mdpi.com/1999-4915/14/5/860
+
+
+## TIER 4 - MDPI /s1 supplementary bundles worth a bulk download
+##          (viroid accession tables + alignments; most accessions are in
+##           GenBank, but the tables are the fastest way to enumerate them)
+
+PMC10747563  Don Ampelographic Collection, Russia      https://www.mdpi.com/article/10.3390/v15122429/s1
+PMC9230720   Anapa Ampelographic Collection, Russia    https://www.mdpi.com/article/10.3390/v14061314/s1
+PMC10819085  Hop latent viroid, 41 full-length genomes https://www.mdpi.com/article/10.3390/v16010030/s1
+PMC10891595  Grapevine virome, Iran                    https://www.mdpi.com/article/10.3390/v16020204/s1
+PMC9695845   Apple hammerhead viroid, CZ/HU            https://www.mdpi.com/article/10.3390/v14112347/s1
+PMC9818501   Apple dimple fruit viroid in pomegranate  https://www.mdpi.com/article/10.3390/cells12010049/s1
+PMC9965860   HSVd diversity in Slovak grapevine        https://www.mdpi.com/article/10.3390/pathogens12020205/s1
+PMC8400851   Pospiviroid seed transmission review      https://www.mdpi.com/article/10.3390/plants10081707/s1
+PMC7593927   Tomato/pepper viruses+viroids, Vietnam    https://www.mdpi.com/1422-0067/21/20/7565/s1
+PMC7599845   Leafroll-infected grapevine dsRNA virome  https://www.mdpi.com/1999-4915/12/10/1142/s1
+PMC11852621  HDV bulevirtide response (HDAg variants)   https://www.mdpi.com/article/10.3390/biomedicines13020280/s1
+
+doi_10.1007_s11262-024-02101-7 / 02107-1  Japan NARO grapevine survey, GYSVd-2 first report
+    The correction exists *because* three supplementary tables were omitted from
+    the original. Get the corrected bundle: SupplementaryTables13.xlsx. Table S3
+    lists contigs <97/98% identity to anything in the databases
+    (accessions LC746701-LC746761 were assigned, but the table is the index).
+    https://doi.org/10.1007/s11262-024-02101-7
+    https://doi.org/10.1007/s11262-024-02107-1
+
+doi_10.1007_s10658-020-01942-w  Hungarian grapevine rootstocks (Eur J Plant Pathol 2020)
+    Supplementary Tables 1-8 incl. GenBank accession table S5; raw sRNA GSE130994.
+
+PMC5808220   Hungarian vineyards sRNA NGS (Front Microbiol 2018)
+    Accessions are in "Supplementary Figure 6"; raw sRNA GSE106240.
+
+NO -- known species
+    PMC2830927   PLMVd siRNAs (BMC Mol Biol 2010)
+        Additional file 1 PDF = new PLMVd sequences; GQ499305-GQ499322; sRNA GSE18764.
+        http://www.biomedcentral.com/content/supplementary/1471-2199-11-16-S1.PDF
+
+YES -- plant subset
+    PMC8899541   Slovenian preclonal grapevine candidates (Front Microbiol 2022)
+        >160 Sanger sequences, OK138921-OK139082; raw reads PRJNA765925.
+    rce_assiniboine/vle_notgenbank_rce/Lee2023/PMC8899541
+
+## OFF-GENBANK DATABASES REFERENCED (both now defunct - archive copies only)
+
+NO -- ~known species
+    Subviral RNA Database, U. Ottawa - cited as the deposition target by several
+    papers, including PLMVd variants KF866387-KF870325 ("deposited in both the NCBI
+    and Subviral databases") and the Brazilian grapevine CEVd/HSVd work, where
+    CEVd-g from grapevine is described as the ONLY grapevine CEVd variant in the
+    Subviral database. Variants deposited there but never mirrored to GenBank are
+    exactly the gap being looked for.
+        http://subviral.med.uottawa.ca/cgi-bin/accueil.cgi?typeRNA=1
+        http://subviral.med.uottawa.ca/
+        https://web.archive.org/web/*/subviral.med.uottawa.ca/*
+        Cited by: PMC2793511, PMC3907566, doi_10.1590_s0100-41582006000500002
+
+
+NO -- GenBank subset
+    DPVweb                                   https://www.dpvweb.net/dpv/showdpv/
+        Cited by PMC8400851.
+
+
+https://www.cell.com/cell/fulltext/S0092-8674(22)01582-3
+    Lee B, Neri U, Roux S ...
+    Mining metatranscriptomes reveals a vast world of viroid-like circular RNAs
+    Cell, 2023; 186, 646-661.e4
+
+    rce_assiniboine/vle_notgenbank_rce/Lee2023/Lee2023/
+
+Forgia23: Hybrids of RNA viruses and viroid-like elements replicate in fungi
+    https://github.com/ababaian/serratus/wiki/ambivirus_extended_data/
+    https://github.com/ababaian/serratus/wiki/ambivirus_extended_data/assets/ambi/ambi_rdrp_id90.fa
+    https://github.com/ababaian/serratus/wiki/ambivirus_extended_data/assets/ambi/ambi_genome_id90.fa
+
+Obelisk papers:
+    DONE
+    López-Simón, Javier, Marcos de la Peña, and Manuel Martínez-García. "Viroid-like “obelisk” agents are widespread in the ocean and exceed the abundance of RNA viruses in the prokaryotic fraction." The ISME Journal 19.1 (2025): wraf033.
+    https://academic.oup.com/ismej/article-abstract/19/1/wraf033/8042533
+
+    PUNTED TO ARTEM, NEEDS WORK TO GET THE SEQUENCES
+    Colson, Philippe, et al. "Viroviroids of giant viruses expand the spectrum of hosts of the smallest parasites." (2025).
+    https://amu.hal.science/hal-04981969/
+
+    Urayama, Syun-ichi, et al. "Identification of hot spring Obelisk-like RNA replicons and expanded diversity of the Obelisk superfamily." Nature Communications 17.1 (2026): 3041.
+    https://www.nature.com/articles/s41467-026-71096-6
+    Obelisk sequences: https://doi.org/10.5281/zenodo.16965620

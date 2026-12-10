@@ -1,0 +1,74 @@
+Nucleotide 3151679 -> ../vle_genbank_rce/accessions/Nucleotide_3151679.accs
+Nucleotide 3151679: 58 accessions (expected 58)
+Nucleotide 3479681 -> ../vle_genbank_rce/accessions/Nucleotide_3479681.accs
+  request attempt 1 failed: HTTP Error 502: Bad Gateway
+Nucleotide 3479681: 6 accessions (expected 6)
+Nucleotide 185752 -> ../vle_genbank_rce/accessions/Nucleotide_185752.accs
+Nucleotide 185752: 8405 accessions (expected 8405)
+Nucleotide 2788765 -> ../vle_genbank_rce/accessions/Nucleotide_2788765.accs
+Nucleotide 2788765: 0 accessions (expected 0)
+Nucleotide 185751 -> ../vle_genbank_rce/accessions/Nucleotide_185751.accs
+Nucleotide 185751: 8664 accessions (expected 8664)
+Nucleotide 1278204 -> ../vle_genbank_rce/accessions/Nucleotide_1278204.accs
+Nucleotide 1278204: 1 accessions (expected 1)
+Nucleotide 574038 -> ../vle_genbank_rce/accessions/Nucleotide_574038.accs
+Nucleotide 574038: 33 accessions (expected 33)
+Nucleotide 2842242 -> ../vle_genbank_rce/accessions/Nucleotide_2842242.accs
+Nucleotide 2842242: 5034 accessions (expected 5034)
+Nucleotide 2732892 -> ../vle_genbank_rce/accessions/Nucleotide_2732892.accs
+  request attempt 1 failed: HTTP Error 429: Too Many Requests
+Nucleotide 2732892: 5278 accessions (expected 5278)
+Nucleotide 265963 -> ../vle_genbank_rce/accessions/Nucleotide_265963.accs
+Nucleotide 265963: 214 accessions (expected 214)
+Nucleotide 12877 -> ../vle_genbank_rce/accessions/Nucleotide_12877.accs
+Nucleotide 12877: 1602 accessions (expected 1602)
+Nucleotide 141863 -> ../vle_genbank_rce/accessions/Nucleotide_141863.accs
+Nucleotide 141863: 41 accessions (expected 41)
+Protein 3151679 -> ../vle_genbank_rce/accessions/Protein_3151679.accs
+Protein 3151679: 112 accessions (expected 112)
+Protein 3479681 -> ../vle_genbank_rce/accessions/Protein_3479681.accs
+Protein 3479681: 6 accessions (expected 6)
+Protein 185752 -> ../vle_genbank_rce/accessions/Protein_185752.accs
+Protein 185752: 0 accessions (expected 0)
+Protein 2788765 -> ../vle_genbank_rce/accessions/Protein_2788765.accs
+Protein 2788765: 0 accessions (expected 0)
+Protein 185751 -> ../vle_genbank_rce/accessions/Protein_185751.accs
+Protein 185751: 0 accessions (expected 0)
+Protein 1278204 -> ../vle_genbank_rce/accessions/Protein_1278204.accs
+Protein 1278204: 0 accessions (expected 0)
+Protein 574038 -> ../vle_genbank_rce/accessions/Protein_574038.accs
+Protein 574038: 0 accessions (expected 0)
+Protein 2842242 -> ../vle_genbank_rce/accessions/Protein_2842242.accs
+Protein 2842242: 4395 accessions (expected 4395)
+Protein 2732892 -> ../vle_genbank_rce/accessions/Protein_2732892.accs
+Protein 2732892: 5003 accessions (expected 5003)
+Protein 265963 -> ../vle_genbank_rce/accessions/Protein_265963.accs
+Protein 265963: 3 accessions (expected 3)
+Protein 12877 -> ../vle_genbank_rce/accessions/Protein_12877.accs
+Protein 12877: 1017 accessions (expected 1017)
+Protein 141863 -> ../vle_genbank_rce/accessions/Protein_141863.accs
+Protein 141863: 4 accessions (expected 4)
+Virus 3151679 -> ../vle_genbank_rce/accessions/Virus_3151679.accs
+Virus 3151679: 50 accessions (expected 50)
+Virus 3479681 -> ../vle_genbank_rce/accessions/Virus_3479681.accs
+Virus 3479681: 1 accessions (expected 1)
+Virus 185752 -> ../vle_genbank_rce/accessions/Virus_185752.accs
+Virus 185752: 8399 accessions (expected 8399)
+Virus 2788765 -> ../vle_genbank_rce/accessions/Virus_2788765.accs
+Virus 2788765: 0 accessions (expected 0)
+Virus 185751 -> ../vle_genbank_rce/accessions/Virus_185751.accs
+Virus 185751: 8536 accessions (expected 8536)
+Virus 1278204 -> ../vle_genbank_rce/accessions/Virus_1278204.accs
+Virus 1278204: 1 accessions (expected 1)
+Virus 574038 -> ../vle_genbank_rce/accessions/Virus_574038.accs
+Virus 574038: 33 accessions (expected 33)
+Virus 2842242 -> ../vle_genbank_rce/accessions/Virus_2842242.accs
+Virus 2842242: 5006 accessions (expected 5006)
+Virus 2732892 -> ../vle_genbank_rce/accessions/Virus_2732892.accs
+Virus 2732892: 4730 accessions (expected 4730)
+Virus 265963 -> ../vle_genbank_rce/accessions/Virus_265963.accs
+Virus 265963: 214 accessions (expected 214)
+Virus 12877 -> ../vle_genbank_rce/accessions/Virus_12877.accs
+Virus 12877: 1577 accessions (expected 1577)
+Virus 141863 -> ../vle_genbank_rce/accessions/Virus_141863.accs
+Virus 141863: 41 accessions (expected 41)
