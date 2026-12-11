@@ -1,0 +1,3 @@
+cluster	eff_size	members	redundant	overlaps	overlaps_novel	center	centroid	centroid_missing	centroid_mean_pctid	centroid_min_pctid	min_pctid	median_pctid	pairs_lt50	pairs_50-60	pairs_60-70	pairs_70-80	pairs_80-85	pairs_85-90	pairs_90-95	pairs_95-97	pairs_ge97	center_desc
+1	414.0	702	140	0	0	PX056658.1	PQ673679.1	0	82.7	64.1	59.3	75.4	0	5	17057	117760	53718	47825	9000	678	8	Hepatitis delta virus isolate pSNUBH-HDV02, complete genome.
+2	3.1	6	6	0	0	MK598012.2	MK598004.2	0	86.8	73.2	69.9	73.5	0	0	1	7	0	0	2	4	1	Rodent deltavirus isolate 0354, complete genome.

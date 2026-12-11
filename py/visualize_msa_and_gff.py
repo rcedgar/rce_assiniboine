@@ -1,0 +1,534 @@
+#!/usr/bin/env python3
+"""Draw a multiple alignment with GFF annotations, one pixel per letter.
+
+The MSA is drawn at exactly (number of columns) x (number of sequences) pixels,
+in the order of the file, with a title above, and a legend and conservation graphs below. Columns with many
+gaps are left out, see --strip-gappy-columns-pct. Letters are light gray and gaps are white. Letters covered
+by an annotation have the color of its type. Gaps inside an annotation stay
+white. Where annotations overlap, the type with the shorter median length is
+drawn on top, so e.g. region does not hide CDS or ribozyme.
+
+Sequences are matched by accession (label up to the first white space). GFF
+coordinates refer to the original sequences, so if circular sequences were
+rotated or reverse-complemented before they were aligned, give --rotate.
+
+Conservation is the mean over a sliding window of the frequency of the most
+common letter in each column:
+  Nucleotide  window of 8 columns. Gaps count as differences.
+  CDS         amino acids, by translating the CDS annotations with the standard
+              code. Each column has the amino acid of the codon it is in, and the
+              window is 24 columns = 8 codons. Only sequences with a CDS at the
+              column count, with gaps inside a CDS as differences. Not shown
+              where less than 10% of sequences have a CDS.
+Windows are over the columns shown, i.e. after gappy columns are left out.
+
+With --rnafold, a bar above the MSA shows consensus pairing. The state of a letter
+is its partner column, or unpaired, and the consensus of a column is the most
+common state, as a percentage of all sequences (so gaps count against it).
+  1. Columns with consensus below --pairing-consensus-column-pct are ignored.
+  2. A window of 8 is moved along the remaining columns. It is paired if more than
+     --pairing-consensus-pair-pct of its columns have their consensus partners in
+     one other window of 8.
+  3. Consecutive paired windows are joined into a series. A series and its partner
+     series are a block, and are drawn in the same color from their first to last
+     paired column, including any unpaired or ignored columns between. Colors are a
+     rainbow in order of the 5' side. Columns outside blocks are light gray.
+     Lines above the bar join the centers of paired blocks.
+With lower thresholds, blocks continue across larger bulges and internal loops, so
+there are fewer and longer blocks.
+
+Colors are names or #rrggbb, or none to not draw the type. Types without a color in --colors get distinct
+colors automatically. The color of each type is reported on stdout.
+
+    python visualize_msa_and_gff.py --msa MSA.afa --gff ANNOTS.gff \\
+        --colors ribozyme=magenta,CDS=cyan,region=none --output OUT.png
+"""
+
+import argparse
+import colorsys
+import csv
+import os
+import statistics
+import sys
+from collections import Counter
+
+import numpy as np
+from PIL import Image, ImageColor, ImageDraw, ImageFont
+
+from fasta import ReadSeqsOnSeq
+
+LETTER_COLOR = (211, 211, 211)
+GAP_COLOR = (255, 255, 255)
+TEXT_COLOR = (0, 0, 0)
+GRAPH_COLOR = (64, 64, 64)
+GRID_COLOR = (225, 225, 225)
+BORDER = 30         # white space around the MSA, title and legend
+FONT_SIZE = 20
+SWATCH = 16         # size of the color squares in the legend
+GRAPH_HEIGHT = 100
+TICK_FONT_SIZE = 14
+WINDOW = 8          # nt, codons or columns with consensus pairing
+PAIRING_HEIGHT = 30
+PAIRING_TITLE = "Consensus pairing, paired blocks have the same color"
+MIN_CDS_FRACTION = 0.1
+
+CODON_AAS = "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG"
+CODON_TABLE = {a + b + c: CODON_AAS[16 * i + 4 * j + k]
+               for i, a in enumerate("TCAG") for j, b in enumerate("TCAG")
+               for k, c in enumerate("TCAG")}
+COMPLEMENT = str.maketrans("ACGTRYKMBDHV", "TGCAYRMKVHDB")
+
+
+def parse_args():
+    p = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--msa", required=True, help="aligned FASTA")
+    p.add_argument("--gff", required=True)
+    p.add_argument("--output", required=True, help="PNG file")
+    p.add_argument("--colors", default="", help="type=color,type=color..., none to not draw a type")
+    p.add_argument("--strip-gappy-columns-pct", type=float, default=75, metavar="PCT",
+                   help="don't show columns with more than this percentage of "
+                        "gaps (default 75, use 100 to show all)")
+    p.add_argument("--title", help="title, shown above the line with MSA file name and size")
+    p.add_argument("--rotate",
+                   help="rotate.tsv from msa_rotate_clusters.py (fields acc, "
+                        "start, strand), default is sequences are not rotated")
+    p.add_argument("--rnafold", metavar="TXTFILE",
+                   help="RNAfold output for the sequences in the MSA, with the same "
+                        "rotation and strand, to show consensus pairing")
+    p.add_argument("--pairing-consensus-column-pct", type=float, default=75, metavar="PCT",
+                   help="ignore columns with lower consensus pairing (default 75)")
+    p.add_argument("--pairing-consensus-pair-pct", type=float, default=50, metavar="PCT",
+                   help="a window is paired if more than this percentage of its "
+                        "columns pair with one other window (default 50)")
+    p.add_argument("--pairing-gap", type=int, default=3, metavar="PIXELS",
+                   help="white space between the horizontal lines joining paired "
+                        "blocks (default 3)")
+    args = p.parse_args()
+    if args.pairing_gap < 0:
+        p.error("--pairing-gap must be >= 0")
+    return args
+
+
+def parse_colors(s):
+    """type -> (r, g, b), or None if the type is not to be drawn"""
+    colors = {}
+    for item in filter(None, s.split(",")):
+        gff_type, eq, color = item.partition("=")
+        if not eq:
+            sys.exit(f"--colors: expected type=color, got '{item}'")
+        if color == "none":
+            colors[gff_type] = None
+            continue
+        try:
+            colors[gff_type] = ImageColor.getrgb(color)[:3]
+        except ValueError:
+            sys.exit(f"--colors: unknown color '{color}'")
+    return colors
+
+
+def add_default_colors(colors, types):
+    """Give each type without a color the candidate most unlike those in use."""
+    candidates = [
+        tuple(round(255 * x) for x in colorsys.hsv_to_rgb(h / 36, s, v))
+        for s, v in ((1, 1), (1, 0.6), (0.5, 0.9)) for h in range(36)]
+    used = [LETTER_COLOR, GAP_COLOR] + [c for c in colors.values() if c]
+    for t in types:
+        if t not in colors:
+            colors[t] = max(candidates, key=lambda c: min(
+                sum((a - b)**2 for a, b in zip(c, u)) for u in used))
+            used.append(colors[t])
+
+
+def read_msa(path):
+    """[(acc, seq)]"""
+    msa = []
+    ReadSeqsOnSeq(path, lambda label, seq: msa.append((label.split()[0], seq)))
+    if not msa:
+        sys.exit(f"{path}: no sequences")
+    n_cols = len(msa[0][1])
+    for acc, seq in msa:
+        if len(seq) != n_cols:
+            sys.exit(f"{path}: {acc} has {len(seq)} columns, expected {n_cols}")
+    return msa
+
+
+def read_gff(path, accs):
+    """Features of accs: acc -> [(type, start, end, strand, id)] 1-based, and
+    acc -> length. Segments of one feature have the same id."""
+    feats = {}
+    lengths = {}
+    with open(path) as f:
+        for line_nr, line in enumerate(f):
+            if line.startswith(("##FASTA", ">")):
+                break
+            if line.startswith("##sequence-region"):
+                _, acc, _, end = line.split()
+                lengths[acc] = int(end)
+            if line.startswith("#") or not line.strip():
+                continue
+            fields = line.rstrip("\r\n").split("\t")
+            if fields[0] in accs:
+                feat_id = next((x for x in fields[8].split(";") if x.startswith("ID=")),
+                               line_nr)
+                feats.setdefault(fields[0], []).append(
+                    (fields[2], int(fields[3]), int(fields[4]), fields[6], feat_id))
+    return feats, lengths
+
+
+def read_rotate(path):
+    """acc -> (start, strand)"""
+    with open(path) as f:
+        return {row["acc"]: (int(row["start"]), row["strand"])
+                for row in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)}
+
+
+def read_rnafold(path):
+    """acc -> (seq, dot-bracket)"""
+    folds = {}
+    acc = seq = None
+    with open(path) as f:
+        for line in f:
+            line = line.strip()
+            if line.startswith(">"):
+                acc = line[1:].split()[0]
+                seq = None
+            elif line and acc is not None:
+                if seq is None:
+                    seq = line
+                elif acc not in folds:      # first structure is the MFE
+                    folds[acc] = (seq, line.split()[0])
+    return folds
+
+
+def get_consensus_partners(msa, folds, keep, min_pct):
+    """[(column, partner)] for columns with consensus, partner is None if unpaired.
+    Columns are numbered as shown, i.e. counting only those in keep."""
+    shown = np.where(keep, np.cumsum(keep) - 1, -1)
+    n_unpaired = Counter()
+    n_paired = Counter()
+    for acc, seq in msa:
+        if acc not in folds:
+            sys.exit(f"--rnafold: {acc} not found")
+        fold_seq, ss = folds[acc]
+        cols = [shown[i] for i, c in enumerate(seq) if c not in "-."]
+        ungapped = seq.replace("-", "").replace(".", "")
+        if (fold_seq.upper().replace("T", "U") != ungapped.upper().replace("T", "U")
+                or len(ss) != len(cols)):
+            sys.exit(f"--rnafold: sequence of {acc} is not the same as in the MSA")
+        stack = []
+        for pos, c in enumerate(ss):
+            if c == "(":
+                stack.append(pos)
+            elif c == ")":
+                if not stack:
+                    sys.exit(f"--rnafold: unbalanced structure for {acc}")
+                i, j = cols[stack.pop()], cols[pos]
+                if i >= 0 and j >= 0:
+                    n_paired[i, j] += 1
+            elif cols[pos] >= 0:
+                n_unpaired[cols[pos]] += 1
+        if stack:
+            sys.exit(f"--rnafold: unbalanced structure for {acc}")
+
+    best = {col: (n, None) for col, n in n_unpaired.items()}
+    for (i, j), n in n_paired.items():
+        for col, partner in ((i, j), (j, i)):
+            if n > best.get(col, (0, None))[0]:
+                best[col] = (n, partner)
+    return [(int(col), None if best[col][1] is None else int(best[col][1]))
+            for col in sorted(best) if 100 * best[col][0] >= min_pct * len(msa)]
+
+
+def get_paired_series(partners, min_pct):
+    """Each series is a sorted list of pairs (i, j), i < j, of column numbers."""
+    index = {col: k for k, (col, _) in enumerate(partners)}
+    # Partner of each consensus column, in the numbering without ignored columns.
+    # Both columns of a pair must agree, which is always so if consensus is > 50%
+    mate = [index[p] if p in index and partners[index[p]][1] == col else None
+            for col, p in partners]
+
+    parent = {}     # union-find of pairs in the same series
+
+    def find(x):
+        while parent[x] != x:
+            x = parent[x]
+        return x
+
+    for k in range(len(mate) - WINDOW + 1):
+        members = [x for x in range(k, k + WINDOW)
+                   if mate[x] is not None and not k <= mate[x] < k + WINDOW]
+        # Best partner window, they can start at any of the partners
+        in_window = max(([x for x in members if 0 <= mate[x] - mate[first] < WINDOW]
+                         for first in members), key=len, default=[])
+        if 100 * len(in_window) <= min_pct * WINDOW:
+            continue
+        pairs = [(min(x, mate[x]), max(x, mate[x])) for x in in_window]
+        for pair in pairs:
+            parent.setdefault(pair, pair)
+            parent[find(pair)] = find(pairs[0])
+
+    series = {}
+    for pair in sorted(parent):
+        series.setdefault(find(pair), []).append(
+            (partners[pair[0]][0], partners[pair[1]][0]))
+    return sorted(series.values())
+
+
+def get_block_arms(series):
+    """((first, last), (first, last)) columns of the two sides of each block"""
+    # pairs is sorted and nested, so i increases and j decreases
+    return [((pairs[0][0], pairs[-1][0]), (pairs[-1][1], pairs[0][1])) for pairs in series]
+
+
+def get_pairing_lines(arms):
+    """[(column, column, level)] to join the centers of the two sides of each block.
+    The closest pair is first, at level 1 next to the bar. Each line is one level
+    above the lines it overlaps, so nested lines do not cross."""
+    centers = sorted((((a + b) // 2, (c + d) // 2) for (a, b), (c, d) in arms),
+                     key=lambda x: x[1] - x[0])
+    lines = []
+    for left, right in centers:
+        below = [level for x1, x2, level in lines if x1 <= right and left <= x2]
+        lines.append((left, right, 1 + max(below, default=0)))
+    return lines
+
+
+def make_pairing_bar(arms, n_cols):
+    """RGB color of each column"""
+    bar = np.full((n_cols, 3), LETTER_COLOR, dtype=np.uint8)
+    # Outer blocks first, so that a block inside an arm of another is on top
+    for i in sorted(range(len(arms)), key=lambda i: arms[i][0][0] - arms[i][1][1]):
+        hue = 0.8 * i / max(1, len(arms) - 1)     # red to violet
+        color = [round(255 * x) for x in colorsys.hsv_to_rgb(hue, 1, 0.95)]
+        for first, last in arms[i]:
+            bar[first:last + 1] = color
+    return bar
+
+
+def get_cds_positions(segments, strand):
+    """0-based positions of a CDS in coding order, from its (start, end) segments."""
+    segments = sorted(segments)
+    if len(segments) > 1:
+        # A CDS crossing the origin of a circle has segments at both ends of the
+        # sequence, so the largest gap is outside the CDS, not an intron
+        gaps = [segments[i + 1][0] - segments[i][1] for i in range(len(segments) - 1)]
+        i = gaps.index(max(gaps)) + 1
+        if segments[0][0] == 1:
+            segments = segments[i:] + segments[:i]
+    pos = np.concatenate([np.arange(start - 1, end) for start, end in segments])
+    return pos[::-1] if strand == "-" else pos
+
+
+def translate_cds(acc_feats, seq, pos_to_col, is_rc):
+    """Amino acid of each column of an MSA row as ASCII, "-" for gaps inside a CDS
+    and 0 outside. is_rc is true if the row is the reverse complement of the GFF."""
+    cds_segments = {}
+    for t, start, end, strand, feat_id in acc_feats:
+        if t == "CDS":
+            cds_segments.setdefault((feat_id, strand), []).append((start, end))
+
+    aas = np.zeros(len(seq), dtype=np.uint8)
+    for (_, strand), segments in cds_segments.items():
+        cols = pos_to_col[get_cds_positions(segments, strand)]
+        nts = "".join(seq[c] for c in cols).upper().replace("U", "T")
+        if (strand == "-") != is_rc:
+            nts = nts.translate(COMPLEMENT)
+        for i in range(0, len(nts) - 2, 3):
+            aas[cols[i:i + 3]] = ord(CODON_TABLE.get(nts[i:i + 3], "X"))
+
+    # A gap is inside a CDS if the letters on both sides are, in the circle
+    cols = np.sort(pos_to_col)
+    in_cds = aas[cols] != 0
+    prev = np.searchsorted(cols, np.arange(len(seq)), side="right") - 1
+    is_gap = np.ones(len(seq), dtype=bool)
+    is_gap[cols] = False
+    aas[is_gap & in_cds[prev] & in_cds[(prev + 1) % len(cols)]] = ord("-")
+    return aas
+
+
+def get_conservation(letters, alphabet, window, min_fraction):
+    """Windowed frequency of the most common letter. letters is rows x columns of
+    ASCII, with 0 for rows to leave out of a column. NaN where not defined."""
+    n = (letters != 0).sum(axis=0)
+    top = np.max([(letters == ord(c)).sum(axis=0) for c in alphabet], axis=0)
+    freqs = np.where(n >= max(1, min_fraction * len(letters)), top / np.maximum(n, 1), np.nan)
+    result = np.full(len(freqs), np.nan)
+    if len(freqs) >= window:
+        means = np.lib.stride_tricks.sliding_window_view(freqs, window).mean(axis=1)
+        result[window // 2:window // 2 + len(means)] = means
+    return result
+
+
+def draw_figure(msa_image, titles, legend, pairing_bar, pairing_lines,
+                pairing_gap, graphs):
+    """Image with title lines and the pairing bar (color of each column, or None for
+    no bar) above the MSA, and legend [(type, color)] and graphs [(title, value for
+    each column)] below it. pairing_lines are from get_pairing_lines() and are drawn
+    above the bar, pairing_gap pixels apart."""
+    font = ImageFont.load_default(size=FONT_SIZE)
+    tick_font = ImageFont.load_default(size=TICK_FONT_SIZE)
+    line_height = sum(font.getmetrics())
+    left = BORDER + round(tick_font.getlength("0.0")) + 8     # room for y axis labels
+    item_widths = [SWATCH + 8 + round(font.getlength(t)) for t, _ in legend]
+    inner_width = max([msa_image.width] + item_widths
+                      + [round(font.getlength(t)) for t in titles + [g[0] for g in graphs]]
+                      + [round(font.getlength(PAIRING_TITLE)) if pairing_bar is not None else 0])
+
+    # Legend items from left to right, in as many lines as needed
+    positions = []
+    x = line = 0
+    for w in item_widths:
+        if x > 0 and x + w > inner_width:
+            x = 0
+            line += 1
+        positions.append((x, line))
+        x += w + 30
+    n_lines = line + 1 if legend else 0
+
+    # From top to bottom: titles, pairing, MSA, legend, graphs
+    pairing_top = BORDER + len(titles) * line_height + 6
+    level_height = 1 + pairing_gap      # lines are 1 pixel wide
+    bar_top = (pairing_top + line_height + 6
+               + level_height * max((level for _, _, level in pairing_lines), default=0))
+    msa_top = pairing_top + 4 if pairing_bar is None else bar_top + PAIRING_HEIGHT + 10
+    legend_top = msa_top + msa_image.height + 10
+    graphs_top = legend_top + n_lines * line_height + 15
+    graph_step = line_height + 6 + GRAPH_HEIGHT + 15
+    canvas = Image.new("RGB", (left + inner_width + BORDER,
+                               graphs_top + len(graphs) * graph_step + BORDER), GAP_COLOR)
+    draw = ImageDraw.Draw(canvas)
+    for i, title in enumerate(titles):
+        draw.text((left, BORDER + i * line_height), title, font=font, fill=TEXT_COLOR)
+    for (t, color), (x, line) in zip(legend, positions):
+        x += left
+        y = legend_top + line * line_height
+        mid = y + line_height // 2
+        draw.rectangle((x, mid - SWATCH // 2, x + SWATCH - 1, mid + SWATCH // 2 - 1),
+                       fill=color)
+        draw.text((x + SWATCH + 8, y), t, font=font, fill=TEXT_COLOR)
+    canvas.paste(msa_image, (left, msa_top))
+    if pairing_bar is not None:
+        draw.text((left, pairing_top), PAIRING_TITLE, font=font, fill=TEXT_COLOR)
+        canvas.paste(Image.fromarray(np.tile(pairing_bar, (PAIRING_HEIGHT, 1, 1))),
+                     (left, bar_top))
+        for x1, x2, level in pairing_lines:
+            y = bar_top - level_height * level
+            draw.line([(left + x1, bar_top - 1), (left + x1, y),
+                       (left + x2, y), (left + x2, bar_top - 1)], fill=GRAPH_COLOR)
+
+    for i, (title, values) in enumerate(graphs):
+        top = graphs_top + i * graph_step
+        draw.text((left, top), title, font=font, fill=TEXT_COLOR)
+        bottom = top + line_height + 6 + GRAPH_HEIGHT
+        for tick in (0, 0.5, 1):
+            y = bottom - round(tick * GRAPH_HEIGHT)
+            draw.line((left, y, left + msa_image.width - 1, y), fill=GRID_COLOR)
+            draw.text((left - 8, y), f"{tick:.1f}", font=tick_font, fill=TEXT_COLOR,
+                      anchor="rm")
+        ys = bottom - values * GRAPH_HEIGHT
+        for col in range(len(values) - 1):
+            if not np.isnan(ys[col:col + 2]).any():
+                draw.line((left + col, round(ys[col]), left + col + 1, round(ys[col + 1])),
+                          fill=GRAPH_COLOR, width=2)
+    return canvas
+
+
+def main():
+    args = parse_args()
+    colors = parse_colors(args.colors)
+    msa = read_msa(args.msa)
+    accs = {acc for acc, _ in msa}
+    feats, gff_lengths = read_gff(args.gff, accs)
+    rotations = read_rotate(args.rotate) if args.rotate else None
+
+    type_lengths = {}
+    for acc_feats in feats.values():
+        for t, start, end, _, _ in acc_feats:
+            type_lengths.setdefault(t, []).append(end - start + 1)
+    # Longest first, so that shorter types are drawn on top
+    types = sorted(type_lengths, key=lambda t: (-statistics.median(type_lengths[t]), t))
+    for t in colors:
+        if t not in type_lengths:
+            print(f"WARNING: no {t} annotations for this MSA", file=sys.stderr)
+    add_default_colors(colors, types)
+
+    is_gap = np.empty((len(msa), len(msa[0][1])), dtype=bool)
+    nts = np.empty(is_gap.shape, dtype=np.uint8)
+    aas = np.zeros(is_gap.shape, dtype=np.uint8)
+    image = np.full((len(msa), len(msa[0][1]), 3), GAP_COLOR, dtype=np.uint8)
+    for row, (acc, seq) in enumerate(msa):
+        letters = np.frombuffer(seq.upper().replace("U", "T").encode("ascii"), dtype=np.uint8)
+        nts[row] = letters
+        is_gap[row] = (letters == ord("-")) | (letters == ord("."))
+        cols = np.flatnonzero(~is_gap[row])
+        length = len(cols)
+        image[row, cols] = LETTER_COLOR
+        if gff_lengths.get(acc, length) != length:
+            sys.exit(f"{acc}: length is {length} in MSA, {gff_lengths[acc]} in GFF")
+
+        # pos_to_col[i] is the column of 0-based position i in the GFF sequence
+        pos_to_col = cols
+        strand = "+"
+        if rotations is not None:
+            if acc not in rotations:
+                sys.exit(f"{args.rotate}: {acc} not found")
+            start, strand = rotations[acc]
+            pos = np.arange(length)
+            if strand == "-":
+                pos = length - 1 - pos
+            pos_to_col = cols[(pos - start) % length]
+
+        for t, start, end, _, _ in sorted(feats.get(acc, []), key=lambda x: types.index(x[0])):
+            if not 1 <= start <= end <= length:
+                sys.exit(f"{acc}: {t} {start}-{end} is outside sequence of length {length}")
+            if colors[t] is not None:
+                image[row, pos_to_col[start - 1:end]] = colors[t]
+        aas[row] = translate_cds(feats.get(acc, []), seq, pos_to_col, strand == "-")
+
+    keep = 100 * is_gap.mean(axis=0) <= args.strip_gappy_columns_pct
+    if not keep.any():
+        sys.exit(f"all columns have > {args.strip_gappy_columns_pct:g}% gaps")
+    image = image[:, keep]
+    size = f"{image.shape[0]} sequences, {image.shape[1]} columns"
+    n_stripped = int((~keep).sum())
+    if n_stripped:
+        size += f" ({n_stripped} with > {args.strip_gappy_columns_pct:g}% gaps not shown)"
+
+    graphs = [(f"Nucleotide conservation, window {WINDOW} nt",
+               get_conservation(nts[:, keep], "ACGT", WINDOW, 0))]
+    if "CDS" in types:
+        graphs.append((f"CDS amino acid conservation, window {WINDOW} codons",
+                       get_conservation(aas[:, keep], sorted(set(CODON_AAS)),
+                                        3 * WINDOW, MIN_CDS_FRACTION)))
+    pairing_bar = None
+    pairing_lines = []
+    if args.rnafold:
+        partners = get_consensus_partners(msa, read_rnafold(args.rnafold), keep,
+                                          args.pairing_consensus_column_pct)
+        series = get_paired_series(partners, args.pairing_consensus_pair_pct)
+        arms = get_block_arms(series)
+        pairing_bar = make_pairing_bar(arms, image.shape[1])
+        pairing_lines = get_pairing_lines(arms)
+
+    titles = [args.title] if args.title else []
+    titles.append(f"{os.path.basename(args.msa)}: {size}")
+    legend = [(t, colors[t]) for t in types if colors[t] is not None]
+    draw_figure(Image.fromarray(image), titles, legend, pairing_bar,
+                pairing_lines, args.pairing_gap, graphs).save(args.output)
+
+    print(f"{args.output}: {size}, "
+          f"{len(accs - set(feats))} sequences without annotations")
+    for t in types:
+        color = "none" if colors[t] is None else "#%02x%02x%02x" % colors[t]
+        print(f"{t}\t{color}\t{len(type_lengths[t])} annotations")
+    if args.rnafold:
+        n_paired = sum(p is not None for _, p in partners)
+        print(f"pairing: {len(partners)} columns with consensus, {n_paired} paired, "
+              f"{2 * sum(map(len, series))} in {len(series)} blocks")
+        for ((a, b), (c, d)), pairs in zip(arms, series):
+            print(f"block\t{a + 1}-{b + 1}\t{c + 1}-{d + 1}\t{len(pairs)} pairs")
+
+
+if __name__ == "__main__":
+    main()

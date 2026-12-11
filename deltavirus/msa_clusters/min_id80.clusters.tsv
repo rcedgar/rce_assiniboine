@@ -1,0 +1,11 @@
+cluster	eff_size	members	redundant	overlaps	overlaps_novel	center	centroid	centroid_missing	centroid_mean_pctid	centroid_min_pctid	min_pctid	median_pctid	pairs_lt50	pairs_50-60	pairs_60-70	pairs_70-80	pairs_80-85	pairs_85-90	pairs_90-95	pairs_95-97	pairs_ge97	center_desc
+1	269.2	466	87	0	0	OR613515.1	OR613541.1	0	87.7	79.1	73.1	84.8	0	0	0	2991	52917	45082	6826	524	5	Hepatitis delta virus isolate 2368b, complete genome.
+2	51.3	72	21	0	0	MN984470.1	OR613627.1	0	86.6	76.9	74.5	86.1	0	0	0	708	219	1390	195	43	1	Hepatitis delta virus isolate HDV_Kyr43, complete genome.
+3	42.5	71	2	0	0	OR613687.1	OR613705.1	0	92.1	85.0	79.4	90.7	0	0	0	2	136	868	1466	13	0	Hepatitis delta virus isolate dFr542g, complete genome.
+4	13.5	25	2	0	0	OR613599.1	MG711710.1	0	93.5	88.1	85.3	92.4	0	0	0	0	0	39	254	7	0	Hepatitis delta virus isolate dFr3777, complete genome.
+5	11.7	17	1	0	0	OK349703.1	OR613721.1	0	90.9	83.9	80.4	89.8	0	0	0	0	26	46	58	6	0	Hepatitis delta virus isolate dFr367e, complete genome.
+6	8.8	14	3	0	0	PP271986.1	HF679406.1	0	93.1	89.2	86.1	91.9	0	0	0	0	0	24	65	2	0	Hepatitis delta virus isolate 3361, complete genome.
+7	7.3	23	20	0	0	AB118828.1	AB118824.1	0	93.2	87.0	83.5	93.4	0	0	0	0	5	96	85	66	1	Hepatitis D virus DNA, complete genome, strain:Miyako(JA-M13).
+8	5.5	8	5	31	31	MZ671230.1	AY261459.1	0	90.6	80.4	77.0	88.9	0	0	0	2	6	9	7	4	0	Hepatitis delta virus isolate Viet_HDV151, complete genome.
+9	3.5	4	0	1	1	OQ863058.1	OQ863058.1	0	90.3	87.5	86.5	89.7	0	0	0	0	0	3	3	0	0	Hepatitis delta virus isolate AF02, complete genome.
+10	2.1	4	6	0	0	MK598012.2	MK598010.2	0	95.7	95.3	91.4	95.4	0	0	0	0	0	0	2	4	0	Rodent deltavirus isolate 0354, complete genome.

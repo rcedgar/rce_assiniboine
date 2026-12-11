@@ -1,0 +1,1076 @@
+acc	key	strand	spans	name	note
+PZ280004.1	CDS	-	953-1597	large delta antigen	protein_id=YGA30633.1; codon_start=1; exception=RNA editing
+PZ280004.1	CDS	-	1010-1597	small delta antigen	protein_id=YGA30634.1; codon_start=1
+PZ211838.1	CDS	-	956-1600	large delta antigen	protein_id=YFW54467.1; codon_start=1
+PZ211837.1	CDS	-	998-1585	small delta antigen	protein_id=YFW54465.1; codon_start=1
+PZ211837.1	CDS	-	998-1585	truncated large delta antigen	protein_id=YFW54466.1; codon_start=1
+PZ211836.1	CDS	-	1011-1598	small delta antigen	protein_id=YFW54463.1; codon_start=1
+PZ211836.1	CDS	-	1011-1598	truncated large delta antigen	protein_id=YFW54464.1; codon_start=1
+PZ211835.1	CDS	-	948-1592	large delta antigen	protein_id=YFW54462.1; codon_start=1
+PZ211834.1	CDS	-	1011-1598	small delta antigen	protein_id=YFW54460.1; codon_start=1
+PZ211834.1	CDS	-	1011-1598	truncated large delta antigen	protein_id=YFW54461.1; codon_start=1
+PZ211833.1	CDS	-	1006-1593	small delta antigen	protein_id=YFW54458.1; codon_start=1
+PZ211833.1	CDS	-	1006-1593	truncated large delta antigen	protein_id=YFW54459.1; codon_start=1
+PZ211832.1	CDS	-	1007-1594	small delta antigen	protein_id=YFW54456.1; codon_start=1
+PZ211832.1	CDS	-	1007-1594	truncated large delta antigen	protein_id=YFW54457.1; codon_start=1
+PZ211831.1	CDS	-	1005-1592	small delta antigen	protein_id=YFW54454.1; codon_start=1
+PZ211831.1	CDS	-	1005-1592	truncated large delta antigen	protein_id=YFW54455.1; codon_start=1
+PZ211830.1	CDS	-	1006-1593	small delta antigen	protein_id=YFW54452.1; codon_start=1
+PZ211830.1	CDS	-	1006-1593	truncated large delta antigen	protein_id=YFW54453.1; codon_start=1
+PZ211829.1	CDS	-	1008-1595	small delta antigen	protein_id=YFW54450.1; codon_start=1
+PZ211829.1	CDS	-	1008-1595	truncated large delta antigen	protein_id=YFW54451.1; codon_start=1
+PZ211828.1	CDS	-	1010-1597	small delta antigen	protein_id=YFW54448.1; codon_start=1
+PZ211828.1	CDS	-	1010-1597	truncated large delta antigen	protein_id=YFW54449.1; codon_start=1
+PZ211827.1	CDS	-	1010-1597	small delta antigen	protein_id=YFW54446.1; codon_start=1
+PZ211827.1	CDS	-	1010-1597	truncated large delta antigen	protein_id=YFW54447.1; codon_start=1
+PZ211826.1	CDS	-	1008-1595	small delta antigen	protein_id=YFW54444.1; codon_start=1
+PZ211826.1	CDS	-	1008-1595	truncated large delta antigen	protein_id=YFW54445.1; codon_start=1
+PZ211825.1	CDS	-	1014-1601	small delta antigen	protein_id=YFW54442.1; codon_start=1
+PZ211825.1	CDS	-	1014-1601	truncated large delta antigen	protein_id=YFW54443.1; codon_start=1
+PZ211824.1	CDS	-	949-1593	large delta antigen	protein_id=YFW54441.1; codon_start=1
+PZ211823.1	CDS	-	1001-1588	small delta antigen	protein_id=YFW54439.1; codon_start=1
+PZ211823.1	CDS	-	1001-1588	truncated large delta antigen	protein_id=YFW54440.1; codon_start=1
+PZ211822.1	CDS	-	1012-1599	small delta antigen	protein_id=YFW54437.1; codon_start=1
+PZ211822.1	CDS	-	1012-1599	truncated large delta antigen	protein_id=YFW54438.1; codon_start=1
+PZ211821.1	CDS	-	1005-1592	small delta antigen	protein_id=YFW54435.1; codon_start=1
+PZ211821.1	CDS	-	1005-1592	truncated large delta antigen	protein_id=YFW54436.1; codon_start=1
+PZ211820.1	CDS	-	1006-1593	small delta antigen	protein_id=YFW54433.1; codon_start=1
+PZ211820.1	CDS	-	1006-1593	truncated large delta antigen	protein_id=YFW54434.1; codon_start=1
+PZ211819.1	CDS	-	1012-1599	small delta antigen	protein_id=YFW54431.1; codon_start=1
+PZ211819.1	CDS	-	1012-1599	truncated large delta antigen	protein_id=YFW54432.1; codon_start=1
+PZ211818.1	CDS	-	1006-1593	small delta antigen	protein_id=YFW54429.1; codon_start=1
+PZ211818.1	CDS	-	1006-1593	truncated large delta antigen	protein_id=YFW54430.1; codon_start=1
+PZ211817.1	CDS	-	1010-1597	small delta antigen	protein_id=YFW54427.1; codon_start=1
+PZ211817.1	CDS	-	1010-1597	truncated large delta antigen	protein_id=YFW54428.1; codon_start=1
+PZ211816.1	CDS	-	1005-1592	small delta antigen	protein_id=YFW54425.1; codon_start=1
+PZ211816.1	CDS	-	1005-1592	truncated large delta antigen	protein_id=YFW54426.1; codon_start=1
+PZ211815.1	CDS	-	1006-1593	small delta antigen	protein_id=YFW54423.1; codon_start=1
+PZ211815.1	CDS	-	1006-1593	truncated large delta antigen	protein_id=YFW54424.1; codon_start=1
+PZ211814.1	CDS	-	1005-1592	small delta antigen	protein_id=YFW54421.1; codon_start=1
+PZ211814.1	CDS	-	1005-1592	truncated large delta antigen	protein_id=YFW54422.1; codon_start=1
+PZ211813.1	CDS	-	1008-1595	small delta antigen	protein_id=YFW54419.1; codon_start=1
+PZ211813.1	CDS	-	1008-1595	truncated large delta antigen	protein_id=YFW54420.1; codon_start=1
+PZ211812.1	CDS	-	1007-1594	small delta antigen	protein_id=YFW54417.1; codon_start=1
+PZ211812.1	CDS	-	1007-1594	truncated large delta antigen	protein_id=YFW54418.1; codon_start=1
+PZ211811.1	CDS	-	950-1594	large delta antigen	protein_id=YFW54416.1; codon_start=1
+PZ211810.1	CDS	-	949-1593	large delta antigen	protein_id=YFW54415.1; codon_start=1
+PZ211809.1	CDS	-	1008-1595	small delta antigen	protein_id=YFW54413.1; codon_start=1
+PZ211809.1	CDS	-	1008-1595	truncated large delta antigen	protein_id=YFW54414.1; codon_start=1
+PZ211808.1	CDS	-	1008-1595	small delta antigen	protein_id=YFW54411.1; codon_start=1
+PZ211808.1	CDS	-	1008-1595	truncated large delta antigen	protein_id=YFW54412.1; codon_start=1
+PZ211807.1	CDS	-	1008-1595	small delta antigen	protein_id=YFW54409.1; codon_start=1
+PZ211807.1	CDS	-	1008-1595	truncated large delta antigen	protein_id=YFW54410.1; codon_start=1
+PZ211806.1	CDS	-	1009-1596	small delta antigen	protein_id=YFW54407.1; codon_start=1
+PZ211806.1	CDS	-	1009-1596	truncated large delta antigen	protein_id=YFW54408.1; codon_start=1
+PZ211805.1	CDS	-	955-1599	large delta antigen	protein_id=YFW54406.1; codon_start=1
+PZ211804.1	CDS	-	1008-1595	small delta antigen	protein_id=YFW54404.1; codon_start=1
+PZ211804.1	CDS	-	1008-1595	truncated large delta antigen	protein_id=YFW54405.1; codon_start=1
+PZ211803.1	CDS	-	1007-1594	small delta antigen	protein_id=YFW54402.1; codon_start=1
+PZ211803.1	CDS	-	1007-1594	truncated large delta antigen	protein_id=YFW54403.1; codon_start=1
+PZ211802.1	CDS	-	1007-1594	small delta antigen	protein_id=YFW54400.1; codon_start=1
+PZ211802.1	CDS	-	1007-1594	truncated large delta antigen	protein_id=YFW54401.1; codon_start=1
+PZ211800.1	CDS	-	1007-1594	small delta antigen	protein_id=YFW54398.1; codon_start=1
+PZ211800.1	CDS	-	1007-1594	truncated large delta antigen	protein_id=YFW54399.1; codon_start=1
+PZ211799.1	CDS	-	1005-1592	small delta antigen	protein_id=YFW54396.1; codon_start=1
+PZ211799.1	CDS	-	1005-1592	truncated large delta antigen	protein_id=YFW54397.1; codon_start=1
+PZ211798.1	CDS	-	1012-1599	small delta antigen	protein_id=YFW54394.1; codon_start=1
+PZ211798.1	CDS	-	1012-1599	truncated large delta antigen	protein_id=YFW54395.1; codon_start=1
+PZ211797.1	CDS	-	1009-1596	small delta antigen	protein_id=YFW54392.1; codon_start=1
+PZ211797.1	CDS	-	1009-1596	truncated large delta antigen	protein_id=YFW54393.1; codon_start=1
+PZ211796.1	CDS	-	1010-1597	small delta antigen	protein_id=YFW54390.1; codon_start=1
+PZ211796.1	CDS	-	1010-1597	truncated large delta antigen	protein_id=YFW54391.1; codon_start=1
+PZ211795.1	CDS	-	1446-1595	truncated large delta antigen	protein_id=YFW54389.1; codon_start=1
+PZ211794.1	CDS	-	1006-1593	small delta antigen	protein_id=YFW54387.1; codon_start=1
+PZ211794.1	CDS	-	1006-1593	truncated large delta antigen	protein_id=YFW54388.1; codon_start=1
+PZ211793.1	CDS	-	996-1583	small delta antigen	protein_id=YFW54385.1; codon_start=1
+PZ211793.1	CDS	-	996-1583	truncated large delta antigen	protein_id=YFW54386.1; codon_start=1
+PZ211792.1	CDS	-	1005-1592	small delta antigen	protein_id=YFW54383.1; codon_start=1
+PZ211792.1	CDS	-	1005-1592	truncated large delta antigen	protein_id=YFW54384.1; codon_start=1
+PZ211791.1	CDS	-	1005-1592	small delta antigen	protein_id=YFW54381.1; codon_start=1
+PZ211791.1	CDS	-	1005-1592	truncated large delta antigen	protein_id=YFW54382.1; codon_start=1
+PZ211790.1	CDS	-	1007-1594	small delta antigen	protein_id=YFW54379.1; codon_start=1
+PZ211790.1	CDS	-	1007-1594	truncated large delta antigen	protein_id=YFW54380.1; codon_start=1
+PZ211789.1	CDS	-	1006-1593	small delta antigen	protein_id=YFW54377.1; codon_start=1
+PZ211789.1	CDS	-	1006-1593	truncated large delta antigen	protein_id=YFW54378.1; codon_start=1
+OM169253.1	CDS	-	1009-1596	delta antigen	gene=HDAg; protein_id=WON00863.1; codon_start=1
+OM169252.1	CDS	-	1008-1595	delta antigen	gene=HDAg; protein_id=WON00862.1; codon_start=1
+OM169251.1	CDS	-	950-1594	delta antigen	gene=HDAg; protein_id=WON00861.1; codon_start=1
+OM169250.1	CDS	-	947-1591	delta antigen	gene=HDAg; protein_id=WON00860.1; codon_start=1
+OM169249.1	CDS	-	952-1596	delta antigen	gene=HDAg; protein_id=WON00859.1; codon_start=1
+OM169248.1	CDS	-	1008-1595	delta antigen	gene=HDAg; protein_id=WON00858.1; codon_start=1
+OM169247.1	CDS	-	955-1599	delta antigen	gene=HDAg; protein_id=WON00857.1; codon_start=1
+OM169246.1	CDS	-	952-1596	delta antigen	gene=HDAg; protein_id=WON00856.1; codon_start=1
+OM169245.1	CDS	-	1009-1596	delta antigen	gene=HDAg; protein_id=WON00855.1; codon_start=1
+OM169244.1	CDS	-	952-1596	delta antigen	gene=HDAg; protein_id=WON00854.1; codon_start=1
+OM169243.1	CDS	-	954-1598	delta antigen	gene=HDAg; protein_id=WON00853.1; codon_start=1
+OM169242.1	CDS	-	1012-1599	delta antigen	gene=HDAg; protein_id=WON00852.1; codon_start=1
+OM169241.1	CDS	-	952-1596	delta antigen	gene=HDAg; protein_id=WON00851.1; codon_start=1
+OM169240.1	CDS	-	954-1598	delta antigen	gene=HDAg; protein_id=WON00850.1; codon_start=1
+OM169239.1	CDS	-	1009-1596	delta antigen	gene=HDAg; protein_id=WON00849.1; codon_start=1
+OM169238.1	CDS	-	952-1596	delta antigen	gene=HDAg; protein_id=WON00848.1; codon_start=1
+OM169237.1	CDS	-	954-1598	delta antigen	gene=HDAg; protein_id=WON00847.1; codon_start=1
+OM169236.1	CDS	-	952-1596	delta antigen	gene=HDAg; protein_id=WON00846.1; codon_start=1
+OM169235.1	CDS	-	952-1596	delta antigen	gene=HDAg; protein_id=WON00845.1; codon_start=1
+OM169234.1	CDS	-	1010-1597	delta antigen	gene=HDAg; protein_id=WON00844.1; codon_start=1
+OM169233.1	CDS	-	952-1596	delta antigen	gene=HDAg; protein_id=WON00843.1; codon_start=1
+OM169232.1	CDS	-	1006-1593	delta antigen	gene=HDAg; protein_id=WON00842.1; codon_start=1
+OM169231.1	CDS	-	949-1593	delta antigen	gene=HDAg; protein_id=WON00841.1; codon_start=1
+OM169230.1	CDS	-	1006-1593	delta antigen	gene=HDAg; protein_id=WON00840.1; codon_start=1
+OM169229.1	CDS	-	1001-1588	delta antigen	gene=HDAg; protein_id=WON00839.1; codon_start=1
+OM169228.1	CDS	-	1007-1594	delta antigen	gene=HDAg; protein_id=WON00838.1; codon_start=1
+PX619211.1	CDS	-	1018-1599	small delta antigen-like protein	protein_id=YCJ20650.1; codon_start=1
+MT649209.1	CDS	-	1017-1607	small delta antigen-like protein	protein_id=QNJ99599.1; codon_start=1
+MT649208.1	CDS	-	1016-1606	small delta antigen-like protein	protein_id=QNJ99598.1; codon_start=1
+PX056658.1	CDS	-	642-1589	large delta antigen	protein_id=XYR84350.1; codon_start=1; note=contains frameshift mutation
+PQ673680.1	CDS	-	960-1604	large delta antigen	gene=L-HDAg; protein_id=XSG21279.1; codon_start=1
+PQ673679.1	CDS	-	1003-1590	small delta antigen	gene=s-HDAg; protein_id=XSG21278.1; codon_start=1
+PQ673678.1	CDS	-	1010-1597	small delta antigen	gene=s-HDAg; protein_id=XSG21277.1; codon_start=1
+PQ673677.1	CDS	-	1011-1598	small delta antigen	gene=s-HDAg; protein_id=XSG21276.1; codon_start=1
+PQ673676.1	CDS	-	1004-1591	small delta antigen	gene=s-HDAg; protein_id=XSG21275.1; codon_start=1
+PQ673675.1	CDS	-	1009-1596	small delta antigen	gene=s-HDAg; protein_id=XSG21274.1; codon_start=1
+PQ673674.1	CDS	-	998-1585	small delta antigen	gene=s-HDAg; protein_id=XSG21273.1; codon_start=1
+PQ673673.1	CDS	-	1012-1599	small delta antigen	gene=s-HDAg; protein_id=XSG21272.1; codon_start=1
+PQ673672.1	CDS	-	1011-1598	small delta antigen	gene=s-HDAg; protein_id=XSG21271.1; codon_start=1
+PQ673671.1	CDS	-	1007-1594	small delta antigen	gene=s-HDAg; protein_id=XSG21270.1; codon_start=1
+PQ673670.1	CDS	-	1010-1597	small delta antigen	gene=s-HDAg; protein_id=XSG21269.1; codon_start=1
+PQ673669.1	CDS	-	1005-1592	small delta antigen	gene=s-HDAg; protein_id=XSG21268.1; codon_start=1
+PQ673668.1	CDS	-	1012-1599	small delta antigen	gene=s-HDAg; protein_id=XSG21267.1; codon_start=1
+PQ673667.1	CDS	-	1013-1600	small delta antigen	gene=s-HDAg; protein_id=XSG21266.1; codon_start=1
+PQ673666.1	CDS	-	1005-1592	small delta antigen	gene=s-HDAg; protein_id=XSG21265.1; codon_start=1
+PQ673665.1	CDS	-	1006-1593	small delta antigen	gene=s-HDAg; protein_id=XSG21264.1; codon_start=1
+PQ673664.1	CDS	-	1009-1596	small delta antigen	gene=s-HDAg; protein_id=XSG21263.1; codon_start=1
+PQ673663.1	CDS	-	1012-1599	small delta antigen	gene=s-HDAg; protein_id=XSG21262.1; codon_start=1
+PQ673662.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XSG21261.1; codon_start=1
+PQ673661.1	CDS	-	1001-1588	small delta antigen	gene=s-HDAg; protein_id=XSG21260.1; codon_start=1
+PQ673660.1	CDS	-	1005-1592	small delta antigen	gene=s-HDAg; protein_id=XSG21259.1; codon_start=1
+PQ673659.1	CDS	-	1007-1594	small delta antigen	gene=s-HDAg; protein_id=XSG21258.1; codon_start=1
+PQ673658.1	CDS	-	1005-1592	small delta antigen	gene=s-HDAg; protein_id=XSG21257.1; codon_start=1
+PV609804.1	CDS	-	945-1589	large delta antigen	gene=L-HDAg; protein_id=XTP86194.1; codon_start=1; transl_except=(pos:complement(1002..1004),aa:OTHER)
+PV609804.1	CDS	-	1002-1589	small delta antigen	gene=S-HDAg; protein_id=XTP86193.1; codon_start=1
+PQ514005.1	CDS	-	1007-1594	small delta antigen	protein_id=XRN79882.1; codon_start=1
+PP271996.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=XCG44821.1; codon_start=1
+PP271995.1	CDS	-	960-1604	large delta antigen	gene=L-HDAg; protein_id=XCG44820.1; codon_start=1
+PP271994.1	CDS	-	947-1591	large delta antigen	gene=L-HDAg; protein_id=XCG44819.1; codon_start=1
+PP271993.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XCG44818.1; codon_start=1
+PP271992.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XCG44817.1; codon_start=1
+PP271991.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=XCG44816.1; codon_start=1
+PP271990.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XCG44815.1; codon_start=1
+PP271989.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=XCG44814.1; codon_start=1
+PP271988.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XCG44813.1; codon_start=1
+PP271987.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XCG44812.1; codon_start=1
+PP271986.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=XCG44811.1; codon_start=1
+OR613721.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XIT98981.1; codon_start=1
+OR613720.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98980.1; codon_start=1
+OR613719.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98979.1; codon_start=1
+OR613718.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98978.1; codon_start=1
+OR613717.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98977.1; codon_start=1
+OR613716.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XIT98976.1; codon_start=1
+OR613715.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XIT98975.1; codon_start=1
+OR613714.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98974.1; codon_start=1
+OR613713.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XIT98973.1; codon_start=1
+OR613712.1	CDS	-	948-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98972.1; codon_start=1
+OR613711.1	CDS	-	950-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98971.1; codon_start=1
+OR613710.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=XIT98970.1; codon_start=1
+OR613709.1	CDS	-	951-1592	large delta antigen	gene=L-HDAg; protein_id=XIT98969.1; codon_start=1
+OR613708.1	CDS	-	951-1592	large delta antigen	gene=L-HDAg; protein_id=XIT98968.1; codon_start=1
+OR613707.1	CDS	-	949-1590	large delta antigen	gene=L-HDAg; protein_id=XIT98967.1; codon_start=1
+OR613706.1	CDS	-	948-1589	large delta antigen	gene=L-HDAg; protein_id=XIT98966.1; codon_start=1
+OR613705.1	CDS	-	948-1589	large delta antigen	gene=L-HDAg; protein_id=XIT98965.1; codon_start=1
+OR613704.1	CDS	-	950-1591	large delta antigen	gene=L-HDAg; protein_id=XIT98964.1; codon_start=1
+OR613703.1	CDS	-	949-1590	large delta antigen	gene=L-HDAg; protein_id=XIT98963.1; codon_start=1
+OR613702.1	CDS	-	950-1591	large delta antigen	gene=L-HDAg; protein_id=XIT98962.1; codon_start=1
+OR613701.1	CDS	-	947-1588	large delta antigen	gene=L-HDAg; protein_id=XIT98961.1; codon_start=1
+OR613700.1	CDS	-	951-1592	large delta antigen	gene=L-HDAg; protein_id=XIT98960.1; codon_start=1
+OR613699.1	CDS	-	950-1591	large delta antigen	gene=L-HDAg; protein_id=XIT98959.1; codon_start=1
+OR613698.1	CDS	-	949-1590	large delta antigen	gene=L-HDAg; protein_id=XIT98958.1; codon_start=1
+OR613697.1	CDS	-	949-1590	large delta antigen	gene=L-HDAg; protein_id=XIT98957.1; codon_start=1
+OR613696.1	CDS	-	947-1588	large delta antigen	gene=L-HDAg; protein_id=XIT98956.1; codon_start=1
+OR613695.1	CDS	-	951-1592	large delta antigen	gene=L-HDAg; protein_id=XIT98955.1; codon_start=1
+OR613694.1	CDS	-	950-1591	large delta antigen	gene=L-HDAg; protein_id=XIT98954.1; codon_start=1
+OR613693.1	CDS	-	944-1585	large delta antigen	gene=L-HDAg; protein_id=XIT98953.1; codon_start=1
+OR613692.1	CDS	-	950-1591	large delta antigen	gene=L-HDAg; protein_id=XIT98952.1; codon_start=1
+OR613691.1	CDS	-	947-1588	large delta antigen	gene=L-HDAg; protein_id=XIT98951.1; codon_start=1
+OR613690.1	CDS	-	946-1587	large delta antigen	gene=L-HDAg; protein_id=XIT98950.1; codon_start=1
+OR613689.1	CDS	-	945-1586	large delta antigen	gene=L-HDAg; protein_id=XIT98949.1; codon_start=1
+OR613688.1	CDS	-	949-1590	large delta antigen	gene=L-HDAg; protein_id=XIT98948.1; codon_start=1
+OR613687.1	CDS	-	946-1587	large delta antigen	gene=L-HDAg; protein_id=XIT98947.1; codon_start=1
+OR613686.1	CDS	-	948-1592	large delta antigen	gene=L-HDAg; protein_id=XIT98946.1; codon_start=1
+OR613685.1	CDS	-	947-1588	large delta antigen	gene=L-HDAg; protein_id=XIT98945.1; codon_start=1
+OR613684.1	CDS	-	948-1589	large delta antigen	gene=L-HDAg; protein_id=XIT98944.1; codon_start=1
+OR613683.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=XIT98943.1; codon_start=1
+OR613682.1	CDS	-	956-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98942.1; codon_start=1
+OR613681.1	CDS	-	956-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98941.1; codon_start=1
+OR613680.1	CDS	-	955-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98940.1; codon_start=1
+OR613679.1	CDS	-	958-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98939.1; codon_start=1
+OR613678.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98938.1; codon_start=1
+OR613677.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98937.1; codon_start=1
+OR613676.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98936.1; codon_start=1
+OR613675.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98935.1; codon_start=1
+OR613674.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98934.1; codon_start=1
+OR613673.1	CDS	-	956-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98933.1; codon_start=1
+OR613672.1	CDS	-	956-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98932.1; codon_start=1
+OR613671.1	CDS	-	956-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98931.1; codon_start=1
+OR613670.1	CDS	-	956-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98930.1; codon_start=1
+OR613669.1	CDS	-	957-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98929.1; codon_start=1
+OR613668.1	CDS	-	956-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98928.1; codon_start=1
+OR613667.1	CDS	-	956-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98927.1; codon_start=1
+OR613666.1	CDS	-	954-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98926.1; codon_start=1
+OR613665.1	CDS	-	961-1605	large delta antigen	gene=L-HDAg; protein_id=XIT98925.1; codon_start=1
+OR613664.1	CDS	-	961-1605	large delta antigen	gene=L-HDAg; protein_id=XIT98924.1; codon_start=1
+OR613663.1	CDS	-	957-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98923.1; codon_start=1
+OR613662.1	CDS	-	963-1607	large delta antigen	gene=L-HDAg; protein_id=XIT98922.1; codon_start=1
+OR613661.1	CDS	-	962-1606	large delta antigen	gene=L-HDAg; protein_id=XIT98921.1; codon_start=1
+OR613660.1	CDS	-	960-1604	large delta antigen	gene=L-HDAg; protein_id=XIT98920.1; codon_start=1
+OR613659.1	CDS	-	965-1609	large delta antigen	gene=L-HDAg; protein_id=XIT98919.1; codon_start=1
+OR613658.1	CDS	-	960-1604	large delta antigen	gene=L-HDAg; protein_id=XIT98918.1; codon_start=1
+OR613657.1	CDS	-	959-1603	large delta antigen	gene=L-HDAg; protein_id=XIT98917.1; codon_start=1
+OR613656.1	CDS	-	965-1609	large delta antigen	gene=L-HDAg; protein_id=XIT98916.1; codon_start=1
+OR613655.1	CDS	-	963-1607	large delta antigen	gene=L-HDAg; protein_id=XIT98915.1; codon_start=1
+OR613654.1	CDS	-	958-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98914.1; codon_start=1
+OR613653.1	CDS	-	966-1610	large delta antigen	gene=L-HDAg; protein_id=XIT98913.1; codon_start=1
+OR613652.1	CDS	-	966-1610	large delta antigen	gene=L-HDAg; protein_id=XIT98912.1; codon_start=1
+OR613651.1	CDS	-	961-1605	large delta antigen	gene=L-HDAg; protein_id=XIT98911.1; codon_start=1
+OR613650.1	CDS	-	962-1606	large delta antigen	gene=L-HDAg; protein_id=XIT98910.1; codon_start=1
+OR613649.1	CDS	-	966-1610	large delta antigen	gene=L-HDAg; protein_id=XIT98909.1; codon_start=1; transl_except=(pos:complement(966..968),aa:TERM)
+OR613648.1	CDS	-	964-1608	large delta antigen	gene=L-HDAg; protein_id=XIT98908.1; codon_start=1
+OR613647.1	CDS	-	971-1615	large delta antigen	gene=L-HDAg; protein_id=XIT98907.1; codon_start=1
+OR613646.1	CDS	-	969-1613	large delta antigen	gene=L-HDAg; protein_id=XIT98906.1; codon_start=1
+OR613645.1	CDS	-	966-1610	large delta antigen	gene=L-HDAg; protein_id=XIT98905.1; codon_start=1
+OR613644.1	CDS	-	964-1608	large delta antigen	gene=L-HDAg; protein_id=XIT98904.1; codon_start=1
+OR613643.1	CDS	-	967-1611	large delta antigen	gene=L-HDAg; protein_id=XIT98903.1; codon_start=1
+OR613642.1	CDS	-	969-1613	large delta antigen	gene=L-HDAg; protein_id=XIT98902.1; codon_start=1
+OR613641.1	CDS	-	965-1609	large delta antigen	gene=L-HDAg; protein_id=XIT98901.1; codon_start=1
+OR613640.1	CDS	-	969-1613	large delta antigen	gene=L-HDAg; protein_id=XIT98900.1; codon_start=1
+OR613639.1	CDS	-	965-1609	large delta antigen	gene=L-HDAg; protein_id=XIT98899.1; codon_start=1
+OR613638.1	CDS	-	963-1607	large delta antigen	gene=L-HDAg; protein_id=XIT98898.1; codon_start=1
+OR613637.1	CDS	-	964-1608	large delta antigen	gene=L-HDAg; protein_id=XIT98897.1; codon_start=1
+OR613636.1	CDS	-	965-1609	large delta antigen	gene=L-HDAg; protein_id=XIT98896.1; codon_start=1
+OR613635.1	CDS	-	965-1609	large delta antigen	gene=L-HDAg; protein_id=XIT98895.1; codon_start=1
+OR613634.1	CDS	-	964-1608	large delta antigen	gene=L-HDAg; protein_id=XIT98894.1; codon_start=1
+OR613633.1	CDS	-	964-1608	large delta antigen	gene=L-HDAg; protein_id=XIT98893.1; codon_start=1
+OR613632.1	CDS	-	967-1611	large delta antigen	gene=L-HDAg; protein_id=XIT98892.1; codon_start=1
+OR613631.1	CDS	-	959-1606	large delta antigen	gene=L-HDAg; protein_id=XIT98891.1; codon_start=1
+OR613630.1	CDS	-	959-1603	large delta antigen	gene=L-HDAg; protein_id=XIT98890.1; codon_start=1
+OR613629.1	CDS	-	963-1607	large delta antigen	gene=L-HDAg; protein_id=XIT98889.1; codon_start=1
+OR613628.1	CDS	-	958-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98888.1; codon_start=1
+OR613627.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98887.1; codon_start=1
+OR613626.1	CDS	-	963-1607	large delta antigen	gene=L-HDAg; protein_id=XIT98886.1; codon_start=1
+OR613625.1	CDS	-	963-1607	large delta antigen	gene=L-HDAg; protein_id=XIT98885.1; codon_start=1
+OR613624.1	CDS	-	965-1609	large delta antigen	gene=L-HDAg; protein_id=XIT98884.1; codon_start=1
+OR613623.1	CDS	-	968-1612	large delta antigen	gene=L-HDAg; protein_id=XIT98883.1; codon_start=1
+OR613622.1	CDS	-	962-1606	large delta antigen	gene=L-HDAg; protein_id=XIT98882.1; codon_start=1
+OR613621.1	CDS	-	960-1604	large delta antigen	gene=L-HDAg; protein_id=XIT98881.1; codon_start=1
+OR613620.1	CDS	-	960-1604	large delta antigen	gene=L-HDAg; protein_id=XIT98880.1; codon_start=1
+OR613619.1	CDS	-	958-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98879.1; codon_start=1
+OR613618.1	CDS	-	958-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98878.1; codon_start=1
+OR613617.1	CDS	-	960-1604	large delta antigen	gene=L-HDAg; protein_id=XIT98877.1; codon_start=1
+OR613616.1	CDS	-	960-1604	large delta antigen	gene=L-HDAg; protein_id=XIT98876.1; codon_start=1
+OR613615.1	CDS	-	962-1606	large delta antigen	gene=L-HDAg; protein_id=XIT98875.1; codon_start=1
+OR613614.1	CDS	-	961-1605	large delta antigen	gene=L-HDAg; protein_id=XIT98874.1; codon_start=1
+OR613613.1	CDS	-	959-1603	large delta antigen	gene=L-HDAg; protein_id=XIT98873.1; codon_start=1
+OR613612.1	CDS	-	962-1606	large delta antigen	gene=L-HDAg; protein_id=XIT98872.1; codon_start=1
+OR613611.1	CDS	-	960-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98871.1; codon_start=1
+OR613610.1	CDS	-	963-1604	large delta antigen	gene=L-HDAg; protein_id=XIT98870.1; codon_start=1
+OR613609.1	CDS	-	958-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98869.1; codon_start=1
+OR613608.1	CDS	-	960-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98868.1; codon_start=1
+OR613607.1	CDS	-	959-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98867.1; codon_start=1
+OR613606.1	CDS	-	958-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98866.1; codon_start=1
+OR613605.1	CDS	-	961-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98865.1; codon_start=1
+OR613604.1	CDS	-	958-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98864.1; codon_start=1
+OR613603.1	CDS	-	962-1603	large delta antigen	gene=L-HDAg; protein_id=XIT98863.1; codon_start=1
+OR613602.1	CDS	-	960-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98862.1; codon_start=1
+OR613601.1	CDS	-	962-1603	large delta antigen	gene=L-HDAg; protein_id=XIT98861.1; codon_start=1
+OR613600.1	CDS	-	962-1603	large delta antigen	gene=L-HDAg; protein_id=XIT98860.1; codon_start=1
+OR613599.1	CDS	-	961-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98859.1; codon_start=1
+OR613598.1	CDS	-	960-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98858.1; codon_start=1
+OR613597.1	CDS	-	962-1603	large delta antigen	gene=L-HDAg; protein_id=XIT98857.1; codon_start=1
+OR613596.1	CDS	-	961-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98856.1; codon_start=1
+OR613595.1	CDS	-	961-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98855.1; codon_start=1
+OR613594.1	CDS	-	951-1592	large delta antigen	gene=L-HDAg; protein_id=XIT98854.1; codon_start=1
+OR613593.1	CDS	-	947-1591	large delta antigen	gene=L-HDAg; protein_id=XIT98853.1; codon_start=1
+OR613592.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=XIT98852.1; codon_start=1
+OR613591.1	CDS	-	945-1589	large delta antigen	gene=L-HDAg; protein_id=XIT98851.1; codon_start=1
+OR613590.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98850.1; codon_start=1
+OR613589.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98849.1; codon_start=1
+OR613588.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98848.1; codon_start=1
+OR613587.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98847.1; codon_start=1
+OR613586.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98846.1; codon_start=1
+OR613585.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98845.1; codon_start=1
+OR613584.1	CDS	-	958-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98844.1; codon_start=1
+OR613583.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98843.1; codon_start=1
+OR613582.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98842.1; codon_start=1
+OR613581.1	CDS	-	957-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98841.1; codon_start=1
+OR613580.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98840.1; codon_start=1
+OR613579.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=XIT98839.1; codon_start=1
+OR613578.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98838.1; codon_start=1
+OR613577.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98837.1; codon_start=1
+OR613576.1	CDS	-	947-1591	large delta antigen	gene=L-HDAg; protein_id=XIT98836.1; codon_start=1
+OR613575.1	CDS	-	949-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98835.1; codon_start=1
+OR613574.1	CDS	-	948-1592	large delta antigen	gene=L-HDAg; protein_id=XIT98834.1; codon_start=1
+OR613573.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98833.1; codon_start=1
+OR613572.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XIT98832.1; codon_start=1
+OR613571.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98831.1; codon_start=1
+OR613570.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98830.1; codon_start=1
+OR613569.1	CDS	-	948-1592	large delta antigen	gene=L-HDAg; protein_id=XIT98829.1; codon_start=1
+OR613568.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98828.1; codon_start=1
+OR613567.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98827.1; codon_start=1
+OR613566.1	CDS	-	955-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98826.1; codon_start=1
+OR613565.1	CDS	-	957-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98825.1; codon_start=1
+OR613564.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98824.1; codon_start=1
+OR613563.1	CDS	-	955-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98823.1; codon_start=1
+OR613562.1	CDS	-	957-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98822.1; codon_start=1
+OR613561.1	CDS	-	957-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98821.1; codon_start=1
+OR613560.1	CDS	-	951-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98820.1; codon_start=1
+OR613559.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98819.1; codon_start=1
+OR613558.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98818.1; codon_start=1
+OR613557.1	CDS	-	955-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98817.1; codon_start=1
+OR613556.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XIT98816.1; codon_start=1; transl_except=(pos:complement(950..952),aa:TERM)
+OR613555.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98815.1; codon_start=1
+OR613554.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98814.1; codon_start=1
+OR613553.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98813.1; codon_start=1
+OR613552.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98812.1; codon_start=1
+OR613551.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98811.1; codon_start=1
+OR613550.1	CDS	-	946-1590	large delta antigen	gene=L-HDAg; protein_id=XIT98810.1; codon_start=1
+OR613549.1	CDS	-	945-1589	large delta antigen	gene=L-HDAg; protein_id=XIT98809.1; codon_start=1
+OR613548.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=XIT98808.1; codon_start=1
+OR613547.1	CDS	-	947-1591	large delta antigen	gene=L-HDAg; protein_id=XIT98807.1; codon_start=1
+OR613546.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XIT98806.1; codon_start=1
+OR613545.1	CDS	-	948-1592	large delta antigen	gene=L-HDAg; protein_id=XIT98805.1; codon_start=1
+OR613544.1	CDS	-	946-1590	large delta antigen	gene=L-HDAg; protein_id=XIT98804.1; codon_start=1
+OR613543.1	CDS	-	947-1591	large delta antigen	gene=L-HDAg; protein_id=XIT98803.1; codon_start=1
+OR613542.1	CDS	-	937-1581	large delta antigen	gene=L-HDAg; protein_id=XIT98802.1; codon_start=1
+OR613541.1	CDS	-	945-1589	large delta antigen	gene=L-HDAg; protein_id=XIT98801.1; codon_start=1
+OR613540.1	CDS	-	949-1590	large delta antigen	gene=L-HDAg; protein_id=XIT98800.1; codon_start=1
+OR613539.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=XIT98799.1; codon_start=1
+OR613538.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98798.1; codon_start=1
+OR613537.1	CDS	-	955-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98797.1; codon_start=1
+OR613536.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98796.1; codon_start=1
+OR613535.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98795.1; codon_start=1
+OR613534.1	CDS	-	955-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98794.1; codon_start=1
+OR613533.1	CDS	-	957-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98793.1; codon_start=1
+OR613532.1	CDS	-	949-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98792.1; codon_start=1
+OR613531.1	CDS	-	955-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98791.1; codon_start=1
+OR613530.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98790.1; codon_start=1
+OR613529.1	CDS	-	955-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98789.1; codon_start=1
+OR613528.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98788.1; codon_start=1
+OR613527.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98787.1; codon_start=1
+OR613526.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98786.1; codon_start=1
+OR613525.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98785.1; codon_start=1
+OR613524.1	CDS	-	957-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98784.1; codon_start=1
+OR613523.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98783.1; codon_start=1
+OR613522.1	CDS	-	955-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98782.1; codon_start=1
+OR613521.1	CDS	-	957-1601	large delta antigen	gene=L-HDAg; protein_id=XIT98781.1; codon_start=1
+OR613520.1	CDS	-	955-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98780.1; codon_start=1
+OR613519.1	CDS	-	955-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98779.1; codon_start=1
+OR613518.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98778.1; codon_start=1
+OR613517.1	CDS	-	944-1588	large delta antigen	gene=L-HDAg; protein_id=XIT98777.1; codon_start=1
+OR613516.1	CDS	-	946-1590	large delta antigen	gene=L-HDAg; protein_id=XIT98776.1; codon_start=1
+OR613515.1	CDS	-	958-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98775.1; codon_start=1
+OR613514.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98774.1; codon_start=1
+OR613513.1	CDS	-	955-1599	large delta antigen	gene=L-HDAg; protein_id=XIT98773.1; codon_start=1
+OR613512.1	CDS	-	954-1598	large delta antigen	gene=L-HDAg; protein_id=XIT98772.1; codon_start=1
+OR613511.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=XIT98771.1; codon_start=1
+OR613510.1	CDS	-	948-1592	large delta antigen	gene=L-HDAg; protein_id=XIT98770.1; codon_start=1
+OR613509.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XIT98769.1; codon_start=1
+OR613508.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98768.1; codon_start=1
+OR613507.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98767.1; codon_start=1
+OR613506.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98766.1; codon_start=1
+OR613505.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98765.1; codon_start=1
+OR613504.1	CDS	-	942-1586	large delta antigen	gene=L-HDAg; protein_id=XIT98764.1; codon_start=1
+OR613503.1	CDS	-	946-1590	large delta antigen	gene=L-HDAg; protein_id=XIT98763.1; codon_start=1
+OR613502.1	CDS	-	947-1591	large delta antigen	gene=L-HDAg; protein_id=XIT98762.1; codon_start=1
+OR613501.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98761.1; codon_start=1
+OR613500.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XIT98760.1; codon_start=1
+OR613499.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98759.1; codon_start=1
+OR613498.1	CDS	-	948-1592	large delta antigen	gene=L-HDAg; protein_id=XIT98758.1; codon_start=1
+OR613497.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98757.1; codon_start=1
+OR613496.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=XIT98756.1; codon_start=1
+OR613495.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=XIT98755.1; codon_start=1
+OR613494.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98754.1; codon_start=1
+OR613493.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=XIT98753.1; codon_start=1
+OR613492.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=XIT98752.1; codon_start=1
+OR613491.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=XIT98751.1; codon_start=1
+OR613490.1	CDS	-	958-1602	large delta antigen	gene=L-HDAg; protein_id=XIT98750.1; codon_start=1
+OR613489.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=XIT98749.1; codon_start=1
+PP209532.1	CDS	-	1010-1597	delta antigen	gene=HD; protein_id=WVH71884.1; codon_start=1; note=S-HDAg
+AB037948.1	CDS	-	1008-1592	small hepatitis D antigen	gene=HDAg; protein_id=BAB68380.1; codon_start=1
+OR428250.1	CDS	-	1010-1597	HDAg	gene=HD; protein_id=WNN93007.1; codon_start=1
+OR428249.1	CDS	-	966-1610	HDAg	gene=HD; protein_id=WNN93006.1; codon_start=1
+OQ863060.1	CDS	+	1-645	large delta antigen	protein_id=WLF85508.1; codon_start=1
+OQ863059.1	CDS	+	1-645	large delta antigen	protein_id=WLF85507.1; codon_start=1
+OQ863058.1	CDS	+	1-645	large delta antigen	protein_id=WLF85506.1; codon_start=1
+OQ863057.1	CDS	+	1-645	large delta antigen	protein_id=WLF85505.1; codon_start=1
+BR001663.1	ribozyme	+	690-774	Putative genomic ribozyme	note=Putative genomic ribozyme
+BR001663.1	ribozyme	-	834-921	Putative antigenomic ribozyme	note=Putative antigenomic ribozyme
+BR001663.1	CDS	-	1031-1624	delta antigen	gene=DAg; protein_id=FAA01385.1; codon_start=1
+LC575944.1	ribozyme	+	691-775	putative genomic ribozyme	note=putative genomic ribozyme
+LC575944.1	ribozyme	-	835-922	putative antigenomic ribozyme	note=putative antigenomic ribozyme
+LC575944.1	CDS	-	1032-1625	delta antigen	gene=DAg; protein_id=BCK60272.1; codon_start=1
+OQ200691.1	CDS	-	950-1594	large delta antigen	protein_id=WGU42319.1; codon_start=1
+NC_076395.1	CDS	+	1-591	delta antigen	protein_id=YP_010798258.1; codon_start=1
+NC_059682.1	CDS	-	956-1600	large delta antigen	protein_id=YP_010229230.1; codon_start=1; exception=RNA editing; transl_except=(pos:complement(1013..1015),aa:Trp)
+NC_059682.1	CDS	-	1013-1600	small delta antigen	protein_id=YP_010229231.1; codon_start=1
+NC_059681.1	CDS	-	951-1595	large delta antigen	protein_id=YP_010229228.1; codon_start=1; exception=RNA editing; transl_except=(pos:complement(1008..1010),aa:Trp)
+NC_059681.1	CDS	-	1008-1595	small delta antigen	protein_id=YP_010229229.1; codon_start=1
+NC_076418.1	CDS	-	672-1214	HDAg-like protein	protein_id=YP_010798339.1; codon_start=1
+NC_076410.1	CDS	+	426-980	HDAg-like protein	protein_id=YP_010798314.1; codon_start=1
+NC_076103.1	CDS	-	1008-1592	small hepatitis D antigen	gene=HDAg; protein_id=YP_010796941.1; codon_start=1
+MW556199.1	CDS	-	959-1369	mutant large delta antigen	gene=HDAg; protein_id=URH29165.1; codon_start=1; exception=RNA editing
+MW556199.1	CDS	-	1016-1369	mutant small delta antigen	gene=HDAg-s; protein_id=URH29166.1; codon_start=1
+MW556198.1	CDS	-	959-1600	large delta antigen	gene=HDAg; protein_id=URH29163.1; codon_start=1; exception=RNA editing
+MW556198.1	CDS	-	1016-1600	small delta antigen	gene=HDAg-s; protein_id=URH29164.1; codon_start=1
+NC_001653.2	ribozyme	+	685-686	self-splicing site	note=self-splicing site
+NC_001653.2	ribozyme	-	784-785	self-splicing site	note=self-splicing site
+NC_001653.2	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=NP_597693.2; codon_start=1; transl_except=(pos:complement(1013..1015),aa:Trp); note=RNA editing
+NC_001653.2	CDS	-	1013-1600	delta antigen	gene=S-HDAg; protein_id=NP_077804.1; codon_start=1; note=small delta antigen
+OK349704.1	CDS	-	945-1589	large HD antigen	gene=L-HDAg; protein_id=UXD20289.1; codon_start=1
+OK349703.1	CDS	-	954-1598	large HD antigen	gene=L-HDAg; protein_id=UXD20288.1; codon_start=1
+OK349702.1	CDS	-	956-1600	large HD antigen	gene=L-HDAg; protein_id=UXD20287.1; codon_start=1
+OK349701.1	CDS	-	952-1596	large HD antigen	gene=L-HDAg; protein_id=UXD20286.1; codon_start=1
+OK349700.1	CDS	-	949-1593	large HD antigen	gene=L-HDAg; protein_id=UXD20285.1; codon_start=1
+OK349699.1	CDS	-	950-1591	large HD antigen	gene=L-HDAg; protein_id=UXD20284.1; codon_start=1
+OK349698.1	CDS	-	951-1595	large HD antigen	gene=L-HDAg; protein_id=UXD20283.1; codon_start=1
+OK349697.1	CDS	-	952-1593	large HD antigen	gene=L-HDAg; protein_id=UXD20282.1; codon_start=1
+OK349696.1	CDS	-	958-1599	large HD antigen	gene=L-HDAg; protein_id=UXD20281.1; codon_start=1
+OK349695.1	CDS	-	958-1599	large HD antigen	gene=L-HDAg; protein_id=UXD20280.1; codon_start=1
+OK349694.1	CDS	-	958-1599	large HD antigen	gene=L-HDAg; protein_id=UXD20279.1; codon_start=1
+OK349693.1	CDS	-	960-1604	large HD antigen	gene=L-HDAg; protein_id=UXD20278.1; codon_start=1
+OK349692.1	CDS	-	960-1604	large HD antigen	gene=L-HDAg; protein_id=UXD20277.1; codon_start=1
+OK349691.1	CDS	-	957-1601	large HD antigen	gene=L-HDAg; protein_id=UXD20276.1; codon_start=1
+OK349690.1	CDS	-	962-1606	large HD antigen	gene=L-HDAg; protein_id=UXD20275.1; codon_start=1
+OK349689.1	CDS	-	965-1606	large HD antigen	gene=L-HDAg; protein_id=UXD20274.1; codon_start=1
+OK349688.1	CDS	-	965-1609	large HD antigen	gene=L-HDAg; protein_id=UXD20273.1; codon_start=1
+OK349687.1	CDS	-	949-1593	large HD antigen	gene=L-HDAg; protein_id=UXD20272.1; codon_start=1
+OK349686.1	CDS	-	946-1587	large HD antigen	gene=L-HDAg; protein_id=UXD20271.1; codon_start=1
+OK349685.1	CDS	-	943-1587	large HD antigen	gene=L-HDAg; protein_id=UXD20270.1; codon_start=1
+OK349684.1	CDS	-	953-1594	large HD antigen	gene=L-HDAg; protein_id=UXD20269.1; codon_start=1
+OL825606.1	CDS	-	952-1596	large hepatitis delta antigen	protein_id=UGY71091.1; codon_start=1; note=HDAg
+MW556202.1	CDS	-	948-1592	large delta antigen	gene=HDAg; protein_id=URH29170.1; codon_start=1; exception=RNA editing
+MW556202.1	CDS	-	1005-1592	small delta antigen	gene=HDAg-s; protein_id=URH29171.1; codon_start=1
+MW556201.1	CDS	-	947-1591	large delta antigen	gene=HDAg; protein_id=URH29168.1; codon_start=1; exception=RNA editing
+MW556201.1	CDS	-	1004-1591	small delta antigen	gene=HDAg-s; protein_id=URH29169.1; codon_start=1
+MW556200.1	CDS	-	441-1598	mutant large delta antigen	gene=HDAg; protein_id=URH29167.1; codon_start=1
+AF104264.1	CDS	-	956-1600	large delta antigen	protein_id=AAG26088.1; codon_start=1; exception=RNA editing; transl_except=(pos:complement(1013..1015),aa:Trp)
+AF104264.1	CDS	-	1013-1600	small delta antigen	protein_id=AAG26089.1; codon_start=1
+AF104263.1	CDS	-	951-1595	large delta antigen	protein_id=AAG26087.1; codon_start=1; exception=RNA editing; transl_except=(pos:complement(1008..1010),aa:Trp)
+AF104263.1	CDS	-	1008-1595	small delta antigen	protein_id=AAG26086.1; codon_start=1
+MZ671233.1	CDS	-	952-1596	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12374.1; codon_start=1; exception=RNA editing
+MZ671233.1	CDS	-	1009-1596	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12375.1; codon_start=1
+MZ671232.1	CDS	-	951-1595	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12372.1; codon_start=1; exception=RNA editing
+MZ671232.1	CDS	-	1008-1595	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12373.1; codon_start=1
+MZ671231.1	CDS	-	961-1605	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12370.1; codon_start=1; exception=RNA editing
+MZ671231.1	CDS	-	1018-1605	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12371.1; codon_start=1
+MZ671230.1	CDS	-	957-1601	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12368.1; codon_start=1; exception=RNA editing
+MZ671230.1	CDS	-	1014-1601	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12369.1; codon_start=1
+MZ671229.1	CDS	-	951-1595	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12366.1; codon_start=1; exception=RNA editing
+MZ671229.1	CDS	-	1008-1595	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12367.1; codon_start=1
+MZ671228.1	CDS	-	950-1594	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12364.1; codon_start=1; exception=RNA editing
+MZ671228.1	CDS	-	1007-1594	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12365.1; codon_start=1
+MZ671227.1	CDS	-	951-1595	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12362.1; codon_start=1; exception=RNA editing
+MZ671227.1	CDS	-	1008-1595	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12363.1; codon_start=1
+MZ671226.1	CDS	-	950-1594	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12360.1; codon_start=1; exception=RNA editing
+MZ671226.1	CDS	-	1007-1594	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12361.1; codon_start=1
+MZ671225.1	CDS	-	948-1592	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12358.1; codon_start=1; exception=RNA editing
+MZ671225.1	CDS	-	1005-1592	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12359.1; codon_start=1
+MZ671224.1	CDS	-	953-1597	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12356.1; codon_start=1; exception=RNA editing
+MZ671224.1	CDS	-	1010-1597	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12357.1; codon_start=1
+MZ671223.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12354.1; codon_start=1; exception=RNA editing
+MZ671223.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12355.1; codon_start=1
+MZ671222.1	CDS	-	953-1597	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12352.1; codon_start=1; exception=RNA editing
+MZ671222.1	CDS	-	1010-1597	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12353.1; codon_start=1
+MZ671221.1	CDS	-	946-1590	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12350.1; codon_start=1; exception=RNA editing
+MZ671221.1	CDS	-	1003-1590	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12351.1; codon_start=1
+MZ671220.1	CDS	-	946-1590	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12348.1; codon_start=1; exception=RNA editing
+MZ671220.1	CDS	-	1003-1590	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12349.1; codon_start=1
+MZ671219.1	CDS	-	946-1590	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12346.1; codon_start=1; exception=RNA editing
+MZ671219.1	CDS	-	1003-1590	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12347.1; codon_start=1
+MZ671218.1	CDS	-	950-1594	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12344.1; codon_start=1; exception=RNA editing
+MZ671218.1	CDS	-	1007-1594	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12345.1; codon_start=1
+MZ671217.1	CDS	-	948-1592	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12342.1; codon_start=1; exception=RNA editing
+MZ671217.1	CDS	-	1005-1592	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12343.1; codon_start=1
+MZ671216.1	CDS	-	950-1594	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12340.1; codon_start=1; exception=RNA editing
+MZ671216.1	CDS	-	1007-1594	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12341.1; codon_start=1
+MZ671215.1	CDS	-	948-1592	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12338.1; codon_start=1; exception=RNA editing
+MZ671215.1	CDS	-	1005-1592	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12339.1; codon_start=1
+MZ671214.1	CDS	-	948-1592	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12336.1; codon_start=1; exception=RNA editing
+MZ671214.1	CDS	-	1005-1592	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12337.1; codon_start=1
+MZ671213.1	CDS	-	950-1594	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12334.1; codon_start=1; exception=RNA editing
+MZ671213.1	CDS	-	1007-1594	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12335.1; codon_start=1
+MZ671212.1	CDS	-	950-1594	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12332.1; codon_start=1; exception=RNA editing
+MZ671212.1	CDS	-	1007-1594	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12333.1; codon_start=1
+MZ671211.1	CDS	-	950-1594	large hepatitis delta antigen	gene=HDAg; protein_id=UBY12330.1; codon_start=1; exception=RNA editing
+MZ671211.1	CDS	-	1007-1594	small hepatitis delta antigen	gene=HDAg-s; protein_id=UBY12331.1; codon_start=1
+MT050453.1	CDS	-	1014-1598	delta antigen	protein_id=QPG55507.1; codon_start=1
+MK598012.2	CDS	+	1-591	delta antigen	protein_id=QJD13563.1; codon_start=1
+MK598011.2	CDS	+	1-591	delta antigen	protein_id=QJD13562.1; codon_start=1
+MK598010.2	CDS	+	1-591	delta antigen	protein_id=QJD13561.1; codon_start=1
+MK598009.2	CDS	+	1-591	delta antigen	protein_id=QJD13560.1; codon_start=1
+MK598008.2	CDS	+	1-591	delta antigen	protein_id=QJD13559.1; codon_start=1
+MK598007.2	CDS	+	1-591	delta antigen	protein_id=QJD13558.1; codon_start=1
+MK598006.2	CDS	+	1-591	delta antigen	protein_id=QJD13557.1; codon_start=1
+MK598005.2	CDS	+	1-591	delta antigen	protein_id=QJD13556.1; codon_start=1
+MK598004.2	CDS	+	1-591	delta antigen	protein_id=QJD13555.1; codon_start=1
+MN984470.1	CDS	-	960-1604	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18025.1; codon_start=1; exception=RNA editing
+MN984470.1	CDS	-	1017-1604	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18026.1; codon_start=1
+MN984469.1	CDS	-	948-1592	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18023.1; codon_start=1; exception=RNA editing
+MN984469.1	CDS	-	1005-1592	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18024.1; codon_start=1
+MN984468.1	CDS	-	961-1605	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18021.1; codon_start=1; exception=RNA editing
+MN984468.1	CDS	-	1018-1605	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18022.1; codon_start=1
+MN984466.1	CDS	-	953-1597	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18019.1; codon_start=1; exception=RNA editing
+MN984466.1	CDS	-	1010-1597	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18020.1; codon_start=1
+MN984465.1	CDS	-	958-1602	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18017.1; codon_start=1; exception=RNA editing
+MN984465.1	CDS	-	1015-1602	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18018.1; codon_start=1
+MN984464.1	CDS	-	957-1601	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18015.1; codon_start=1; exception=RNA editing
+MN984464.1	CDS	-	1014-1601	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18016.1; codon_start=1
+MN984463.1	CDS	-	961-1605	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18013.1; codon_start=1; exception=RNA editing
+MN984463.1	CDS	-	1018-1605	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18014.1; codon_start=1
+MN984462.1	CDS	-	962-1606	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18011.1; codon_start=1; exception=RNA editing
+MN984462.1	CDS	-	1019-1606	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18012.1; codon_start=1
+MN984461.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18009.1; codon_start=1; exception=RNA editing
+MN984461.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18010.1; codon_start=1
+MN984460.1	CDS	-	952-1596	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18007.1; codon_start=1; exception=RNA editing
+MN984460.1	CDS	-	1009-1596	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18008.1; codon_start=1
+MN984459.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18005.1; codon_start=1; exception=RNA editing
+MN984459.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18006.1; codon_start=1
+MN984458.1	CDS	-	948-1592	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18003.1; codon_start=1; exception=RNA editing
+MN984458.1	CDS	-	1005-1592	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18004.1; codon_start=1
+MN984457.1	CDS	-	957-1601	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ18001.1; codon_start=1; exception=RNA editing
+MN984457.1	CDS	-	1014-1601	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18002.1; codon_start=1
+MN984456.1	CDS	-	959-1603	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17999.1; codon_start=1; exception=RNA editing
+MN984456.1	CDS	-	1016-1603	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ18000.1; codon_start=1
+MN984455.1	CDS	-	955-1599	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17997.1; codon_start=1; exception=RNA editing
+MN984455.1	CDS	-	1012-1599	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17998.1; codon_start=1
+MN984454.1	CDS	-	953-1597	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17995.1; codon_start=1; exception=RNA editing
+MN984454.1	CDS	-	1010-1597	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17996.1; codon_start=1
+MN984453.1	CDS	-	952-1596	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17993.1; codon_start=1; exception=RNA editing
+MN984453.1	CDS	-	1009-1596	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17994.1; codon_start=1
+MN984452.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17991.1; codon_start=1; exception=RNA editing
+MN984452.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17992.1; codon_start=1
+MN984451.1	CDS	-	948-1592	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17989.1; codon_start=1; exception=RNA editing
+MN984451.1	CDS	-	1005-1592	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17990.1; codon_start=1
+MN984450.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17987.1; codon_start=1; exception=RNA editing
+MN984450.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17988.1; codon_start=1
+MN984449.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17985.1; codon_start=1; exception=RNA editing
+MN984449.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17986.1; codon_start=1
+MN984448.1	CDS	-	957-1601	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17983.1; codon_start=1; exception=RNA editing
+MN984448.1	CDS	-	1014-1601	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17984.1; codon_start=1
+MN984447.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17981.1; codon_start=1; exception=RNA editing
+MN984447.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17982.1; codon_start=1
+MN984446.1	CDS	-	949-1593	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17979.1; codon_start=1; exception=RNA editing
+MN984446.1	CDS	-	1006-1593	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17980.1; codon_start=1
+MN984445.1	CDS	-	957-1601	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17977.1; codon_start=1; exception=RNA editing
+MN984445.1	CDS	-	1014-1601	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17978.1; codon_start=1
+MN984444.1	CDS	-	949-1593	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17975.1; codon_start=1; exception=RNA editing
+MN984444.1	CDS	-	1006-1593	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17976.1; codon_start=1
+MN984443.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17973.1; codon_start=1; exception=RNA editing
+MN984443.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17974.1; codon_start=1
+MN984442.1	CDS	-	958-1602	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17971.1; codon_start=1; exception=RNA editing
+MN984442.1	CDS	-	1015-1602	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17972.1; codon_start=1
+MN984441.1	CDS	-	953-1597	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17969.1; codon_start=1; exception=RNA editing
+MN984441.1	CDS	-	1010-1597	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17970.1; codon_start=1
+MN984440.1	CDS	-	944-1588	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17967.1; codon_start=1; exception=RNA editing
+MN984440.1	CDS	-	1001-1588	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17968.1; codon_start=1
+MN984439.1	CDS	-	948-1592	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17965.1; codon_start=1; exception=RNA editing
+MN984439.1	CDS	-	1005-1592	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17966.1; codon_start=1
+MN984438.1	CDS	-	950-1594	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17963.1; codon_start=1; exception=RNA editing
+MN984438.1	CDS	-	1007-1594	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17964.1; codon_start=1
+MN984437.1	CDS	-	951-1595	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17961.1; codon_start=1; exception=RNA editing
+MN984437.1	CDS	-	1008-1595	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17962.1; codon_start=1
+MN984436.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17959.1; codon_start=1; exception=RNA editing
+MN984436.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17960.1; codon_start=1
+MN984435.1	CDS	-	953-1597	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17957.1; codon_start=1; exception=RNA editing
+MN984435.1	CDS	-	1010-1597	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17958.1; codon_start=1
+MN984434.1	CDS	-	950-1594	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17955.1; codon_start=1; exception=RNA editing
+MN984434.1	CDS	-	1007-1594	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17956.1; codon_start=1
+MN984433.1	CDS	-	949-1593	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17953.1; codon_start=1; exception=RNA editing
+MN984433.1	CDS	-	1006-1593	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17954.1; codon_start=1
+MN984432.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17951.1; codon_start=1; exception=RNA editing
+MN984432.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17952.1; codon_start=1
+MN984431.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17949.1; codon_start=1; exception=RNA editing
+MN984431.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17950.1; codon_start=1
+MN984430.1	CDS	-	955-1599	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17947.1; codon_start=1; exception=RNA editing
+MN984430.1	CDS	-	1012-1599	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17948.1; codon_start=1
+MN984429.1	CDS	-	950-1594	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17945.1; codon_start=1; exception=RNA editing
+MN984429.1	CDS	-	1007-1594	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17946.1; codon_start=1
+MN984428.1	CDS	-	951-1595	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17943.1; codon_start=1; exception=RNA editing
+MN984428.1	CDS	-	1008-1595	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17944.1; codon_start=1
+MN984427.1	CDS	-	956-1600	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17941.1; codon_start=1; exception=RNA editing
+MN984427.1	CDS	-	1013-1600	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17942.1; codon_start=1
+MN984426.1	CDS	-	946-1590	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17939.1; codon_start=1; exception=RNA editing
+MN984426.1	CDS	-	1003-1590	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17940.1; codon_start=1
+MN984425.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17937.1; codon_start=1; exception=RNA editing
+MN984425.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17938.1; codon_start=1
+MN984424.1	CDS	-	951-1595	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17935.1; codon_start=1; exception=RNA editing
+MN984424.1	CDS	-	1008-1595	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17936.1; codon_start=1
+MN984423.1	CDS	-	950-1594	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17933.1; codon_start=1; exception=RNA editing
+MN984423.1	CDS	-	1007-1594	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17934.1; codon_start=1
+MN984422.1	CDS	-	959-1603	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17931.1; codon_start=1; exception=RNA editing
+MN984422.1	CDS	-	1016-1603	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17932.1; codon_start=1
+MN984421.1	CDS	-	958-1602	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17929.1; codon_start=1; exception=RNA editing
+MN984421.1	CDS	-	1015-1602	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17930.1; codon_start=1
+MN984420.1	CDS	-	948-1592	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17927.1; codon_start=1; exception=RNA editing
+MN984420.1	CDS	-	1005-1592	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17928.1; codon_start=1
+MN984419.1	CDS	-	957-1601	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17925.1; codon_start=1; exception=RNA editing
+MN984419.1	CDS	-	1014-1601	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17926.1; codon_start=1
+MN984418.1	CDS	-	955-1599	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17923.1; codon_start=1; exception=RNA editing
+MN984418.1	CDS	-	1012-1599	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17924.1; codon_start=1
+MN984417.1	CDS	-	955-1599	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17921.1; codon_start=1; exception=RNA editing
+MN984417.1	CDS	-	1012-1599	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17922.1; codon_start=1
+MN984416.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17919.1; codon_start=1; exception=RNA editing
+MN984416.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17920.1; codon_start=1
+MN984415.1	CDS	-	956-1600	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17917.1; codon_start=1; exception=RNA editing
+MN984415.1	CDS	-	1013-1600	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17918.1; codon_start=1
+MN984414.1	CDS	-	953-1597	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17915.1; codon_start=1; exception=RNA editing
+MN984414.1	CDS	-	1010-1597	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17916.1; codon_start=1
+MN984412.1	CDS	-	953-1597	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17913.1; codon_start=1; exception=RNA editing
+MN984412.1	CDS	-	1010-1597	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17914.1; codon_start=1
+MN984411.1	CDS	-	956-1600	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17911.1; codon_start=1; exception=RNA editing
+MN984411.1	CDS	-	1013-1600	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17912.1; codon_start=1
+MN984410.1	CDS	-	953-1597	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17909.1; codon_start=1; exception=RNA editing
+MN984410.1	CDS	-	1010-1597	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17910.1; codon_start=1
+MN984409.1	CDS	-	954-1598	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17907.1; codon_start=1; exception=RNA editing
+MN984409.1	CDS	-	1011-1598	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17908.1; codon_start=1
+MN984408.1	CDS	-	956-1600	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17905.1; codon_start=1; exception=RNA editing
+MN984408.1	CDS	-	1013-1600	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17906.1; codon_start=1
+MN984407.1	CDS	-	951-1595	large hepatitis delta antigen	gene=HDAg; protein_id=QNQ17903.1; codon_start=1; exception=RNA editing
+MN984407.1	CDS	-	1008-1595	small hepatitis delta antigen	gene=HDAg-s; protein_id=QNQ17904.1; codon_start=1
+MT583812.1	CDS	-	1014-1601	small hepatitis delta antigen	protein_id=QND75922.1; codon_start=1
+MT583808.1	CDS	-	1013-1600	small hepatitis delta antigen	protein_id=QND75918.1; codon_start=1
+MT583806.1	CDS	-	1009-1596	small hepatitis delta antigen	protein_id=QND75916.1; codon_start=1
+MT583805.1	CDS	-	951-1595	large hepatitis delta antigen	protein_id=QND75915.1; codon_start=1
+MT583804.1	CDS	-	1004-1591	small hepatitis delta antigen	protein_id=QND75914.1; codon_start=1
+MT583802.1	CDS	-	1007-1594	small hepatitis delta antigen	protein_id=QND75912.1; codon_start=1
+MT583798.1	CDS	-	1007-1594	small hepatitis delta antigen	protein_id=QND75908.1; codon_start=1
+MT583796.1	CDS	-	974-1561	small hepatitis delta antigen	protein_id=QND75906.1; codon_start=1
+MT583794.1	CDS	-	916-1560	large hepatitis delta antigen	protein_id=QND75904.1; codon_start=1
+MT583791.1	CDS	-	932-1519	small hepatitis delta antigen	protein_id=QND75903.1; codon_start=1
+MT649289.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=QNB93053.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:Trp); note=RNA editing
+MT649289.1	CDS	-	1009-1596	small delta antigen	gene=S-HDAg; protein_id=QNB93054.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:TERM); note=RNA editing
+MT649288.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=QNB93051.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:Trp); note=RNA editing
+MT649288.1	CDS	-	1007-1594	small delta antigen	gene=S-HDAg; protein_id=QNB93052.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:TERM); note=RNA editing
+MT649287.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=QNB93049.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:Trp); note=RNA editing
+MT649287.1	CDS	-	1007-1594	small delta antigen	gene=S-HDAg; protein_id=QNB93050.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:TERM); note=RNA editing
+MT649286.1	CDS	-	958-1602	large delta antigen	gene=L-HDAg; protein_id=QNB93047.1; codon_start=1; transl_except=(pos:complement(1015..1017),aa:Trp); note=RNA editing
+MT649286.1	CDS	-	1015-1602	small delta antigen	gene=S-HDAg; protein_id=QNB93048.1; codon_start=1; transl_except=(pos:complement(1015..1017),aa:TERM); note=RNA editing
+MT649285.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=QNB93045.1; codon_start=1; transl_except=(pos:complement(1006..1008),aa:Trp); note=RNA editing
+MT649285.1	CDS	-	1006-1593	small delta antigen	gene=S-HDAg; protein_id=QNB93046.1; codon_start=1; transl_except=(pos:complement(1006..1008),aa:TERM); note=RNA editing
+MT649284.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=QNB93043.1; codon_start=1; transl_except=(pos:complement(1008..1010),aa:Trp); note=RNA editing
+MT649284.1	CDS	-	1008-1595	small delta antigen	gene=S-HDAg; protein_id=QNB93044.1; codon_start=1; transl_except=(pos:complement(1008..1010),aa:TERM); note=RNA editing
+MT649283.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=QNB93041.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:Trp); note=RNA editing
+MT649283.1	CDS	-	1007-1594	small delta antigen	gene=S-HDAg; protein_id=QNB93042.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:TERM); note=RNA editing
+MT649282.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=QNB93039.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:Trp); note=RNA editing
+MT649282.1	CDS	-	1007-1594	small delta antigen	gene=S-HDAg; protein_id=QNB93040.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:TERM); note=RNA editing
+MT649281.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=QNB93037.1; codon_start=1; transl_except=(pos:complement(1006..1008),aa:Trp); note=RNA editing
+MT649281.1	CDS	-	1006-1593	small delta antigen	gene=S-HDAg; protein_id=QNB93038.1; codon_start=1; transl_except=(pos:complement(1006..1008),aa:TERM); note=RNA editing
+MT649280.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=QNB93035.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:Trp); note=RNA editing
+MT649280.1	CDS	-	1009-1596	small delta antigen	gene=S-HDAg; protein_id=QNB93036.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:TERM); note=RNA editing
+MT649279.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=QNB93033.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:Trp); note=RNA editing
+MT649279.1	CDS	-	1007-1594	small delta antigen	gene=S-HDAg; protein_id=QNB93034.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:TERM); note=RNA editing
+MT649278.1	CDS	-	953-1597	large delta antigen	gene=L-HDAg; protein_id=QNB93031.1; codon_start=1; transl_except=(pos:complement(1010..1012),aa:Trp); note=RNA editing
+MT649278.1	CDS	-	1010-1597	small delta antigen	gene=S-HDAg; protein_id=QNB93032.1; codon_start=1; transl_except=(pos:complement(1010..1012),aa:TERM); note=RNA editing
+MT649277.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=QNB93029.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:Trp); note=RNA editing
+MT649277.1	CDS	-	1009-1596	small delta antigen	gene=S-HDAg; protein_id=QNB93030.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:TERM); note=RNA editing
+MT649276.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=QNB93027.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:Trp); note=RNA editing
+MT649276.1	CDS	-	1009-1596	small delta antigen	gene=S-HDAg; protein_id=QNB93028.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:TERM); note=RNA editing
+MT649275.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=QNB93025.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:Trp); note=RNA editing
+MT649275.1	CDS	-	1009-1596	small delta antigen	gene=S-HDAg; protein_id=QNB93026.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:TERM); note=RNA editing
+MT649274.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=QNB93023.1; codon_start=1; transl_except=(pos:complement(1008..1010),aa:Trp); note=RNA editing
+MT649274.1	CDS	-	1008-1595	small delta antigen	gene=S-HDAg; protein_id=QNB93024.1; codon_start=1
+MT649273.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=QNB93021.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:Trp); note=RNA editing
+MT649273.1	CDS	-	1009-1596	small delta antigen	gene=S-HDAg; protein_id=QNB93022.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:TERM); note=RNA editing
+MT649272.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=QNB93019.1; codon_start=1; transl_except=(pos:complement(1008..1010),aa:Trp); note=RNA editing
+MT649272.1	CDS	-	1008-1595	small delta antigen	gene=S-HDAg; protein_id=QNB93020.1; codon_start=1; transl_except=(pos:complement(1008..1010),aa:TERM); note=RNA editing
+MT649271.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=QNB93017.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:Trp); note=RNA editing
+MT649271.1	CDS	-	1009-1596	small delta antigen	gene=S-HDAg; protein_id=QNB93018.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:TERM); note=RNA editing
+MT649270.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=QNB93015.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:Trp); note=RNA editing
+MT649270.1	CDS	-	1009-1596	small delta antigen	gene=S-HDAg; protein_id=QNB93016.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:TERM); note=RNA editing
+MT649269.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=QNB93013.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:Trp); note=RNA editing
+MT649269.1	CDS	-	1007-1594	small delta antigen	gene=S-HDAg; protein_id=QNB93014.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:TERM); note=RNA editing
+MT649268.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=QNB93011.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:Trp); note=RNA editing
+MT649268.1	CDS	-	1009-1596	small delta antigen	gene=S-HDAg; protein_id=QNB93012.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:TERM); note=RNA editing
+MT649267.1	CDS	-	955-1599	large delta antigen	gene=L-HDAg; protein_id=QNB93009.1; codon_start=1; transl_except=(pos:complement(1012..1014),aa:Trp); note=RNA editing
+MT649267.1	CDS	-	1012-1599	small delta antigen	gene=S-HDAg; protein_id=QNB93010.1; codon_start=1; transl_except=(pos:complement(1012..1014),aa:TERM); note=RNA editing
+MT649266.1	CDS	-	950-1594	large delta antigen	gene=L-HDAg; protein_id=QNB93007.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:Trp); note=RNA editing
+MT649266.1	CDS	-	1007-1594	small delta antigen	gene=S-HDAg; protein_id=QNB93008.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:TERM); note=RNA editing
+MT649265.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=QNB93005.1; codon_start=1; transl_except=(pos:complement(1006..1008),aa:Trp); note=RNA editing
+MT649265.1	CDS	-	1006-1593	small delta antigen	gene=S-HDAg; protein_id=QNB93006.1; codon_start=1; transl_except=(pos:complement(1006..1008),aa:TERM); note=RNA editing
+MT649264.1	CDS	-	951-1595	large delta antigen	gene=L-HDAg; protein_id=QNB93003.1; codon_start=1; transl_except=(pos:complement(1008..1010),aa:Trp); note=RNA editing
+MT649264.1	CDS	-	1008-1595	small delta antigen	gene=S-HDAg; protein_id=QNB93004.1; codon_start=1; transl_except=(pos:complement(1008..1010),aa:TERM); note=RNA editing
+MT649263.1	CDS	-	949-1593	large delta antigen	gene=L-HDAg; protein_id=QNB93001.1; codon_start=1; transl_except=(pos:complement(1006..1008),aa:Trp); note=RNA editing
+MT649263.1	CDS	-	1006-1593	small delta antigen	gene=S-HDAg; protein_id=QNB93002.1; codon_start=1; transl_except=(pos:complement(1006..1008),aa:TERM); note=RNA editing
+MT649262.1	CDS	-	952-1596	large delta antigen	gene=L-HDAg; protein_id=QNB92999.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:Trp); note=RNA editing
+MT649262.1	CDS	-	1009-1596	small delta antigen	gene=S-HDAg; protein_id=QNB93000.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:TERM); note=RNA editing
+MT649261.1	CDS	-	953-1594	large delta antigen	gene=L-HDAg; protein_id=QNB92997.1; codon_start=1; transl_except=(pos:complement(1010..1012),aa:Trp); note=RNA editing
+MT649261.1	CDS	-	1010-1594	small delta antigen	gene=S-HDAg; protein_id=QNB92998.1; codon_start=1; transl_except=(pos:complement(1010..1012),aa:TERM); note=RNA editing
+MT649260.1	CDS	-	956-1600	large delta antigen	gene=L-HDAg; protein_id=QNB92995.1; codon_start=1; transl_except=(pos:complement(1013..1015),aa:Trp); note=RNA editing
+MT649260.1	CDS	-	1013-1600	small delta antigen	gene=S-HDAg; protein_id=QNB92996.1; codon_start=1; transl_except=(pos:complement(1013..1015),aa:TERM); note=RNA editing
+MT649259.1	CDS	-	950-1597	large delta antigen	gene=L-HDAg; protein_id=QNB92993.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:Trp); note=RNA editing
+MT649259.1	CDS	-	1007-1597	small delta antigen	gene=S-HDAg; protein_id=QNB92994.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:TERM); note=RNA editing
+MN401236.1	CDS	-	1013-1597	delta antigen	protein_id=QJD20816.1; codon_start=1
+MK890235.1	CDS	-	957-1601	large delta antigen	gene=HDAg; protein_id=QGQ76721.1; codon_start=1; exception=RNA editing
+MK890235.1	CDS	-	1014-1601	small delta antigen	gene=HDAg-s; protein_id=QGQ76722.1; codon_start=1
+MK890234.1	CDS	-	952-1596	large delta antigen	gene=HDAg; protein_id=QGQ76719.1; codon_start=1; exception=RNA editing
+MK890234.1	CDS	-	1009-1596	small delta antigen	gene=HDAg-s; protein_id=QGQ76720.1; codon_start=1
+MK890233.1	CDS	-	955-1599	large delta antigen	gene=HDAg; protein_id=QGQ76717.1; codon_start=1; exception=RNA editing
+MK890233.1	CDS	-	1012-1599	small delta antigen	gene=HDAg-s; protein_id=QGQ76718.1; codon_start=1
+MK890232.1	CDS	-	953-1597	large delta antigen	gene=HDAg; protein_id=QGQ76715.1; codon_start=1; exception=RNA editing
+MK890232.1	CDS	-	1010-1597	small delta antigen	gene=HDAg-s; protein_id=QGQ76716.1; codon_start=1
+MK890231.1	CDS	-	954-1598	large delta antigen	gene=HDAg; protein_id=QGQ76713.1; codon_start=1; exception=RNA editing
+MK890231.1	CDS	-	1011-1598	small delta antigen	gene=HDAg-s; protein_id=QGQ76714.1; codon_start=1
+MK890230.1	CDS	-	951-1595	large delta antigen	gene=HDAg; protein_id=QGQ76711.1; codon_start=1; exception=RNA editing
+MK890230.1	CDS	-	1008-1595	small delta antigen	gene=HDAg-s; protein_id=QGQ76712.1; codon_start=1
+MK890229.1	CDS	-	956-1600	large delta antigen	gene=HDAg; protein_id=QGQ76709.1; codon_start=1; exception=RNA editing
+MK890229.1	CDS	-	1013-1600	small delta antigen	gene=HDAg-s; protein_id=QGQ76710.1; codon_start=1
+MK890228.1	CDS	-	955-1599	large delta antigen	gene=HDAg; protein_id=QGQ76707.1; codon_start=1; exception=RNA editing
+MK890228.1	CDS	-	1012-1599	small delta antigen	gene=HDAg-s; protein_id=QGQ76708.1; codon_start=1
+MK890227.1	CDS	-	953-1597	large delta antigen	gene=HDAg; protein_id=QGQ76705.1; codon_start=1; exception=RNA editing
+MK890227.1	CDS	-	1010-1597	small delta antigen	gene=HDAg-s; protein_id=QGQ76706.1; codon_start=1
+MK890226.1	CDS	-	958-1602	large delta antigen	gene=HDAg; protein_id=QGQ76703.1; codon_start=1; exception=RNA editing
+MK890226.1	CDS	-	1015-1602	small delta antigen	gene=HDAg-s; protein_id=QGQ76704.1; codon_start=1
+MK890225.1	CDS	-	958-1602	large delta antigen	gene=HDAg; protein_id=QGQ76701.1; codon_start=1; exception=RNA editing
+MK890225.1	CDS	-	1015-1602	small delta antigen	gene=HDAg-s; protein_id=QGQ76702.1; codon_start=1
+MK890224.1	CDS	-	960-1604	large delta antigen	gene=HDAg; protein_id=QGQ76699.1; codon_start=1; exception=RNA editing
+MK890224.1	CDS	-	1017-1604	small delta antigen	gene=HDAg-s; protein_id=QGQ76700.1; codon_start=1
+NC_040845.1	CDS	-	1033-1590	HDAg-like protein	protein_id=YP_009553679.1; codon_start=1
+MK234594.1	CDS	-	1014-1601	delta antigen large form	protein_id=QDC33395.1; codon_start=1
+MK234593.1	CDS	-	1009-1596	delta antigen large form	protein_id=QDC33394.1; codon_start=1
+MK234592.1	CDS	-	1009-1596	delta antigen large form	protein_id=QDC33393.1; codon_start=1
+MK234591.1	CDS	-	1009-1596	delta antigen large form	protein_id=QDC33392.1; codon_start=1
+MH844625.1	CDS	-	955-1599	large delta antigen	gene=HDAg; protein_id=QCC89118.1; codon_start=1; exception=RNA editing; note=large antigen
+MH844625.1	CDS	-	1012-1599	small delta antigen	gene=HDAg-s; protein_id=QCC89119.1; codon_start=1; note=small antigen
+MH791030.1	CDS	-	1011-1598	small delta antigen	protein_id=QCB64896.1; codon_start=1; note=HDAg
+MH791029.1	CDS	-	1011-1598	small delta antigen	protein_id=QCB64895.1; codon_start=1; note=HDAg
+MH791028.1	CDS	-	1011-1598	small delta antigen	protein_id=QCB64894.1; codon_start=1; note=HDAg
+MH791027.1	CDS	-	1011-1598	small delta antigen	protein_id=QCB64893.1; codon_start=1; note=HDAg
+MH457154.1	CDS	-	1015-1602	small hepatitis delta antigen	protein_id=QBK17299.1; codon_start=1
+MH457153.1	CDS	-	1007-1594	small hepatitis delta antigen	protein_id=QBK17298.1; codon_start=1
+MH457152.1	CDS	-	1005-1592	small hepatitis delta antigen	protein_id=QBK17297.1; codon_start=1
+MH457151.1	CDS	-	1013-1600	small hepatitis delta antigen	protein_id=QBK17296.1; codon_start=1
+MH457150.1	CDS	-	1014-1601	small hepatitis delta antigen	protein_id=QBK17295.1; codon_start=1
+MH457149.1	CDS	-	1010-1597	small hepatitis delta antigen	protein_id=QBK17294.1; codon_start=1
+MH457148.1	CDS	-	1014-1601	small hepatitis delta antigen	protein_id=QBK17293.1; codon_start=1
+MH457147.1	CDS	-	1008-1595	small hepatitis delta antigen	protein_id=QBK17292.1; codon_start=1
+MH457146.1	CDS	-	1001-1588	small hepatitis delta antigen	protein_id=QBK17291.1; codon_start=1
+MH457145.1	CDS	-	1006-1593	small hepatitis delta antigen	protein_id=QBK17290.1; codon_start=1
+MH457144.1	CDS	-	1013-1600	small hepatitis delta antigen	protein_id=QBK17289.1; codon_start=1; transl_except=(pos:complement(1013..1015),aa:TERM)
+MH457143.1	CDS	-	1010-1597	small hepatitis delta antigen	protein_id=QBK17288.1; codon_start=1
+MH457142.1	CDS	-	1014-1601	small hepatitis delta antigen	protein_id=QBK17287.1; codon_start=1
+MK124579.1	CDS	-	1011-1598	delta antigen	protein_id=QAT92859.1; codon_start=1
+MG557659.1	CDS	-	952-1596	delta antigen large form	protein_id=AXT99880.1; codon_start=1
+MG557658.1	CDS	-	951-1595	delta antigen large form	protein_id=AXT99879.1; codon_start=1
+MG711805.1	CDS	-	1316-1684,1-276	large delta antigen	protein_id=AXF51029.1; codon_start=1; note=LHDAg
+MG711804.1	CDS	-	1321-1669,1-293	large delta antigen	protein_id=AXF51028.1; codon_start=1; note=LHDAg
+MG711803.1	CDS	-	1311-1680,1-275	large delta antigen	protein_id=AXF51027.1; codon_start=1; note=LHDAg
+MG711802.1	CDS	-	950-1594	large delta antigen	protein_id=AXF51026.1; codon_start=1; note=LHDAg
+MG711801.1	CDS	-	1262-1680,1-226	large delta antigen	protein_id=AXF51025.1; codon_start=1; note=LHDAg
+MG711800.1	CDS	-	954-1604	large delta antigen	protein_id=AXF51024.1; codon_start=1; note=LHDAg
+MG711799.1	CDS	-	1227-1669,1-199	large delta antigen	protein_id=AXF51023.1; codon_start=1; note=LHDAg
+MG711798.1	CDS	-	1260-1680,1-224	large delta antigen	protein_id=AXF51022.1; codon_start=1; transl_except=(pos:complement(1317..1319),aa:Trp); note=LHDAg
+MG711797.1	CDS	-	1316-1684,1-276	large delta antigen	protein_id=AXF51021.1; codon_start=1; transl_except=(pos:complement(1373..1375),aa:Trp); note=LHDAg
+MG711795.1	CDS	-	951-1592	large delta antigen	protein_id=AXF51020.1; codon_start=1; note=LHDAg
+MG711794.1	CDS	-	1260-1680,1-224	large delta antigen	protein_id=AXF51019.1; codon_start=1; transl_except=(pos:complement(1317..1319),aa:Trp); note=LHDAg
+MG711793.1	CDS	-	1312-1682,1-274	large delta antigen	protein_id=AXF51018.1; codon_start=1; transl_except=(pos:complement(1369..1371),aa:Trp); note=LHDAg
+MG711791.1	CDS	-	1307-1665,1-277	large delta antigen	protein_id=AXF51017.1; codon_start=1; note=LHDAg
+MG711790.1	CDS	-	1305-1669,1-277	large delta antigen	protein_id=AXF51016.1; codon_start=1; note=LHDAg
+MG711789.1	CDS	-	1344-1675,1-310	large delta antigen	protein_id=AXF51015.1; codon_start=1; note=LHDAg
+MG711788.1	CDS	-	1341-1672,1-313	large delta antigen	protein_id=AXF51014.1; codon_start=1; note=LHDAg
+MG711787.1	CDS	-	1308-1677,1-275	large delta antigen	protein_id=AXF51013.1; codon_start=1; transl_except=(pos:complement(1365..1367),aa:Trp); note=LHDAg
+MG711786.1	CDS	-	1283-1672,1-252	large delta antigen	protein_id=AXF51012.1; codon_start=1; note=LHDAg
+MG711785.1	CDS	-	1299-1673,1-270	large delta antigen	protein_id=AXF51011.1; codon_start=1; note=LHDAg
+MG711784.1	CDS	-	1353-1684,1-316	large delta antigen	protein_id=AXF51010.1; codon_start=1; note=LHDAg
+MG711783.1	CDS	-	1305-1671,1-275	large delta antigen	protein_id=AXF51009.1; codon_start=1; note=LHDAg
+MG711781.1	CDS	-	1304-1670,1-275	large delta antigen	protein_id=AXF51008.1; codon_start=1; note=LHDAg
+MG711780.1	CDS	-	1320-1686,1-275	large delta antigen	protein_id=AXF51007.1; codon_start=1; transl_except=(pos:complement(1377..1379),aa:Trp); note=LHDAg
+MG711779.1	CDS	-	1308-1672,1-277	large delta antigen	protein_id=AXF51006.1; codon_start=1; note=LHDAg
+MG711778.1	CDS	-	1306-1653,1-276	large delta antigen	protein_id=AXF51005.1; codon_start=1; transl_except=(pos:complement(1363..1365),aa:Trp); note=LHDAg
+MG711777.1	CDS	-	1359-1687,1-313	large delta antigen	protein_id=AXF51004.1; codon_start=1; transl_except=(pos:complement(1416..1418),aa:Trp); note=LHDAg
+MG711776.1	CDS	-	1301-1669,1-276	large delta antigen	protein_id=AXF51003.1; codon_start=1; note=LHDAg
+MG711775.1	CDS	-	1299-1680,1-263	large delta antigen	protein_id=AXF51002.1; codon_start=1; note=LHDAg
+MG711774.1	CDS	-	1317-1685,1-279	large delta antigen	protein_id=AXF51001.1; codon_start=1; transl_except=(pos:complement(1374..1376),aa:Trp); note=LHDAg
+MG711773.1	CDS	-	1340-1671,1-310	large delta antigen	protein_id=AXF51000.1; codon_start=1; note=LHDAg
+MG711772.1	CDS	-	1341-1672,1-310	large delta antigen	protein_id=AXF50999.1; codon_start=1; note=LHDAg
+MG711771.1	CDS	-	1315-1674,1-279	large delta antigen	protein_id=AXF50998.1; codon_start=1; note=LHDAg
+MG711770.1	CDS	-	1348-1679,1-313	large delta antigen	protein_id=AXF50997.1; codon_start=1; note=LHDAg
+MG711769.1	CDS	-	1311-1675,1-280	large delta antigen	protein_id=AXF50996.1; codon_start=1; note=LHDAg
+MG711768.1	CDS	-	1339-1670,1-310	large delta antigen	protein_id=AXF50995.1; codon_start=1; note=LHDAg
+MG711767.1	CDS	-	1354-1685,1-313	large delta antigen	protein_id=AXF50994.1; codon_start=1; note=LHDAg
+MG711766.1	CDS	-	1346-1677,1-313	large delta antigen	protein_id=AXF50993.1; codon_start=1; note=LHDAg
+MG711765.1	CDS	-	1342-1673,1-310	large delta antigen	protein_id=AXF50992.1; codon_start=1; note=LHDAg
+MG711764.1	CDS	-	1303-1681,1-266	large delta antigen	protein_id=AXF50991.1; codon_start=1; note=LHDAg
+MG711763.1	CDS	-	1310-1680,1-274	large delta antigen	protein_id=AXF50990.1; codon_start=1; note=LHDAg
+MG711762.1	CDS	-	1350-1681,1-313	large delta antigen	protein_id=AXF50989.1; codon_start=1; note=LHDAg
+MG711761.1	CDS	-	1328-1676,1-296	large delta antigen	protein_id=AXF50988.1; codon_start=1; note=LHDAg
+MG711760.1	CDS	-	1309-1673,1-277	large delta antigen	protein_id=AXF50987.1; codon_start=1; note=LHDAg
+MG711759.1	CDS	-	1347-1678,1-313	large delta antigen	protein_id=AXF50986.1; codon_start=1; note=LHDAg
+MG711758.1	CDS	-	1340-1671,1-313	large delta antigen	protein_id=AXF50985.1; codon_start=1; note=LHDAg
+MG711757.1	CDS	-	1311-1675,1-280	large delta antigen	protein_id=AXF50984.1; codon_start=1; note=LHDAg
+MG711756.1	CDS	-	1344-1675,1-313	large delta antigen	protein_id=AXF50983.1; codon_start=1; note=LHDAg
+MG711755.1	CDS	-	1312-1679,1-277	large delta antigen	protein_id=AXF50982.1; codon_start=1; transl_except=(pos:complement(1369..1371),aa:Trp); note=LHDAg
+MG711754.1	CDS	-	1296-1670,1-264	large delta antigen	protein_id=AXF50981.1; codon_start=1; note=LHDAg
+MG711753.1	CDS	-	1318-1683,1-279	large delta antigen	protein_id=AXF50980.1; codon_start=1; note=LHDAg
+MG711752.1	CDS	-	1333-1681,1-296	large delta antigen	protein_id=AXF50979.1; codon_start=1; note=LHDAg
+MG711751.1	CDS	-	1340-1671,1-310	large delta antigen	protein_id=AXF50978.1; codon_start=1; note=LHDAg
+MG711750.1	CDS	-	1266-1681,1-229	large delta antigen	protein_id=AXF50977.1; codon_start=1; note=LHDAg
+MG711749.1	CDS	-	1317-1680,1-281	large delta antigen	protein_id=AXF50976.1; codon_start=1; transl_except=(pos:complement(1374..1376),aa:Trp); note=LHDAg
+MG711748.1	CDS	-	1354-1685,1-316	large delta antigen	protein_id=AXF50975.1; codon_start=1; note=LHDAg
+MG711747.1	CDS	-	956-1600	large delta antigen	protein_id=AXF50974.1; codon_start=1; transl_except=(pos:complement(1013..1015),aa:Trp); note=LHDAg
+MG711746.1	CDS	-	1311-1676,1-279	large delta antigen	protein_id=AXF50973.1; codon_start=1; transl_except=(pos:complement(1368..1370),aa:Trp); note=LHDAg
+MG711745.1	CDS	-	1346-1677,1-313	large delta antigen	protein_id=AXF50972.1; codon_start=1; note=LHDAg
+MG711744.1	CDS	-	1346-1677,1-313	large delta antigen	protein_id=AXF50971.1; codon_start=1; note=LHDAg
+MG711743.1	CDS	-	953-1597	large delta antigen	protein_id=AXF50970.1; codon_start=1; transl_except=(pos:complement(1010..1012),aa:Trp); note=LHDAg
+MG711741.1	CDS	-	1304-1668,1-277	large delta antigen	protein_id=AXF50969.1; codon_start=1; note=LHDAg
+MG711740.1	CDS	-	944-1588	large delta antigen	protein_id=AXF50968.1; codon_start=1; note=LHDAg
+MG711739.1	CDS	-	1305-1669,1-277	large delta antigen	protein_id=AXF50967.1; codon_start=1; note=LHDAg
+MG711738.1	CDS	-	1317-1673,1-285	large delta antigen	protein_id=AXF50966.1; codon_start=1; note=LHDAg
+MG711737.1	CDS	-	1346-1677,1-313	large delta antigen	protein_id=AXF50965.1; codon_start=1; note=LHDAg
+MG711736.1	CDS	-	1347-1678,1-313	large delta antigen	protein_id=AXF50964.1; codon_start=1; note=LHDAg
+MG711735.1	CDS	-	1340-1671,1-310	large delta antigen	protein_id=AXF50963.1; codon_start=1; note=LHDAg
+MG711734.1	CDS	-	1351-1682,1-313	large delta antigen	protein_id=AXF50962.1; codon_start=1; transl_except=(pos:complement(1408..1410),aa:Trp); note=LHDAg
+MG711733.1	CDS	-	1340-1671,1-313	large delta antigen	protein_id=AXF50961.1; codon_start=1; note=LHDAg
+MG711732.1	CDS	-	1343-1674,1-313	large delta antigen	protein_id=AXF50960.1; codon_start=1; note=LHDAg
+MG711731.1	CDS	-	1349-1680,1-313	large delta antigen	protein_id=AXF50959.1; codon_start=1; transl_except=(pos:complement(1406..1408),aa:Trp); note=LHDAg
+MG711730.1	CDS	-	1355-1686,1-310	large delta antigen	protein_id=AXF50958.1; codon_start=1; note=LHDAg
+MG711729.1	CDS	-	1339-1670,1-310	large delta antigen	protein_id=AXF50957.1; codon_start=1; note=LHDAg
+MG711728.1	CDS	-	1347-1678,1-313	large delta antigen	protein_id=AXF50956.1; codon_start=1; note=LHDAg
+MG711727.1	CDS	-	1348-1679,1-313	large delta antigen	protein_id=AXF50955.1; codon_start=1; note=LHDAg
+MG711726.1	CDS	-	1349-1680,1-313	large delta antigen	protein_id=AXF50954.1; codon_start=1; note=LHDAg
+MG711725.1	CDS	-	1350-1681,1-313	large delta antigen	protein_id=AXF50953.1; codon_start=1; note=LHDAg
+MG711724.1	CDS	-	1340-1671,1-310	large delta antigen	protein_id=AXF50952.1; codon_start=1; note=LHDAg
+MG711723.1	CDS	-	1337-1668,1-310	large delta antigen	protein_id=AXF50951.1; codon_start=1; note=LHDAg
+MG711722.1	CDS	-	1320-1650,1-287	large delta antigen	protein_id=AXF50950.1; codon_start=1; transl_except=(pos:complement(1377..1379),aa:Trp); note=LHDAg
+MG711721.1	CDS	-	1317-1652,1-285	large delta antigen	protein_id=AXF50949.1; codon_start=1; transl_except=(pos:complement(1374..1376),aa:Trp); note=LHDAg
+MG711720.1	CDS	-	1319-1675,1-285	large delta antigen	protein_id=AXF50948.1; codon_start=1; transl_except=(pos:complement(1376..1378),aa:Trp); note=LHDAg
+MG711718.1	CDS	-	1349-1677,1-313	large delta antigen	protein_id=AXF50947.1; codon_start=1; note=LHDAg
+MG711717.1	CDS	-	958-1602	large delta antigen	protein_id=AXF50946.1; codon_start=1; transl_except=(pos:complement(1015..1017),aa:Trp); note=LHDAg
+MG711716.1	CDS	-	1349-1680,1-313	large delta antigen	protein_id=AXF50945.1; codon_start=1; transl_except=(pos:complement(1406..1408),aa:Trp); note=LHDAg
+MG711714.1	CDS	-	1313-1646,1-284	large delta antigen	protein_id=AXF50944.1; codon_start=1; note=LHDAg
+MG711713.1	CDS	-	1322-1652,1-287	large delta antigen	protein_id=AXF50943.1; codon_start=1; transl_except=(pos:complement(1379..1381),aa:Trp); note=LHDAg
+MG711712.1	CDS	-	956-1600	large delta antigen	protein_id=AXF50942.1; codon_start=1; note=LHDAg
+MG711711.1	CDS	-	1322-1670,1-293	large delta antigen	protein_id=AXF50941.1; codon_start=1; note=LHDAg
+MG711710.1	CDS	-	1356-1687,1-310	large delta antigen	protein_id=AXF50940.1; codon_start=1; note=LHDAg
+MG711709.1	CDS	-	1338-1684,1-313	large delta antigen	protein_id=AXF50939.1; codon_start=1; note=LHDAg
+MG711706.1	CDS	-	1317-1680,1-281	large delta antigen	protein_id=AXF50938.1; codon_start=1; note=LHDAg
+MG711705.1	CDS	-	1350-1678,1-313	large delta antigen	protein_id=AXF50937.1; codon_start=1; note=LHDAg
+MG711704.1	CDS	-	1351-1682,1-313	large delta antigen	protein_id=AXF50936.1; codon_start=1; note=LHDAg
+MG711703.1	CDS	-	1349-1680,1-313	large delta antigen	protein_id=AXF50935.1; codon_start=1; note=LHDAg
+MG711701.1	CDS	-	1351-1658,1-313	large delta antigen	protein_id=AXF50934.1; codon_start=1; transl_except=(pos:complement(1408..1410),aa:Trp); note=LHDAg
+MG711700.1	CDS	-	1326-1683,1-287	large delta antigen	protein_id=AXF50933.1; codon_start=1; note=LHDAg
+MG711699.1	CDS	-	1308-1673,1-273	large delta antigen	protein_id=AXF50932.1; codon_start=1; note=LHDAg
+MG711698.1	CDS	-	1314-1680,1-278	large delta antigen	protein_id=AXF50931.1; codon_start=1; transl_except=(pos:complement(1371..1373),aa:Trp); note=LHDAg
+MG711697.1	CDS	-	1316-1679,1-281	large delta antigen	protein_id=AXF50930.1; codon_start=1; note=LHDAg
+MG711696.1	CDS	-	947-1591	large delta antigen	protein_id=AXF50929.1; codon_start=1; transl_except=(pos:complement(1004..1006),aa:Trp); note=LHDAg
+MG711695.1	CDS	-	950-1591	large delta antigen	protein_id=AXF50928.1; codon_start=1; note=LHDAg
+MG711694.1	CDS	-	1319-1679,1-284	large delta antigen	protein_id=AXF50927.1; codon_start=1; note=LHDAg
+MG711693.1	CDS	-	1262-1681,1-225	large delta antigen	protein_id=AXF50926.1; codon_start=1; transl_except=(pos:complement(1319..1321),aa:Trp); note=LHDAg
+MG711692.1	CDS	-	1311-1675,1-280	large delta antigen	protein_id=AXF50925.1; codon_start=1; note=LHDAg
+MG711691.1	CDS	-	1346-1677,1-313	large delta antigen	protein_id=AXF50924.1; codon_start=1; note=LHDAg
+MG711690.1	CDS	-	1351-1682,1-313	large delta antigen	protein_id=AXF50923.1; codon_start=1; note=LHDAg
+MG711689.1	CDS	-	1317-1648,1-310	large delta antigen	protein_id=AXF50922.1; codon_start=1; note=LHDAg
+MG711688.1	CDS	-	1351-1682,1-313	large delta antigen	protein_id=AXF50921.1; codon_start=1; note=LHDAg
+MG711687.1	CDS	-	1336-1670,1-310	large delta antigen	protein_id=AXF50920.1; codon_start=1; transl_except=(pos:complement(1393..1395),aa:Trp); note=LHDAg
+MG711686.1	CDS	-	1344-1675,1-313	large delta antigen	protein_id=AXF50919.1; codon_start=1; note=LHDAg
+MG711685.1	CDS	-	1343-1671,1-310	large delta antigen	protein_id=AXF50918.1; codon_start=1; note=LHDAg
+MG711684.1	CDS	-	1350-1681,1-313	large delta antigen	protein_id=AXF50917.1; codon_start=1; note=LHDAg
+MG711683.1	CDS	-	1351-1682,1-313	large delta antigen	protein_id=AXF50916.1; codon_start=1; note=LHDAg
+MG711682.1	CDS	-	948-1589	large delta antigen	protein_id=AXF50915.1; codon_start=1; note=LHDAg
+MG711681.1	CDS	-	1313-1680,1-283	large delta antigen	protein_id=AXF50914.1; codon_start=1; note=LHDAg
+MG711680.1	CDS	-	1310-1673,1-278	large delta antigen	protein_id=AXF50913.1; codon_start=1; note=LHDAg
+MG711679.1	CDS	-	1299-1669,1-268	large delta antigen	protein_id=AXF50912.1; codon_start=1; note=LHDAg
+MG711678.1	CDS	-	1314-1684,1-277	large delta antigen	protein_id=AXF50911.1; codon_start=1; note=LHDAg
+MG711676.1	CDS	-	1299-1672,43-268	large delta antigen	protein_id=AXF50910.1; codon_start=1; note=LHDAg
+MG711675.1	CDS	-	1329-1677,1-296	large delta antigen	protein_id=AXF50909.1; codon_start=1; transl_except=(pos:complement(1386..1388),aa:Trp); note=LHDAg
+MG711674.1	CDS	-	1319-1675,1-288	large delta antigen	protein_id=AXF50908.1; codon_start=1; note=LHDAg
+MG711673.1	CDS	-	1311-1667,1-285	large delta antigen	protein_id=AXF50907.1; codon_start=1; note=LHDAg
+MG711672.1	CDS	-	1321-1679,1-286	large delta antigen	protein_id=AXF50906.1; codon_start=1; note=LHDAg
+MG711671.1	CDS	-	1317-1688,1-270	large delta antigen	protein_id=AXF50905.1; codon_start=1; note=LHDAg
+MG711670.1	CDS	-	949-1590	large delta antigen	protein_id=AXF50904.1; codon_start=1; note=LHDAg
+MG711668.1	CDS	-	956-1600	large delta antigen	protein_id=AXF50903.1; codon_start=1; transl_except=(pos:complement(1013..1015),aa:Trp); note=LHDAg
+MG711667.1	CDS	-	1315-1681,1-278	large delta antigen	protein_id=AXF50902.1; codon_start=1; note=LHDAg
+MG711666.1	CDS	-	1351-1682,1-313	large delta antigen	protein_id=AXF50901.1; codon_start=1; note=LHDAg
+MG711665.1	CDS	-	1344-1675,1-313	large delta antigen	protein_id=AXF50900.1; codon_start=1; note=LHDAg
+MG711664.1	CDS	-	1347-1678,1-313	large delta antigen	protein_id=AXF50899.1; codon_start=1; note=LHDAg
+MG711663.1	CDS	-	950-1594	large delta antigen	protein_id=AXF50898.1; codon_start=1; note=LHDAg
+MG926382.1	CDS	-	1011-1598	sHDAg	protein_id=AVV65246.1; codon_start=1
+MG926381.1	CDS	-	952-1596	LHDAg	protein_id=AVV65245.1; codon_start=1
+MG926380.1	CDS	-	951-1595	LHDAg	protein_id=AVV65244.1; codon_start=1
+MG926378.1	CDS	-	1012-1599	sHDAg	protein_id=AVV65243.1; codon_start=1
+MG926377.1	CDS	-	948-1592	LHDAg	protein_id=AVV65242.1; codon_start=1
+KY861355.1	CDS	-	1327-1631,1-292	large delta antigen	protein_id=AUG90017.1; codon_start=1
+KY861354.1	CDS	-	1036-1680	large delta antigen	protein_id=AUG90016.1; codon_start=1
+KY861353.1	CDS	-	1317-1679,1-273	large delta antigen	protein_id=AUG90015.1; codon_start=1
+KY861351.1	CDS	-	221-865	large delta antigen	protein_id=AUG90013.1; codon_start=1
+KY861350.1	CDS	-	1332-1679,1-297	large delta antigen	protein_id=AUG90012.1; codon_start=1
+KY463682.1	CDS	-	959-1603	large delta antigen	protein_id=ASN65346.1; codon_start=1; exception=RNA editing; note=LHDAg
+KY463682.1	CDS	-	1016-1603	small delta antigen	protein_id=ASN65347.1; codon_start=1; note=sHDAg
+KY463681.1	CDS	-	953-1597	large delta antigen	protein_id=ASN65344.1; codon_start=1; exception=RNA editing; note=LHDAg
+KY463681.1	CDS	-	1010-1597	small delta antigen	protein_id=ASN65345.1; codon_start=1; note=sHDAg
+KY463680.1	CDS	-	955-1599	large delta antigen	protein_id=ASN65342.1; codon_start=1; exception=RNA editing; note=LHDAg
+KY463680.1	CDS	-	1012-1599	small delta antigen	protein_id=ASN65343.1; codon_start=1; note=sHDAg
+KY463679.1	CDS	-	949-1593	large delta antigen	protein_id=ASN65340.1; codon_start=1; exception=RNA editing; note=LHDAg
+KY463679.1	CDS	-	1006-1593	small delta antigen	protein_id=ASN65341.1; codon_start=1; note=sHDAg
+KY463678.1	CDS	-	933-1577	large delta antigen	protein_id=ASN65338.1; codon_start=1; exception=RNA editing; note=LHDAg
+KY463678.1	CDS	-	990-1577	small delta antigen	protein_id=ASN65339.1; codon_start=1; note=sHDAg
+KY463677.1	CDS	-	966-1610	large delta antigen	protein_id=ASN65336.1; codon_start=1; exception=RNA editing; note=LHDAg
+KY463677.1	CDS	-	1023-1610	small delta antigen	protein_id=ASN65337.1; codon_start=1; note=sHDAg
+KY495779.1	CDS	-	955-1599	large delta antigen	gene=HDAg; protein_id=ARB43917.1; codon_start=1; note=RNA editing at nucleotide 1013 for amber/W codon allows production of both large and small delta antigen
+KM110805.1	CDS	-	947-1588	large delta antigen	protein_id=AKA64730.1; codon_start=1; transl_except=(pos:complement(1004..1006),aa:Trp)
+KM110805.1	CDS	-	1004-1588	small delta antigen	protein_id=AKA64731.1; codon_start=1
+KM110804.1	CDS	-	946-1587	large delta antigen	protein_id=AKA64728.1; codon_start=1; transl_except=(pos:complement(1003..1005),aa:Trp)
+KM110804.1	CDS	-	1003-1587	small delta antigen	protein_id=AKA64729.1; codon_start=1
+KM110803.1	CDS	-	947-1588	large delta antigen	protein_id=AKA64726.1; codon_start=1; transl_except=(pos:complement(1004..1006),aa:Trp)
+KM110803.1	CDS	-	1004-1588	small delta antigen	protein_id=AKA64727.1; codon_start=1
+KM110802.1	CDS	-	946-1587	large delta antigen	protein_id=AKA64724.1; codon_start=1; transl_except=(pos:complement(1003..1005),aa:Trp)
+KM110802.1	CDS	-	1003-1587	small delta antigen	protein_id=AKA64725.1; codon_start=1
+KM110801.1	CDS	-	959-1603	large delta antigen	protein_id=AKA64722.1; codon_start=1; transl_except=(pos:complement(1016..1018),aa:Trp)
+KM110801.1	CDS	-	1016-1603	small delta antigen	protein_id=AKA64723.1; codon_start=1
+KM110800.1	CDS	-	956-1600	large delta antigen	protein_id=AKA64720.1; codon_start=1; transl_except=(pos:complement(1013..1015),aa:Trp)
+KM110800.1	CDS	-	1013-1600	small delta antigen	protein_id=AKA64721.1; codon_start=1
+KM110799.1	CDS	-	956-1600	large delta antigen	protein_id=AKA64718.1; codon_start=1; transl_except=(pos:complement(1013..1015),aa:Trp)
+KM110799.1	CDS	-	1013-1600	small delta antigen	protein_id=AKA64719.1; codon_start=1
+KM110798.1	CDS	-	953-1597	large delta antigen	protein_id=AKA64716.1; codon_start=1; transl_except=(pos:complement(1010..1012),aa:Trp)
+KM110798.1	CDS	-	1010-1597	small delta antigen	protein_id=AKA64717.1; codon_start=1
+KM110797.1	CDS	-	956-1600	large delta antigen	protein_id=AKA64714.1; codon_start=1; transl_except=(pos:complement(1013..1015),aa:Trp)
+KM110797.1	CDS	-	1013-1600	small delta antigen	protein_id=AKA64715.1; codon_start=1
+KM110796.1	CDS	-	950-1594	large delta antigen	protein_id=AKA64712.1; codon_start=1; transl_except=(pos:complement(1007..1009),aa:Trp)
+KM110796.1	CDS	-	1007-1594	small delta antigen	protein_id=AKA64713.1; codon_start=1
+KM110795.1	CDS	-	958-1602	large delta antigen	protein_id=AKA64710.1; codon_start=1; transl_except=(pos:complement(1015..1017),aa:Trp)
+KM110795.1	CDS	-	1015-1602	small delta antigen	protein_id=AKA64711.1; codon_start=1
+KM110794.1	CDS	-	953-1597	large delta antigen	protein_id=AKA64708.1; codon_start=1; transl_except=(pos:complement(1010..1012),aa:Trp)
+KM110794.1	CDS	-	1010-1597	small delta antigen	protein_id=AKA64709.1; codon_start=1
+KM110793.1	CDS	-	953-1597	large delta antigen	protein_id=AKA64706.1; codon_start=1; transl_except=(pos:complement(1010..1012),aa:Trp)
+KM110793.1	CDS	-	1010-1597	small delta antigen	protein_id=AKA64707.1; codon_start=1
+KM110792.1	CDS	-	954-1598	large delta antigen	protein_id=AKA64704.1; codon_start=1; transl_except=(pos:complement(1011..1013),aa:Trp)
+KM110792.1	CDS	-	1011-1598	small delta antigen	protein_id=AKA64705.1; codon_start=1
+KM110791.1	CDS	-	954-1598	large delta antigen	protein_id=AKA64702.1; codon_start=1; transl_except=(pos:complement(1011..1013),aa:Trp)
+KM110791.1	CDS	-	1011-1598	small delta antigen	protein_id=AKA64703.1; codon_start=1
+KM110790.1	CDS	-	957-1601	large delta antigen	protein_id=AKA64700.1; codon_start=1; transl_except=(pos:complement(1014..1016),aa:Trp)
+KM110790.1	CDS	-	1014-1601	small delta antigen	protein_id=AKA64701.1; codon_start=1
+KT722840.1	CDS	-	1012-1599	small delta antigen	gene=HDAg; protein_id=ALK24041.1; codon_start=1
+KJ744257.1	CDS	-	1012-1599	small HD antigen	protein_id=AJO72442.1; codon_start=1; note=small hepatitis D antigen
+KJ744256.1	CDS	-	1011-1598	small HD antigen	protein_id=AJO72441.1; codon_start=1; note=small hepatitis D antigen
+KJ744255.1	CDS	-	956-1600	large HD antigen	protein_id=AJO72440.1; codon_start=1; note=large hepatitis D antigen
+KJ744254.1	CDS	-	1012-1599	small HD antigen	protein_id=AJO72439.1; codon_start=1; note=small hepatitis D antigen
+KJ744253.1	CDS	-	1015-1602	small HD antigen	protein_id=AJO72438.1; codon_start=1; note=small hepatitis D antigen
+KJ744250.1	CDS	-	1010-1597	small HD antigen	protein_id=AJO72435.1; codon_start=1; note=small hepatitis D antigen
+KJ744249.1	CDS	-	1012-1599	small HD antigen	protein_id=AJO72434.1; codon_start=1; note=small hepatitis D antigen
+KJ744248.1	CDS	-	1010-1597	small HD antigen	protein_id=AJO72433.1; codon_start=1; note=small hepatitis D antigen
+KJ744247.1	CDS	-	1008-1595	small HD antigen	protein_id=AJO72432.1; codon_start=1; note=small hepatitis D antigen
+KJ744245.1	CDS	-	958-1602	large HD antigen	protein_id=AJO72430.1; codon_start=1; note=large hepatitis D antigen
+KJ744244.1	CDS	-	1009-1596	small HD antigen	protein_id=AJO72429.1; codon_start=1; note=small hepatitis D antigen
+KJ744243.1	CDS	-	1006-1593	small HD antigen	protein_id=AJO72428.1; codon_start=1; note=small hepatitis D antigen
+KJ744242.1	CDS	-	1003-1590	small HD antigen	protein_id=AJO72427.1; codon_start=1; note=small hepatitis D antigen
+KJ744241.1	CDS	-	1015-1602	small HD antigen	protein_id=AJO72426.1; codon_start=1; note=small hepatitis D antigen
+KJ744240.1	CDS	-	1008-1595	small HD antigen	protein_id=AJO72425.1; codon_start=1; note=small hepatitis D antigen
+KJ744238.1	CDS	-	1009-1596	small HD antigen	protein_id=AJO72423.1; codon_start=1; note=small hepatitis D antigen
+KJ744237.1	CDS	-	1009-1596	small HD antigen	protein_id=AJO72422.1; codon_start=1; note=small hepatitis D antigen
+KJ744235.1	CDS	-	1011-1598	small HD antigen	protein_id=AJO72420.1; codon_start=1; note=small hepatitis D antigen
+KJ744234.1	CDS	-	1011-1598	small HD antigen	protein_id=AJO72419.1; codon_start=1; note=small hepatitis D antigen
+KJ744233.1	CDS	-	955-1599	large HD antigen	protein_id=AJO72418.1; codon_start=1; note=large hepatitis D antigen
+KJ744232.1	CDS	-	1009-1596	small HD antigen	protein_id=AJO72417.1; codon_start=1; note=small hepatitis D antigen
+KJ744231.1	CDS	-	1010-1597	small HD antigen	protein_id=AJO72416.1; codon_start=1; note=small hepatitis D antigen
+KJ744230.1	CDS	-	1013-1600	small HD antigen	protein_id=AJO72415.1; codon_start=1; note=small hepatitis D antigen
+KJ744229.1	CDS	-	955-1599	large HD antigen	protein_id=AJO72414.1; codon_start=1; note=large hepatitis D antigen
+KJ744228.1	CDS	-	952-1596	large HD antigen	protein_id=AJO72413.1; codon_start=1; note=large hepatitis D antigen
+KJ744227.1	CDS	-	1008-1595	small HD antigen	protein_id=AJO72412.1; codon_start=1; note=small hepatitis D antigen
+KJ744226.1	CDS	-	950-1594	large HD antigen	protein_id=AJO72411.1; codon_start=1; note=large hepatitis D antigen
+KJ744225.1	CDS	-	1009-1596	small HD antigen	protein_id=AJO72410.1; codon_start=1; note=small hepatitis D antigen
+KJ744224.1	CDS	-	1008-1595	small HD antigen	protein_id=AJO72409.1; codon_start=1; note=small hepatitis D antigen
+KJ744223.1	CDS	-	1010-1597	small HD antigen	protein_id=AJO72408.1; codon_start=1; note=small hepatitis D antigen
+KJ744222.1	CDS	-	1010-1597	small HD antigen	protein_id=AJO72407.1; codon_start=1; note=small hepatitis D antigen
+KJ744221.1	CDS	-	1011-1598	small HD antigen	protein_id=AJO72406.1; codon_start=1; note=small hepatitis D antigen
+KJ744220.1	CDS	-	1012-1599	small HD antigen	protein_id=AJO72405.1; codon_start=1; note=small hepatitis D antigen
+KJ744218.1	CDS	-	1007-1594	small HD antigen	protein_id=AJO72403.1; codon_start=1; note=small hepatitis D antigen
+KJ744217.1	CDS	-	1009-1596	small HD antigen	protein_id=AJO72402.1; codon_start=1; note=small hepatitis D antigen
+KJ744216.1	CDS	-	1011-1598	small HD antigen	protein_id=AJO72401.1; codon_start=1; note=small hepatitis D antigen
+KJ744215.1	CDS	-	1010-1597	small HD antigen	protein_id=AJO72400.1; codon_start=1; note=small hepatitis D antigen
+KJ744214.1	CDS	-	1011-1598	small HD antigen	protein_id=AJO72399.1; codon_start=1; note=small hepatitis D antigen
+KF660602.1	CDS	-	1003-1590	delta antigen	protein_id=AHB60715.1; codon_start=1
+KF660601.1	CDS	-	1003-1590	delta antigen	protein_id=AHB60714.1; codon_start=1
+KF660600.1	CDS	-	1005-1592	delta antigen	protein_id=AHB60713.1; codon_start=1
+KF660599.1	CDS	-	1008-1595	delta antigen	protein_id=AHB60712.1; codon_start=1
+KF660598.1	CDS	-	1000-1587	delta antigen	protein_id=AHB60711.1; codon_start=1
+HQ005372.1	CDS	-	774-1361	HDAg-S	protein_id=ADN94646.1; codon_start=1; note=small delta antigen
+HQ005371.1	CDS	-	785-1372	HDAg-S	protein_id=ADN94645.1; codon_start=1; note=small delta antigen
+HQ005370.1	CDS	-	785-1372	HDAg-S	protein_id=ADN94644.1; codon_start=1; note=small delta antigen
+HQ005369.1	CDS	-	786-1373	HDAg-S	protein_id=ADN94643.1; codon_start=1; note=small delta antigen
+HQ005368.1	CDS	-	786-1373	HDAg-S	protein_id=ADN94642.1; codon_start=1; note=small delta antigen
+HQ005367.1	CDS	-	730-1374	HDAg-L	protein_id=ADM64588.1; codon_start=1; note=large delta antigen
+HQ005366.1	CDS	-	786-1373	HDAg-S	protein_id=ADN94641.1; codon_start=1; note=small delta antigen
+HQ005365.1	CDS	-	729-1373	HDAg-L	protein_id=ADM64587.1; codon_start=1; note=large delta antigen
+HQ005364.1	CDS	-	730-1374	HDAg-L	protein_id=ADM64586.1; codon_start=1; note=large delta antigen
+KC590319.1	CDS	-	1010-1594	small delta antigen	protein_id=AGI51675.1; codon_start=1; note=small HDAg
+HF679406.1	CDS	-	1010-1594	small delta antigen	gene=sHD; protein_id=CCU64152.1; codon_start=1
+HF679405.1	CDS	-	1011-1595	small delta antigen	gene=sHD; protein_id=CCU64151.1; codon_start=1
+HF679404.1	CDS	-	1012-1596	small delta antigen	gene=sHD; protein_id=CCU64150.1; codon_start=1
+AY261460.1	CDS	-	1189-1596	mutant delta antigen	protein_id=AAP86463.1; codon_start=1
+AY261459.1	CDS	-	1010-1597	mutant delta antigen	protein_id=AAP86462.1; codon_start=1
+AY261458.1	CDS	-	1189-1539	mutant delta antigen	protein_id=AAP86461.1; codon_start=1
+AY261457.1	CDS	-	1008-1595	small delta antigen	protein_id=AAP86460.1; codon_start=1
+GU177114.1	CDS	-	1010-1597	large delta antigen	protein_id=ADR56049.1; codon_start=1
+AY648959.1	CDS	-	1006-1593	HDAg small form	protein_id=AAV65725.1; codon_start=1
+AY648958.1	CDS	-	1006-1593	HDAg small form	protein_id=AAV65724.1; codon_start=1
+AY648957.1	CDS	-	1007-1594	HDAg small form	protein_id=AAV65723.1; codon_start=1
+AY648956.1	CDS	-	1007-1594	HDAg small form	protein_id=AAV65722.1; codon_start=1
+AY648955.1	CDS	-	1014-1598	HDAg small form	protein_id=AAV65721.1; codon_start=1
+AY648954.1	CDS	-	1014-1598	HDAg small form	protein_id=AAV65720.1; codon_start=1
+AY648953.1	CDS	-	1014-1598	HDAg small form	protein_id=AAV65719.1; codon_start=1
+AY648952.1	CDS	-	1014-1598	HDAg small form	protein_id=AAV65718.1; codon_start=1
+AY633627.1	CDS	-	1007-1594	small HD antigen	protein_id=AAU93913.1; codon_start=1; note=hepatitis D antigen
+U81989.1	CDS	-	1011-1598	delta antigen	gene=HDAg; protein_id=AAB39885.1; codon_start=1
+U81988.1	CDS	-	1006-1593	delta antigen	gene=HDAg; protein_id=AAB39884.1; codon_start=1
+HM046802.1	CDS	-	952-1596	large delta antigen	gene=LHDAg; protein_id=ADI24878.1; codon_start=1; transl_except=(pos:complement(1009..1011),aa:Trp)
+HM046802.1	CDS	-	1009-1596	small delta antigen	gene=HDAg; protein_id=ADI24879.1; codon_start=1
+AF425645.1	CDS	-	1010-1597	delta antigen	protein_id=AAN32762.1; codon_start=1
+AF425644.1	CDS	-	1006-1593	delta antigen	protein_id=AAN32761.1; codon_start=1
+EF514905.2	CDS	-	950-1594	large delta antigen	gene=LHDAg; protein_id=ABP57201.1; codon_start=1; exception=RNA editing
+EF514905.2	CDS	-	1007-1594	small delta antigen	gene=LHDAg; protein_id=ABP87998.1; codon_start=1
+EF514907.1	CDS	-	950-1594	large delta antigen	gene=LHDAg; protein_id=ABP57203.1; codon_start=1; exception=RNA editing
+EF514907.1	CDS	-	1007-1594	small delta antigen	protein_id=ABP58677.1; codon_start=1
+EF514906.1	CDS	-	950-1594	large delta antigen	gene=LHDAg; protein_id=ABP57202.1; codon_start=1; exception=RNA editing
+EF514906.1	CDS	-	1007-1594	small delta antigen	protein_id=ABP58676.1; codon_start=1
+EF514904.1	CDS	-	950-1594	large delta antigen	gene=LHDAg; protein_id=ABP57200.1; codon_start=1; exception=RNA editing
+EF514904.1	CDS	-	1007-1594	small delta antigen	protein_id=ABP58675.1; codon_start=1
+EF514903.1	CDS	-	950-1594	large delta antigen	gene=LHDAg; protein_id=ABP57199.1; codon_start=1; exception=RNA editing
+EF514903.1	CDS	-	1007-1594	small delta antigen	protein_id=ABP58674.1; codon_start=1
+M21012.1	CDS	-	1011-1598		protein_id=AAA45723.1; codon_start=1; note=delta antigen
+AJ307077.1	CDS	-	954-1598	p27 protein	protein_id=CAC32838.1; codon_start=1; exception=RNA editing; note=ORF2
+AJ307077.1	CDS	-	1011-1598	p24 protein	protein_id=CAC32837.1; codon_start=1; note=ORF1
+AJ000558.1	CDS	-	953-1597	large delta antigen	protein_id=CAA04189.1; codon_start=1
+AB118849.1	CDS	-	950-1594	delta antigen	protein_id=BAD02977.1; codon_start=1; exception=RNA editing
+AB118848.1	CDS	-	953-1597	delta antigen	protein_id=BAD02976.1; codon_start=1; exception=RNA editing
+AB118847.1	CDS	-	957-1598	delta antigen	protein_id=BAD02975.1; codon_start=1; exception=RNA editing
+AB118846.1	CDS	-	952-1596	delta antigen	protein_id=BAD02974.1; codon_start=1; exception=RNA editing
+AB118845.1	CDS	-	955-1596	delta antigen	protein_id=BAD02973.1; codon_start=1; exception=RNA editing
+AB118844.1	CDS	-	956-1597	delta antigen	protein_id=BAD02972.1; codon_start=1; exception=RNA editing
+AB118843.1	CDS	-	956-1597	delta antigen	protein_id=BAD02971.1; codon_start=1; exception=RNA editing
+AB118842.1	CDS	-	958-1599	delta antigen	protein_id=BAD02970.1; codon_start=1; exception=RNA editing
+AB118841.1	CDS	-	956-1597	delta antigen	protein_id=BAD02969.1; codon_start=1; exception=RNA editing
+AB118840.1	CDS	-	953-1594	delta antigen	protein_id=BAD02968.1; codon_start=1; exception=RNA editing
+AB118839.1	CDS	-	959-1600	delta antigen	protein_id=BAD02967.1; codon_start=1; exception=RNA editing
+AB118838.1	CDS	-	959-1600	delta antigen	protein_id=BAD02966.1; codon_start=1; exception=RNA editing
+AB118837.1	CDS	-	956-1597	delta antigen	protein_id=BAD02965.1; codon_start=1; exception=RNA editing
+AB118836.1	CDS	-	957-1598	delta antigen	protein_id=BAD02964.1; codon_start=1; exception=RNA editing
+AB118835.1	CDS	-	962-1603	delta antigen	protein_id=BAD02963.1; codon_start=1; exception=RNA editing
+AB118834.1	CDS	-	962-1603	delta antigen	protein_id=BAD02962.1; codon_start=1; exception=RNA editing
+AB118833.1	CDS	-	957-1598	delta antigen	protein_id=BAD02961.1; codon_start=1; exception=RNA editing
+AB118832.1	CDS	-	958-1599	delta antigen	protein_id=BAD02960.1; codon_start=1; exception=RNA editing
+AB118831.1	CDS	-	957-1598	delta antigen	protein_id=BAD02959.1; codon_start=1; exception=RNA editing
+AB118830.1	CDS	-	958-1599	delta antigen	protein_id=BAD02958.1; codon_start=1; exception=RNA editing
+AB118829.1	CDS	-	958-1599	delta antigen	protein_id=BAD02957.1; codon_start=1; exception=RNA editing
+AB118827.1	CDS	-	955-1596	delta antigen	protein_id=BAD02955.1; codon_start=1; exception=RNA editing
+AB118826.1	CDS	-	956-1597	delta antigen	protein_id=BAD02954.1; codon_start=1; exception=RNA editing
+AB118825.1	CDS	-	961-1602	delta antigen	protein_id=BAD02953.1; codon_start=1; exception=RNA editing
+AB118824.1	CDS	-	959-1600	delta antigen	protein_id=BAD02952.1; codon_start=1; exception=RNA editing
+AB118823.1	CDS	-	957-1598	delta antigen	protein_id=BAD02951.1; codon_start=1; exception=RNA editing
+AB118822.1	CDS	-	958-1599	delta antigen	protein_id=BAD02950.1; codon_start=1; exception=RNA editing
+AB118821.1	CDS	-	961-1602	delta antigen	protein_id=BAD02949.1; codon_start=1; exception=RNA editing
+AB118819.1	CDS	-	960-1601	delta antigen	protein_id=BAD02947.1; codon_start=1; exception=RNA editing
+AB118818.1	CDS	-	955-1596	delta antigen	protein_id=BAD02946.1; codon_start=1; exception=RNA editing
+D01075.1	ribozyme	+	685-686	self-splicing site	note=self-splicing site
+D01075.1	ribozyme	-	784-785	self-splicing site	note=self-splicing site
+D01075.1	CDS	-	1013-1600	delta antigen	protein_id=BAA00874.1; codon_start=1; note=HDAg
+X85253.1	CDS	-	1008-1595	hepatitis delta antigen	protein_id=CAA59509.1; codon_start=1
+AB118828.1	CDS	-	955-1596	delta antigen	protein_id=BAD02956.1; codon_start=1; exception=RNA editing
+AB118820.1	CDS	-	957-1598	delta antigen	protein_id=BAD02948.1; codon_start=1; exception=RNA editing
+AB037949.1	CDS	-	1009-1593	small hepatitis D antigen	gene=HDAg; protein_id=BAB68381.1; codon_start=1
+AB037947.1	CDS	-	1007-1591	small hepatitis D antigen	gene=HDAg; protein_id=BAB68379.1; codon_start=1
