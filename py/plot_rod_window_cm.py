@@ -118,7 +118,7 @@ def main():
     ax.plot([], [], color=BLUE, lw=2,
             label="sequences where the CM finds the partner arm, E < 0.01 (%)")
     ax.set_ylim(-3, 100)
-    ax.set_ylabel("%")
+    ax.set_ylabel("complementarity, and\nsequences the CM hits (%)")
     ax.legend(fontsize=8, loc="upper left", frameon=False)
     mark(ax)
 
