@@ -2,6 +2,12 @@
 
 Written 2026-12-11 from the Deltavirus work in `deltavirus/`.
 
+Deltavirus is the warmup: the answer is known (one protein gene, the delta
+antigen, with a known RNA editing site), so it calibrates the de novo tests before
+they are used on metagenomic contigs where nothing is known. The answer is known
+only up to GenBank being right, which it is not always; see the caveats at the
+end.
+
 `reorf -getorfs` reports every methionine-to-stop ORF, so most of what it finds is
 noise: 702 Deltavirus genomes of about 1.7 kb give 5666 ORFs, 8 per genome, where
 only one gene is known. This note is how to tell which of those ORFs are real, by
@@ -50,6 +56,12 @@ so that anything that reads CDS features works on it. The terminal stop is not
 part of the ORF. An ORF that crosses the origin of a circle (870 of the 5666 here)
 becomes two lines with one ID, as GFF3 requires.
 
+**Coordinates.** The figure projects the MSA onto one reference sequence, chosen
+as the one with fewest gaps where most sequences have a letter, so one pixel is
+one of its nucleotides and the x axis is position in it. Every position below is
+therefore a position in that sequence, `PZ211834.1` for Deltavirus cluster 1, and
+changing the reference renumbers everything.
+
 ## How ORFs are grouped
 
 In `py/visualize_msa_and_gff.py`, with `--orf-consensus-pct`:
@@ -68,10 +80,10 @@ In `py/visualize_msa_and_gff.py`, with `--orf-consensus-pct`:
 ### Group on the stop, not the start
 
 The stop is the sharp signal. Of the 702 Deltavirus sequences, 411 have their
-delta antigen ORF stopping at exactly column 1009 and 281 at column 1067, with
-only 10 anywhere else. The start methionine varies much more: the same group has
-starts spread over at least 1652, 159, 174 and 1. Grouping on starts would split
-one gene into many groups; grouping on stops does not.
+delta antigen ORF stopping at exactly position 957 and 281 at position 1014, with
+only 10 anywhere else. The start methionine is less reliable: 640 of the 692 start
+at 1598 but the rest are spread over 141, 155 and further. Grouping on starts
+would split one gene into several groups; grouping on stops does not.
 
 ### What "same frame" means in an MSA
 
@@ -129,21 +141,19 @@ from 5666 ORFs in 702 sequences, at the defaults (25% consensus, 70% frame):
 
 | Consensus ORF | Sequences | Note |
 |---|---|---|
-| `- 1653-1010, 213 codons, 2 stops` | 99% | delta antigen, both editing forms |
-| `+ 1141-1347, 72 codons` | 60% | |
-| `+ 1492-1697, 68 codons, 7 stops` | 51% | |
-| `+ 1048-1261, 73 codons, 3 stops` | 47% | not homologous to `+ 1141-1347` |
-| `+ 943-1571, 209 codons, 2 stops` | 27% | |
+| `- 1598-957, 213 codons, 2 stops` | 99% | delta antigen, both editing forms |
+| `+ 1087-1293, 72 codons, 2 stops` | 60% | |
+| `+ 1438-1641, 68 codons, 6 stops` | 51% | |
+| `+ 995-1207, 73 codons, 3 stops` | 47% | not homologous to `+ 1087-1293` |
+| `+ 891-1517, 209 codons, 2 stops` | 27% | |
 
 The only ORF with a known function is the first. The large and small delta
-antigens stop at columns 1009 and 1067, agree in frame at 100% of 585 well
-covered columns, and merge into one ORF covering 692 of the 702 sequences: this
+antigens stop at 957 and 1014, agree in frame at 100% of 585 well covered
+columns, and merge into one ORF covering 692 of the 702 sequences: this
 is the UAG -> UGG editing site, recovered without being told about it.
 
-The plus-strand ORFs are unannotated. Being conserved in position and frame in
-half the genomes is suggestive but is not evidence of translation; in a GC-rich
-genome long ORFs are common by chance, and the minus strand of a conserved gene
-carries ORFs of its own.
+The plus-strand ORFs are unannotated, and the next section argues they are
+artifacts of the delta antigen gene on the other strand.
 
 ## Choosing `--orf-frame-pct`
 
@@ -160,6 +170,120 @@ in frame over 350 of 457 columns, disagreeing only in the last 100, where the
 alignment has an indel. Improving the alignment in such regions would help more
 than tuning this number.
 
+## Is a consensus ORF a gene? De novo tests
+
+**No. A conserved ORF says the nucleotides are conserved, and conservation has no
+direction**: it does not say which strand or which frame the constraint acts on.
+Everything below can be computed from contigs alone, with no annotation.
+
+### The shadow ORF problem
+
+Every plus-strand consensus ORF above lies inside the delta antigen gene
+(957-1598), read the other way: 100% for `+ 995-1207` and `+ 1087-1293`, 89% for
+`+ 891-1517`, 79% for `+ 1438-1641`. Purifying selection on the delta antigen protein fixes most of the
+nucleotides, and the reverse complement inherits that conservation for free,
+including the absence of stops, because which antisense stops appear is a function
+of the sense strand's codon usage. A long conserved antisense ORF is the expected
+by-product of a real gene, not a second gene.
+
+Other constraints that conserve nucleotides without anyone translating them:
+
+- **RNA secondary structure.** These genomes are rods with most bases paired, and
+  selection to keep a helix constrains both partners of every pair.
+- **Other RNA elements**: ribozymes, the editing-site hairpin, replication and
+  promoter signals.
+- **Base composition.** All three stop codons are AT-rich, so a GC-rich contig
+  keeps frames open by itself. These genomes are 59.4% GC, giving P(stop) = 0.031
+  per random codon, one stop per 32 codons, and 15% of random frames running 60
+  codons or more. A crude expectation is about 16 ORFs of 60+ codons per genome
+  over six frames; reorf found 8.1, and it needs a methionine start, which
+  accounts for part of the gap. **Long ORFs here are not surprising at all.**
+- **Phylogenetic non-independence.** "Present in 47% of sequences" is not 330
+  independent observations: an ORF that arose once in an ancestor is inherited by
+  a whole clade. The consensus percentage counts sequences, not evolutionary
+  events, so it is an upper bound on the evidence.
+
+### Diagnostics, calibrated on the known answer
+
+`null%` is the percentage of random frames of that genome composition that would
+run that long without a stop, `(1 - P(stop))^codons`, and `enrichment` is the
+observed intactness over that null.
+
+| ORF | codons | intact | stops | null | enrichment | in paired blocks |
+|---|---|---|---|---|---|---|
+| `- 1598-957` delta antigen | 213 | 99% | 2 | 0.1% | 864x | 89% |
+| `+ 891-1517` | 209 | 27% | 2 | 0.1% | 208x | 84% |
+| `+ 1087-1293` | 72 | 60% | 2 | 10.1% | 6x | 80% |
+| `+ 1438-1641` | 68 | 51% | 6 | 11.5% | 4x | 97% |
+| `+ 995-1207` | 73 | 47% | 3 | 9.8% | 5x | 82% |
+
+What each column is worth, now that the right answer is visible:
+
+- **Intactness is the strongest single signal.** The real gene is intact in 99% of
+  sequences; everything else is broken in 40-70% of them. A gene that a virus
+  needs does not tolerate a stop codon.
+- **Stop drift** says the same thing from the other side. The real gene has two 3'
+  ends and both are meaningful (the editing site). Six ends means the boundary is
+  wandering.
+- **Length against the composition null** separates long ORFs from short ones but
+  **does not separate a gene from its shadow**: the 209-codon antisense shadow
+  scores 208x, within reach of the real gene's 864x. Never use it alone.
+- **Opposite-strand overlap** is the test that catches shadows. Treat two
+  overlapping ORFs on opposite strands as competing hypotheses and keep the one
+  with higher intactness and less stop drift; the loser is a candidate shadow.
+- **Overlap with consensus paired blocks** (`--rnafold`) is uninformative in this
+  family: the rod pairs everything, so all five score 80-97%. It may discriminate
+  in a family whose structure is local.
+
+### What would settle it
+
+- **dN/dS designed for overlapping genes**, such as OLGenie. Ordinary dN/dS is
+  invalid here because a synonymous site in one frame is nonsynonymous in the
+  other. The sharp question: among substitutions that are synonymous for the
+  winning ORF, do they avoid changing the candidate's amino acid?
+- **A protein homology hit** (hmmsearch against Pfam, blastp against nr). A hit
+  settles it; absence of a hit is exactly when the statistics above matter.
+- **Independent occurrence** in a distant lineage: the same ORF, in the same place
+  and frame, in another family is hard to explain as a shadow.
+- **Direct evidence**: ribosome profiling, mass spectrometry, antibody. No genome
+  alignment substitutes for these.
+
+## Applying this to metagenomic contigs
+
+The pipeline needs no annotation, so it transfers as it is. Per family or cluster:
+
+1. Cluster, rotate and align, then reorf and `reorf_faa_to_gff.py`, as above. Keep
+   clusters tight enough that one MSA is meaningful; `--min_id 60` worked here.
+2. **Compute the composition null from those contigs**, not from this note. P(stop)
+   of 0.031 is a property of a 59% GC genome; an AT-rich family will have far
+   shorter chance ORFs and a 70-codon ORF may then be real evidence.
+3. Rank candidates by intactness first, then stop drift, then enrichment.
+4. **Resolve strand competition before believing anything**: list the overlaps on
+   the opposite strand and keep the better-supported ORF of each pair.
+5. **Discount for phylogeny.** Use the de-redundant member sets that
+   `msa_diverse_clusters.py` produces (nothing above `--max_id`, 97%), and read a
+   high percentage as "inherited by this clade" until stop gain and loss events
+   are counted on a tree.
+6. Only then search for protein homology, and report the survivors as candidate
+   ORFs, not genes.
+
+A reasonable first filter for a novel family, from the calibration above: intact
+in more than 90% of sequences, at most two or three 3' ends, enrichment of a
+hundredfold or more, and no better-supported ORF on the opposite strand. In
+Deltavirus that keeps exactly one ORF, the right one.
+
+## Caveats of the warmup
+
+The known answer is the GenBank annotation, which is wrong in places, so a
+mismatch is not automatically the method's fault:
+
+- Four records are chimeras with the delta antigen annotated on the wrong strand;
+  see `doc/genbank_misannotated_DV_wrong_strand.md`.
+- RNA editing makes the annotation disagree with the literal sequence: 144 CDSs
+  annotated as the large antigen sit in genomes whose unedited stop is still
+  present, so reorf stops early and is right to; 33 annotated as the small antigen
+  read through. Only 45 of those 144 declare `transl_except`.
+
 ## Known limitations
 
 - **Indel-rich regions shatter groups.** The frame test is alignment-relative, so
@@ -169,6 +293,5 @@ than tuning this number.
 - **Merging can chain.** A overlaps B and B overlaps C merges all three even if A
   and C do not overlap. Watch the stop count in the name: many stops means the
   group deserves a look.
-- **A consensus ORF is not a gene.** It only says the ORF is in the same place, in
-  the same frame, in many sequences. Codon-level evidence (dN/dS) or a protein
-  database search is what would settle it.
+- **A consensus ORF is not a gene**, as above: it only says the ORF is in the same
+  place, in the same frame, in many sequences.

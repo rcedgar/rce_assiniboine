@@ -1,13 +1,20 @@
 #!/usr/bin/env python3
 """Draw a multiple alignment with GFF annotations, one pixel per letter.
 
-The MSA is drawn at exactly (number of columns) x (number of sequences) pixels,
-in the order of the file, with a title above, and a legend and conservation
-graphs below. Columns with many gaps are left out, see --strip-gappy-columns-
-pct. Letters are light gray and gaps are white. Letters covered by an annotation
-have the color of its type. Gaps inside an annotation stay white. Where
-annotations overlap, the type with the shorter median length is drawn on top, so
-e.g. region does not hide CDS or ribozyme.
+The MSA is drawn one pixel per letter, in the order of the file, with a title
+above, and a legend and conservation graphs below. Letters are light gray and gaps
+are white. Letters covered by an annotation have the color of its type, and gaps
+inside an annotation stay white. Where annotations overlap, the type with the
+shorter median length is drawn on top, so e.g. region does not hide CDS or
+ribozyme.
+
+By default the MSA is projected onto one reference sequence, so that one pixel is
+one of its nucleotides and the x axis, drawn above and below the MSA, is position
+in it. Only the columns where the reference has a letter are drawn, so insertions
+relative to it are not shown; the title says how many letters that hides. The
+reference is chosen automatically as the sequence with fewest gaps in the columns
+where most sequences have a letter, then fewest hidden letters. See --reference,
+and --reference none to go back to drawing alignment columns.
 
 Sequences are matched by accession (label up to the first white space). GFF
 coordinates refer to the original sequences, so if circular sequences were
@@ -95,6 +102,9 @@ FONT_SIZE = 20
 SWATCH = 16         # size of the color squares in the legend
 GRAPH_HEIGHT = 100
 ARROW_LENGTH = 12   # arrowhead for strand
+SCALE_TICK = 5      # length of a tick on the x axis, half that for a minor tick
+TICK_STEPS = [10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000]
+MIN_TICK_GAP = 70   # fewest pixels between labelled ticks
 TICK_FONT_SIZE = 14
 WINDOW = 8          # nt, codons or columns with consensus pairing
 PAIRING_HEIGHT = 30
@@ -115,6 +125,12 @@ def parse_args():
     p.add_argument("--gff", required=True)
     p.add_argument("--output", required=True, help="PNG file")
     p.add_argument("--colors", default="", help="type=color,type=color..., none to not draw a type")
+    p.add_argument("--reference", default="auto", metavar="ACC",
+                   help="project the MSA onto this sequence, so that one pixel is one "
+                        "of its nucleotides and the x axis is position in it: an "
+                        "accession, auto (default) to pick the sequence with fewest "
+                        "gaps where most sequences have a letter, or none to draw "
+                        "alignment columns and use --strip-gappy-columns-pct")
     p.add_argument("--strip-gappy-columns-pct", type=float, default=75, metavar="PCT",
                    help="don't show columns with more than this percentage of "
                         "gaps (default 75, use 100 to show all)")
@@ -178,6 +194,31 @@ def add_default_colors(colors, types):
             colors[t] = max(candidates, key=lambda c: min(
                 sum((a - b)**2 for a, b in zip(c, u)) for u in used))
             used.append(colors[t])
+
+
+def choose_reference(is_gap, majority_pct=50):
+    """Row to project the MSA onto: fewest gaps in the columns where at least
+    majority_pct of the sequences have a letter, then fewest letters hidden"""
+    n_letters = (~is_gap).sum(axis=0)
+    majority = 100 * n_letters >= majority_pct * is_gap.shape[0]
+    missed = is_gap[:, majority].sum(axis=1)
+    hidden = is_gap @ n_letters          # letters of all sequences in its gap columns
+    return int(min(range(is_gap.shape[0]), key=lambda row: (missed[row], hidden[row])))
+
+
+def get_scale(n_cols):
+    """[(x, label or None)] for the x axis, labelled every TICK_STEPS[i] positions"""
+    step = next((x for x in TICK_STEPS if x >= MIN_TICK_GAP), TICK_STEPS[-1])
+    while n_cols / step > 40:            # keep the labels readable on a wide figure
+        step = next((x for x in TICK_STEPS if x > step), step * 2)
+    minor = step // 5
+    ticks = []
+    for pos in range(minor, n_cols + 1, minor):
+        if pos % step == 0:
+            ticks.append((pos - 1, str(pos)))
+        elif minor >= 15:
+            ticks.append((pos - 1, None))
+    return ticks
 
 
 def read_msa(path):
@@ -555,12 +596,14 @@ def get_conservation(letters, alphabet, window, min_fraction):
 
 
 def draw_figure(msa_image, titles, legend, pairing_bar, pairing_lines,
-                pairing_gap, graphs):
-    """Image with title lines and the pairing bar (color of each column, or None for
-    no bar) above the MSA, and legend [(type, color)] and graphs [(title, lines,
-    axis segments)] below it. Lines are [(value for each column, color)]. Axis segments are (first column, last column,
-    strand), strand is 1 or -1 for an arrowhead to the right or left, 0 for none. pairing_lines are from get_pairing_lines() and are drawn
-    above the bar, pairing_gap pixels apart."""
+                pairing_gap, scale, graphs):
+    """Draw the figure, from top to bottom: titles; the pairing lines and bar
+    (pairing_bar is the color of each column, or None for no bar); the x axis scale,
+    which is [(x, label or None)]; the MSA; the scale again; legend [(type, color)];
+    and graphs [(title, lines, axis segments)]. Lines are [(value for each column,
+    color)] and axis segments are (first column, last column, strand), where strand
+    is 1 or -1 for an arrowhead to the right or left and 0 for none. pairing_lines
+    are from get_pairing_lines(), drawn pairing_gap pixels apart."""
     font = ImageFont.load_default(size=FONT_SIZE)
     tick_font = ImageFont.load_default(size=TICK_FONT_SIZE)
     line_height = sum(font.getmetrics())
@@ -586,8 +629,11 @@ def draw_figure(msa_image, titles, legend, pairing_bar, pairing_lines,
     level_height = 1 + pairing_gap      # lines are 1 pixel wide
     bar_top = (pairing_top + line_height + 6
                + level_height * max((level for _, _, level in pairing_lines), default=0))
-    msa_top = pairing_top + 4 if pairing_bar is None else bar_top + PAIRING_HEIGHT + 10
-    legend_top = msa_top + msa_image.height + 10
+    scale_height = sum(tick_font.getmetrics()) + SCALE_TICK + 4 if scale else 0
+    msa_top = (pairing_top + 4 if pairing_bar is None
+               else bar_top + PAIRING_HEIGHT + 10) + scale_height
+    msa_bottom = msa_top + msa_image.height
+    legend_top = msa_bottom + scale_height + 10
     graphs_top = legend_top + n_lines * line_height + 15
     graph_step = line_height + 6 + GRAPH_HEIGHT + 15
     canvas = Image.new("RGB", (left + inner_width + BORDER,
@@ -603,6 +649,15 @@ def draw_figure(msa_image, titles, legend, pairing_bar, pairing_lines,
                        fill=color)
         draw.text((x + SWATCH + 8, y), t, font=font, fill=TEXT_COLOR)
     canvas.paste(msa_image, (left, msa_top))
+    for x, label in scale:
+        length = SCALE_TICK if label else SCALE_TICK // 2
+        for y, sign in ((msa_top - 1, -1), (msa_bottom, 1)):
+            draw.line((left + x, y, left + x, y + sign * length), fill=AXIS_COLOR)
+        if label:
+            draw.text((left + x, msa_top - SCALE_TICK - 2), label, font=tick_font,
+                      fill=TEXT_COLOR, anchor="mb")
+            draw.text((left + x, msa_bottom + SCALE_TICK + 2), label, font=tick_font,
+                      fill=TEXT_COLOR, anchor="mt")
     if pairing_bar is not None:
         draw.text((left, pairing_top), PAIRING_TITLE, font=font, fill=TEXT_COLOR)
         canvas.paste(Image.fromarray(np.tile(pairing_bar, (PAIRING_HEIGHT, 1, 1))),
@@ -680,9 +735,20 @@ def main():
             if not 1 <= start <= end <= length:
                 sys.exit(f"{acc}: {t} {start}-{end} is outside sequence of length {length}")
 
-    keep = 100 * is_gap.mean(axis=0) <= args.strip_gappy_columns_pct
-    if not keep.any():
-        sys.exit(f"all columns have > {args.strip_gappy_columns_pct:g}% gaps")
+    if args.reference == "none":
+        reference = None
+        keep = 100 * is_gap.mean(axis=0) <= args.strip_gappy_columns_pct
+        if not keep.any():
+            sys.exit(f"all columns have > {args.strip_gappy_columns_pct:g}% gaps")
+    else:
+        if args.reference == "auto":
+            reference = choose_reference(is_gap)
+        else:
+            rows = [row for row, (acc, _) in enumerate(msa) if acc == args.reference]
+            if not rows:
+                sys.exit(f"--reference: {args.reference} is not in the MSA")
+            reference = rows[0]
+        keep = ~is_gap[reference]
     shown = np.where(keep, np.cumsum(keep) - 1, -1)
 
     orfs, other_orfs = [], []
@@ -723,10 +789,17 @@ def main():
                       colors[name])
 
     image = image[:, keep]
-    size = f"{image.shape[0]} sequences, {image.shape[1]} columns"
-    n_stripped = int((~keep).sum())
-    if n_stripped:
-        size += f" ({n_stripped} with > {args.strip_gappy_columns_pct:g}% gaps not shown)"
+    if reference is None:
+        size = f"{image.shape[0]} sequences, {image.shape[1]} columns"
+        n_stripped = int((~keep).sum())
+        if n_stripped:
+            size += (f" ({n_stripped} with > {args.strip_gappy_columns_pct:g}% gaps "
+                     "not shown)")
+    else:
+        hidden = int((~is_gap[:, ~keep]).sum())
+        size = (f"{image.shape[0]} sequences, x axis is {msa[reference][0]}, "
+                f"{image.shape[1]} nt ({100 * hidden / int((~is_gap).sum()):.1f}% of the "
+                "letters of the other sequences are in insertions, not shown)")
 
     def conservation_graph(title, which, color=GRAPH_COLOR):
         """which is {row: {feature ids}}, or None for every CDS"""
@@ -775,8 +848,8 @@ def main():
     legend += [(name, colors[name]) for name, _, _ in orfs if colors[name] is not None]
     if other_orfs:
         legend.append(("other ORF", OTHER_ORF_COLOR))
-    draw_figure(Image.fromarray(image), titles, legend, pairing_bar,
-                pairing_lines, args.pairing_gap, graphs).save(args.output)
+    draw_figure(Image.fromarray(image), titles, legend, pairing_bar, pairing_lines,
+                args.pairing_gap, get_scale(image.shape[1]), graphs).save(args.output)
 
     print(f"{args.output}: {size}, "
           f"{len(accs - set(feats))} sequences without annotations")
