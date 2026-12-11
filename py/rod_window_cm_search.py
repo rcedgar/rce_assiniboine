@@ -8,6 +8,14 @@ to the window by construction. The question is whether any window pair is more
 similar than that construction explains, because both arms independently fold into
 the same structure when they are unwound, which is what the two HDV ribozymes do.
 
+Windows are a fixed grid: --window nt every --step nt of the reference, kept if at
+least --min-paired-pct of their positions have a consensus partner and those
+partners span no more than twice the window, so the window faces one arm. Nothing
+in the sequence moves the boundaries, which keeps bit scores comparable between
+windows at the price of boundaries that fall wherever they fall. Conservation is
+computed per window but is not used to choose them, and neither are the consensus
+paired blocks, whose arms are too uneven in length to compare.
+
 For each window of the reference coordinates:
   1. take its columns out of the MSA,
   2. fold the window on its own with RNAalifold, which is the unwound structure,
@@ -85,7 +93,9 @@ def run(cmd, **kw):
 
 def get_windows(n_cols, partner, length, step, min_paired_pct):
     """[(start, end, partner start, partner end)], 0 based and inclusive, for the
-    windows of the reference that are paired to one place across the rod"""
+    windows of a fixed grid that are paired to one place across the rod: at least
+    min_paired_pct of their positions have a consensus partner, and the partners
+    span no more than twice the window"""
     windows = []
     for start in range(0, n_cols - length + 1, step):
         end = start + length - 1

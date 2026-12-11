@@ -31,10 +31,54 @@ Outputs are in `deltavirus_rbz_de_novo/`: `windows.tsv`, `hits.tsv`,
 `mfe_zscore.tsv`, `ranked_windows.tsv`, `rod_window_cm.png`, and the Stockholm, CM
 and cmsearch files per window in `cm/`.
 
-Windows are 80 nt of reference coordinates every 20 nt, kept only if at least half
-of their columns have a consensus partner (at a 60% consensus, lower than the 75%
-the MSA figure draws, to cover more of the rod). That leaves 41 windows over 70%
-of the rod, of which 8 overlap an annotated ribozyme by at least half their length.
+## How the window boundaries were chosen
+
+This matters more than it looks, so the exact rule, which is `get_windows()` in
+`rod_window_cm_search.py`:
+
+1. **A fixed grid.** 80 nt of reference coordinates every 20 nt, so windows start
+   at reference position 1, 21, 41 and so on: 81 candidate positions over the
+   1680 nt reference. The boundaries are a grid and nothing else. No feature of the
+   sequence moves them.
+2. **Consensus partner per position.** For each column, every sequence's RNAfold
+   structure votes for the column it pairs with, or for unpaired. The winner is kept
+   only if at least 60% of the 702 sequences agree (`--pairing-consensus-column-pct
+   60`, lower than the 75% the MSA figure draws, to cover more of the rod). A
+   position has a partner only if the winning vote is a pair.
+3. **Keep a window if at least half of it is paired**, 40 of 80 positions
+   (`--min-paired-pct 50`). This rejects 37 of the 81 positions.
+4. **Keep it only if those partners are in one place**, spanning no more than
+   twice the window, 160 nt, so the window faces one arm rather than being spread
+   over the rod. This rejects 3 more.
+
+41 windows survive, covering 70% of the rod, and 8 of them overlap an annotated
+ribozyme by at least half their length.
+
+**Nucleotide conservation plays no part in choosing the windows.** It is computed
+per window afterwards and used only to rank and plot. That is worth stating because
+the conservation result below would be circular otherwise: the windows were picked
+by pairing alone, and conservation then sorted the ribozymes to the top of them.
+
+**The consensus paired blocks are not used either**, although the shared module
+computes them and the MSA figure draws them. At a 60% consensus they give 15 blocks,
+so 30 arms, with lengths 7, 8, 16, 18, 25, 25, 28, 39, 41, 42, 46, 47, 65, 118 and
+189 nt. A CM built from a 7 nt arm says nothing and a 189 nt arm is not comparable
+with an 85 nt ribozyme, and the entire experiment is a comparison of bit scores and
+E-values between windows, which needs them to be the same size. A fixed grid buys
+that comparability at the price of boundaries that fall wherever they fall.
+
+**That price is real**, and it is the boundary sensitivity reported further down:
+the grid window 681-760 scores Z = -3.11 while the exactly annotated ribozyme
+687-771 scores -1.58, at the same MFE. A design that chose boundaries from the data
+would not have this problem, but it would need a different null.
+
+**The combination of pairing and conservation was never tested.** If conservation
+is used to *choose* windows it can no longer be used to *score* them, so that design
+needs held-out scoring: pick the windows with conservation, then rank them with
+something else, the unwound MFE Z-score for instance. Picking the boundaries by
+conservation alone, or growing a window outwards from a conservation peak until it
+falls below a threshold, would be the natural thing to try next and would remove
+the grid artefact at the same time.
 
 ## The cross arm test does not work
 
@@ -88,6 +132,23 @@ The genomic ribozyme window is first by two of the three statistics that work. I
 unwound MFE Z-score is -3.11 +- 0.10, against about -0.3 for a typical rod window
 and -2.5 for the next best window.
 
+**Conservation does nearly all of the work, and the MFE Z-score adds almost
+nothing to it.** As a ranking of the 41 windows for the 8 that overlap a ribozyme:
+
+| statistic | AUC |
+|---|---|
+| nucleotide conservation | **0.975** |
+| complementarity | 0.949 |
+| MFE Z-score, better strand | 0.758 |
+| partner arm bit score | 0.286 |
+
+and the Z-score adds nothing *conditional* on conservation: among the 12 most
+conserved windows, 8 of them ribozyme and 4 not, ranking by Z gives AUC 0.625 from
+32 pairs, which is not distinguishable from chance. The window ranked second by
+conservation, 701-780, is a ribozyme window with Z = +0.08, and the best non
+ribozyme window by Z, 781-860 at -2.32, is one place below. Conservation costs
+seconds from the MSA; the Z-scan cost about 6 minutes and the CM pipeline 15.
+
 ## Caveats, which are large
 
 **Conservation and complementarity are regional, not local.** The centre of the
@@ -123,21 +184,30 @@ Only the genomic one stands out.
 
 ## Where to go next
 
-1. **Scan at several lengths.** 60, 80, 100, 120 nt at a 10 nt step, best Z per
-   position, which is the standard way to use this statistic and would remove the
-   boundary artefact above.
-2. **Ask for conserved structure, not just stable structure.** A rod window's local
+1. **Take the most conserved windows as the candidates.** This is the decision the
+   numbers above support: conservation alone, from the MSA, in seconds, with no
+   folds, no CMs and no calibration. Everything else here is either dominated by it
+   or dominated by the rod. The open question is not whether it ranks ribozymes
+   highly, it does, but whether it points at an element or at a neighbourhood, and
+   that is what the diverse dataset has to settle.
+2. **Keep the MFE Z-score, but as confirmation on a short list, not as a scan.** It
+   is the only statistic here that a rod cannot produce by itself, which is worth
+   something when a candidate has to be defended, and on ten candidate windows it
+   costs seconds. Run it at several lengths, 60, 80, 100, 120 nt at a 10 nt step,
+   taking the best Z per position, which is the standard use and removes the
+   boundary artefact above. Do not run it over a whole genome to generate
+   candidates.
+3. **Ask for conserved structure, not just stable structure.** A rod window's local
    fold is not under selection, so it should show no covariation; a ribozyme's
    should. RNAalifold's covariance term did not separate them here (-25.6 for the
-   genomic ribozyme against -26.3 for window 1601-1680, which is not one), but R-scape on each
-   window's unwound alignment is the proper test and is cheap.
-3. **Compare across families, not across the rod.** The signal that actually
+   genomic ribozyme against -26.3 for window 1601-1680, which is not one), but
+   R-scape on each window's unwound alignment is the proper test, is cheap, and is
+   the most likely thing to separate a ribozyme from a merely conserved region.
+4. **Compare across families, not across the rod.** The signal that actually
    defines an HDV-like ribozyme is that the same fold recurs in unrelated genomes.
    Building CMs from windows of many VLE families and searching them against each
    other asks that question, and has no complementarity confound, because two
    different genomes' rods are not each other's partner arms.
-4. **Use the rod as a filter, not as the test.** Conservation picks out the core of
-   the rod cheaply. Running (1) and (2) only there would cut the work by 4x.
 
 ## Honest summary
 
