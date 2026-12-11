@@ -2,11 +2,12 @@
 """Draw a multiple alignment with GFF annotations, one pixel per letter.
 
 The MSA is drawn at exactly (number of columns) x (number of sequences) pixels,
-in the order of the file, with a title above, and a legend and conservation graphs below. Columns with many
-gaps are left out, see --strip-gappy-columns-pct. Letters are light gray and gaps are white. Letters covered
-by an annotation have the color of its type. Gaps inside an annotation stay
-white. Where annotations overlap, the type with the shorter median length is
-drawn on top, so e.g. region does not hide CDS or ribozyme.
+in the order of the file, with a title above, and a legend and conservation
+graphs below. Columns with many gaps are left out, see --strip-gappy-columns-
+pct. Letters are light gray and gaps are white. Letters covered by an annotation
+have the color of its type. Gaps inside an annotation stay white. Where
+annotations overlap, the type with the shorter median length is drawn on top, so
+e.g. region does not hide CDS or ribozyme.
 
 Sequences are matched by accession (label up to the first white space). GFF
 coordinates refer to the original sequences, so if circular sequences were
@@ -18,8 +19,31 @@ common letter in each column:
   CDS         amino acids, by translating the CDS annotations with the standard
               code. Each column has the amino acid of the codon it is in, and the
               window is 24 columns = 8 codons. Only sequences with a CDS at the
-              column count, with gaps inside a CDS as differences. Not shown
-              where less than 10% of sequences have a CDS.
+              column count, with gaps inside a CDS as differences (dark line)
+              or left out (light gray line, hidden where it is the same). Not shown
+              where less than 10% of sequences have a CDS. The arrowhead on the
+              x axis is the strand of most of the CDSs relative to the MSA, right
+              for + and left for -.
+With --orf-consensus-pct, the CDS features are grouped into ORFs, for a GFF of
+predicted ORFs such as one from reorf_faa_to_gff.py. Grouping is by strand, by 3'
+end, since an ORF is defined by where it stops, and by reading frame. The frame of
+an ORF is the position of each of its columns within its codon, so two ORFs are in
+the same frame if they agree at --orf-frame-pct of the columns they share (the default,
+70, allows for indels near the ends), which
+needs at least 30 shared columns. Only ORFs in the same frame are homologous.
+  1. CDSs on the same strand whose 3' ends are within --orf-end-tolerance columns
+     are one ORF, and are then split by frame. CDSs that stop at the same place in
+     different frames are not homologous and become different ORFs.
+  2. ORFs that overlap, on the same strand and in the same frame, are the same ORF
+     with a stop gained or lost in some of the sequences, and are merged. The name
+     then says how many 3' ends it has. Only ORFs found in a fifth of
+     --orf-consensus-pct of the sequences are considered, which bounds the work.
+  3. An ORF found in at least --orf-consensus-pct of the sequences, after merging,
+     is a consensus ORF, and the rest are drawn in medium gray.
+Each consensus ORF gets its own color and conservation graph, drawn in that color.
+Consensus ORFs can overlap, including on opposite strands; the one later along the
+MSA is drawn on top.
+
 Windows are over the columns shown, i.e. after gappy columns are left out.
 
 With --rnafold, a bar above the MSA shows consensus pairing. The state of a letter
@@ -50,7 +74,7 @@ import csv
 import os
 import statistics
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 
 import numpy as np
 from PIL import Image, ImageColor, ImageDraw, ImageFont
@@ -61,11 +85,16 @@ LETTER_COLOR = (211, 211, 211)
 GAP_COLOR = (255, 255, 255)
 TEXT_COLOR = (0, 0, 0)
 GRAPH_COLOR = (64, 64, 64)
+GRAPH2_COLOR = LETTER_COLOR
+OTHER_ORF_COLOR = (160, 160, 160)
+MIN_SHARED_COLUMNS = 30     # fewest shared columns for a frame comparison
 GRID_COLOR = (225, 225, 225)
+AXIS_COLOR = (0, 0, 0)
 BORDER = 30         # white space around the MSA, title and legend
 FONT_SIZE = 20
 SWATCH = 16         # size of the color squares in the legend
 GRAPH_HEIGHT = 100
+ARROW_LENGTH = 12   # arrowhead for strand
 TICK_FONT_SIZE = 14
 WINDOW = 8          # nt, codons or columns with consensus pairing
 PAIRING_HEIGHT = 30
@@ -93,6 +122,17 @@ def parse_args():
     p.add_argument("--rotate",
                    help="rotate.tsv from msa_rotate_clusters.py (fields acc, "
                         "start, strand), default is sequences are not rotated")
+    p.add_argument("--orf-consensus-pct", type=float, default=0, metavar="PCT",
+                   help="group the CDS features into ORFs, and treat an ORF found in "
+                        "at least this percentage of sequences as a consensus ORF "
+                        "(default 0, no grouping)")
+    p.add_argument("--orf-frame-pct", type=float, default=70, metavar="PCT",
+                   help="two ORFs are in the same frame if their codon positions "
+                        "agree at this percentage of the columns they share "
+                        "(default 70)")
+    p.add_argument("--orf-end-tolerance", type=int, default=2, metavar="COLUMNS",
+                   help="CDSs whose 3' ends are this many columns apart are still the "
+                        "same ORF (default 2)")
     p.add_argument("--rnafold", metavar="TXTFILE",
                    help="RNAfold output for the sequences in the MSA, with the same "
                         "rotation and strand, to show consensus pairing")
@@ -320,19 +360,28 @@ def get_cds_positions(segments, strand):
     return pos[::-1] if strand == "-" else pos
 
 
-def translate_cds(acc_feats, seq, pos_to_col, is_rc):
-    """Amino acid of each column of an MSA row as ASCII, "-" for gaps inside a CDS
-    and 0 outside. is_rc is true if the row is the reverse complement of the GFF."""
-    cds_segments = {}
+def get_cds_features(acc_feats):
+    """{(feature id, strand): [(start, end)]} of the CDS features of one sequence"""
+    segments = {}
     for t, start, end, strand, feat_id in acc_feats:
         if t == "CDS":
-            cds_segments.setdefault((feat_id, strand), []).append((start, end))
+            segments.setdefault((feat_id, strand), []).append((start, end))
+    return segments
 
+
+def translate_cds(acc_feats, seq, pos_to_col, is_rc):
+    """Amino acid of each column of an MSA row as ASCII, "-" for gaps inside a CDS
+    and 0 outside, and strand of each column relative to the row as 1, -1 or 0 for no
+    CDS. is_rc is true if the row is the reverse complement of the GFF."""
+    cds_segments = get_cds_features(acc_feats)
     aas = np.zeros(len(seq), dtype=np.uint8)
+    strands = np.zeros(len(seq), dtype=np.int8)
     for (_, strand), segments in cds_segments.items():
         cols = pos_to_col[get_cds_positions(segments, strand)]
         nts = "".join(seq[c] for c in cols).upper().replace("U", "T")
-        if (strand == "-") != is_rc:
+        is_minus = (strand == "-") != is_rc
+        strands[cols[:len(cols) // 3 * 3]] = -1 if is_minus else 1
+        if is_minus:
             nts = nts.translate(COMPLEMENT)
         for i in range(0, len(nts) - 2, 3):
             aas[cols[i:i + 3]] = ord(CODON_TABLE.get(nts[i:i + 3], "X"))
@@ -343,8 +392,153 @@ def translate_cds(acc_feats, seq, pos_to_col, is_rc):
     prev = np.searchsorted(cols, np.arange(len(seq)), side="right") - 1
     is_gap = np.ones(len(seq), dtype=bool)
     is_gap[cols] = False
-    aas[is_gap & in_cds[prev] & in_cds[(prev + 1) % len(cols)]] = ord("-")
-    return aas
+    gaps_in_cds = is_gap & in_cds[prev] & in_cds[(prev + 1) % len(cols)]
+    aas[gaps_in_cds] = ord("-")
+    strands[gaps_in_cds] = strands[cols[prev[gaps_in_cds]]]
+    return aas, strands
+
+
+def get_orfs(msa, feats, mappings, shown, n_cols):
+    """Every CDS feature as (row, feature id, strand relative to the MSA, 5' column,
+    3' column, codons, frame), where frame is the position of each column within its
+    codon, or -1 for the columns the ORF does not cover."""
+    orfs = []
+    for row, (acc, seq) in enumerate(msa):
+        pos_to_col, is_rc = mappings[row]
+        for (feat_id, strand), segments in get_cds_features(feats.get(acc, [])).items():
+            cols = shown[pos_to_col[get_cds_positions(segments, strand)]]
+            inside = cols >= 0      # an ORF can reach into columns not shown
+            if not inside.any():
+                continue
+            frame = np.full(n_cols, -1, dtype=np.int8)
+            frame[cols[inside]] = np.arange(len(cols))[inside] % 3
+            rel = "-" if (strand == "-") != is_rc else "+"
+            orfs.append((row, feat_id, rel, int(cols[inside][0]), int(cols[inside][-1]),
+                         len(cols) // 3, frame))
+    return orfs
+
+
+def same_frame(frame1, frame2, min_pct):
+    """Whether two frames agree at min_pct of the columns they both cover. None if
+    they share too few columns to tell."""
+    shared = (frame1 >= 0) & (frame2 >= 0)
+    if int(shared.sum()) < MIN_SHARED_COLUMNS:
+        return None
+    return 100 * float((frame1[shared] == frame2[shared]).mean()) >= min_pct
+
+
+def get_group_frame(group):
+    """The commonest frame of a group of ORFs, over the columns that most of its
+    members cover, and -1 elsewhere."""
+    n_cols = len(group[0][6])
+    counts = np.zeros((3, n_cols), dtype=int)
+    for orf in group:
+        covered = orf[6] >= 0
+        counts[orf[6][covered], np.flatnonzero(covered)] += 1
+    total = counts.sum(axis=0)
+    return np.where(total >= 0.5 * total.max(), counts.argmax(axis=0), -1).astype(np.int8)
+
+
+def split_by_frame(members, min_pct):
+    """Split ORFs that stop at the same place into groups of one frame, the
+    commonest frame first"""
+    groups = []
+    rest = sorted(members, key=lambda orf: -orf[5])
+    while rest:
+        seed, rest = rest[0], rest[1:]
+        group, left = [seed], []
+        for orf in rest:
+            (group if same_frame(seed[6], orf[6], min_pct) else left).append(orf)
+        groups.append(group)
+        rest = left
+    return sorted(groups, key=lambda g: -len(g))
+
+
+def merge_same_frame(groups, min_pct):
+    """Merge groups on the same strand that overlap and are in the same frame: one
+    ORF with a stop gained or lost in some of the sequences"""
+    frames = [get_group_frame(g) for g in groups]
+    parent = list(range(len(groups)))
+
+    def find(i):
+        while parent[i] != i:
+            i = parent[i]
+        return i
+
+    for i in range(len(groups)):
+        for j in range(i + 1, len(groups)):
+            if groups[i][0][2] == groups[j][0][2] and same_frame(frames[i], frames[j],
+                                                                 min_pct):
+                parent[find(i)] = find(j)
+    merged = defaultdict(list)
+    for i, group in enumerate(groups):
+        merged[find(i)] += group
+    return list(merged.values())
+
+
+def group_orfs(msa, feats, mappings, shown, n_cols, tolerance, min_pct, frame_pct):
+    """Group the CDS features into ORFs by strand, 3' end and frame. Returns the
+    consensus ORFs in order along the MSA, each as (name, strand, {row: {feature
+    ids}}), and the (row, feature id) pairs of all the other CDSs."""
+    buckets = defaultdict(list)
+    for orf in get_orfs(msa, feats, mappings, shown, n_cols):
+        buckets[orf[2], orf[4]].append(orf)
+
+    # Merge 3' ends within tolerance into the end of the commonest ORF nearby
+    centers = defaultdict(list)
+    by_end = defaultdict(list)
+    for strand, end in sorted(buckets, key=lambda k: (-len(buckets[k]), k)):
+        near = [c for c in centers[strand] if abs(c - end) <= tolerance]
+        if near:
+            center = min(near, key=lambda c: abs(c - end))
+        else:
+            center = end
+            centers[strand].append(end)
+        by_end[strand, center] += buckets[strand, end]
+
+    groups = []
+    for members in by_end.values():
+        groups += split_by_frame(members, frame_pct)
+
+    n_seqs = lambda group: 100 * len({orf[0] for orf in group}) / len(msa)
+    big = [g for g in groups if n_seqs(g) >= min_pct / 5]
+    merged = merge_same_frame(big, frame_pct)
+    consensus = [g for g in merged if n_seqs(g) >= min_pct]
+    others = [(orf[0], orf[1]) for g in groups + merged
+              if g not in big and g not in consensus for orf in g]
+
+    named = []
+    for group in consensus:
+        rows = defaultdict(set)
+        for orf in group:
+            rows[orf[0]].add(orf[1])
+        strand = group[0][2]
+        start = int(statistics.median(orf[3] for orf in group))
+        end = int(statistics.median(orf[4] for orf in group))
+        codons = int(statistics.median(orf[5] for orf in group))
+        n_ends = len({orf[4] for orf in group})
+        name = (f"ORF {strand} {start + 1}-{end + 1}, {codons} codons, "
+                f"{100 * len(rows) / len(msa):.0f}%")
+        if n_ends > 1:
+            name += f", {n_ends} stops"
+        named.append((start, name, strand, dict(rows)))
+    return [x[1:] for x in sorted(named)], others
+
+
+def get_cds_segments(strands):
+    """[(first, last, strand)] for each run of columns where enough sequences have a
+    CDS, split where the strand of most of them changes. strands is rows x columns."""
+    has_cds = (strands != 0).sum(axis=0) >= max(1, MIN_CDS_FRACTION * len(strands))
+    majority = np.where(strands.sum(axis=0, dtype=int) >= 0, 1, -1) * has_cds
+    segments = []
+    for col, strand in enumerate(majority.tolist()):
+        if strand == 0:
+            continue
+        if segments and segments[-1][1:] == (col - 1, strand):
+            segments[-1] = (segments[-1][0], col, strand)
+        else:
+            segments.append((col, col, strand))
+    return segments
 
 
 def get_conservation(letters, alphabet, window, min_fraction):
@@ -363,8 +557,9 @@ def get_conservation(letters, alphabet, window, min_fraction):
 def draw_figure(msa_image, titles, legend, pairing_bar, pairing_lines,
                 pairing_gap, graphs):
     """Image with title lines and the pairing bar (color of each column, or None for
-    no bar) above the MSA, and legend [(type, color)] and graphs [(title, value for
-    each column)] below it. pairing_lines are from get_pairing_lines() and are drawn
+    no bar) above the MSA, and legend [(type, color)] and graphs [(title, lines,
+    axis segments)] below it. Lines are [(value for each column, color)]. Axis segments are (first column, last column,
+    strand), strand is 1 or -1 for an arrowhead to the right or left, 0 for none. pairing_lines are from get_pairing_lines() and are drawn
     above the bar, pairing_gap pixels apart."""
     font = ImageFont.load_default(size=FONT_SIZE)
     tick_font = ImageFont.load_default(size=TICK_FONT_SIZE)
@@ -417,20 +612,30 @@ def draw_figure(msa_image, titles, legend, pairing_bar, pairing_lines,
             draw.line([(left + x1, bar_top - 1), (left + x1, y),
                        (left + x2, y), (left + x2, bar_top - 1)], fill=GRAPH_COLOR)
 
-    for i, (title, values) in enumerate(graphs):
+    for i, (title, lines, segments) in enumerate(graphs):
         top = graphs_top + i * graph_step
         draw.text((left, top), title, font=font, fill=TEXT_COLOR)
         bottom = top + line_height + 6 + GRAPH_HEIGHT
         for tick in (0, 0.5, 1):
             y = bottom - round(tick * GRAPH_HEIGHT)
-            draw.line((left, y, left + msa_image.width - 1, y), fill=GRID_COLOR)
+            for first, last, _ in segments:
+                draw.line((left + first, y, left + last, y),
+                          fill=GRID_COLOR if tick > 0 else AXIS_COLOR)
             draw.text((left - 8, y), f"{tick:.1f}", font=tick_font, fill=TEXT_COLOR,
                       anchor="rm")
-        ys = bottom - values * GRAPH_HEIGHT
-        for col in range(len(values) - 1):
-            if not np.isnan(ys[col:col + 2]).any():
-                draw.line((left + col, round(ys[col]), left + col + 1, round(ys[col + 1])),
-                          fill=GRAPH_COLOR, width=2)
+        for values, color in lines:
+            ys = bottom - values * GRAPH_HEIGHT
+            for col in range(len(values) - 1):
+                if not np.isnan(ys[col:col + 2]).any():
+                    draw.line((left + col, round(ys[col]), left + col + 1, round(ys[col + 1])),
+                              fill=color, width=2)
+        for first, last, strand in segments:
+            if strand != 0:
+                tip = left + (last if strand > 0 else first)
+                base = tip - strand * ARROW_LENGTH
+                half = ARROW_LENGTH // 2
+                draw.polygon([(tip, bottom), (base, bottom - half), (base, bottom + half)],
+                             fill=AXIS_COLOR)
     return canvas
 
 
@@ -448,28 +653,20 @@ def main():
             type_lengths.setdefault(t, []).append(end - start + 1)
     # Longest first, so that shorter types are drawn on top
     types = sorted(type_lengths, key=lambda t: (-statistics.median(type_lengths[t]), t))
-    for t in colors:
-        if t not in type_lengths:
-            print(f"WARNING: no {t} annotations for this MSA", file=sys.stderr)
-    add_default_colors(colors, types)
 
+    # Column of each position of each sequence, and whether it is reverse complemented
     is_gap = np.empty((len(msa), len(msa[0][1])), dtype=bool)
     nts = np.empty(is_gap.shape, dtype=np.uint8)
-    aas = np.zeros(is_gap.shape, dtype=np.uint8)
-    image = np.full((len(msa), len(msa[0][1]), 3), GAP_COLOR, dtype=np.uint8)
+    mappings = []
     for row, (acc, seq) in enumerate(msa):
         letters = np.frombuffer(seq.upper().replace("U", "T").encode("ascii"), dtype=np.uint8)
         nts[row] = letters
         is_gap[row] = (letters == ord("-")) | (letters == ord("."))
         cols = np.flatnonzero(~is_gap[row])
         length = len(cols)
-        image[row, cols] = LETTER_COLOR
         if gff_lengths.get(acc, length) != length:
             sys.exit(f"{acc}: length is {length} in MSA, {gff_lengths[acc]} in GFF")
-
-        # pos_to_col[i] is the column of 0-based position i in the GFF sequence
-        pos_to_col = cols
-        strand = "+"
+        pos_to_col, strand = cols, "+"
         if rotations is not None:
             if acc not in rotations:
                 sys.exit(f"{args.rotate}: {acc} not found")
@@ -478,29 +675,90 @@ def main():
             if strand == "-":
                 pos = length - 1 - pos
             pos_to_col = cols[(pos - start) % length]
-
-        for t, start, end, _, _ in sorted(feats.get(acc, []), key=lambda x: types.index(x[0])):
+        mappings.append((pos_to_col, strand == "-"))
+        for t, start, end, _, _ in feats.get(acc, []):
             if not 1 <= start <= end <= length:
                 sys.exit(f"{acc}: {t} {start}-{end} is outside sequence of length {length}")
-            if colors[t] is not None:
-                image[row, pos_to_col[start - 1:end]] = colors[t]
-        aas[row] = translate_cds(feats.get(acc, []), seq, pos_to_col, strand == "-")
 
     keep = 100 * is_gap.mean(axis=0) <= args.strip_gappy_columns_pct
     if not keep.any():
         sys.exit(f"all columns have > {args.strip_gappy_columns_pct:g}% gaps")
+    shown = np.where(keep, np.cumsum(keep) - 1, -1)
+
+    orfs, other_orfs = [], []
+    if args.orf_consensus_pct > 0:
+        orfs, other_orfs = group_orfs(msa, feats, mappings, shown, len(shown),
+                                      args.orf_end_tolerance, args.orf_consensus_pct,
+                                      args.orf_frame_pct)
+        types = [t for t in types if t != "CDS"]
+    for t in colors:
+        if t not in type_lengths and t not in [name for name, _, _ in orfs]:
+            print(f"WARNING: no {t} annotations for this MSA", file=sys.stderr)
+    add_default_colors(colors, types + [name for name, _, _ in orfs])
+
+    # Draw the MSA: letters, then the annotations, then the consensus ORFs on top
+    image = np.full((len(msa), len(msa[0][1]), 3), GAP_COLOR, dtype=np.uint8)
+    for row, (acc, seq) in enumerate(msa):
+        pos_to_col = mappings[row][0]
+        image[row, pos_to_col] = LETTER_COLOR
+        for t, start, end, _, _ in sorted(feats.get(acc, []),
+                                          key=lambda x: types.index(x[0])
+                                          if x[0] in types else -1):
+            if t in types and colors[t] is not None:
+                image[row, pos_to_col[start - 1:end]] = colors[t]
+
+    def draw_orfs(items, color):
+        """items are (row, feature id); color None means the color of the ORF"""
+        for row, feat_id in items:
+            acc, seq = msa[row]
+            pos_to_col = mappings[row][0]
+            for (fid, strand), segments in get_cds_features(feats[acc]).items():
+                if fid == feat_id:
+                    image[row, pos_to_col[get_cds_positions(segments, strand)]] = color
+
+    draw_orfs(other_orfs, OTHER_ORF_COLOR)
+    for name, _, rows in orfs:
+        if colors[name] is not None:
+            draw_orfs([(row, fid) for row, ids in rows.items() for fid in ids],
+                      colors[name])
+
     image = image[:, keep]
     size = f"{image.shape[0]} sequences, {image.shape[1]} columns"
     n_stripped = int((~keep).sum())
     if n_stripped:
         size += f" ({n_stripped} with > {args.strip_gappy_columns_pct:g}% gaps not shown)"
 
+    def conservation_graph(title, which, color=GRAPH_COLOR):
+        """which is {row: {feature ids}}, or None for every CDS"""
+        aas = np.zeros(is_gap.shape, dtype=np.uint8)
+        cds_strands = np.zeros(is_gap.shape, dtype=np.int8)
+        for row, (acc, seq) in enumerate(msa):
+            if which is not None and row not in which:
+                continue
+            acc_feats = [f for f in feats.get(acc, [])
+                         if which is None or f[4] in which[row]]
+            pos_to_col, is_rc = mappings[row]
+            aas[row], cds_strands[row] = translate_cds(acc_feats, seq, pos_to_col, is_rc)
+        aas = aas[:, keep]
+        with_gaps, without_gaps = (
+            get_conservation(x, sorted(set(CODON_AAS)), 3 * WINDOW, MIN_CDS_FRACTION)
+            for x in (aas, np.where(aas == ord("-"), 0, aas)))
+        return (title, [(without_gaps, GRAPH2_COLOR), (with_gaps, color)],
+                get_cds_segments(cds_strands[:, keep]))
+
     graphs = [(f"Nucleotide conservation, window {WINDOW} nt",
-               get_conservation(nts[:, keep], "ACGT", WINDOW, 0))]
-    if "CDS" in types:
-        graphs.append((f"CDS amino acid conservation, window {WINDOW} codons",
-                       get_conservation(aas[:, keep], sorted(set(CODON_AAS)),
-                                        3 * WINDOW, MIN_CDS_FRACTION)))
+               [(get_conservation(nts[:, keep], "ACGT", WINDOW, 0), GRAPH_COLOR)],
+               [(0, image.shape[1] - 1, 0)])]
+    # The note on the light gray line goes on the first amino acid graph only
+    suffix = [f" amino acid conservation, window {WINDOW} codons "
+              "(light gray: gaps not counted)",
+              f" amino acid conservation, window {WINDOW} codons"]
+    if orfs:
+        graphs += [conservation_graph(name + suffix[min(i, 1)], rows, colors[name])
+                   for i, (name, _, rows) in enumerate(orfs)]
+    elif "CDS" in types:
+        graphs.append(conservation_graph("CDS" + suffix[0], None))
+
     pairing_bar = None
     pairing_lines = []
     if args.rnafold:
@@ -514,6 +772,9 @@ def main():
     titles = [args.title] if args.title else []
     titles.append(f"{os.path.basename(args.msa)}: {size}")
     legend = [(t, colors[t]) for t in types if colors[t] is not None]
+    legend += [(name, colors[name]) for name, _, _ in orfs if colors[name] is not None]
+    if other_orfs:
+        legend.append(("other ORF", OTHER_ORF_COLOR))
     draw_figure(Image.fromarray(image), titles, legend, pairing_bar,
                 pairing_lines, args.pairing_gap, graphs).save(args.output)
 
@@ -522,6 +783,12 @@ def main():
     for t in types:
         color = "none" if colors[t] is None else "#%02x%02x%02x" % colors[t]
         print(f"{t}\t{color}\t{len(type_lengths[t])} annotations")
+    for name, _, rows in orfs:
+        n = sum(len(ids) for ids in rows.values())
+        color = "#%02x%02x%02x" % colors[name]
+        print(f"{name}\t{color}\t{n} ORFs in {len(rows)} sequences")
+    if orfs:
+        print(f"other ORF\t{'#%02x%02x%02x' % OTHER_ORF_COLOR}\t{len(other_orfs)} ORFs")
     if args.rnafold:
         n_paired = sum(p is not None for _, p in partners)
         print(f"pairing: {len(partners)} columns with consensus, {n_paired} paired, "
