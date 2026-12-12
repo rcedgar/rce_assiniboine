@@ -82,6 +82,10 @@ def load_grid(d, source):
         if m in man and m in win and m in sp and m in ed:
             try:
                 out.append(dict(source=source,
+                                cluster=f'{source}:{man[m]["cluster"]}',
+                                raw_cluster=man[m]["cluster"],
+                                col_lo=int(man[m]["col_lo"]),
+                                col_hi=int(man[m]["col_hi"]),
                                 width=int(man[m]["window"]),
                                 tp=man[m]["on_target"] == "yes",
                                 cms=man[m].get("cms", ""),
