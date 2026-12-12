@@ -5,6 +5,107 @@ find ribozymes de novo in the dez circles, i.e. with no annotation and no
 ribozyme CM, and to know whether any signal we use for that is real. Known
 ribozyme CMs are used only as the right answer to score against.
 
+Everything below the summary is working notes, kept for the detail. Read the
+summary; consult the rest when a number needs checking.
+
+---
+
+# Summary
+
+## Bottom line
+
+**Round 1 works and meets the target.** Scored on 280 known ribozyme loci across
+129 clusters, with the known CMs used only to score and never to select:
+
+| | target | achieved |
+|---|---|---|
+| sensitivity | 90% | **91.4%** |
+| false positives | 75% acceptable | **29.7%** |
+| family bias | - | none: rare families 96%, hammerhead 91% |
+
+259 discrete predictions, median width 195 alignment columns. No new idea is
+needed to get here; what remains is refinement.
+
+## How it works, in three steps
+
+1. **Cluster** (`bash/dez_denovo.bash`). 52,757 dez circles to 10,944
+   non-redundant, global all-vs-all at 60% identity, diverse clustering:
+   **129 clusters, 2,000 members**.
+2. **Window grid** (`bash/dez_window_grid.bash`). Every cluster alignment is
+   tiled with **17,784 windows** at five widths, no pairing filter.
+3. **Score each window** by the unwound MFE Z-score
+   (`py/rbz_window_mfe_zscore.py`), stratified by window width and residualised
+   on the rod-end confound. Rank, threshold, merge into predictions.
+
+## The one subtlety that makes it work
+
+Raw MFE Z is worthless. A window cut from a rod folds alone, so its rod partners
+are absent and it can only form local structure, **except near the rod ends**,
+where a window contains both its own partners. Those rod-end windows fold far
+better than their shuffles and dominate the raw score, and they are
+**ribozyme-poor** (6.5% on target against 44.1% at the equator). The confound is
+anti-correlated with the signal.
+
+Removing it, by regressing Z on each window's self-paired fraction within each
+window width, improves discrimination **three- to eighty-fold** and is what turns
+a useless statistic into a working one. Length normalisation does not help and
+makes things worse; stratify by width, do not divide.
+
+## Two signals, opposite failure modes
+
+| | compression | hammerhead | rare families |
+|---|---|---|---|
+| cross-cluster abundance | strong, 100% precision in top 50 | 81% | **0-17%** |
+| de-confounded MFE Z | weak | 91% | **96%** |
+
+The cross-cluster statistic asks whether a window has relatives elsewhere, so it
+**cannot** reach a family confined to one or two clusters, and novel means rare.
+Use it for high-precision seeds, not as a filter. The MFE Z-score is intrinsic to
+one window and has no such blind spot. The equator heuristic locates rod ends
+cheaply and accurately but carries the same bias as cross-cluster abundance
+(36% of rare loci), so it is for interpretation, never a gate.
+
+## Settled, do not revisit
+
+- **The ribozymes are real.** 0 hits in 10,000 dinucleotide-shuffled circles
+  against 92.4% of real circles having hits on both strands.
+- **The architecture is ambisense.** 96 of 129 clusters have exactly two loci,
+  and they sit at the rod equator because a rod-partnered pair at an end would
+  collapse onto itself.
+- **ORFs are a dead end here.** 94 consensus ORFs, 2 candidates, 1,741
+  whole-circle artifacts. These elements are essentially non-coding.
+- **Short windows do find long ribozymes**, and surviving base pairing does not
+  predict which window works. But on the most diverged family only 3 of 12
+  windows work, which is why the grid must be dense.
+- **Round 1 must be calibration-free.** A CM grid would need 250+ hours;
+  nhmmer matches CMs at 51% identity and loses 36 points at 38%.
+- **Requiring both strands to fold well adds nothing** (z+ and z- are
+  correlated), despite the ambisense architecture.
+
+## Next, in order
+
+1. **Narrow the predictions.** 195 columns against a ~65-column ribozyme. This is
+   the designed round-2 boundary refinement and needs no new method.
+2. **Inspect the 77 false positives.** "Overlaps nothing the 15 known CMs found"
+   is also the definition of a novel ribozyme, so 29.7% is an upper bound on the
+   true error rate. This is where any discovery will be.
+3. **Understand why the FP rate is flat at ~30%** across every threshold before
+   trusting it.
+
+## Caveats on the headline
+
+- Performance rides partly on how regular this architecture is: nearly every
+  cluster has about two loci near the equator, so a dataset where ribozymes were
+  sparse would score worse. That is the cost of one dataset as both train and
+  test.
+- Ground truth is what 15 CMs found, so it is incomplete by construction.
+- Two metrics in this session flattered a method before being challenged: the
+  supercluster boundary test run at the wrong threshold, and locus counting that
+  scored 99.6% sensitivity at 0% FP by flagging everything. Treat a good first
+  number as unverified.
+
+---
+
 ## What was built
 
 `bash/dez_denovo.bash` (run from `bash/`, output in `dez_denovo/min_id$min_id/`):
@@ -658,11 +759,17 @@ central problem.
 1. **DONE: the rare-family signal is de-confounded MFE Z.** 23 of 25 rare loci in
    the top 25% of windows, 91.4% locus sensitivity overall with no family bias.
    It must be stratified by window size and residualised on the self-paired
-   fraction; raw Z is worthless and length normalisation does not help. What is
-   still open is that it is a weak filter, 1.23x enrichment keeping 77% of
-   columns, so it protects sensitivity rather than cutting compute. The compute
-   cut has to come from the cross-cluster statistic where that is unbiased, or
-   from somewhere new.
+   fraction; raw Z is worthless and length normalisation does not help.
+
+   **At locus level this meets the stated target**: 259 predictions, 182 true,
+   77 false, 29.7% FP at 91.4% sensitivity, against a target of 90% sensitivity
+   with 75% FP acceptable. An earlier version of this section called it a weak
+   filter on the strength of 1.23x *column* enrichment, which measures how much
+   sequence is kept rather than how many calls are right, and was the wrong
+   yardstick for the goal. The predictions are median 195 columns against a
+   ~65-column ribozyme, so what remains is narrowing them, not finding a better
+   signal. Also tested and negative: requiring both strands to fold well adds
+   nothing over the better strand, because z+ and z- are correlated.
 2. **Superseded, kept for the record: find a signal for rare families.** The cross-cluster statistic gets 81% of
    hammerhead loci and 0-17% of everything else, structurally, because it asks
    whether a window has relatives elsewhere. Novel types will be rare by
