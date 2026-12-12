@@ -62,3 +62,16 @@ uclust_window_grid/*.log
 dez_cluster_quality/*.log
 
 dez_window_grid/refine/
+
+# background null for the round-1 window score (bash/dez_rbz_background_null.bash)
+dez_rbz_background_null/clusters.tsv
+dez_rbz_background_null/cluster_stats.tsv
+dez_rbz_background_null/rep*/
+dez_rbz_background_null/*.log
+
+dez_rbz_background_null/d85/
+dez_rbz_background_null/pool/
+dez_rbz_background_null/centroids/
+dez_rbz_background_null/stats_nr*.tsv
+dez_rbz_background_null/*.done
+dez_rbz_background_null/d85/

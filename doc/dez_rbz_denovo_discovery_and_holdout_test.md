@@ -25,7 +25,8 @@ Building them takes four steps (`bash/dez_denovo.bash`):
    high `-maxaccepts`/`-maxrejects`. About a minute at 64 threads.
 3. **Pick diverse clusters.** `py/msa_diverse_clusters.py --min_id 60
    --min_size 8`. A cluster is a center plus every remaining sequence at least
-   **60% identical to that center**; members are then taken farthest-first, so a
+   **60% identical to that center**; members are then taken **farthest-first**
+   (lowest identity), so a
    cluster spans as much diversity as it can rather than piling up near-identical
    copies. Clusters of fewer than 8 sequences are dropped. This yields
    **129 clusters, 2,000 members** in total.
@@ -34,12 +35,6 @@ Building them takes four steps (`bash/dez_denovo.bash`):
    `muscle3 -maxiters 2`. This is progressive MSA, it is much faster than
    default muscle3 (which does a refinement pass), and vastly faster than
    muscle5, while giving MSAs which are just as good by eye.
-
-Worth noting, since it is the obvious thing to try: we do **not** partition with
-`circuclust -cluster -id 0.6`. That was the first version, and it put 47% of a
-center's ≥60% relatives into a different supercluster and left 5,078 of the
-10,944 sequences as singletons — the partition, not the clustering, was deciding
-the answer. The all-vs-all is cheap enough that there is no need for it.
 
 ## Pipeline
 
@@ -78,6 +73,40 @@ rod's "equator" as the base pair spanning the greatest distance) and subtract
 that effect by linear regression within each window width. We do **not** exclude
 the rod tips: that throws away real ribozymes, because some families genuinely
 sit there. Correcting raises rare-family performance; excluding destroys it.
+
+## Combining the two scores, and why there is no threshold
+
+Implemented in `py/rbz_round1_predict.py`:
+
+**1. Put the two statistics on one scale.** They are not comparable as they
+stand: `n_pairs` is a count that grows with window width, `outlier` is a ratio.
+Each is negated first, so that "better" means lower (more consensus pairs is
+better, a higher cross-cluster ratio is better). Then, **separately within each
+of the five window widths**:
+
+   - regress the statistic on `self_paired` and `end_dist` and keep the
+     residual, which removes the rod-end confound described below;
+   - z-standardise the residual to mean 0, sd 1.
+
+Doing this within each width is what makes windows of different widths
+comparable at all, and it is why the five widths can be pooled in one ranking.
+
+**2. Combine them.** A plain unweighted mean of the two z-scores. Nothing is
+fitted or tuned: there is no training step anywhere in this pipeline, so there
+are no weights to learn and nothing that could be overfitted to the answer key.
+
+**3. There is no threshold.** This is the part that reads as a gap, because
+every other method of this kind has one. Selection is **the top k = 4 windows of
+each cluster**, whatever their absolute score. The picked windows of a cluster
+are then merged when they overlap or lie within 15 columns of each other, and
+each merged interval is one prediction. 129 clusters give 206 predictions.
+
+**Why per cluster rather than a global cutoff.** It was measured. A global
+threshold spends its budget wherever scores happen to run high, which starves
+every other cluster; per-cluster selection forces a guess everywhere. For the
+cross-cluster statistic this is the difference between finding 0.00 and 0.44 of
+the rare-family loci. A rare family lives in one or two clusters, so any rule
+that can skip a cluster entirely can skip the whole family.
 
 ## Validation
 

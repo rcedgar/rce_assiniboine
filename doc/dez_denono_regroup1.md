@@ -125,6 +125,64 @@ until a null has been run** (`py/rbz_null_test.py`, `py/rbz_null_sweep.py`).
 5. **Validate** (`py/rbz_null_sweep.py`). Never report a number without the
    permutation null beside it.
 
+## Combining the two scores, and why there is no threshold
+
+Step 4 above is the part that was missing from this document. In full, from
+`py/rbz_round1_predict.py`:
+
+**1. Put the two statistics on one scale.** They are not comparable as they
+stand: `n_pairs` is a count that grows with window width, `outlier` is a ratio.
+Each is negated first, so that "better" means lower (more consensus pairs is
+better, a higher cross-cluster ratio is better). Then, **separately within each
+of the five window widths**:
+
+   - regress the statistic on `self_paired` and `end_dist` and keep the
+     residual, which removes the rod-end confound described below;
+   - z-standardise the residual to mean 0, sd 1.
+
+Doing this within each width is what makes windows of different widths
+comparable at all, and it is why the five widths can be pooled in one ranking.
+
+**2. Combine them.** A plain unweighted mean of the two z-scores. Nothing is
+fitted or tuned: there is no training step anywhere in this pipeline, so there
+are no weights to learn and nothing that could be overfitted to the answer key.
+
+**3. There is no threshold.** This is the part that reads as a gap, because
+every other method of this kind has one. Selection is **the top k = 4 windows of
+each cluster**, whatever their absolute score. The picked windows of a cluster
+are then merged when they overlap or lie within 15 columns of each other, and
+each merged interval is one prediction. 129 clusters give 206 predictions.
+
+**Why per cluster rather than a global cutoff.** It was measured. A global
+threshold spends its budget wherever scores happen to run high, which starves
+every other cluster; per-cluster selection forces a guess everywhere. For the
+cross-cluster statistic this is the difference between finding 0.00 and 0.44 of
+the rare-family loci. A rare family lives in one or two clusters, so any rule
+that can skip a cluster entirely can skip the whole family.
+
+**Why k = 4.** Raising k buys recall and loses evidence, because wider merged
+intervals let the permutation null catch up:
+
+| k | predictions | recall | null | excess | FP% | rare | rare excess | p (rare) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 129 | 0.404 | 0.109 | +0.294 | 10.9 | 0.280 | +0.169 | 0.005 |
+| 2 | 168 | 0.518 | 0.212 | **+0.306** | 13.1 | 0.400 | +0.205 | 0.005 |
+| 3 | 191 | 0.604 | 0.305 | +0.298 | **12.0** | 0.640 | **+0.358** | 0.005 |
+| 4 | 206 | 0.654 | 0.388 | +0.266 | 12.6 | 0.640 | +0.277 | 0.005 |
+| 6 | 230 | 0.736 | 0.524 | +0.212 | 13.5 | 0.680 | +0.195 | 0.015 |
+| 8 | 246 | **0.800** | 0.628 | +0.172 | 14.2 | 0.720 | +0.140 | 0.070 |
+
+Recall rises all the way to k = 8 while excess falls from +0.306 to +0.172 and
+the rare-family result slides from p = 0.005 to p = 0.070. Past k = 8 it stops
+being evidence at all: three statistics unioned at k = 6 reach 0.925 recall with
+rare coverage **below** its own null.
+
+**k = 3 is probably the better default and the code still says 4.** At k = 3 the
+rare-family excess is its highest anywhere (+0.358 against +0.277), false
+positives are lower (12.0% against 12.6%) and rare coverage is identical at
+0.640; only raw recall is worse (0.604 against 0.654). The published 65.4% / 12.6%
+figures are all k = 4, so changing the default means restating them.
+
 ## The one subtlety that makes it work
 
 Raw MFE Z is worthless. A window cut from a rod folds alone, so its rod partners

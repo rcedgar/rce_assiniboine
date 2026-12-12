@@ -1,0 +1,11 @@
+cluster size distribution (from centroid labels):
+  1         4505013 clusters
+  2-3        740604 clusters
+  4-7        192250 clusters
+  8-15        82639 clusters
+  16-31       38670 clusters
+  32-63       17531 clusters
+  64-127       7299 clusters
+  128+         3656 clusters
+  total     5587662 clusters, 11308939 sequences
+  size>=8    149795 clusters, 4205732 sequences
