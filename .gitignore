@@ -42,3 +42,21 @@ dez_window_grid/*.ali
 dez_window_grid/*.rc.sto
 dez_window_grid/fp_check/*.fa
 dez_window_grid/fp_check/*.tbl
+
+# UCLUST A/B arm: regenerable bulk (bash/uclust_window_search.bash and friends)
+uclust_window_grid/*.tbl
+uclust_window_grid/*.hmm
+uclust_window_grid/*.sto
+uclust_window_grid/*.fa
+uclust_window_grid/alifold_parts/
+uclust_denovo/*.fa
+uclust_denovo/*.tbl
+uclust_denovo/clusters/
+dez_cluster_quality/effn/
+dez_cluster_quality/uclust_msa/
+dez_cluster_quality/uclust60.tsv
+
+uclust_denovo/rbz.done
+uclust_denovo/*.log
+uclust_window_grid/*.log
+dez_cluster_quality/*.log

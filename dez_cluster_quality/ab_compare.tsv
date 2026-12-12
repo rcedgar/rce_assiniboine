@@ -1,0 +1,3 @@
+label	clusters	windows	loci	rare_loci	npred	sens	null	excess	p	fpr	null_fpr	rare	null_rare	rare_excess	p_rare
+diverse	129	17784	280	25	206	0.6536	0.3847	0.2689	0.0033	0.1262	0.5204	0.6400	0.3555	0.2845	0.0033
+uclust	107	14672	226	23	189	0.6150	0.3751	0.2400	0.0033	0.2540	0.5361	0.4783	0.3083	0.1700	0.0399

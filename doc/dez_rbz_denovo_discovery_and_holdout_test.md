@@ -1,29 +1,28 @@
-# Finding ribozymes without being told what to look for
+# De novo ribozyme discovery
 
-Status: method validated 2026-12-11. Shareable summary.
+Status: method validated 2026-12-11.
 
-## The question
+## Test data: Jupiter DEZ set (Forgia et al. 2022)
 
-Our circular RNA set ("dez" circles) contains ribozymes — small self-cleaving
-structures. We can already find them the easy way, by searching with covariance
-models of the ribozyme families we know about. The harder and more useful
-question is whether we can find them **without** that: given only the sequences,
-can we point at the right spots? A method that can do that would also find
-ribozyme families nobody has described yet.
+Research goal: rediscover ribozymes in the "DEZ" set (virioid-like_circles supp. data file from
+[Extant hybrids of RNA viruses and viroid-like elements. (Forgia, Navarro et al., 2022)](http://dx.doi.org/10.1038/s41467-023-38301-2). This dataset has **52,757** distinct circular genomes. DEZ is my jargon for Delta-Epsilon-Zeta.
 
-No ribozyme model is used anywhere in the method below. The known-ribozyme models
-in `data/small-2026-11-06.cm` are used only at the end, as the answer key.
+Marcos' ribozyme CM models `data/small-2026-11-06.cm` are used at the end to measure accuracy of predictions
+(of course, they are not used in the pipeline).
 
-## What a "family" is here
+## First step, cluster and align "family" groups
 
-A family is one multiple sequence alignment of related circles. Building them
-takes four steps (`bash/dez_denovo.bash`):
+A family is one multiple sequence alignment of related circles. An ideal family is large, diverse and can be aligned well
+by nucleotide similarity. These are competing goals. Naively, it seems we might as well use `circuclust` clusters,
+but it turns out that it pays to spend more CPU to better optimize the clusters with the `msa_diverse_clusters` step.
+The key benefit of `msa_diverse_clusters` is constructing more large but alignable clusters compared to UCLUST.
 
-1. **Dereplicate.** `circuclust -cluster -id 0.97` reduces 52,757 circles to
+Building them takes four steps (`bash/dez_denovo.bash`):
+
+1. **Reduce redundancy.** `circuclust -cluster -id 0.97` reduces 52,757 circles to
    **10,944** non-redundant ones.
-2. **Compare everything with everything.** `circuclust -search -id 0.6`, with
-   `-maxaccepts`/`-maxrejects` at 100,000 so the search is effectively
-   exhaustive. About a minute at 64 threads.
+2. **All-vs-all circuclust search.** `circuclust -search -id 0.6`, with
+   high `-maxaccepts`/`-maxrejects`. About a minute at 64 threads.
 3. **Pick diverse clusters.** `py/msa_diverse_clusters.py --min_id 60
    --min_size 8`. A cluster is a center plus every remaining sequence at least
    **60% identical to that center**; members are then taken farthest-first, so a
@@ -32,7 +31,9 @@ takes four steps (`bash/dez_denovo.bash`):
    **129 clusters, 2,000 members** in total.
 4. **Rotate and align.** Circles have no natural start point, so members are
    rotated to their center's frame, then aligned with
-   `muscle3 -maxiters 2`.
+   `muscle3 -maxiters 2`. This is progressive MSA, it is much faster than
+   default muscle3 (which does a refinement pass), and vastly faster than
+   muscle5, while giving MSAs which are just as good by eye.
 
 Worth noting, since it is the obvious thing to try: we do **not** partition with
 `circuclust -cluster -id 0.6`. That was the first version, and it put 47% of a
@@ -40,7 +41,7 @@ center's ≥60% relatives into a different supercluster and left 5,078 of the
 10,944 sequences as singletons — the partition, not the clustering, was deciding
 the answer. The all-vs-all is cheap enough that there is no need for it.
 
-## What the method does
+## Pipeline
 
 Each of the 129 alignments is covered with overlapping windows at five widths
 (50, 75, 100, 150, 200 alignment columns, stepping a quarter of the width) —
@@ -62,22 +63,23 @@ that matches spanning the arbitrary start point are still found
 window that finds relatives in other families, when its neighbours do not, is
 likely something conserved and functional. nhmmer is used rather than Infernal
 `cmsearch` because it needs no calibration: calibrating 17,784 covariance models
-would take 250+ hours.
+would take 250+ hours. It does not pay to run faster calibration with smaller `-L`
+option because this make `cmsearch` much slower (reasons not fully understood).
 
 We then take the four highest-scoring windows in each family and merge any that
 overlap (`py/rbz_round1_predict.py`), giving **206 predicted locations**, median
 width 91 alignment columns.
 
-One correction matters, because it caused us trouble. These circles fold into
-long rod shapes, and the two tips of the rod are naturally rich in base pairing
-for reasons unrelated to function, which inflates both scores. We measure how
+**3. Correction near rod tips**
+These circles fold into long rod shapes, and the two tips of the rod are naturally rich
+in base pairing for reasons unrelated to function, which inflates both scores. We measure how
 close each window is to a rod tip (`py/rbz_rod_ends.py`, which finds the
 rod's "equator" as the base pair spanning the greatest distance) and subtract
 that effect by linear regression within each window width. We do **not** exclude
 the rod tips: that throws away real ribozymes, because some families genuinely
 sit there. Correcting raises rare-family performance; excluding destroys it.
 
-## How well it works
+## Validation
 
 | | result |
 |---|---|
@@ -90,22 +92,23 @@ predictions that matched nothing in the answer key, 5 turned out to be real
 ribozymes the answer key had missed (one at E = 1e-06), so the error rate is
 really about 10%.
 
-**These numbers are measured against chance**, which matters, and which cost us a
-false result earlier the same day. An earlier version appeared to locate 91% of
-sites. But re-running it with the scores randomly shuffled — so that it picked
-windows blindly, while still picking the same number of windows of the same
-widths in each family — also gave 91%. It had been flagging so much of each
-alignment (77% of all columns) that it hit the right spots by accident. Every
-number above has been rechecked this way (`py/rbz_null_sweep.py`,
-`py/rbz_null_test.py`) and each is comfortably better than its shuffled
-counterpart, with about a 1 in 300 chance of arising by accident.
+## Null model
+This matters, and cost us a false result. An earlier version appeared to
+locate 91% of sites. But re-running it with the scores randomly shuffled — 
+so that it picked windows blindly, while still picking the same number of
+windows of the same widths in each family — also gave 91%. It had been
+flagging so much of each alignment (77% of all columns) that it hit the
+right spots by accident. Every number above has been rechecked
+this way (`py/rbz_null_sweep.py`, `py/rbz_null_test.py`) and each is
+comfortably better than its shuffled counterpart, with about a 1 in
+300 chance of arising by accident.
 
 ## The hold-out test: is this really discovery?
 
-A fair objection: the second score works by finding a window's relatives in other
-families. Hammerheads, the commonest ribozyme here, appear in 119 of the 129
+The second score works by finding a window's relatives in other
+families. Hammerheads (`hhr_all_270322`), the commonest ribozyme here, appear in 119 of the 129
 families, so hammerhead windows have plenty of relatives to find. A genuinely new
-ribozyme would have none. Perhaps the method only works on what is already
+ribozyme would have none. We should worry the method only works on what is already
 common, which would make it useless for discovery.
 
 We tested this directly (`bash/dez_rbz_holdout.bash`). For each family in turn we
@@ -117,12 +120,12 @@ were still found.
 
 | ribozyme | sites | in N families | normally found | **found when solitary** | structure score alone |
 |---|---|---|---|---|---|
-| hammerhead | 255 | 119 | 66% | **63%** | 64% |
+| hhr_all_270322 | 255 | 119 | 66% | **63%** | 64% |
 | new_vs5 | 16 | 5 | 44% | **44%** | 44% |
 | twister-P1 | 3 | 2 | 100% | **100%** | 100% |
 | hairpin-meta | 6 | 4 | 100% | **50%** | 33% |
 
-**Three of the four survive.** Hammerhead gives up relatives in 119 families and
+**Three of the four survive.** Hammerhead (`hhr_all_270322`) gives up relatives in 119 families and
 loses almost nothing. `new_vs5` is completely unaffected, and its margin over
 chance actually improves. These families are found on the strength of their own
 conserved structure, which is exactly what is available for a ribozyme nobody has
