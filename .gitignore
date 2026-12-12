@@ -12,3 +12,29 @@ __pycache__/
 .swp
 merge_tsvs_circles_dAg_rdrp_rbz/ambi_rbz_no_orf_mcl/blastp_all_vs_all.tsv
 deltavirus_rbz_de_novo/cm/
+
+# dez de novo ribozyme work: large regenerable intermediates.
+# Scripts, docs and the compact result tables are tracked; everything here is
+# rebuilt by bash/dez_denovo.bash, bash/dez_window_grid.bash and
+# bash/rbz_window_length_benchmark.bash.
+dez_denovo/*_OLD/
+dez_denovo/**/*.fa
+dez_denovo/**/*.tbl
+dez_denovo/nr97.allvsall.tsv
+dez_denovo/dez.nr97.tsv
+dez_denovo/sc60.tsv
+dez_denovo/min_id*/rbz_shuffle/
+dez_denovo/min_id*/clusters/*.png
+dez_denovo/min_id*/clusters/*.gff
+dez_denovo/min_id*/clusters/*.visualize.txt
+dez_window_grid/*.tbl
+dez_window_grid/*.hmm
+dez_window_grid/*.sto
+dez_window_grid/*.fa
+rbz_window_length_benchmark/*/*.cm
+rbz_window_length_benchmark/*/*.hmm
+rbz_window_length_benchmark/*/*.tbl
+rbz_window_length_benchmark/*/*.sto
+rbz_window_length_benchmark/*/*.fa
+rbz_window_length_benchmark/*/*.log
+dez_rbz_window_test/

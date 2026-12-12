@@ -1,0 +1,26 @@
+1693 circles with a plus and a minus hhr_all_270322 hit, median frac_into_minus 1.000
+  rod partners (frac >= 0.5): 1563 (92.3%), not partnered: 130 (7.7%)
+  of those not partnered, 130 have disjoint spans (two ribozymes at independent places) and 0 overlap each other (one site read both ways)
+  distribution of frac_into_minus:
+    0.0-0.1: 51
+    0.1-0.2: 11
+    0.2-0.3: 28
+    0.3-0.4: 16
+    0.4-0.5: 24
+    0.5-0.6: 66
+    0.6-0.7: 136
+    0.7-0.8: 99
+    0.8-0.9: 62
+    0.9-1.0: 1200
+  clusters with the lowest median (ribozymes at independent places):
+    cluster 28	16 circles	median 0.000
+    cluster 41	14 circles	median 0.000
+    cluster 82	9 circles	median 0.000
+    cluster 128	6 circles	median 0.000
+    cluster 129	8 circles	median 0.141
+    cluster 55	13 circles	median 0.270
+    cluster 10	32 circles	median 0.306
+    cluster 39	19 circles	median 0.372
+    cluster 117	11 circles	median 0.471
+    cluster 69	11 circles	median 0.500
+../dez_denovo/min_id60/rod_partner.tsv

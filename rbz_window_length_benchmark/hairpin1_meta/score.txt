@@ -1,0 +1,5 @@
+model           win  off pairs_kept   kept  found  recall best_bits
+full             87    0        171   1.00     42    1.00      63.9
+w050_o000        50    0        130   0.96     23    0.55      37.4
+w050_o025        50   25         36   0.43     42    1.00      41.8
+w075_o000        75    0        166   0.97     42    1.00      54.4

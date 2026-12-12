@@ -1,0 +1,148 @@
+nr97: 10944 sequences
+all-vs-all: 56484 hits
+min_id 60: 129 clusters, 2000 members, 0 redundant, 8944 of 10944 sequences unassigned, 108 overlaps
+
+real	0m12.498s
+user	0m20.515s
+sys	0m0.801s
+
+real	0m8.771s
+user	0m20.956s
+sys	0m3.998s
+WARNING: 1348 members < 70% identical to their centroid, check their rotation
+129 clusters
+11 seqs, 15 ORFs, 6 crossing the origin, 0 shorter than 0 codons
+11 seqs, 25 ORFs, 22 crossing the origin, 0 shorter than 0 codons
+5 seqs, 6 ORFs, 4 crossing the origin, 0 shorter than 0 codons
+8 seqs, 20 ORFs, 18 crossing the origin, 0 shorter than 0 codons
+0 seqs, 0 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+9 seqs, 19 ORFs, 19 crossing the origin, 0 shorter than 0 codons
+9 seqs, 18 ORFs, 18 crossing the origin, 0 shorter than 0 codons
+9 seqs, 18 ORFs, 18 crossing the origin, 0 shorter than 0 codons
+8 seqs, 18 ORFs, 16 crossing the origin, 0 shorter than 0 codons
+15 seqs, 35 ORFs, 35 crossing the origin, 0 shorter than 0 codons
+8 seqs, 17 ORFs, 17 crossing the origin, 0 shorter than 0 codons
+11 seqs, 24 ORFs, 24 crossing the origin, 0 shorter than 0 codons
+9 seqs, 19 ORFs, 18 crossing the origin, 0 shorter than 0 codons
+2 seqs, 2 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+8 seqs, 17 ORFs, 2 crossing the origin, 0 shorter than 0 codons
+1 seqs, 1 ORFs, 1 crossing the origin, 0 shorter than 0 codons
+8 seqs, 27 ORFs, 17 crossing the origin, 0 shorter than 0 codons
+8 seqs, 21 ORFs, 13 crossing the origin, 0 shorter than 0 codons
+2 seqs, 2 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+9 seqs, 16 ORFs, 9 crossing the origin, 0 shorter than 0 codons
+6 seqs, 7 ORFs, 3 crossing the origin, 0 shorter than 0 codons
+8 seqs, 33 ORFs, 16 crossing the origin, 0 shorter than 0 codons
+8 seqs, 22 ORFs, 7 crossing the origin, 0 shorter than 0 codons
+8 seqs, 32 ORFs, 16 crossing the origin, 0 shorter than 0 codons
+15 seqs, 17 ORFs, 5 crossing the origin, 0 shorter than 0 codons
+26 seqs, 75 ORFs, 41 crossing the origin, 0 shorter than 0 codons
+25 seqs, 62 ORFs, 39 crossing the origin, 0 shorter than 0 codons
+13 seqs, 15 ORFs, 14 crossing the origin, 0 shorter than 0 codons
+21 seqs, 42 ORFs, 41 crossing the origin, 0 shorter than 0 codons
+8 seqs, 29 ORFs, 14 crossing the origin, 0 shorter than 0 codons
+6 seqs, 20 ORFs, 5 crossing the origin, 0 shorter than 0 codons
+26 seqs, 63 ORFs, 43 crossing the origin, 0 shorter than 0 codons
+10 seqs, 21 ORFs, 9 crossing the origin, 0 shorter than 0 codons
+20 seqs, 48 ORFs, 28 crossing the origin, 0 shorter than 0 codons
+16 seqs, 41 ORFs, 20 crossing the origin, 0 shorter than 0 codons
+6 seqs, 9 ORFs, 1 crossing the origin, 0 shorter than 0 codons
+18 seqs, 37 ORFs, 37 crossing the origin, 0 shorter than 0 codons
+7 seqs, 7 ORFs, 3 crossing the origin, 0 shorter than 0 codons
+19 seqs, 48 ORFs, 33 crossing the origin, 0 shorter than 0 codons
+20 seqs, 56 ORFs, 38 crossing the origin, 0 shorter than 0 codons
+25 seqs, 41 ORFs, 20 crossing the origin, 0 shorter than 0 codons
+18 seqs, 43 ORFs, 26 crossing the origin, 0 shorter than 0 codons
+10 seqs, 14 ORFs, 11 crossing the origin, 0 shorter than 0 codons
+18 seqs, 39 ORFs, 7 crossing the origin, 0 shorter than 0 codons
+20 seqs, 41 ORFs, 40 crossing the origin, 0 shorter than 0 codons
+4 seqs, 5 ORFs, 3 crossing the origin, 0 shorter than 0 codons
+15 seqs, 30 ORFs, 29 crossing the origin, 0 shorter than 0 codons
+16 seqs, 42 ORFs, 31 crossing the origin, 0 shorter than 0 codons
+19 seqs, 41 ORFs, 1 crossing the origin, 0 shorter than 0 codons
+51 seqs, 128 ORFs, 97 crossing the origin, 0 shorter than 0 codons
+6 seqs, 6 ORFs, 6 crossing the origin, 0 shorter than 0 codons
+14 seqs, 31 ORFs, 29 crossing the origin, 0 shorter than 0 codons
+132 seqs, 292 ORFs, 185 crossing the origin, 0 shorter than 0 codons
+15 seqs, 36 ORFs, 31 crossing the origin, 0 shorter than 0 codons
+5 seqs, 12 ORFs, 2 crossing the origin, 0 shorter than 0 codons
+30 seqs, 124 ORFs, 50 crossing the origin, 0 shorter than 0 codons
+23 seqs, 80 ORFs, 34 crossing the origin, 0 shorter than 0 codons
+16 seqs, 40 ORFs, 21 crossing the origin, 0 shorter than 0 codons
+16 seqs, 33 ORFs, 33 crossing the origin, 0 shorter than 0 codons
+14 seqs, 28 ORFs, 28 crossing the origin, 0 shorter than 0 codons
+15 seqs, 33 ORFs, 13 crossing the origin, 0 shorter than 0 codons
+18 seqs, 38 ORFs, 36 crossing the origin, 0 shorter than 0 codons
+21 seqs, 45 ORFs, 17 crossing the origin, 0 shorter than 0 codons
+13 seqs, 31 ORFs, 24 crossing the origin, 0 shorter than 0 codons
+16 seqs, 69 ORFs, 33 crossing the origin, 0 shorter than 0 codons
+12 seqs, 32 ORFs, 21 crossing the origin, 0 shorter than 0 codons
+18 seqs, 45 ORFs, 8 crossing the origin, 0 shorter than 0 codons
+9 seqs, 10 ORFs, 2 crossing the origin, 0 shorter than 0 codons
+12 seqs, 27 ORFs, 25 crossing the origin, 0 shorter than 0 codons
+12 seqs, 23 ORFs, 16 crossing the origin, 0 shorter than 0 codons
+9 seqs, 10 ORFs, 4 crossing the origin, 0 shorter than 0 codons
+13 seqs, 28 ORFs, 27 crossing the origin, 0 shorter than 0 codons
+12 seqs, 33 ORFs, 9 crossing the origin, 0 shorter than 0 codons
+17 seqs, 42 ORFs, 15 crossing the origin, 0 shorter than 0 codons
+16 seqs, 78 ORFs, 44 crossing the origin, 0 shorter than 0 codons
+42 seqs, 88 ORFs, 84 crossing the origin, 0 shorter than 0 codons
+12 seqs, 32 ORFs, 15 crossing the origin, 0 shorter than 0 codons
+11 seqs, 29 ORFs, 7 crossing the origin, 0 shorter than 0 codons
+10 seqs, 21 ORFs, 14 crossing the origin, 0 shorter than 0 codons
+10 seqs, 21 ORFs, 14 crossing the origin, 0 shorter than 0 codons
+10 seqs, 21 ORFs, 21 crossing the origin, 0 shorter than 0 codons
+10 seqs, 19 ORFs, 15 crossing the origin, 0 shorter than 0 codons
+10 seqs, 23 ORFs, 20 crossing the origin, 0 shorter than 0 codons
+10 seqs, 33 ORFs, 14 crossing the origin, 0 shorter than 0 codons
+10 seqs, 20 ORFs, 2 crossing the origin, 0 shorter than 0 codons
+12 seqs, 22 ORFs, 14 crossing the origin, 0 shorter than 0 codons
+3 seqs, 4 ORFs, 2 crossing the origin, 0 shorter than 0 codons
+10 seqs, 39 ORFs, 18 crossing the origin, 0 shorter than 0 codons
+10 seqs, 26 ORFs, 16 crossing the origin, 0 shorter than 0 codons
+9 seqs, 19 ORFs, 18 crossing the origin, 0 shorter than 0 codons
+11 seqs, 26 ORFs, 12 crossing the origin, 0 shorter than 0 codons
+9 seqs, 21 ORFs, 13 crossing the origin, 0 shorter than 0 codons
+10 seqs, 29 ORFs, 11 crossing the origin, 0 shorter than 0 codons
+10 seqs, 30 ORFs, 20 crossing the origin, 0 shorter than 0 codons
+37 seqs, 136 ORFs, 63 crossing the origin, 0 shorter than 0 codons
+10 seqs, 44 ORFs, 16 crossing the origin, 0 shorter than 0 codons
+19 seqs, 42 ORFs, 3 crossing the origin, 0 shorter than 0 codons
+9 seqs, 18 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+9 seqs, 22 ORFs, 18 crossing the origin, 0 shorter than 0 codons
+9 seqs, 21 ORFs, 11 crossing the origin, 0 shorter than 0 codons
+0 seqs, 0 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+9 seqs, 21 ORFs, 15 crossing the origin, 0 shorter than 0 codons
+8 seqs, 14 ORFs, 1 crossing the origin, 0 shorter than 0 codons
+9 seqs, 23 ORFs, 14 crossing the origin, 0 shorter than 0 codons
+12 seqs, 24 ORFs, 23 crossing the origin, 0 shorter than 0 codons
+8 seqs, 16 ORFs, 11 crossing the origin, 0 shorter than 0 codons
+9 seqs, 27 ORFs, 19 crossing the origin, 0 shorter than 0 codons
+9 seqs, 26 ORFs, 11 crossing the origin, 0 shorter than 0 codons
+2 seqs, 2 ORFs, 2 crossing the origin, 0 shorter than 0 codons
+8 seqs, 25 ORFs, 19 crossing the origin, 0 shorter than 0 codons
+13 seqs, 33 ORFs, 4 crossing the origin, 0 shorter than 0 codons
+8 seqs, 26 ORFs, 9 crossing the origin, 0 shorter than 0 codons
+3 seqs, 6 ORFs, 2 crossing the origin, 0 shorter than 0 codons
+8 seqs, 25 ORFs, 16 crossing the origin, 0 shorter than 0 codons
+8 seqs, 16 ORFs, 16 crossing the origin, 0 shorter than 0 codons
+8 seqs, 22 ORFs, 15 crossing the origin, 0 shorter than 0 codons
+8 seqs, 15 ORFs, 13 crossing the origin, 0 shorter than 0 codons
+8 seqs, 17 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+8 seqs, 17 ORFs, 4 crossing the origin, 0 shorter than 0 codons
+30 seqs, 71 ORFs, 34 crossing the origin, 0 shorter than 0 codons
+8 seqs, 27 ORFs, 7 crossing the origin, 0 shorter than 0 codons
+8 seqs, 32 ORFs, 15 crossing the origin, 0 shorter than 0 codons
+9 seqs, 17 ORFs, 9 crossing the origin, 0 shorter than 0 codons
+32 seqs, 104 ORFs, 42 crossing the origin, 0 shorter than 0 codons
+44 seqs, 145 ORFs, 38 crossing the origin, 0 shorter than 0 codons
+35 seqs, 87 ORFs, 37 crossing the origin, 0 shorter than 0 codons
+46 seqs, 106 ORFs, 24 crossing the origin, 0 shorter than 0 codons
+8 seqs, 75 ORFs, 11 crossing the origin, 0 shorter than 0 codons
+16 seqs, 170 ORFs, 31 crossing the origin, 0 shorter than 0 codons
+
+real	5m21.988s
+user	38m47.970s
+sys	0m39.999s
+129 clusters, 94 consensus ORFs, 2 candidates
+0 whole-circle ORFs dropped

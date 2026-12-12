@@ -1,0 +1,12 @@
+../dez_denovo/min_id60/rbz.tbl: 9413 hits, 1943 over E 0.001, 3583 starting in the second copy, 0 longer than the circle, 57 resolved to a better model, 3830 kept
+  hhr_all_270322	28 hits dropped for a lower E-value model at the same site
+  new_vs5	15 hits dropped for a lower E-value model at the same site
+  fusarihhr1_NCBI_2_10	7 hits dropped for a lower E-value model at the same site
+  twister-P1	6 hits dropped for a lower E-value model at the same site
+  twister-P3	1 hits dropped for a lower E-value model at the same site
+3830 ribozyme hits in 129 of 129 clusters, 268 crossing the origin
+  hhr_all_270322	3511 hits in 120 clusters
+  new_vs5	155 hits in 5 clusters
+  hairpin-meta	102 hits in 4 clusters
+  twister-P1	62 hits in 2 clusters
+../dez_denovo/min_id60/ribozymes.tsv

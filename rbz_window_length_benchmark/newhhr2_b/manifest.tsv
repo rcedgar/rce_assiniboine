@@ -1,0 +1,8 @@
+family	model	window	offset	cons_cols	pairs_in	pairs_kept	kept_frac
+newhhr2_b	full	105	0	105	22	22	1.000
+newhhr2_b	w050_o000	50	0	50	13	10	0.769
+newhhr2_b	w050_o025	50	25	50	20	0	0.000
+newhhr2_b	w050_o050	50	50	50	12	2	0.167
+newhhr2_b	w075_o000	75	0	75	20	13	0.650
+newhhr2_b	w075_o025	75	25	75	22	2	0.091
+newhhr2_b	w100_o000	100	0	100	22	15	0.682

@@ -1,0 +1,50 @@
+circuclust v2.0.323637a 2026-12-10 19:11, 32.6Gb RAM, 128 cores
+(C) Copyright 2020 Robert C. Edgar, all rights reserved.
+https://drive5.com
+00:00 36Mb    0.0998% Reading ../dez/dez.fa00:00 85Mb    100.0% Reading ../dez/dez.fa 
+                                          
+Nucleotide sequences
+Sorting by decreasing length... done.
+00:00 4.8Gb   0.0019% 0 clusters, 0 hits, largest 0, mean 0.0, len 000:01 4.9Gb     0.2% 57 clusters, 71 hits, largest 5, mean 2.2, len 491800:02 4.9Gb     1.3% 241 clusters, 455 hits, largest 61, mean 2.9, len 461000:03 4.9Gb     2.9% 426 clusters, 1078 hits, largest 155, mean 3.5, len 260300:06 4.9Gb     3.2% 472 clusters, 1227 hits, largest 155, mean 3.6, len 222500:07 4.9Gb     5.9% 758 clusters, 2373 hits, largest 155, mean 4.1, len 158200:08 4.9Gb     9.9% 1269 clusters, 3930 hits, largest 155, mean 4.1, len 127200:09 4.9Gb    14.2% 1801 clusters, 5680 hits, largest 155, mean 4.2, len 114200:10 4.9Gb    20.1% 2295 clusters, 8310 hits, largest 295, mean 4.6, len 103400:11 4.9Gb    26.9% 2814 clusters, 11.4k hits, largest 295, mean 5.0, len 98500:12 4.9Gb    32.6% 3579 clusters, 13.6k hits, largest 295, mean 4.8, len 78900:13 4.9Gb    39.5% 4474 clusters, 16.4k hits, largest 295, mean 4.7, len 67600:14 4.9Gb    48.7% 5516 clusters, 20.2k hits, largest 295, mean 4.7, len 59400:15 4.9Gb    59.4% 6742 clusters, 24.6k hits, largest 295, mean 4.7, len 54000:16 4.9Gb    72.2% 8049 clusters, 30.1k hits, largest 295, mean 4.7, len 49200:17 4.9Gb    86.6% 9524 clusters, 36.2k hits, largest 295, mean 4.8, len 42300:17 4.9Gb   100.0% 10.9k clusters, 41.8k hits, largest 295, mean 4.8, len 200
+Index: 10944 centroids, 9 M postings, 0.08 GB                                  
+Alignments: 45754 banded (0 narrow-band rejects trusted), 0 full DP, 126 rejected by k-mer seed, 0 by HSP filter
+nr97: 10944 sequences
+circuclust v2.0.323637a 2026-12-10 19:11, 32.6Gb RAM, 128 cores
+(C) Copyright 2020 Robert C. Edgar, all rights reserved.
+https://drive5.com
+00:00 36Mb    0.0998% Reading ../dez_denovo/dez.nr97.fa00:00 47Mb    100.0% Reading ../dez_denovo/dez.nr97.fa 
+                                                      
+Nucleotide sequences
+Sorting by decreasing length... done.
+00:00 4.8Gb   0.00914% 0 clusters, 0 hits, largest 0, mean 0.0, len 000:01 5.1Gb     0.3% 29 clusters, 6 hits, largest 3, mean 1.2, len 496200:02 5.1Gb     0.4% 34 clusters, 12 hits, largest 4, mean 1.4, len 494500:03 5.2Gb     0.5% 38 clusters, 15 hits, largest 4, mean 1.4, len 493500:04 5.3Gb     0.6% 52 clusters, 18 hits, largest 4, mean 1.3, len 486800:05 5.4Gb     0.8% 62 clusters, 21 hits, largest 4, mean 1.3, len 485300:06 5.5Gb     1.1% 89 clusters, 29 hits, largest 5, mean 1.3, len 477000:07 5.5Gb     1.5% 131 clusters, 35 hits, largest 5, mean 1.3, len 468700:08 5.5Gb     1.7% 148 clusters, 41 hits, largest 5, mean 1.3, len 466400:09 5.5Gb     2.0% 162 clusters, 51 hits, largest 5, mean 1.3, len 463700:10 5.5Gb     2.2% 173 clusters, 63 hits, largest 7, mean 1.4, len 461300:11 5.5Gb     2.3% 177 clusters, 74 hits, largest 9, mean 1.4, len 459600:12 5.6Gb     2.5% 200 clusters, 77 hits, largest 9, mean 1.4, len 450500:13 5.6Gb     3.0% 232 clusters, 92 hits, largest 9, mean 1.4, len 430900:14 5.6Gb     3.1% 244 clusters, 99 hits, largest 9, mean 1.4, len 423500:15 5.6Gb     3.3% 257 clusters, 105 hits, largest 9, mean 1.4, len 419100:16 5.6Gb     3.8% 300 clusters, 113 hits, largest 9, mean 1.4, len 299200:17 5.6Gb     4.3% 340 clusters, 128 hits, largest 9, mean 1.4, len 223400:18 5.6Gb     4.7% 364 clusters, 148 hits, largest 9, mean 1.4, len 211600:19 5.6Gb     5.2% 394 clusters, 174 hits, largest 9, mean 1.4, len 199600:20 5.6Gb     6.9% 522 clusters, 228 hits, largest 9, mean 1.4, len 158500:23 5.6Gb     7.3% 554 clusters, 239 hits, largest 9, mean 1.4, len 154200:24 5.6Gb     8.8% 686 clusters, 281 hits, largest 9, mean 1.4, len 138000:25 5.6Gb    11.5% 885 clusters, 375 hits, largest 11, mean 1.4, len 127500:26 5.6Gb    14.0% 1067 clusters, 469 hits, largest 19, mean 1.4, len 120400:27 5.6Gb    17.3% 1276 clusters, 615 hits, largest 19, mean 1.5, len 112000:28 5.6Gb    21.1% 1565 clusters, 739 hits, largest 19, mean 1.5, len 103300:29 5.6Gb    25.6% 1794 clusters, 1005 hits, largest 19, mean 1.6, len 98700:30 5.6Gb    29.2% 2071 clusters, 1129 hits, largest 19, mean 1.5, len 86400:31 5.6Gb    32.4% 2344 clusters, 1203 hits, largest 19, mean 1.5, len 79300:32 5.6Gb    35.3% 2545 clusters, 1320 hits, largest 19, mean 1.5, len 75100:33 5.6Gb    39.5% 2865 clusters, 1461 hits, largest 19, mean 1.5, len 69100:34 5.6Gb    44.2% 3237 clusters, 1603 hits, largest 19, mean 1.5, len 64100:35 5.6Gb    50.3% 3661 clusters, 1843 hits, largest 24, mean 1.5, len 59500:36 5.6Gb    56.1% 4079 clusters, 2065 hits, largest 25, mean 1.5, len 56300:37 5.6Gb    64.3% 4576 clusters, 2464 hits, largest 25, mean 1.5, len 52800:38 5.6Gb    73.7% 5103 clusters, 2961 hits, largest 28, mean 1.6, len 49200:39 5.6Gb    83.0% 5716 clusters, 3372 hits, largest 29, mean 1.6, len 44400:40 5.6Gb    97.1% 6570 clusters, 4054 hits, largest 29, mean 1.6, len 31900:40 5.6Gb   100.0% 6825 clusters, 4119 hits, largest 29, mean 1.6, len 200
+Index: 6825 centroids, 6 M postings, 0.07 GB                                
+Alignments: 108896 banded (7 narrow-band rejects trusted), 5197 full DP, 0 rejected by k-mer seed, 428385 by HSP filter
+6825 clusters of 10944 sequences, largest 29; 107 clusters with >= 8 written, 1250 sequences (11.4%), sum of size^2 1.64e+04
+  size 8-15: 89 clusters
+  size 16-31: 18 clusters
+
+real	0m3.673s
+user	0m15.995s
+sys	0m3.866s
+one-way warnings: 4
+warn_id warnings: 
+13 clusters from 107 superclusters, 138 members
+0 seqs, 0 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+10 seqs, 14 ORFs, 5 crossing the origin, 0 shorter than 0 codons
+0 seqs, 0 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+11 seqs, 24 ORFs, 24 crossing the origin, 0 shorter than 0 codons
+2 seqs, 2 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+0 seqs, 0 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+9 seqs, 18 ORFs, 18 crossing the origin, 0 shorter than 0 codons
+9 seqs, 19 ORFs, 19 crossing the origin, 0 shorter than 0 codons
+2 seqs, 2 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+9 seqs, 17 ORFs, 4 crossing the origin, 0 shorter than 0 codons
+8 seqs, 32 ORFs, 16 crossing the origin, 0 shorter than 0 codons
+12 seqs, 24 ORFs, 14 crossing the origin, 0 shorter than 0 codons
+16 seqs, 41 ORFs, 20 crossing the origin, 0 shorter than 0 codons
+
+real	0m9.832s
+user	2m54.330s
+sys	0m3.524s
+13 clusters, 17 consensus ORFs, 6 candidates
+13 centers, 126 neighbours, 1 (0.8%) in a different supercluster, 1 clusters (7.7%) affected

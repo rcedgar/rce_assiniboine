@@ -1,0 +1,8 @@
+family	model	window	offset	pairs_in	pairs_kept	kept_frac	n_test	cm_found	cm_recall	cm_bits	hmm_found	hmm_recall	hmm_bits
+newhhr2_b	full	105	0	22	22	1.000	35	35	1.000	71.7	35	1.000	40.3
+newhhr2_b	w050_o000	50	0	13	10	0.769	35	32	0.914	41.6	4	0.114	11.1
+newhhr2_b	w050_o025	50	25	20	0	0.000	35	0	0.000	0.0	0	0.000	0.0
+newhhr2_b	w050_o050	50	50	12	2	0.167	35	35	1.000	35.9	29	0.829	20.6
+newhhr2_b	w075_o000	75	0	20	13	0.650	35	34	0.971	41.0	11	0.314	14.8
+newhhr2_b	w075_o025	75	25	22	2	0.091	35	35	1.000	45.6	34	0.971	30.4
+newhhr2_b	w100_o000	100	0	22	15	0.682	35	35	1.000	66.9	34	0.971	37.3

@@ -26,8 +26,7 @@ common letter in each column:
   CDS         amino acids, by translating the CDS annotations with the standard
               code. Each column has the amino acid of the codon it is in, and the
               window is 24 columns = 8 codons. Only sequences with a CDS at the
-              column count, with gaps inside a CDS as differences (dark line)
-              or left out (light gray line, hidden where it is the same). Not shown
+              column count, and gaps inside a CDS count as differences. Not shown
               where less than 10% of sequences have a CDS. The arrowhead on the
               x axis is the strand of most of the CDSs relative to the MSA, right
               for + and left for -.
@@ -51,6 +50,31 @@ Each consensus ORF gets its own color and conservation graph, drawn in that colo
 Consensus ORFs can overlap, including on opposite strands; the one later along the
 MSA is drawn on top.
 
+An ORF that covers more than --max-orf-circle-pct of its sequence has no stop
+codon anywhere in its frame, so the circle reads open all the way round. That is a
+property of the sequence composition, not evidence of a gene, and both strands
+usually show it at once, so such ORFs are dropped before grouping and appear in
+neither the figure nor the ORF TSV.
+
+With --orf-tsv, one line per consensus ORF with de novo diagnostics, for telling a
+gene from noise or from the shadow of a gene on the other strand (see
+doc/resolving_reorf_ORFs_using_nt_MSA.md):
+  start, end    median 5' and 3' columns as shown (positions in the reference)
+  codons        median length of the members
+  intact_pct    percentage of sequences that have the ORF
+  n_ends        number of distinct 3' columns (stop drift)
+  p_stop        probability of a stop codon in a random codon, from the base
+                composition of the sequences, complemented for a - ORF
+  null_pct      100 * (1 - p_stop)^codons, chance of a random frame that long
+  enrichment    intact_pct / null_pct
+  opp_overlap   the consensus ORF on the other strand that overlaps this one most,
+                opp_overlap_pct is the overlap as a percentage of this ORF's span
+  shadow        yes if opp_overlap_pct >= 50 and the other ORF has higher
+                intact_pct, or the same and fewer ends
+  paired_pct    percentage of the ORF's columns in paired blocks (with --rnafold)
+  candidate     yes if intact_pct > 90, n_ends <= 3, enrichment >= 100 and not
+                a shadow
+
 Windows are over the columns shown, i.e. after gappy columns are left out.
 
 With --rnafold, a bar above the MSA shows consensus pairing. The state of a letter
@@ -67,6 +91,9 @@ common state, as a percentage of all sequences (so gaps count against it).
      Lines above the bar join the centers of paired blocks.
 With lower thresholds, blocks continue across larger bulges and internal loops, so
 there are fewer and longer blocks.
+
+Types in --draw-on-top are drawn again after the consensus ORFs, so that evidence
+such as a ribozyme CM hit is not hidden by an ORF prediction drawn over it.
 
 Colors are names or #rrggbb, or none to not draw the type. Types without a color in --colors get distinct
 colors automatically. The color of each type is reported on stdout.
@@ -94,7 +121,6 @@ LETTER_COLOR = (211, 211, 211)
 GAP_COLOR = (255, 255, 255)
 TEXT_COLOR = (0, 0, 0)
 GRAPH_COLOR = (64, 64, 64)
-GRAPH2_COLOR = LETTER_COLOR
 OTHER_ORF_COLOR = (160, 160, 160)
 MIN_SHARED_COLUMNS = 30     # fewest shared columns for a frame comparison
 GRID_COLOR = (225, 225, 225)
@@ -126,6 +152,9 @@ def parse_args():
     p.add_argument("--gff", required=True)
     p.add_argument("--output", required=True, help="PNG file")
     p.add_argument("--colors", default="", help="type=color,type=color..., none to not draw a type")
+    p.add_argument("--draw-on-top", default="", metavar="TYPES",
+                   help="comma separated GFF types to draw after the consensus "
+                        "ORFs, so that the ORFs do not hide them")
     p.add_argument("--reference", default="auto", metavar="ACC",
                    help="project the MSA onto this sequence, so that one pixel is one "
                         "of its nucleotides and the x axis is position in it: an "
@@ -150,6 +179,13 @@ def parse_args():
     p.add_argument("--orf-end-tolerance", type=int, default=2, metavar="COLUMNS",
                    help="CDSs whose 3' ends are this many columns apart are still the "
                         "same ORF (default 2)")
+    p.add_argument("--max-orf-circle-pct", type=float, default=95, metavar="PCT",
+                   help="drop ORFs covering more than this percentage of their "
+                        "sequence: they wrap the circle with no stop in frame "
+                        "(default 95, use 100 to keep them)")
+    p.add_argument("--orf-tsv", metavar="TSVFILE",
+                   help="write de novo diagnostics of the consensus ORFs, needs "
+                        "--orf-consensus-pct")
     p.add_argument("--rnafold", metavar="TXTFILE",
                    help="RNAfold output for the sequences in the MSA, with the same "
                         "rotation and strand, to show consensus pairing")
@@ -164,6 +200,8 @@ def parse_args():
     args = p.parse_args()
     if args.pairing_gap < 0:
         p.error("--pairing-gap must be >= 0")
+    if args.orf_tsv and args.orf_consensus_pct <= 0:
+        p.error("--orf-tsv needs --orf-consensus-pct")
     return args
 
 
@@ -319,15 +357,22 @@ def translate_cds(acc_feats, seq, pos_to_col, is_rc):
     return aas, strands
 
 
-def get_orfs(msa, feats, mappings, shown, n_cols):
+def get_orfs(msa, feats, mappings, shown, n_cols, max_circle_pct=100):
     """Every CDS feature as (row, feature id, strand relative to the MSA, 5' column,
     3' column, codons, frame), where frame is the position of each column within its
-    codon, or -1 for the columns the ORF does not cover."""
+    codon, or -1 for the columns the ORF does not cover. ORFs covering more than
+    max_circle_pct of their sequence are left out, see --max-orf-circle-pct.
+    Returns the ORFs and the number dropped."""
     orfs = []
+    n_whole = 0
     for row, (acc, seq) in enumerate(msa):
         pos_to_col, is_rc = mappings[row]
         for (feat_id, strand), segments in get_cds_features(feats.get(acc, [])).items():
-            cols = shown[pos_to_col[get_cds_positions(segments, strand)]]
+            positions = get_cds_positions(segments, strand)
+            if 100 * len(positions) > max_circle_pct * len(pos_to_col):
+                n_whole += 1        # wraps the circle, no stop in frame
+                continue
+            cols = shown[pos_to_col[positions]]
             inside = cols >= 0      # an ORF can reach into columns not shown
             if not inside.any():
                 continue
@@ -336,7 +381,7 @@ def get_orfs(msa, feats, mappings, shown, n_cols):
             rel = "-" if (strand == "-") != is_rc else "+"
             orfs.append((row, feat_id, rel, int(cols[inside][0]), int(cols[inside][-1]),
                          len(cols) // 3, frame))
-    return orfs
+    return orfs, n_whole
 
 
 def same_frame(frame1, frame2, min_pct):
@@ -397,12 +442,17 @@ def merge_same_frame(groups, min_pct):
     return list(merged.values())
 
 
-def group_orfs(msa, feats, mappings, shown, n_cols, tolerance, min_pct, frame_pct):
+def group_orfs(msa, feats, mappings, shown, n_cols, tolerance, min_pct, frame_pct,
+               max_circle_pct=100):
     """Group the CDS features into ORFs by strand, 3' end and frame. Returns the
     consensus ORFs in order along the MSA, each as (name, strand, {row: {feature
-    ids}}), and the (row, feature id) pairs of all the other CDSs."""
+    ids}}), the (row, feature id) pairs of all the other CDSs, and for each
+    consensus ORF a dict of start and end (median 5' and 3' columns, as shown),
+    codons (median) and n_ends (distinct 3' columns), and the number of
+    whole-circle ORFs dropped."""
     buckets = defaultdict(list)
-    for orf in get_orfs(msa, feats, mappings, shown, n_cols):
+    all_orfs, n_whole = get_orfs(msa, feats, mappings, shown, n_cols, max_circle_pct)
+    for orf in all_orfs:
         buckets[orf[2], orf[4]].append(orf)
 
     # Merge 3' ends within tolerance into the end of the commonest ORF nearby
@@ -442,8 +492,78 @@ def group_orfs(msa, feats, mappings, shown, n_cols, tolerance, min_pct, frame_pc
                 f"{100 * len(rows) / len(msa):.0f}%")
         if n_ends > 1:
             name += f", {n_ends} stops"
-        named.append((start, name, strand, dict(rows)))
-    return [x[1:] for x in sorted(named)], others
+        stats = {"start": start, "end": end, "codons": codons, "n_ends": n_ends}
+        named.append((start, name, strand, dict(rows), stats))
+    named.sort(key=lambda x: x[:2])
+    return [x[1:4] for x in named], others, [x[4] for x in named], n_whole
+
+
+def get_p_stop(nts, strand):
+    """P(stop codon) for a random codon from the base composition of nts (rows x
+    columns of ASCII), on the reverse complement if strand is -"""
+    counts = {c: int((nts == ord(c)).sum()) for c in "ACGT"}
+    total = sum(counts.values())
+    f = {c: counts[c] / total for c in "ACGT"}
+    if strand == "-":
+        f = {c: f[c.translate(COMPLEMENT)] for c in "ACGT"}
+    return sum(f[a] * f[b] * f[c] for a, b, c in ("TAA", "TAG", "TGA"))
+
+
+def get_orf_columns(start, end, strand, n_cols):
+    """Columns shown covered by an ORF from its 5' to its 3' column. The sequences
+    are circular, so an ORF can cross the origin: a + ORF with end < start, or a
+    - ORF with end > start."""
+    first, last = (start, end) if strand == "+" else (end, start)
+    if first <= last:
+        return set(range(first, last + 1))
+    return set(range(first, n_cols)) | set(range(0, last + 1))
+
+
+def write_orf_tsv(path, msa_name, n_seqs, reference, orfs, orf_stats, nts, arms,
+                  n_cols):
+    """De novo diagnostics of the consensus ORFs, see --orf-tsv. arms are the
+    paired blocks from get_block_arms(), or None without --rnafold. n_cols is the
+    number of columns shown."""
+    paired = None
+    if arms is not None:
+        paired = set()
+        for arm_pair in arms:
+            for first, last in arm_pair:
+                paired.update(range(first, last + 1))
+    p_stop = {s: get_p_stop(nts, s) for s in "+-"}
+    rows = []
+    for (name, strand, members), st in zip(orfs, orf_stats):
+        cols = get_orf_columns(st["start"], st["end"], strand, n_cols)
+        intact = 100 * len(members) / n_seqs
+        null = 100 * (1 - p_stop[strand]) ** st["codons"]
+        rows.append(dict(name=name, strand=strand, cols=cols, intact=intact,
+                         null=null, p_stop=p_stop[strand], **st))
+    with open(path, "w") as f:
+        print("msa", "seqs", "reference", "name", "strand", "start", "end", "codons",
+              "intact_pct", "n_ends", "p_stop", "null_pct", "enrichment",
+              "opp_overlap", "opp_overlap_pct", "shadow", "paired_pct", "candidate",
+              sep="\t", file=f)
+        for r in rows:
+            span = len(r["cols"])
+            opp, opp_pct = None, 0.0
+            for o in rows:
+                if o["strand"] != r["strand"]:
+                    overlap = len(r["cols"] & o["cols"])
+                    if overlap > 0 and 100 * overlap / span > opp_pct:
+                        opp, opp_pct = o, 100 * overlap / span
+            shadow = (opp is not None and opp_pct >= 50
+                      and (opp["intact"], -opp["n_ends"]) > (r["intact"], -r["n_ends"]))
+            enrichment = r["intact"] / r["null"] if r["null"] > 0 else float("inf")
+            paired_pct = ("" if paired is None else
+                          f"{100 * len(r['cols'] & paired) / span:.0f}")
+            candidate = (r["intact"] > 90 and r["n_ends"] <= 3 and enrichment >= 100
+                         and not shadow)
+            print(msa_name, n_seqs, reference, r["name"], r["strand"], r["start"] + 1,
+                  r["end"] + 1, r["codons"], f"{r['intact']:.1f}", r["n_ends"],
+                  f"{r['p_stop']:.4f}", f"{r['null']:.3g}", f"{enrichment:.3g}",
+                  opp["name"] if opp else "", f"{opp_pct:.0f}",
+                  "yes" if shadow else "no", paired_pct,
+                  "yes" if candidate else "no", sep="\t", file=f)
 
 
 def get_cds_segments(strands):
@@ -631,11 +751,11 @@ def main():
         keep = ~is_gap[reference]
     shown = np.where(keep, np.cumsum(keep) - 1, -1)
 
-    orfs, other_orfs = [], []
+    orfs, other_orfs, orf_stats, n_whole = [], [], [], 0
     if args.orf_consensus_pct > 0:
-        orfs, other_orfs = group_orfs(msa, feats, mappings, shown, len(shown),
-                                      args.orf_end_tolerance, args.orf_consensus_pct,
-                                      args.orf_frame_pct)
+        orfs, other_orfs, orf_stats, n_whole = group_orfs(
+            msa, feats, mappings, shown, len(shown), args.orf_end_tolerance,
+            args.orf_consensus_pct, args.orf_frame_pct, args.max_orf_circle_pct)
         types = [t for t in types if t != "CDS"]
     for t in colors:
         if t not in type_lengths and t not in [name for name, _, _ in orfs]:
@@ -668,6 +788,18 @@ def main():
             draw_orfs([(row, fid) for row, ids in rows.items() for fid in ids],
                       colors[name])
 
+    # Drawn last, over the ORFs, so that a prediction cannot hide the evidence
+    on_top = [t for t in args.draw_on_top.split(",") if t]
+    for t in on_top:
+        if t not in type_lengths:
+            print(f"WARNING: --draw-on-top: no {t} annotations for this MSA",
+                  file=sys.stderr)
+    for row, (acc, seq) in enumerate(msa):
+        pos_to_col = mappings[row][0]
+        for t, start, end, _, _ in feats.get(acc, []):
+            if t in on_top and colors.get(t) is not None:
+                image[row, pos_to_col[start - 1:end]] = colors[t]
+
     image = image[:, keep]
     if reference is None:
         size = f"{image.shape[0]} sequences, {image.shape[1]} columns"
@@ -693,27 +825,23 @@ def main():
             pos_to_col, is_rc = mappings[row]
             aas[row], cds_strands[row] = translate_cds(acc_feats, seq, pos_to_col, is_rc)
         aas = aas[:, keep]
-        with_gaps, without_gaps = (
-            get_conservation(x, sorted(set(CODON_AAS)), 3 * WINDOW, MIN_CDS_FRACTION)
-            for x in (aas, np.where(aas == ord("-"), 0, aas)))
-        return (title, [(without_gaps, GRAPH2_COLOR), (with_gaps, color)],
-                get_cds_segments(cds_strands[:, keep]))
+        values = get_conservation(aas, sorted(set(CODON_AAS)), 3 * WINDOW,
+                                  MIN_CDS_FRACTION)
+        return (title, [(values, color)], get_cds_segments(cds_strands[:, keep]))
 
     graphs = [(f"Nucleotide conservation, window {WINDOW} nt",
                [(get_conservation(nts[:, keep], "ACGT", WINDOW, 0), GRAPH_COLOR)],
                [(0, image.shape[1] - 1, 0)])]
-    # The note on the light gray line goes on the first amino acid graph only
-    suffix = [f" amino acid conservation, window {WINDOW} codons "
-              "(light gray: gaps not counted)",
-              f" amino acid conservation, window {WINDOW} codons"]
+    suffix = f" amino acid conservation, window {WINDOW} codons"
     if orfs:
-        graphs += [conservation_graph(name + suffix[min(i, 1)], rows, colors[name])
-                   for i, (name, _, rows) in enumerate(orfs)]
+        graphs += [conservation_graph(name + suffix, rows, colors[name])
+                   for name, _, rows in orfs]
     elif "CDS" in types:
-        graphs.append(conservation_graph("CDS" + suffix[0], None))
+        graphs.append(conservation_graph("CDS" + suffix, None))
 
     pairing_bar = None
     pairing_lines = []
+    arms = None
     if args.rnafold:
         partners = get_consensus_partners(msa, read_rnafold(args.rnafold), keep,
                                           args.pairing_consensus_column_pct)
@@ -721,6 +849,11 @@ def main():
         arms = get_block_arms(series)
         pairing_bar = make_pairing_bar(arms, image.shape[1])
         pairing_lines = get_pairing_lines(arms)
+
+    if args.orf_tsv:
+        write_orf_tsv(args.orf_tsv, os.path.basename(args.msa), len(msa),
+                      "" if reference is None else msa[reference][0], orfs, orf_stats,
+                      nts, arms, int(keep.sum()))
 
     titles = [args.title] if args.title else []
     titles.append(f"{os.path.basename(args.msa)}: {size}")
@@ -742,6 +875,9 @@ def main():
         print(f"{name}\t{color}\t{n} ORFs in {len(rows)} sequences")
     if orfs:
         print(f"other ORF\t{'#%02x%02x%02x' % OTHER_ORF_COLOR}\t{len(other_orfs)} ORFs")
+    if n_whole:
+        print(f"whole-circle ORFs dropped\t.\t{n_whole} ORFs covering > "
+              f"{args.max_orf_circle_pct:g}% of their sequence")
     if args.rnafold:
         n_paired = sum(p is not None for _, p in partners)
         print(f"pairing: {len(partners)} columns with consensus, {n_paired} paired, "

@@ -1,0 +1,11 @@
+circuclust v2.0.323637a 2026-12-10 19:11, 32.6Gb RAM, 128 cores
+(C) Copyright 2020 Robert C. Edgar, all rights reserved.
+https://drive5.com
+00:00 36Mb    0.0998% Reading dez_denovo/dez.nr97.fa00:00 47Mb    100.0% Reading dez_denovo/dez.nr97.fa 
+00:00 47Mb    0.0998% Reading dez_denovo/dez.nr97.fa00:00 57Mb    100.0% Reading dez_denovo/dez.nr97.fa 
+                                                   
+Nucleotide sequences
+00:00 26Mb    0.00914% Indexing db00:01 91Mb      0.4% Indexing db  00:01 104Mb   100.0% Indexing db
+00:01 104Mb   0.00914% Searching, 0 queries with hits (0.0%)00:06 6.4Gb     9.4% Searching, 1024 queries with hits (100.0%)00:19 6.4Gb    18.7% Searching, 2048 queries with hits (100.0%)00:29 6.4Gb    28.1% Searching, 3072 queries with hits (100.0%)00:47 6.4Gb    37.4% Searching, 4096 queries with hits (100.0%)01:09 6.4Gb    46.8% Searching, 5120 queries with hits (100.0%)01:21 6.4Gb    56.1% Searching, 6144 queries with hits (100.0%)01:30 6.4Gb    65.5% Searching, 7168 queries with hits (100.0%)01:39 6.4Gb    74.9% Searching, 8192 queries with hits (100.0%)01:49 6.4Gb    84.2% Searching, 9216 queries with hits (100.0%)01:54 6.4Gb    93.6% Searching, 10240 queries with hits (100.0%)01:56 6.4Gb   100.0% Searching, 10944 queries with hits (100.0%)
+10944 queries, 10944 with hits, 56484 hits                      
+Alignments: 1805321 banded (37 narrow-band rejects trusted), 117475 full DP, 0 rejected by k-mer seed, 64015749 by HSP filter

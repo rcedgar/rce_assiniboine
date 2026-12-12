@@ -1,0 +1,60 @@
+17784 windows with a Z-score
+
+=== mean z_best by family of the covered ribozyme
+family                 windows   mean z   median  frac z<-3
+hhr_all_270322            3920    -1.26    -1.06       0.07
+hairpin-meta                86    -2.10    -1.96       0.26
+new_vs5                     79    -4.06    -4.01       0.70
+twister-P1                  31    -2.06    -1.51       0.26
+(off target)             13668    -0.97    -0.71       0.07
+
+=== per locus, best z_best of any window covering it
+family                  loci    mean  median   z<-3   z<-4   z<-5
+hhr_all_270322           254   -3.37   -2.84    113     58     37
+new_vs5                   16   -5.60   -5.54     15     13     10
+hairpin-meta               6   -3.69   -3.52      4      2      1
+twister-P1                 3   -6.66   -7.23      3      3      2
+
+=== operating curve (280 loci: 255 hammerhead, 25 rare)
+  z cut  windows   keep%  col_prec  sens_all  sens_hh  sens_rare
+   -1.0     7705    89.5     0.192     0.964    0.965      0.960
+   -1.5     5186    83.9     0.197     0.932    0.929      0.960
+   -2.0     3327    74.8     0.200     0.829    0.816      0.960
+   -2.5     2095    63.4     0.187     0.643    0.620      0.880
+   -3.0     1332    52.1     0.178     0.482    0.443      0.880
+   -3.5      898    42.0     0.167     0.350    0.306      0.800
+   -4.0      576    31.0     0.177     0.275    0.227      0.760
+   -4.5      385    22.5     0.196     0.218    0.176      0.640
+   -5.0      252    16.4     0.225     0.186    0.149      0.560
+   -6.0      106     9.5     0.233     0.125    0.110      0.280
+   -7.0       44     4.6     0.294     0.075    0.063      0.200
+
+baseline: ribozyme columns are 17.5% of all columns
+
+=== the 25 rare-family loci individually
+locus         family           width  best z
+c3_L6         new_vs5            189   -9.87
+c3_L7         new_vs5              9   -9.87
+c107_L232     new_vs5            206   -9.03
+c83_L181      twister-P1          62   -8.21
+c83_L180      twister-P1          72   -7.23
+c115_L253     new_vs5            152   -6.97
+c3_L9         new_vs5             84   -6.02
+c25_L56       hairpin-meta        95   -5.96
+c115_L251     new_vs5             63   -5.76
+c115_L252     new_vs5            302   -5.76
+c79_L171      new_vs5            152   -5.62
+c3_L8         new_vs5             91   -5.47
+c107_L233     new_vs5             81   -5.08
+c107_L234     new_vs5            147   -4.54
+c15_L33       twister-P1          78   -4.53
+c125_L275     new_vs5            193   -4.53
+c15_L34       hairpin-meta        95   -4.25
+c115_L250     new_vs5             11   -4.15
+c91_L198      hairpin-meta       277   -3.62
+c79_L172      new_vs5            329   -3.59
+c79_L173      new_vs5             44   -3.46
+c25_L57       hairpin-meta        67   -3.43
+c25_L55       hairpin-meta        29   -2.47
+c127_L278     hairpin-meta        85   -2.42
+c107_L235     new_vs5              2    0.15

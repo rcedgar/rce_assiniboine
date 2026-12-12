@@ -1,0 +1,27 @@
+nr97: 10944 sequences
+
+real	0m0.080s
+user	0m0.137s
+sys	0m0.090s
+one-way warnings: 4
+warn_id warnings: 
+13 clusters from 107 superclusters, 138 members
+0 seqs, 0 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+10 seqs, 14 ORFs, 5 crossing the origin, 0 shorter than 0 codons
+11 seqs, 24 ORFs, 24 crossing the origin, 0 shorter than 0 codons
+0 seqs, 0 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+2 seqs, 2 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+9 seqs, 19 ORFs, 19 crossing the origin, 0 shorter than 0 codons
+0 seqs, 0 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+2 seqs, 2 ORFs, 0 crossing the origin, 0 shorter than 0 codons
+9 seqs, 18 ORFs, 18 crossing the origin, 0 shorter than 0 codons
+8 seqs, 32 ORFs, 16 crossing the origin, 0 shorter than 0 codons
+9 seqs, 17 ORFs, 4 crossing the origin, 0 shorter than 0 codons
+12 seqs, 24 ORFs, 14 crossing the origin, 0 shorter than 0 codons
+16 seqs, 41 ORFs, 20 crossing the origin, 0 shorter than 0 codons
+
+real	0m6.651s
+user	2m43.953s
+sys	0m3.421s
+13 clusters, 17 consensus ORFs, 5 candidates
+13 centers, 126 neighbours, 1 (0.8%) in a different supercluster, 1 clusters (7.7%) affected

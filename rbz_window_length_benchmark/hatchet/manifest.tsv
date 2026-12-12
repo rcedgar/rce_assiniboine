@@ -1,0 +1,14 @@
+family	model	window	offset	cons_cols	pairs_in	pairs_kept	kept_frac
+hatchet	full	155	0	155	31	31	1.000
+hatchet	w050_o000	50	0	50	17	13	0.765
+hatchet	w050_o025	50	25	50	24	5	0.208
+hatchet	w050_o050	50	50	50	14	0	0.000
+hatchet	w050_o075	50	75	50	5	0	0.000
+hatchet	w050_o100	50	100	50	13	0	0.000
+hatchet	w075_o000	75	0	75	31	13	0.419
+hatchet	w075_o025	75	25	75	24	5	0.208
+hatchet	w075_o050	75	50	75	14	5	0.357
+hatchet	w075_o075	75	75	75	13	0	0.000
+hatchet	w100_o000	100	0	100	31	13	0.419
+hatchet	w100_o025	100	25	100	24	10	0.417
+hatchet	w100_o050	100	50	100	14	13	0.929

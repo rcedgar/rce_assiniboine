@@ -1,0 +1,2 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster38.afa	16	SRR8959259;NODE_1230_length_1114_cov_132.845204	ORF - 531-595, 308 codons, 25%, 3 stops	-	531	595	308	25.0	3	0.0585	8.7e-07	2.87e+07		0	no	65	no

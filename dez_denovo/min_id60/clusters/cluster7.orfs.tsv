@@ -1,0 +1,3 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster7.afa	35	ERR3661019;NODE_14495_length_1077_cov_5.422311	ORF - 678-94, 195 codons, 80%, 10 stops	-	678	94	195	80.0	10	0.0621	0.00037	2.16e+05		0	no	65	no
+cluster7.afa	35	ERR3661019;NODE_14495_length_1077_cov_5.422311	ORF + 830-53, 75 codons, 77%, 4 stops	+	830	53	75	77.1	4	0.0610	0.89	86.7		0	no	0	no

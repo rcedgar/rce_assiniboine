@@ -201,6 +201,11 @@ def main():
                 conservation=np.mean(cons), paired_pct=100 * paired / args.window,
                 complementarity=100 * np.mean(pair_ok) * paired / args.window,
                 free_energy=free, covariation=covar, structure=ss))
+        if not rows:
+            sys.exit(f"no window of {args.window} nt has {args.min_paired_pct:g}% "
+                     "of its positions consensus paired: this MSA has too little "
+                     "consensus pairing for the window grid, try a lower "
+                     "--pairing-consensus-column-pct or --min-paired-pct")
         with open(table, "w") as f:
             f.write("\t".join(rows[0]) + "\n")
             for r in rows:

@@ -1,0 +1,5 @@
+family	model	window	offset	cons_cols	pairs_in	pairs_kept	kept_frac
+hairpin1_meta	full	87	0	87	171	171	1.000
+hairpin1_meta	w050_o000	50	0	50	135	130	0.963
+hairpin1_meta	w050_o025	50	25	50	83	36	0.434
+hairpin1_meta	w075_o000	75	0	75	171	166	0.971

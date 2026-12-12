@@ -1,0 +1,2 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster20.afa	19	SRR6253256;NODE_27308_length_676_cov_57.374793	ORF - 185-95, 149 codons, 32%	-	185	95	149	31.6	1	0.0459	0.0918	344		0	no	96	no

@@ -1,0 +1,23 @@
+real: 2000 circles
+shuffled: 10000 circles
+../dez_denovo/min_id60/rbz_shuffle/shuffled_doubled.fa: 10000 sequences, doubled
+
+real	0m11.571s
+user	0m44.058s
+sys	0m9.698s
+=== real: 2000 circles, 3887 hits kept (E <= 0.001)
+  circles with any hit      1982   99.10%
+  circles with BOTH         1848   92.40%
+  circles with one only      134    6.70%
+  CM                        circles  both strands
+  hhr_all_270322               1818          1693
+  new_vs5                        83            72
+  hairpin-meta                   72            30
+  twister-P1                     49            13
+  fusarihhr1_NCBI_2_10            5             0
+  twister-P3                      1             0
+
+=== shuffled (dinucleotide): 10000 circles, 0 hits kept (E <= 0.001)
+  circles with any hit         0    0.00%
+  circles with BOTH            0    0.00%
+  circles with one only        0    0.00%

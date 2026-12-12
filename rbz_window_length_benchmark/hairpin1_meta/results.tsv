@@ -1,0 +1,5 @@
+family	model	window	offset	pairs_in	pairs_kept	kept_frac	n_test	cm_found	cm_recall	cm_bits	hmm_found	hmm_recall	hmm_bits
+hairpin1_meta	full	87	0	171	171	1.000	42	42	1.000	63.9	41	0.976	40.5
+hairpin1_meta	w050_o000	50	0	135	130	0.963	42	23	0.548	37.4	1	0.024	10.1
+hairpin1_meta	w050_o025	50	25	83	36	0.434	42	42	1.000	41.8	33	0.786	22.6
+hairpin1_meta	w075_o000	75	0	171	166	0.971	42	42	1.000	54.4	34	0.810	25.7
