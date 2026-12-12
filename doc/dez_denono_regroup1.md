@@ -177,6 +177,16 @@ the rare-family result slides from p = 0.005 to p = 0.070. Past k = 8 it stops
 being evidence at all: three statistics unioned at k = 6 reach 0.925 recall with
 rare coverage **below** its own null.
 
+**Superseded in part: a fixed k is the wrong knob.** `doc/rbz_background_null.md`
+calibrates the window score against an external ROD background and finds that
+allocating per cluster with a budget set by that score, `mod_z <= -2` with the
+count clamped to 1 to 8, reaches excess +0.482 against +0.430 for top 4, at
+4.7% false positives. It has no fitted operating point, where any fixed k was
+chosen against the same 280 loci used to score it. Per-cluster allocation
+survives; the fixed budget does not. The k discussion below still describes what
+the code does today, and the fixed budget keeps one advantage, rare-family
+excess of +0.224 against +0.162.
+
 **k = 3 is probably the better default and the code still says 4.** At k = 3 the
 rare-family excess is its highest anywhere (+0.358 against +0.277), false
 positives are lower (12.0% against 12.6%) and rare coverage is identical at

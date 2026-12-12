@@ -1,0 +1,4 @@
+feature	auc_tp_vs_fp	auc_rare_vs_fp	median_tp	median_fp
+structure	0.6712	0.6929	0.4925	-0.0600
+recurrence	0.6573	0.6792	1.1725	-0.0341
+rbzness	0.7174	0.7348	0.9789	-0.0192

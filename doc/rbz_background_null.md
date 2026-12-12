@@ -1,14 +1,26 @@
-# A background null does not replace per-cluster selection
+# A background-calibrated score matches the hand-tuned rule, and a hybrid beats it
 
-Negative result, 2026-12-12. Scripts: `py/rbz_background_modz.py`,
+Positive result, 2026-12-12. Scripts: `py/rbz_background_modz.py`,
 `bash/dez_rbz_background_derep_build.bash`, `py/rbz_background_derep.py`,
 `py/rbz_background_select.py`, `py/rbz_build_doubled_db.py`.
 
-Round 1 takes the best 4 windows of every cluster. That looks over-tuned, since
-4 encodes a property of this dataset, so we built an external background from
-ROD circles to calibrate a score and threshold on it instead. The threshold
-loses. Taking 4 per cluster beats it at every comparable operating point, and
-beats it badly on the rare families. Calibration was never the weak part.
+Round 1 takes the best 4 windows of every cluster. That is over-tuned: 4 was
+chosen by sweeping k against the same 280 loci used to score it, and it cannot
+even be stated on new data, because it encodes an unknown number of loci per
+cluster. So we built an external background from ROD circles, calibrated a score
+on it, and thresholded on that instead.
+
+The calibrated threshold matches the hand-tuned rule. At `mod_z <= -2.5` its
+excess over chance is +0.430, the same as top 4 per cluster, and it is the only
+one of the two that transfers to a new dataset. Allocating per cluster with a
+budget chosen by the score does better than either, excess +0.482 at 4.7% false
+positives.
+
+An earlier version of this document drew the opposite conclusion, that the
+threshold was dominated. That was a mistake of method: it compared raw recall at
+unequal coverage. A global cutoff buys coverage and coverage recovers loci for
+free, so the comparison has to be made against a chance baseline with the same
+interval widths and per-cluster counts. Once it is, the threshold ties.
 
 ## Why not a p-value
 
@@ -75,31 +87,42 @@ is what broke the first attempt, and 1,168 candidates is workable supply.
 own 1,941 sequences so the cross-cluster ratio is measured in a universe the
 size of dez's.
 
-| rule | windows | preds | med width | cov% | recall | rare | FP% |
-|---|---|---|---|---|---|---|---|
-| mod_z <= -1 | 3626 | 245 | 228 | 60.3 | 0.914 | 0.600 | 14.3 |
-| mod_z <= -2 | 2337 | 223 | 189 | 45.8 | 0.825 | 0.320 | 9.4 |
-| mod_z <= -3 | 1718 | 202 | 156 | 36.8 | 0.754 | 0.200 | 5.4 |
-| mod_z <= -4 | 1325 | 170 | 154 | 29.0 | 0.646 | 0.080 | 4.7 |
-| **top 4 per cluster** | 516 | 185 | 91 | 20.3 | 0.650 | **0.480** | **3.2** |
-| z<=-2, k 1-8 per cluster | 925 | 211 | 116 | 28.0 | **0.768** | 0.400 | 4.7 |
-| z<=-2.5, k 2-6 per cluster | 691 | 205 | 101 | 23.2 | 0.718 | 0.400 | 4.4 |
+Chance is the geometry-matched permutation null used throughout this project:
+the same interval widths and the same number of intervals per cluster, placed at
+random within their clusters. It is the only fair yardstick here, because a
+wider or more numerous set of intervals recovers loci without knowing anything.
 
-Coverage is the column that makes this readable. A global cutoff at -1 recovers
-0.914 of loci only because it covers 60% of all alignment columns in intervals
-of median width 228. At 29% coverage it gets 0.646 recall and 0.080 rare, worse
-than top 4 at 20.3%.
+| rule | preds | med width | cov% | recall | chance | excess | rare | rchance | rexc | FP% |
+|---|---|---|---|---|---|---|---|---|---|---|
+| mod_z <= -1 | 244 | 234 | 60.7 | 0.907 | 0.535 | +0.372 | 0.560 | 0.353 | +0.207 | 15.6 |
+| mod_z <= -2 | 223 | 189 | 45.8 | 0.825 | 0.410 | +0.415 | 0.320 | 0.201 | +0.119 | 9.4 |
+| mod_z <= -2.5 | 219 | 167 | 41.1 | 0.800 | 0.370 | **+0.430** | 0.280 | 0.137 | +0.143 | 8.2 |
+| mod_z <= -3 | 202 | 156 | 36.8 | 0.754 | 0.334 | +0.420 | 0.200 | 0.107 | +0.093 | 5.4 |
+| mod_z <= -4 | 170 | 154 | 29.0 | 0.646 | 0.266 | +0.380 | 0.080 | 0.024 | +0.056 | 4.7 |
+| top 4 per cluster | 185 | 91 | 20.3 | 0.650 | 0.220 | **+0.430** | 0.480 | 0.256 | **+0.224** | 3.2 |
+| **z<=-2, k 1-8 per cluster** | 211 | 116 | 28.0 | 0.768 | 0.286 | **+0.482** | 0.400 | 0.238 | +0.162 | 4.7 |
+| z<=-2.5, k 2-6 per cluster | 205 | 101 | 23.2 | 0.718 | 0.244 | +0.474 | 0.400 | 0.242 | +0.158 | 4.4 |
 
-So the thing that generalises is **allocating a budget per cluster**, not the
-threshold. A rare family lives in one or two clusters, and any rule that can
-skip a cluster can skip the whole family. A global cutoff spends its budget
-wherever scores run high and does exactly that.
+Every rule beats chance at p = 0.005. Three readings follow.
 
-A fixed budget also beats a score-driven one on rare families, 0.480 against
-0.400, for a pointed reason: the score is itself biased against those clusters,
-so letting it choose the budget takes windows from the families we most want.
-The adaptive version does buy overall recall, 0.768 against 0.650, if that is
-the trade wanted.
+The calibrated threshold ties the hand-tuned rule on overall recall, +0.430 at
+`mod_z <= -2.5` against +0.430 for top 4. Since the threshold was calibrated on
+ROD circles that never saw a dez locus, while k was chosen against these very
+loci, the tie favours the threshold: one of them is a transferable claim about
+sequences and the other is not.
+
+The best rule keeps per-cluster allocation but lets the score set the budget.
+`z <= -2` with the count clamped to 1 to 8 gives excess +0.482 at 4.7% false
+positives. It has no fitted operating point; the clamp is a guard rail rather
+than a tuned constant, so it generalises in a way k = 4 cannot, and it still
+beats k = 4 here.
+
+The fixed budget keeps one advantage, rare-family excess, +0.224 against +0.162
+for the hybrid and +0.207 for the threshold at its most permissive. A rare
+family lives in one or two clusters, so a rule that can skip a cluster can skip
+the family, and the score is itself weaker on exactly those clusters. That is
+one column, and the hybrid allocates per cluster anyway. It is a reason to clamp
+the budget from below, not a reason to fix it.
 
 ## What the background is still wrong about
 

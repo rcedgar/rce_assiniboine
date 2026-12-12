@@ -37,6 +37,7 @@ import argparse
 import csv
 import glob
 import os
+import random
 import statistics
 from collections import defaultdict
 
@@ -52,6 +53,9 @@ def parse_args():
     p.add_argument("--cuts", default="-1.0,-1.5,-2.0,-2.5,-3.0,-4.0")
     p.add_argument("--k", type=int, default=4, help="top-k baseline")
     p.add_argument("--merge-gap", type=int, default=15)
+    p.add_argument("--perms", type=int, default=200,
+                   help="geometry-matched permutations for the chance baseline")
+    p.add_argument("--seed", type=int, default=31)
     p.add_argument("--out", default="dez_window_grid/background_modz.tsv")
     return p.parse_args()
 
@@ -193,7 +197,34 @@ def main():
         cov = sum(len(v) for v in cols.values()) / max(1, all_cols)
         return (npred, len(byc), found / n_loci, rare / max(1, n_rare),
                 fp / max(1, tp + fp), len(sel),
-                statistics.median(widths) if widths else 0, cov)
+                statistics.median(widths) if widths else 0, cov,
+                [(cn, hi - lo + 1) for cn, lo, hi in
+                 [(c, a2, b2) for c, ivs in
+                  ((cn, merge([(dez[m]["col_lo"], dez[m]["col_hi"])
+                               for m in ms])) for cn, ms in byc.items())
+                  for a2, b2 in ivs]])
+
+    def chance(shape, reps, rng):
+        """recall and rare recall when intervals of the same widths and
+        per-cluster counts are placed at random within their clusters. Coverage
+        alone recovers loci, so this is what any rule has to beat."""
+        R, RR = [], []
+        for _ in range(reps):
+            cols = defaultdict(set)
+            for cn, w in shape:
+                top = max(1, span_tot[cn] - w)
+                a2 = rng.randrange(top)
+                cols[cn].update(range(a2, a2 + w))
+            f = r = 0
+            for l in loci:
+                sp2 = set(range(int(l["col_lo"]), int(l["col_hi"]) + 1))
+                if len(sp2 & cols[l["cluster"]]) >= 0.5 * len(sp2):
+                    f += 1
+                    if (l["cms"].split(",")[0] if l["cms"] else "") in RARE:
+                        r += 1
+            R.append(f / n_loci)
+            RR.append(r / max(1, n_rare))
+        return R, RR
 
     rows = []
     for drop_dirty, label in ((False, "all background windows"),
@@ -228,54 +259,53 @@ def main():
         dz = {m: z for m, v in dez.items() if (z := modz(v)) is not None}
         bz = sorted(z for v in pool if (z := modz(v)) is not None)
 
+        rng = random.Random(args.seed)
         print(f"\nnull = {label}")
-        print(f"{'cutoff':<14}{'wins':>7}{'preds':>7}{'medw':>6}{'cov%':>7}"
-              f"{'recall':>8}{'rare':>7}{'FP%':>7}{'bg%':>7}")
+        print(f"{'rule':<16}{'preds':>6}{'medw':>6}{'cov%':>7}{'recall':>8}"
+              f"{'chance':>8}{'excess':>8}{'p':>7}{'rare':>7}{'rchance':>8}"
+              f"{'rexc':>7}{'FP%':>7}")
+
+        def report(lab2, sel, key):
+            n, nc, rc, rr, fp, nw, mw, cov, shape = evaluate(sel)
+            R, RR = chance(shape, args.perms, rng)
+            mu, mur = statistics.fmean(R), statistics.fmean(RR)
+            ge = sum(1 for x in R if x >= rc)
+            pv = (ge + 1) / (args.perms + 1)
+            print(f"{lab2:<16}{n:>6}{mw:>6.0f}{100 * cov:>7.1f}{rc:>8.3f}"
+                  f"{mu:>8.3f}{rc - mu:>+8.3f}{pv:>7.3f}{rr:>7.3f}{mur:>8.3f}"
+                  f"{rr - mur:>+7.3f}{100 * fp:>7.1f}")
+            rows.append((label, key, n, nc, rc, mu, rc - mu, pv, rr, mur,
+                         rr - mur, fp))
+
         for cut in [float(x) for x in args.cuts.split(",")]:
             sel = [m for m, z in dz.items() if z <= cut]
-            n, nc, rc, rr, fp, nw, mw, cov = evaluate(sel)
-            nb = sum(1 for z in bz if z <= cut)
-            bgp = 100.0 * nb / max(1, len(bz))
-            print(f"{'mod_z <= ' + f'{cut:g}':<14}{nw:>7}{n:>7}{mw:>6.0f}"
-                  f"{100 * cov:>7.1f}{rc:>8.3f}{rr:>7.3f}{100 * fp:>7.1f}"
-                  f"{bgp:>7.2f}")
-            rows.append((label, f"mod_z<={cut:g}", n, nc, rc, rr, fp, bgp))
+            report(f"mod_z <= {cut:g}", sel, f"mod_z<={cut:g}")
+
         byc = defaultdict(list)
         for m in dz:
             byc[dez[m]["cluster"]].append(m)
         sel = [m for cn in byc
                for m in sorted(byc[cn], key=lambda x: dz[x])[:args.k]]
-        n, nc, rc, rr, fp, nw, mw, cov = evaluate(sel)
-        print(f"{'top ' + str(args.k) + '/cluster':<14}{nw:>7}{n:>7}{mw:>6.0f}"
-              f"{100 * cov:>7.1f}{rc:>8.3f}{rr:>7.3f}{100 * fp:>7.1f}{'-':>7}")
-        rows.append((label, f"top{args.k}", n, nc, rc, rr, fp, float("nan")))
+        report(f"top {args.k}/cluster", sel, f"top{args.k}")
 
         # Per-cluster allocation with a budget set by the score rather than
-        # fixed. A global cutoff starves the clusters holding rare families,
-        # because it spends everything where scores run high; a fixed k cannot
-        # say "this cluster has five" or "this one has none". Clamping the count
-        # of windows under a cutoff keeps the allocation per cluster while
-        # letting the data choose the number.
-        for cut, lo, hi in ((-2.0, 1, 8), (-2.5, 1, 6), (-3.0, 1, 8),
-                            (-2.5, 2, 6)):
+        # fixed, so the number is chosen by the data instead of by us.
+        for cut, lo, hi in ((-2.0, 1, 8), (-2.5, 1, 6), (-2.5, 2, 6)):
             sel = []
             for cn, ms in byc.items():
                 ranked = sorted(ms, key=lambda x: dz[x])
-                k = sum(1 for m in ranked if dz[m] <= cut)
-                k = max(lo, min(hi, k))
+                k = max(lo, min(hi, sum(1 for m in ranked if dz[m] <= cut)))
                 sel += ranked[:k]
-            n, nc, rc, rr, fp, nw, mw, cov = evaluate(sel)
-            lab2 = f"z<={cut:g} k{lo}-{hi}"
-            print(f"{lab2:<14}{nw:>7}{n:>7}{mw:>6.0f}{100 * cov:>7.1f}"
-                  f"{rc:>8.3f}{rr:>7.3f}{100 * fp:>7.1f}{'-':>7}")
-            rows.append((label, lab2, n, nc, rc, rr, fp, float("nan")))
+            report(f"z<={cut:g} k{lo}-{hi}", sel, f"z<={cut:g}_k{lo}-{hi}")
 
     with open(args.out, "w") as fh:
-        print("background\trule\tpredictions\tclusters\trecall\trare_recall"
-              "\tfpr\tbg_pct", file=fh)
-        for lab, rule, n, nc, rc, rr, fp, bgp in rows:
-            print(f"{lab}\t{rule}\t{n}\t{nc}\t{rc:.4f}\t{rr:.4f}\t{fp:.4f}"
-                  f"\t{bgp:.3f}", file=fh)
+        print("background\trule\tpredictions\tclusters\trecall\tchance"
+              "\texcess\tp\trare_recall\trare_chance\trare_excess\tfpr",
+              file=fh)
+        for (lab, rule, n, nc, rc, mu, ex, pv, rr, mur, rex, fp) in rows:
+            print(f"{lab}\t{rule}\t{n}\t{nc}\t{rc:.4f}\t{mu:.4f}\t{ex:+.4f}"
+                  f"\t{pv:.4f}\t{rr:.4f}\t{mur:.4f}\t{rex:+.4f}\t{fp:.4f}",
+                  file=fh)
     print(f"\nwrote {args.out}")
 
 
