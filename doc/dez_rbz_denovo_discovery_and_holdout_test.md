@@ -61,10 +61,10 @@ Each window becomes a profile HMM (`hmmbuild --dna`) and is searched with
 that matches spanning the arbitrary start point are still found
 (`bash/dez_window_grid.bash`). Hits to the window's own family are discarded. A
 window that finds relatives in other families, when its neighbours do not, is
-likely something conserved and functional. nhmmer is used rather than Infernal
-`cmsearch` because it needs no calibration: calibrating 17,784 covariance models
+likely something conserved and functional. `nhmmer` is used rather than `cmsearch`
+because it needs no calibration: calibrating 17,784 covariance models
 would take 250+ hours. It does not pay to run faster calibration with smaller `-L`
-option because this make `cmsearch` much slower (reasons not fully understood).
+option because this makes `cmsearch` much slower (reasons not fully understood).
 
 We then take the four highest-scoring windows in each family and merge any that
 overlap (`py/rbz_round1_predict.py`), giving **206 predicted locations**, median
@@ -141,22 +141,6 @@ cross-family search removed entirely, matches or beats both scores together on
 three of the four families. The cross-family search mainly buys precision (2%
 wrong predictions instead of 26%) rather than finding more sites. We may demote
 it from half the ranking to a confidence flag.
-
-## What this does and does not establish
-
-**Established:** the method locates ribozymes with no prior knowledge of them,
-and keeps doing so for families made artificially solitary, so it is not simply
-recognising what is already abundant.
-
-**Not established:** that it has found anything new. It produced 21 predictions
-matching no known ribozyme, but all 21 sit at the rod tips, where the scores are
-known to be unreliable, and only one has independent support (cluster 100, cols
-35–84, which resembles 10 other families). We would not claim any of them yet. It
-is also quite possible there is simply little left to find in this dataset: all
-280 known sites fall into four families.
-
-Next step is a structural check on those 21 — does each look like a compact
-catalytic unit, or just a continuation of the rod?
 
 ## Scripts
 

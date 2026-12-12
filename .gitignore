@@ -60,3 +60,5 @@ uclust_denovo/rbz.done
 uclust_denovo/*.log
 uclust_window_grid/*.log
 dez_cluster_quality/*.log
+
+dez_window_grid/refine/
