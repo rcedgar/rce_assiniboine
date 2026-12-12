@@ -38,3 +38,7 @@ rbz_window_length_benchmark/*/*.sto
 rbz_window_length_benchmark/*/*.fa
 rbz_window_length_benchmark/*/*.log
 dez_rbz_window_test/
+dez_window_grid/*.ali
+dez_window_grid/*.rc.sto
+dez_window_grid/fp_check/*.fa
+dez_window_grid/fp_check/*.tbl

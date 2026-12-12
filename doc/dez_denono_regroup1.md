@@ -14,17 +14,99 @@ summary; consult the rest when a number needs checking.
 
 ## Bottom line
 
-**Round 1 works and meets the target.** Scored on 280 known ribozyme loci across
-129 clusters, with the known CMs used only to score and never to select:
+**Round 1 is validated as a detector. Its novel candidates are weak. 2026-12-11 evening.**
 
-| | target | achieved |
+An earlier version of this summary claimed 91.4% sensitivity at 29.7% false
+positives. Withdrawn: a permutation null that keeps the geometry and scrambles
+only which windows are picked reached 90.8% at the same operating point
+(p = 0.33). At 25% of windows flagged, the merged predictions covered 77% of all
+columns, so everything was hit whatever the ranking said. **Raw sensitivity on
+this dataset is not evidence**; every number below is an excess over a
+geometry-matched null, and a locus counts as found only when half its columns are
+covered.
+
+The design, `bash/dez_rbz_candidates.bash`: rank each cluster's windows by the
+mean of two ranks, take the top 4 per cluster, merge.
+
+| | result | excess over null | p |
+|---|---|---|---|
+| loci recovered, all 280 | **65.4%** | **+0.267** | 0.003 |
+| hammerhead, 255 | 65.6% | +0.263 | - |
+| **rare families, 25** | **64.0%** | **+0.279** | **0.003** |
+| false positives | **12.6%** | null 52% | - |
+
+**206 predictions, median width 91 columns** against a ~65-column ribozyme, in
+all 129 clusters. 87.4% of predictions hit a known locus. Of the 26 that do not,
+**5 are sub-threshold hits to a known CM**, one at E = 1e-06, so the ground truth
+is incomplete and true precision is 89.8%.
+
+Lower sensitivity than the 90% target, far better than the 75% false-positive
+allowance, and this time real.
+
+### But the 21 novel candidates are probably mostly artifacts
+
+**All 21 sit at end_dist < 0.6, near a rod end**, where known ribozymes are
+depleted (6.5% of rod-end windows are on target against 44.1% at the equator) and
+where self-pairing inflates the very consensus-pair count that selected them.
+Only one candidate has two independent lines of evidence: **c100 cols 35-84,
+end_dist 0.59, hitting 10 other clusters**. Start there, expect little from the
+rest, and see `dez_window_grid/candidates.txt`.
+
+So the honest position is: **the pipeline detects ribozyme-like loci well, and has
+not yet produced a convincing novel one.** Those are separate claims and only the
+first is established.
+
+### The tradeoff behind that
+
+Residualising on end_dist as well as self-paired fraction is what lifts
+rare-family excess from +0.185 to +0.279 (p 0.030 to 0.003), because the rare
+new_vs5 clusters are the ones whose circles are **not** rod-partnered and sit at a
+median end_dist of 0.574 against hammerhead's 0.956. Removing the positional
+penalty finds them. But it also stops penalising rod-end windows in general, which
+is why every unexplained prediction is now a rod-end region.
+
+**Filtering on end_dist instead of residualising destroys the signal**: a
+cutoff at 0.5 drops rare excess to +0.025 (p = 0.48) and at 0.7 to -0.015. The
+rare loci are on the wrong side of any cutoff. Remove the bias, keep the windows.
+
+If the goal shifts from recovering known rare families to proposing novel ones,
+drop end_dist from the residualisation: rare excess falls to +0.185 but candidates
+are no longer confined to rod ends.
+
+## The two signals, and the one that was missing
+
+| statistic | finds rare families? | precision |
 |---|---|---|
-| sensitivity | 90% | **91.4%** |
-| false positives | 75% acceptable | **29.7%** |
-| family bias | - | none: rare families 96%, hammerhead 91% |
+| `n_pairs`, RNAalifold consensus pairs | **yes, +0.206 excess, p = 0.027** | moderate |
+| `outlier`, cross-cluster ratio | no, +0.033, p = 0.45 | **excellent, 1.7% FP** |
+| MFE Z-score, de-confounded | no, +0.02 | poor |
+| RNAalifold covariance | **no, worse than null** | poor |
 
-259 discrete predictions, median width 195 alignment columns. No new idea is
-needed to get here; what remains is refinement.
+The new ingredient is **`n_pairs`: how many consensus base pairs RNAalifold finds
+in the window's own alignment**, i.e. do the cluster's sequences agree on a
+structure at all. It is the first statistic that beats chance on rare families,
+and it needs no relatives outside the cluster, which is exactly what a family
+confined to one or two clusters requires. On-target windows average 15.6
+consensus pairs against 6.2.
+
+**Covariation does not work**, which was the obvious thing to try: at 60% identity
+there are too few substitutions, and RNAalifold's covariance term scores *worse*
+than the null. Agreement on a structure is informative; compensating
+substitutions supporting it are not detectable here.
+
+**Selection must be per cluster, not by a global threshold.** A global threshold
+concentrates picks in whichever clusters score well and loses coverage elsewhere.
+Per-cluster selection is what rescues cross-cluster's rare-family coverage, from
+0.00 to 0.44.
+
+## The trap to keep checking for
+
+Every statistic can be pushed past 90% sensitivity by flagging more windows, and
+every time, the null catches up. Unioning three statistics at k=6 gives 92.5%
+sensitivity and rare-family coverage of 0.720 that is **worse than its own null**
+of 0.778. The tight designs are the real ones. Two metrics earlier in this
+session had the same fault, so the rule is: **a good first number is unverified
+until a null has been run** (`py/rbz_null_test.py`, `py/rbz_null_sweep.py`).
 
 ## How it works, in three steps
 
@@ -33,9 +115,15 @@ needed to get here; what remains is refinement.
    **129 clusters, 2,000 members**.
 2. **Window grid** (`bash/dez_window_grid.bash`). Every cluster alignment is
    tiled with **17,784 windows** at five widths, no pairing filter.
-3. **Score each window** by the unwound MFE Z-score
-   (`py/rbz_window_mfe_zscore.py`), stratified by window width and residualised
-   on the rod-end confound. Rank, threshold, merge into predictions.
+3. **Fold each window's alignment** with RNAalifold
+   (`py/rbz_window_alifold.py`) for the consensus base-pair count, and take the
+   cross-cluster ratio from the nhmmer search
+   (`bash/dez_window_grid.bash`).
+4. **Rank and select** (`py/rbz_round1_predict.py`). Residualise both statistics
+   on the rod-end confound within each window width, average their ranks, take
+   the top 4 windows **per cluster**, merge.
+5. **Validate** (`py/rbz_null_sweep.py`). Never report a number without the
+   permutation null beside it.
 
 ## The one subtlety that makes it work
 
@@ -51,19 +139,18 @@ window width, improves discrimination **three- to eighty-fold** and is what turn
 a useless statistic into a working one. Length normalisation does not help and
 makes things worse; stratify by width, do not divide.
 
-## Two signals, opposite failure modes
+## Superseded: an earlier reading of the two signals
 
-| | compression | hammerhead | rare families |
-|---|---|---|---|
-| cross-cluster abundance | strong, 100% precision in top 50 | 81% | **0-17%** |
-| de-confounded MFE Z | weak | 91% | **96%** |
+Kept to mark what changed. This table said the de-confounded MFE Z-score reached
+96% of rare families and closed the gap. It does not: measured against the
+permutation null it scores **below chance** on rare loci. The cross-cluster
+column was right about the blindness but understated the precision, which is
+1.7% false positives at per-cluster k=4. See the summary above for the corrected
+figures and `n_pairs` for the statistic that actually reaches rare families.
 
-The cross-cluster statistic asks whether a window has relatives elsewhere, so it
-**cannot** reach a family confined to one or two clusters, and novel means rare.
-Use it for high-precision seeds, not as a filter. The MFE Z-score is intrinsic to
-one window and has no such blind spot. The equator heuristic locates rod ends
-cheaply and accurately but carries the same bias as cross-cluster abundance
-(36% of rare loci), so it is for interpretation, never a gate.
+The equator heuristic locates rod ends cheaply and accurately, but as a selection
+rule it carries the same bias as cross-cluster abundance and goes *worse than
+null* beyond k=4, so it is for interpretation, never a gate.
 
 ## Settled, do not revisit
 
@@ -81,16 +168,43 @@ cheaply and accurately but carries the same bias as cross-cluster abundance
   nhmmer matches CMs at 51% identity and loses 36 points at 38%.
 - **Requiring both strands to fold well adds nothing** (z+ and z- are
   correlated), despite the ambisense architecture.
+- **RNAalifold covariation does not work** at 60% identity: too few
+  substitutions, and it scores worse than the permutation null. The consensus
+  base-pair *count* from the same program does work.
+- **Raw sensitivity is not evidence on this dataset.** Each cluster holds about
+  two loci, so wide intervals hit them by chance; always report excess over the
+  permutation null.
 
 ## Next, in order
 
-1. **Narrow the predictions.** 195 columns against a ~65-column ribozyme. This is
-   the designed round-2 boundary refinement and needs no new method.
-2. **Inspect the 77 false positives.** "Overlaps nothing the 15 known CMs found"
-   is also the definition of a novel ribozyme, so 29.7% is an upper bound on the
-   true error rate. This is where any discovery will be.
-3. **Understand why the FP rate is flat at ~30%** across every threshold before
-   trusting it.
+0. **DONE this evening**: the null framework, RNAalifold consensus pairs as a
+   rare-family signal, per-cluster selection, the two-covariate residualisation,
+   and a validated design at 65.4% sensitivity / 12.6% FP, rare families 64.0%,
+   all p = 0.003. The open problem has changed: it is no longer "can we detect
+   ribozymes without annotation" but **"can we tell a novel ribozyme from rod-end
+   structure"**, since all 21 candidates sit near rod ends. A structure-level
+   test on the candidates, rather than another ranking statistic, is the thing to
+   try next: fold the candidate region's consensus and ask whether it looks like
+   a compact catalytic motif or like a continuation of the rod duplex.
+1. **Every candidate statistic must be reported against the permutation null**
+   (`py/rbz_null_test.py`, `py/rbz_null_sweep.py`). Raw sensitivity on this
+   dataset is uninformative because each cluster holds about two loci and a wide
+   interval hits them by chance. The flat ~30% FP rate that looked suspicious was
+   the symptom.
+2. **Find a signal for rare families.** Still the central problem. Cross-cluster
+   abundance cannot reach them by construction, and the MFE Z-score does worse
+   than chance on them. The untried idea is **structure conservation within a
+   cluster**: the Z-score folds each sequence alone and averages, so it never asks
+   whether the cluster's members fold into the *same* structure. RNAalifold's
+   covariance term measures exactly that, and compensating substitutions among a
+   cluster's own members are the only intrinsic evidence a one-cluster family can
+   offer. See the section on it below.
+3. **Exploit the cross-cluster statistic for what it is**: 0.9% FP at cut 0.03.
+   That is a seed set good enough to bootstrap from, which is what it was always
+   meant for.
+4. **Inspect the false positives** at the tight cross-cluster cuts. At 0.9% there
+   is only about one, but at cut 0.05 there are six, and "overlaps nothing the 15
+   known CMs found" is also the definition of a novel ribozyme.
 
 ## Caveats on the headline
 
@@ -138,6 +252,19 @@ sizes 8-132, against 107 clusters and 1,250 members through the partition.
 `py/split_by_circuclust_clusters.py`, `py/collect_msa_clusters.py` and
 `py/check_supercluster_boundaries.py` belong to the old path and are now unused
 by `dez_denovo.bash`; `check_supercluster_boundaries.py` produced the 47% number.
+
+Tonight (2026-12-11 evening):
+
+- `py/rbz_window_alifold.py` — RNAalifold over all 17,784 window alignments on
+  both strands. The consensus base-pair count is the rare-family signal; the
+  covariance term from the same run is useless here.
+- `py/rbz_null_test.py`, `py/rbz_null_sweep.py` — the permutation nulls. Run
+  these before believing any new statistic.
+- `py/rbz_round1_predict.py` — the validated design, with the two-covariate
+  residualisation.
+- `py/rbz_candidates_report.py` — triaged candidate list, separating genuine
+  candidates from predictions that are sub-threshold hits to a known CM.
+- `bash/dez_rbz_candidates.bash` — runs the three steps end to end.
 
 ## ORFs: a dead end for this data
 

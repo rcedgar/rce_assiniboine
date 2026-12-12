@@ -1,0 +1,82 @@
+De novo ribozyme candidates from round 1
+==============================================================================
+
+Predicted by consensus-structure agreement (RNAalifold base-pair count over the
+cluster's own sequences) combined with cross-cluster support, selected per
+cluster, with no reference to any known ribozyme model. These overlap no known
+locus and have no hit to any of the 15 known CMs even at E <= 100, so they are
+not sub-threshold copies of what we already know.
+
+end_dist  0 = at a rod end, 1 = at the rod equator. Hammerhead loci sit at a
+          median of 0.956, so a low value is a reason for suspicion. But note
+          the rare new_vs5 clusters legitimately sit near 0.574, so this is for
+          judgement, never a cutoff: filtering on it destroys the rare-family
+          signal (excess +0.279 -> +0.025).
+xclust    how many other clusters this region's best window hits. 0 means the
+          candidate rests on structure agreement alone.
+ambi      hits other circles on both strands, the ambisense signature.
+bp+/bp-   consensus base pairs on each strand.
+
+  #  clust           cols  width  bp+  bp-  xclust  ambi  end_dist  nseq  best window
+  1    118    163-224         62   11   13       6     0      0.11     8  c118_w050_o0168
+  2    124    603-677         75   17    8       6     0      0.41     8  c124_w050_o0552
+  3    118    445-506         62   15   13       4     0      0.03     8  c118_w050_o0420
+  4    127    961-1085       125   23   21       0     0      0.08     8  c127_w075_o0912
+  5    116     95-171         77   26   22       2     0      0.03     8  c116_w075_o0095
+  6     58    203-302        100   27   25       6     0      0.01    12  c58_w100_o0200
+  7     73    331-542        212   66   60       0     0      0.02     9  c73_w200_o0300
+  8    114   1113-1212       100   33   34       0     0      0.02     8  c114_w100_o1100
+  9     63    199-312        114   26   24       6     0      0.01    10  c63_w100_o0175
+ 10     52     46-122         77   18   18       4     0      0.03    12  c52_w075_o0038
+ 11    125    540-618         79   24   19       0     0      0.18     5  c125_w075_o0513
+ 12    117      0-74          75   19   18       2     0      0.08    11  c117_w075_o0000
+ 13     84      0-103        104   25   21       3     0      0.03    12  c84_w100_o0000
+ 14      3      0-67          68   15   10       0     0      0.20    48  c3_w050_o0012
+ 15    100     35-84          50   12    2      10     0      0.59     8  c100_w050_o0024
+ 16     67     22-100         79   12   14       9     5      0.02    10  c67_w075_o0019
+ 17     13     58-110         53    8    6       5     0      0.08    25  c13_w050_o0036
+ 18     19      3-78          76    9    9       6     0      0.01    20  c19_w050_o0000
+ 19      9    232-329         98   15   10       6     0      0.01    31  c9_w075_o0190
+ 20      1    154-321        168   15    3       6     0      0.01   132  c1_w100_o0100
+ 21      2     74-189        116   13   16       6     2      0.03    52  c2_w075_o0057
+
+------------------------------------------------------------------------------
+21 candidates in 20 clusters.
+
+5 further unmatched regions DO hit a known CM loosely, so the
+ground truth is incomplete and they count as recoveries, not candidates:
+    c30_364_490        hhr_all_270322           E=1e-06
+    c128_50_169        Hammerhead_II            E=0.29
+    c58_496_545        mini_newhhr_FINAL        E=2.1
+    c22_400_449        DVR4                     E=4.6
+    c70_502_554        newhhr2_b                E=15
+
+Triage, by how many independent lines of evidence point at the region:
+
+  BEST: cross-cluster support AND a typical rod position: 1
+      c100      35-84     end_dist 0.59  12/2 bp  xclust 10  8 seqs
+
+  WORTH A LOOK: one of the two: 15
+      c118     163-224    end_dist 0.11  11/13 bp  xclust 6  8 seqs
+      c124     603-677    end_dist 0.41  17/8 bp  xclust 6  8 seqs
+      c118     445-506    end_dist 0.03  15/13 bp  xclust 4  8 seqs
+      c116      95-171    end_dist 0.03  26/22 bp  xclust 2  8 seqs
+      c58      203-302    end_dist 0.01  27/25 bp  xclust 6  12 seqs
+      c63      199-312    end_dist 0.01  26/24 bp  xclust 6  10 seqs
+      c52       46-122    end_dist 0.03  18/18 bp  xclust 4  12 seqs
+      c117       0-74     end_dist 0.08  19/18 bp  xclust 2  11 seqs
+      ... and 7 more
+
+  LOW PRIORITY: structure agreement only, near a rod end: 5
+      c127     961-1085   end_dist 0.08  23/21 bp  xclust 0  8 seqs
+      c73      331-542    end_dist 0.02  66/60 bp  xclust 0  9 seqs
+      c114    1113-1212   end_dist 0.02  33/34 bp  xclust 0  8 seqs
+      c125     540-618    end_dist 0.18  24/19 bp  xclust 0  5 seqs
+      c3         0-67     end_dist 0.20  15/10 bp  xclust 0  48 seqs
+
+Caveat: 100% of candidates (21/21) sit at end_dist < 0.6, near a rod end, where
+known ribozymes are depleted (6.5% of rod-end windows are on target against
+44.1% at the equator) and where self-pairing inflates the consensus pair
+count that selected them. Residualising on end_dist removes the bias from
+the ranking but cannot prove any individual region is not rod structure.
+Expect the low-priority group to be mostly artifacts.
