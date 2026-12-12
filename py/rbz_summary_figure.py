@@ -1,39 +1,40 @@
 #!/usr/bin/env python3
-"""One figure for the main rbzness result: separation, and precision in the tail.
+"""The rbzness result stated in the unit that counts: the rod family.
 
-Left: the two distributions. Every window from dez and from the ROD background
-is one observation, labelled only by whether it contains a known ribozyme.
-Density on a LOG axis over the full range, because clipping the x axis to a
-percentile hides the tail, which is the half of the story the right panel is
-about.
+Windows are an implementation detail inside the algorithm. What a user of this
+pipeline gets is a verdict on a FAMILY of rods -- a cluster of related circular
+contigs -- so that is the unit to score and to quote precision in. Each family
+here stands for a median of 11 rods: 129 dez families covering 2,000 rods, and
+258 ROD background families covering 3,889.
 
-Right: precision against the rbzness threshold. AUC 0.72 is a bulk statistic
-and understates what matters, because a screen only uses the top of the
-ranking, exactly as with a BLAST E-value: most true positives score
-unremarkably and are swamped, yet the high-scoring tail is almost all real.
+A family's score is its best window's rbzness. Its label is whether it holds a
+known ribozyme: 130 of the 387 families do, 129 dez and 1 background.
 
-On the prior. The quantity to reason about is the fraction of RODS carrying a
-ribozyme pair, and it is small. Measured in this project's ROD background,
-1 of 258 dereplicated clusters contains a known ribozyme, 0.39%; in the
-undereplicated high-identity clusters it was 28 of 645, 4.3%. So the curves are
-drawn at 10%, 1% and 0.1% of rods, which spans both estimates.
+Restating at this unit changes the result in both directions, and the second
+change is the important one:
 
-Precision is a per-window quantity, so the rod fraction is converted:
+  - Recall rises sharply. At rbzness 10, 40% of ribozyme-bearing families are
+    recovered, against 5.7% of ribozyme windows, because a family only needs
+    one good window.
+  - Enrichment collapses, from 259x at the window level to 17x. A family gets
+    about 100 windows' worth of chances to throw a high score, so the
+    window-level figure was flattered by multiple testing across windows that
+    a per-window view never charged for.
 
-    window prior  =  fraction of rods carrying a ribozyme  x  0.231
+The prior is the fraction of rod families carrying a ribozyme pair, and it is
+small. Measured in this project's background, 1 of 258 dereplicated ROD
+clusters, 0.39%; in the undereplicated high-identity clusters, 28 of 645, 4.3%.
 
-A rod is cut into many overlapping windows and only some cover its ribozyme.
-The factor is measured on dez, where all 129 families hold a ribozyme and
-4,116 of 17,784 windows are true positives.
-
-The FP set is the CM-negative background, which is conservative: those windows
-come from clusters more conserved than dez's, so they score higher than dez's
-own negatives and inflate the apparent false-positive rate.
+A hard limit of this background: 257 negative families resolve a
+false-positive rate no finer than 1/257, 0.4%. Precision at a realistic prior
+depends on the FP rate well below that, so the right-hand curves are
+extrapolations beyond rbzness 12 and the figure stops where the data stops.
 """
 
 import argparse
 import os
 import sys
+from collections import defaultdict
 
 import numpy as np
 
@@ -45,10 +46,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rbz_rbzness as rz                                    # noqa: E402
 import rbz_precision_weights as pw                          # noqa: E402
 
-OKABE = ["#0072B2", "#D55E00", "#009E73"]
-TP_FRAC_IN_FAMILY = 0.231      # measured: TP share of a ribozyme-bearing
-                               # family's windows; the rod -> window conversion
-BG_ROD_RATE = 1 / 258.0        # measured in the d85 ROD background
+OKABE = ["#0072B2", "#D55E00", "#009E73", "#CC79A7"]
+BG_FAMILY_RATE = 1 / 258.0     # measured in the d85 ROD background
 
 
 def parse_args():
@@ -56,70 +55,69 @@ def parse_args():
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--grid", default="dez_window_grid")
     p.add_argument("--background", default="dez_rbz_background_null/d85")
-    p.add_argument("--rod-priors", default="0.10,0.01,0.001",
-                   help="fractions of RODS carrying a ribozyme pair")
+    p.add_argument("--priors", default="0.10,0.01,0.004,0.001",
+                   help="fractions of rod families carrying a ribozyme pair")
     p.add_argument("--png", default="dez_window_grid/rbzness_summary.png")
+    p.add_argument("--out", default="dez_window_grid/rbzness_by_family.tsv")
     return p.parse_args()
 
 
 def main():
     args = parse_args()
     obs = pw.scored_windows(args)
-    tp_all = [v for v in obs if v["tp"]]
-    fp_all = [v for v in obs if not v["tp"]]
-    rods = [float(x) for x in args.rod_priors.split(",")]
+    priors = [float(x) for x in args.priors.split(",")]
 
-    T_all = np.array([v["rbzness"] for v in tp_all])
-    F_all = np.array([v["rbzness"] for v in fp_all])
-    T = np.array([v["rbzness"] for v in tp_all if v["source"] == "dez"])
-    F = np.array([v["rbzness"] for v in fp_all if v["source"] == "background"])
-    a = rz.auc(T_all, F_all)
+    best, has_rbz = defaultdict(lambda: -99.0), defaultdict(bool)
+    for v in obs:
+        c = v["cluster"]
+        best[c] = max(best[c], v["rbzness"])
+        has_rbz[c] |= v["tp"]
+    P = np.array([best[c] for c in best if has_rbz[c]])
+    N = np.array([best[c] for c in best if not has_rbz[c]])
+    a = rz.auc(P, N)
 
     fig, axes = plt.subplots(1, 2, figsize=(7.6, 4.9))
 
-    # ---- left: the two distributions
+    # ---- left: the two distributions, one observation per family
     ax = axes[0]
-    lo = float(np.percentile(np.concatenate([T_all, F_all]), 0.5))
-    hi = float(max(T_all.max(), F_all.max()))
-    bins = np.linspace(lo, hi, 60)
-    ax.hist(F_all, bins=bins, density=True, histtype="step", linewidth=1.5,
-            color=OKABE[1], label=f"no ribozyme ({len(F_all):,})")
-    ax.hist(T_all, bins=bins, density=True, histtype="step", linewidth=1.5,
-            color=OKABE[0], label=f"has a ribozyme ({len(T_all):,})")
-    ax.set_yscale("log")
-    ax.set_xlim(lo, hi)
-    ax.set_xlabel("rbzness", fontsize=9)
-    ax.set_ylabel("probability density (log)", fontsize=9)
-    ax.set_title("Overlap in the bulk,\nseparation in the tail", fontsize=10)
+    bins = np.linspace(float(min(P.min(), N.min())),
+                       float(max(P.max(), N.max())), 26)
+    ax.hist(N, bins=bins, density=True, histtype="step", linewidth=1.6,
+            color=OKABE[1], label=f"no ribozyme ({len(N)})")
+    ax.hist(P, bins=bins, density=True, histtype="step", linewidth=1.6,
+            color=OKABE[0], label=f"has a ribozyme ({len(P)})")
+    ax.set_xlabel("family's best-window rbzness", fontsize=9)
+    ax.set_ylabel("probability density", fontsize=9)
+    ax.set_title("Rod families separate\nbetter than windows do", fontsize=10)
     ax.legend(frameon=False, fontsize=7.5, loc="upper right")
-    ax.annotate(f"AUC {a:.2f}", xy=(0.96, 0.66), xycoords="axes fraction",
+    ax.annotate(f"AUC {a:.2f}", xy=(0.96, 0.62), xycoords="axes fraction",
                 fontsize=9, ha="right", va="top")
 
-    # ---- right: precision in the tail
+    # ---- right: precision, per family, at family-level priors
     ax = axes[1]
-    grid = np.linspace(float(np.percentile(F, 1)), float(T.max()), 400)
-    rec = np.array([(T >= s).mean() for s in grid])
-    fpr = np.array([(F >= s).mean() for s in grid])
+    # Stop where the background runs out. With 257 negative families the FP
+    # rate is resolvable no finer than 1/257; beyond that precision would be
+    # extrapolation, so the curve ends rather than climbing on no data.
+    hi = float(np.sort(N)[-2])
+    grid = np.linspace(float(np.percentile(N, 1)), hi, 300)
+    rec = np.array([(P >= s).mean() for s in grid])
+    fpr = np.array([(N >= s).mean() for s in grid])
     keep = (rec > 0) & (fpr > 0)
-    for c, rod in zip(OKABE, rods):
-        p = rod * TP_FRAC_IN_FAMILY
+    for c, p in zip(OKABE, priors):
         pr = p * rec / (p * rec + (1 - p) * fpr)
-        ax.plot(grid[keep], pr[keep], color=c, linewidth=2.0,
-                label=f"{rod:.1%} of rods")
+        lw = 2.4 if abs(p - 0.004) < 1e-9 else 1.6
+        lab = f"{p:.1%}" + (" (measured)" if abs(p - 0.004) < 1e-9 else "")
+        ax.plot(grid[keep], pr[keep], color=c, linewidth=lw, label=lab)
     ax.set_ylim(0, 1.03)
-    # The curve stops where the background runs out: above the highest-scoring
-    # of the FP windows the false-positive rate is 0/n, so precision there can
-    # be bounded but not estimated.
-    xmax = float(grid[keep].max())
-    ax.axvline(xmax, color="#999999", linewidth=1.0, linestyle=":")
     ax.set_xlabel("rbzness threshold", fontsize=9)
-    ax.set_ylabel("precision", fontsize=9)
-    ax.set_title("Precision depends strongly\non how rare ribozymes are",
+    ax.set_ylabel("precision (per rod family)", fontsize=9)
+    ax.set_title("Precision at a realistic prior\nis the open problem",
                  fontsize=10)
     ax.legend(frameon=False, fontsize=7.5, loc="upper left",
-              title="rods carrying\na ribozyme pair", title_fontsize=7.5)
-    ax.annotate(f"no FP window\nscores above {F.max():.0f}",
-                xy=(xmax, 0.31), xytext=(xmax - 0.5, 0.31), fontsize=7,
+              title="rod families carrying\na ribozyme pair",
+              title_fontsize=7.5)
+    ax.annotate("background exhausted:\nonly 257 negatives",
+                xy=(hi, 0.50), xytext=(hi, 0.50), fontsize=7,
                 ha="right", va="center", color="#555555")
 
     for ax in axes:
@@ -129,39 +127,46 @@ def main():
         for sp in ("top", "right"):
             ax.spines[sp].set_visible(False)
 
-    fig.suptitle("rbzness: weak separation overall, strong in the tail",
-                 fontsize=11)
-    # Captions sit in a reserved strip in FIGURE coordinates; in axes
-    # coordinates they collide with the x label, which tight_layout ignores.
+    fig.suptitle("rbzness, per rod family", fontsize=11)
     fig.tight_layout(rect=(0, 0.19, 1, 0.96))
     fig.text(0.5, 0.145,
-             "Left: every window from dez and the ROD background, labelled "
-             "only by whether it holds a known ribozyme.\n"
-             "Right: prior is the fraction of RODS carrying a ribozyme pair. "
-             "Measured in the ROD background, 1 of 258\n"
-             "clusters (0.4%); in undereplicated clusters, 4.3%. Per-window "
-             "prior = 0.231 $\\times$ that, since only 23% of a\n"
-             "ribozyme-bearing family's windows cover it. FP set is the "
-             "CM-negative background.",
+             "One observation per rod family: a cluster of related circular "
+             "contigs, median 11 rods, scored by its best window.\n"
+             "387 families, 130 holding a known ribozyme. Negatives are the "
+             "CM-negative ROD background. Prior is the fraction of\n"
+             "families carrying a ribozyme pair; measured in that background, "
+             "1 of 258 (0.4%). Per family, enrichment is 17x at\n"
+             "rbzness 10, not the 259x a per-window view reports, which "
+             "ignored multiple testing across a family's windows.",
              fontsize=7.5, ha="center", va="top", color="#444444")
     fig.savefig(args.png, dpi=150)
 
-    print(f"AUC {a:.3f} over {len(T_all):,} TP and {len(F_all):,} FP windows")
-    print(f"measured ROD background rate: {BG_ROD_RATE:.3%} of clusters\n")
-    hdr = "".join(f"{f'{r:.1%} rods':>12}" for r in rods)
-    print(f"{'rbzness':>8}{'recall':>8}{'enrich':>9}{hdr}")
-    for s in (2, 4, 6, 8, 10):
-        r = float((T >= s).mean())
-        f = float((F >= s).mean())
+    print(f"unit = rod family. {len(P)} with a ribozyme, {len(N)} without")
+    print(f"AUC {a:.3f}   median best rbzness {np.median(P):+.2f} vs "
+          f"{np.median(N):+.2f}")
+    print(f"measured background rate {BG_FAMILY_RATE:.2%} of families\n")
+    hdr = "".join(f"{f'{p:.1%}':>11}" for p in priors)
+    print(f"{'rbzness':>8}{'called':>8}{'recall':>8}{'FPrate':>9}"
+          f"{'enrich':>8}{hdr}")
+    rows = []
+    for t in (2, 4, 6, 8, 10, 12):
+        r = float((P >= t).mean())
+        f = float((N >= t).mean())
+        called = int((P >= t).sum() + (N >= t).sum())
         if f <= 0:
             continue
-        row = []
-        for rod in rods:
-            p = rod * TP_FRAC_IN_FAMILY
-            row.append(p * r / (p * r + (1 - p) * f))
-        print(f"{s:>8}{r:>8.3f}{r / f:>8.0f}x"
-              + "".join(f"{x:>12.3f}" for x in row))
-    print(f"\nwrote {args.png}")
+        precs = [p * r / (p * r + (1 - p) * f) for p in priors]
+        print(f"{t:>8}{called:>8}{r:>8.3f}{f:>9.4f}{r / f:>7.0f}x"
+              + "".join(f"{x:>11.3f}" for x in precs))
+        rows.append((t, called, r, f, r / f, precs))
+
+    with open(args.out, "w") as fh:
+        print("threshold\tfamilies_called\trecall\tfp_rate\tenrichment\t"
+              + "\t".join(f"precision_prior{p:g}" for p in priors), file=fh)
+        for t, called, r, f, e, precs in rows:
+            print(f"{t}\t{called}\t{r:.4f}\t{f:.5f}\t{e:.2f}\t"
+                  + "\t".join(f"{x:.4f}" for x in precs), file=fh)
+    print(f"\nwrote {args.png}\nwrote {args.out}")
 
 
 if __name__ == "__main__":

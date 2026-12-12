@@ -65,7 +65,12 @@ def read_tsv(path):
         return list(csv.DictReader(fh, delimiter="\t"))
 
 
-def load_grid(d, source):
+def load_grid(d, source, tag=None):
+    """tag namespaces the cluster ids. The background replicates each number
+    their clusters 1..129, so without a per-replicate tag rep1 and rep2 collide
+    and a 258-cluster background reads as 129 clusters of twice the size."""
+    if tag is None:
+        tag = d.replace("/", "_")
     need = ["manifest.tsv", "alifold_plus.tsv", "windows.tsv",
             "self_paired.tsv", "end_dist.tsv"]
     if any(not os.path.exists(os.path.join(d, n)) for n in need):
@@ -82,7 +87,7 @@ def load_grid(d, source):
         if m in man and m in win and m in sp and m in ed:
             try:
                 out.append(dict(source=source,
-                                cluster=f'{source}:{man[m]["cluster"]}',
+                                cluster=f'{tag}:{man[m]["cluster"]}',
                                 raw_cluster=man[m]["cluster"],
                                 col_lo=int(man[m]["col_lo"]),
                                 col_hi=int(man[m]["col_hi"]),
