@@ -1,0 +1,13 @@
+family	n_loci	n_clusters	arm	found	null	excess	p
+hhr_all_270322	255	119	full	0.655	0.390	+0.265	0.003
+hhr_all_270322	255	119	holdout	0.631	0.376	+0.256	0.003
+hhr_all_270322	255	119	npairs	0.643	0.385	+0.258	0.003
+new_vs5	16	5	full	0.438	0.264	+0.174	0.066
+new_vs5	16	5	holdout	0.438	0.219	+0.219	0.040
+new_vs5	16	5	npairs	0.438	0.211	+0.226	0.030
+hairpin-meta	6	4	full	1.000	0.463	+0.537	0.010
+hairpin-meta	6	4	holdout	0.500	0.378	+0.122	0.412
+hairpin-meta	6	4	npairs	0.333	0.375	-0.042	0.734
+twister-P1	3	2	full	1.000	0.583	+0.417	0.140
+twister-P1	3	2	holdout	1.000	0.581	+0.419	0.153
+twister-P1	3	2	npairs	1.000	0.580	+0.420	0.133
