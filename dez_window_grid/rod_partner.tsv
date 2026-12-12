@@ -1,0 +1,6 @@
+score	auc_within_dez
+rbzness alone	0.7813
+min(self, partner)	0.7489
+mean(self, partner)	0.7928
+self + 0.5 * partner	0.7953
+partner alone	0.7310
