@@ -530,6 +530,65 @@ require a family at all.
 Scripts: bash/dez_rod_merged.bash, with dez_denovo.bash parameterised by
 DENOVO_SRC and DENOVO_OUT. Output in dez_rod_denovo/.
 
+## The old family-level result was inflated by the search database
+
+rbzness_summary.png scored 130 ribozyme-bearing families against 257 CM-negative
+ROD families at AUC 0.78. Rebuilt against the broad VLE collection's 391
+CM-negative families, AUC is 0.54, barely above chance. See
+vle_window_grid/null_comparison.png.
+
+The cause is not the new negatives being harder in some vague sense. It is that
+the old benchmark scored positives and negatives against DIFFERENT databases:
+
+| grid | clusters | ribozyme-bearing | searched against |
+|---|---|---|---|
+| dez, the positives | 129 | 129 of 129 | own db, 2,000 seqs |
+| background rep1 | 129 | 1 of 129 | own db, 1,941 seqs |
+| background rep2 | 129 | 0 of 129 | own db |
+| VLE, the new grid | 589 | 198 of 589 | ONE shared db, 9,440 seqs |
+
+recurrence is defined as how far a window's profile reaches into OTHER clusters.
+In the old setup every other cluster available to a dez window carried a
+ribozyme, and almost none available to a background window did. A dez window
+finds its homologues everywhere; a background window has nothing shared to find.
+That gap is a property of the two databases, not of the windows, and it was
+being read as signal.
+
+The per-feature numbers confirm the mechanism rather than merely being
+consistent with it. Window level, three-way labels:
+
+| feature | masked dez | VLE |
+|---|---|---|
+| structure | 0.7218 | 0.6818 |
+| recurrence | 0.7205 | 0.5896 |
+| rbzness | 0.7913 | 0.6657 |
+
+recurrence is the feature the asymmetry would inflate, and recurrence is the one
+that collapses, from 0.72 to 0.59. Its tail disappears entirely: on dez it held
+100% precision over the top 50 windows and 55.6% recall at 50% precision, and on
+VLE it reaches 50% precision nowhere. structure, which the dez analysis found
+tail-useless and which prompted a recommendation to weight toward recurrence,
+now holds up better than recurrence does. That recommendation is withdrawn; the
+weight has to be re-swept on a shared-database benchmark.
+
+Two caveats on the comparison, because the two grids differ in more than the
+database. The VLE base rate is 5.0% against dez's 26.8%, so reaching any fixed
+precision is harder and the 0% recall figures partly reflect that; AUC does not
+depend on the base rate and still drops. And the CM-negative VLE families may
+hold undiscovered ribozymes, obelisks especially, which would depress the
+measured AUC without the features being at fault. Neither caveat explains why
+recurrence falls three times as far as structure.
+
+What survives is localisation. Within a family already known to carry a
+ribozyme, the top-ranked window is a ribozyme for 76.1% of the 138 CM-positive
+VLE families and one is in the top 3 for 82.6%, against a 5.0% base rate. Lower
+than the 92.0% and 94.4% on masked dez, but far from chance. The pipeline works
+as a localiser once a VLE is in hand, which is stage 2; the claim it cannot
+support is the family-level discrimination of stage 1.
+
+Scripts: py/rbz_null_comparison.py, bash/vle_window_grid_finish.bash. Figure:
+vle_window_grid/null_comparison.png.
+
 ## What this means for the design
 
 The background is a mixture and always was. Labelling every family by whether
