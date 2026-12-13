@@ -98,3 +98,6 @@ dez_rbz_background_null/fvb_features_paired.tsv
 fit_vleness_by_length/sample.tsv
 fit_vleness_by_length/features.tsv
 fit_vleness_by_length/doubled_*.fa
+dez_rod_merged.fa
+dez_rod_denovo/
+dez_rod_denovo_run.log

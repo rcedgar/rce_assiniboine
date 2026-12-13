@@ -15,6 +15,13 @@
 #
 #   ./dez_denovo.bash          # min_id 60
 #   ./dez_denovo.bash 70
+#
+# DENOVO_SRC and DENOVO_OUT override the input FASTA and the output root, so the
+# same recipe can be run over a merged positive set without duplicating it. The
+# output root must stay at the same directory depth, because step 7 reaches the
+# repo root as ../../../ from $run/clusters.
+#
+#   DENOVO_SRC=../dez_rod_merged.fa DENOVO_OUT=../dez_rod_denovo ./dez_denovo.bash
 
 min_id=${1:-60}         # min % identity of an MSA cluster member to its center
 search_id=0.6           # all-vs-all threshold, the lowest likely to be meaningful
@@ -29,13 +36,14 @@ if [ "$min_id" -lt 60 ] ; then
 fi
 
 py=~/miniconda3/envs/std/bin/python
-out=../dez_denovo
+denovo_src=${DENOVO_SRC:-../dez/dez.fa}
+out=${DENOVO_OUT:-../dez_denovo}
 run=$out/min_id$min_id
 mkdir -p $out $run/clusters
 
 ########## 1. Remove redundancy
 if [ ! -s $out/dez.nr97.fa ] ; then
-	circuclust -cluster ../dez/dez.fa -id 0.97 -threads $threads \
+	circuclust -cluster $denovo_src -id 0.97 -threads $threads \
 		-centroids $out/dez.nr97.fa -tsvout $out/dez.nr97.tsv
 fi
 echo "nr97: $(grep -c '>' $out/dez.nr97.fa) sequences"

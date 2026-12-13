@@ -468,6 +468,68 @@ w = 0.5 raises that to 61.2%. At 70 to 80% precision it adds nothing at all,
 found and is why the precision-optimal weight moves toward recurrence as the
 precision target rises.
 
+## The merged dez + ROD positive set, and why it cannot test generality
+
+The plan was to merge dez with the CM-positive ROD circles, cluster from
+scratch so cross-assembly duplicates collapse at dereplication rather than
+having to be detected, and then stratify results by ribozyme type. The merge
+is the right construction and it ran. The result is a clear negative, and the
+reason matters more than the number.
+
+Input: 52,757 dez circles plus the 6,903 CM-positive members of the 720
+rod-like ROD families, 59,660 sequences. Dereplication at 97% gave 11,333
+sequences against 10,944 for dez alone, so the ROD positives contributed about
+389 novel centroids and are roughly 94% redundant with dez.
+
+Clustering at min_id 60, min_size 8 gave 141 families against dez's 129:
+
+| | dez alone | merged |
+|---|---|---|
+| families | 129 | 141 |
+| hhr_all_270322 | 119 | 132 |
+| new_vs5 | 5 | 5 |
+| hairpin-meta | 4 | 4 |
+| twister-P1 | 2 | 2 |
+| no hammerhead | 10 of 129 | 9 of 141 |
+
+Every one of the 12 added families is hammerhead. The non-hammerhead families
+are the same ones dez already had. Not one of the 17 non-hammerhead ROD
+families, the delta-virus and twister ones that motivated the whole exercise,
+survived into the merged set.
+
+Tracing where they went settles it. The 317 ROD circles carrying DVR4,
+dvr_rdva2, Twister-P5, twister-P3 or Twister-sister all entered the merged
+FASTA. Dereplication collapsed them to 17 distinct elements. All 17 were then
+dropped at clustering, along with 9,119 of the 11,333 nr97 sequences, 80% of
+them, which could not form a family of 8 members at 60% identity.
+
+So this is not a parameter to tune or a bug to fix. It is the diversity wall
+again, in the place where it does the most damage. The window pipeline needs a
+family: an MSA for RNAalifold to find covariation in, and cluster structure for
+recurrence to reach across. A ribozyme-bearing circle with no diverged
+relatives cannot supply one, and 96.3% of ROD centroids have no relative
+anywhere in the 60 to 97% band.
+
+That explains the hammerhead dominance rather than merely restating it. dez is
+92% hammerhead not because hammerheads are 92% of circular ribozymes, but
+because hammerhead-bearing elements are the ones that come with eight or more
+diverged relatives. The method selects for well-sampled, abundant families
+before it scores anything, and known ribozyme CMs are just a readout of the
+same sampling.
+
+The strategic consequence is the important part. A family-based round 1 will
+systematically miss exactly the elements a de novo search is for: rare and
+novel ones, which by definition do not arrive with a ready-made family. The
+single-sequence stage, flatness and pct_bulge, has no such requirement, which
+is an argument for carrying more of the load there and for treating the window
+stage as a localiser applied after a VLE is already in hand, not as a
+discovery step. Testing generality across ribozyme type needs either a source
+with deeper sampling of non-hammerhead families, or a round 1 that does not
+require a family at all.
+
+Scripts: bash/dez_rod_merged.bash, with dez_denovo.bash parameterised by
+DENOVO_SRC and DENOVO_OUT. Output in dez_rod_denovo/.
+
 ## What this means for the design
 
 The background is a mixture and always was. Labelling every family by whether
