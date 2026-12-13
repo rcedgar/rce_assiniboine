@@ -589,6 +589,61 @@ support is the family-level discrimination of stage 1.
 Scripts: py/rbz_null_comparison.py, bash/vle_window_grid_finish.bash. Figure:
 vle_window_grid/null_comparison.png.
 
+## Localisation: finding the ribozyme in a circle known to carry one
+
+The family-level question collapsed to AUC 0.54 against a shared-database null.
+This is the other question, and the one a curator faces: the circle is known or
+assumed to carry a ribozyme pair, so the only problem left is which window holds
+it. Scoring is WITHIN each family and never pooled, because a pooled figure
+rewards ranking an easy family above a hard one, which is detection again, and
+lets one large family dominate.
+
+138 VLE families have both a clean positive window and clean background, 3,797
+positive and 13,797 background windows, median 89 windows per family.
+
+| feature | within-family AUC | top-1 | top-3 | top-5 | top-10 |
+|---|---|---|---|---|---|
+| rbzness | 0.7210 | 76.1% | 82.6% | 86.2% | 92.0% |
+| structure | 0.7537 | 65.2% | 79.7% | 84.8% | 93.5% |
+| recurrence | 0.5976 | 73.9% | 77.5% | 84.1% | 88.4% |
+| random | 0.5 | 31.4% | 61.7% | 75.2% | 88.1% |
+
+The random row is the point. It is computed per family from that family's own
+window and positive counts, and it is high because a ribozyme locus is covered
+by many overlapping windows, 5 widths times several offsets, so 21.6% of all
+windows are positive and finding ANY positive window is intrinsically easy. By
+k = 10 every feature has converged with random. The usable advantage lives
+entirely at the top of the ranking.
+
+Stratifying by how much of a family the ribozyme occupies separates the cases
+where the score matters from the ones where random already succeeds:
+
+| positive density | families | rbzness top-1 | random top-1 | lift |
+|---|---|---|---|---|
+| < 10% | 15 | 33.3% | 5.0% | 6.6x |
+| 10 to 25% | 40 | 62.5% | 16.7% | 3.7x |
+| 25 to 50% | 63 | 93.7% | 37.6% | 2.5x |
+| > 50% | 20 | 80.0% | 60.9% | 1.3x |
+
+The lift is largest exactly where the task is hardest, which is the right shape,
+but absolute performance there is weak: when the ribozyme is under a tenth of
+the element, the top-ranked window is right only a third of the time. The
+aggregate 76.1% is carried by the 63 families where a random pick already scores
+37.6%, so quoting it alone would overstate what the score does.
+
+Two further cautions. The score ranks the ribozyme BELOW background in 15% of
+families for rbzness and 14% for structure, so for roughly one circle in seven
+it actively misleads. For recurrence that is 36%, over a third, which is
+consistent with its collapse once positives and negatives share a database.
+
+structure now has the best within-family AUC, 0.7537 against rbzness 0.7210 and
+recurrence 0.5976, while having the worst top-1 at 65.2%. It ranks better
+overall but less sharply at the very top, so the unweighted mean is doing real
+work here rather than being a default worth replacing with either feature alone.
+
+Scripts: py/rbz_localisation.py. Figure: vle_window_grid/localisation.png,
+numbers in vle_window_grid/localisation.tsv.
+
 ## What this means for the design
 
 The background is a mixture and always was. Labelling every family by whether
