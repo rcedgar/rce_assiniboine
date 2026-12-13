@@ -377,6 +377,57 @@ way about the tail.
 
 Scripts: py/rbz_recurrence_strand.py, py/rbz_weight_sweep_precision.py.
 
+## Does the window score generalise beyond hammerhead?
+
+dez cannot really answer this, and that is the most important limit on the
+masked-dez result. 119 of its 129 families and 3,920 of its 4,116 positive
+windows carry hhr_all_270322. The de novo claim rests on 10 families:
+new_vs5 (5), hairpin-meta (4), twister-P1 (2), one family counted twice because
+it carries two CMs.
+
+Raw top-1 looks much worse for those 10, 6/10 = 60% against 106/119 = 89%,
+Fisher p = 0.027. Two confounds were tested and they point opposite ways.
+
+Family size is REFUTED as an explanation. More windows should mean more chances
+for a false positive to outrank the ribozyme, but hammerhead top-1 RISES with
+size, 91% below 80 windows to 100% above 130, so size-matching raises the
+expectation for the others to 93% rather than lowering it.
+
+Base rate is real and is the answer. A hammerhead family has 30.4% of its
+windows positive against 16.9% for the others, so the top window is nearly twice
+the target to hit. Correcting for it:
+
+| group | families | top-1 | chance | lift | pooled AUC | within-family AUC |
+|---|---|---|---|---|---|---|
+| hammerhead | 119 | 89% | 30.4% | 2.93x | 0.7908 | 0.7874 |
+| all others | 10 | 60% | 16.9% | 3.56x | 0.8025 | 0.7377 |
+
+The gap reverses on lift and on pooled AUC, which is base-rate independent, and
+goes the other way on within-family AUC. With 10 families none of these
+differences carry weight. What they do rule out is a collapse: the score is not
+a hammerhead detector that merely looks general. The practical consequence is
+real though, and it is not a measurement artifact: a rare-type ribozyme occupies
+a smaller share of its element, so the top window is a harder target, and the
+honest headline for a non-hammerhead family is nearer 60 to 80% than 89%.
+
+The fix is more non-hammerhead families, and they exist. Of the 320 CM-positive
+rod-like ROD families, 17 carry no hammerhead CM at all: 8 delta-virus ribozyme
+families (DVR4 with dvr_rdva2), 7 twister (Twister-P5, twister-P1, twister-P3),
+Twister-sister, and new_vs5. Delta ribozymes and Twister-sister do not appear in
+dez at all. Adding them would take the non-hammerhead test from 10 families to
+27 and cover three types the current benchmark cannot see.
+
+That needs a window grid for those families, which is the align, RNAalifold,
+nhmmer and fold pipeline, and it comes with a known handicap: those families were
+picked at max_id 100 and sit at 98.7% median identity, so RNAalifold has almost
+no covariation to work with and structure should be expected to fail there for
+reasons unrelated to generalisation. recurrence does not depend on within-family
+diversity in the same way, and recurrence is what carries the tail, so the test
+is still worth running, reported per feature rather than through rbzness alone.
+
+Scripts: py/rbz_masked_by_cm.py, bash/dez_rbz_masked_by_cm.bash, output in
+dez_rbz_masked/by_cm_family.tsv.
+
 ## What this means for the design
 
 The background is a mixture and always was. Labelling every family by whether

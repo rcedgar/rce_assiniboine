@@ -1,0 +1,9 @@
+top-1 against the chance rate, which is the family positive fraction
+group          fams    top-1   chance    lift  pooled AUC  within-fam AUC
+hammerhead      119      89%    30.4%   2.93x      0.7908          0.7874
+all others       10      60%    16.9%   3.56x      0.8025          0.7377
+
+raw top-1 6/10 others against 106/119 hammerhead: Fisher p = 0.027
+Corrected for base rate the gap reverses, lift 3.56x against 2.93x,
+and pooled AUC agrees, 0.80 against 0.79. With 10 families none of
+these differences carry weight; what they rule out is a collapse.
