@@ -122,24 +122,173 @@ project has had exactly one such family until now, which is why the 18
 background ribozyme windows that score below the negatives could never be
 followed up.
 
+## Attempt 5: select rod-like MEMBERS, not rod-like clusters
+
+The user supplied `big_output/ROD_v1.1_dotbracket.tsv`, an RNAfold dot-bracket
+for all 11.3M ROD contigs, folded with -circ. I had said this would not help,
+reasoning that the lever was reaching below cluster size 16, where clusters
+almost never leave 8 survivors. That was right about that lever and wrong about
+the one that mattered: with folds for every contig, rodness becomes a property
+of a SEQUENCE rather than of a cluster, and requiring a whole cluster to be
+rod-like is what had collapsed supply.
+
+The file validates. All 320 sampled labels are present, lengths agree 320/320,
+and rodness computed from its dot-brackets differs from rodness computed from
+folds made here by a median of 0.004. Circular folding does not move the
+measure either: on 400 dez rods, median rodness is 0.053 folded linearly and
+0.051 with -circ, so the sampled screen and these folds are comparable and
+nothing already measured needed redoing.
+
+Selecting members rather than clusters recovers the match completely:
+
+| | families | rodness | length | members |
+|---|---|---|---|---|
+| dez, the target | 129 | 0.066 | 548 | 11 |
+| current background | 258 | 0.248 | 546 | 15 |
+| cluster-median view | 23-34 | 0.094 | 483 | 6+ |
+| member-level view | 720 | 0.056 | 522 | 16 |
+
+720 families where the best honest option had been 34, and rodness slightly
+better than dez's rather than worse. Matching on rodness no longer costs
+length. The stratify-by-length plan was written for a trade-off that turned
+out not to exist, and was dropped.
+
+## Why attempt 5 fails too: the rod-like members are near-duplicates
+
+Members of a ROD 70% cluster all sit at least 70% identical to their centroid,
+so eleven members taken as they come reproduce attempt 1. dez's families are
+not thresholded, they are farthest-first diverse selections, which is why they
+have a median of 11 members, so the background was built the same way, reusing
+pick_members from msa_diverse_clusters.
+
+It yields almost nothing. Of 720 clusters, 6 gave 11 diverse members. 367 gave
+exactly one, meaning every other rod-like member was above 97% identical to it.
+Sweeping the diversity threshold shows there is no setting that buys both count
+and divergence:
+
+```
+  max_id   families of 11   identity of those 11
+    97.0                6                   86.7
+    98.0               12                   87.3
+    99.0               29                   89.2
+    99.5               67                   93.1
+   100.0              720                   98.7
+```
+
+dez sits at 68.9 and the current background at 76.2, so 720 families costs
+98.7, which is attempt 1 exactly. Source cluster size does not rescue it:
+clusters of 100+ members still give a median of 2 diverse rod-like members. The
+diversity of a large ROD cluster lives in its NON-rod-like members; its
+rod-like members are redundant contigs of one element.
+
+So ROD cannot supply a background that is rod-like, dez-length and dez-diverse
+at once. Three independent walls, all properties of the data: rod-like circles
+carry ribozymes at a high rate, rod-like members within a cluster are
+near-duplicates, and distinct clusters sit below 60% identity so they cannot be
+merged into one family.
+
+## Rodness predicts ribozymes much more strongly than first measured
+
+The 720 rod-like, dez-length families were searched with the answer-key CMs,
+which played no part in selecting them. 320 of 720 hold a known ribozyme, 44.4%,
+and 41.4% of the 16,691 individual sequences do.
+
+That is not a member-count artifact. A family counts as positive if any member
+hits, so more members means more chances, but the rate is flat: 44.3% examining
+one member per family, 44.4% examining sixteen.
+
+It is five times the 8.0% reported earlier for rodness 0.00-0.10. The earlier
+figure used cluster-MEDIAN rodness, which admits clusters that merely average
+low while holding mixed members; per-sequence rodness selects genuinely
+rod-like sequences. The per-sequence measure is the better one.
+
+Holding length at 400-900 and varying only rodness shows the effect is shape,
+not size, and that it is close to binary rather than graded:
+
+| rodness | sampled | with a ribozyme |
+|---|---|---|
+| 0.00-0.13 | 2,000 | 33.0% |
+| 0.13-0.20 | 2,000 | 2.2% |
+| 0.20-0.30 | 2,000 | 1.6% |
+| 0.30-0.50 | 2,000 | 2.4% |
+
+Rod-like is 33%, everything else is about 2% and flat. Against the current
+background's 0.39% that is a 100-fold enrichment from one cheap geometric
+property, with no covariance model, no alignment and no homology in the
+selection. For comparison, the bar set for this project was 90% sensitivity at
+75% false positives, which is 25% precision.
+
+Two cautions. It is overwhelmingly hammerhead: 303 of the 320 families hit
+hhr_all_270322 and only 11 distinct CMs appear at all, so this finds
+hammerhead-bearing viroid-like elements rather than ribozymes broadly. And
+400-900 nt is the viroid size range, which the control above holds fixed but
+which still bounds what the filter has been shown to do.
+
+## What the rod-like set is actually for
+
+It is not a background. 320 of its families are positives and the 400 with no
+CM hit are rod-like, correctly sized, unannotated circles, which is the de novo
+candidate set this project exists to produce.
+
+For the positive set, ambisense is the right criterion and the data support it.
+Of the 320 families with a hit, 277 have hits on both strands and 272 have the
+same CM on both strands; by E-value the ambisense counts are 272 at 1e-3, 257
+at 1e-5, 180 at 1e-8 and 108 at 1e-10. Same-CM-both-strands at E <= 1e-5 gives
+257 families. That 272 of 320 is 85% independently reproduces the 85% of known
+loci that have another known locus at their rod partner.
+
+Requiring ambisense excludes single-strand ribozymes, so sensitivity measured
+on this set is sensitivity on ambisense elements and should not be generalised.
+
+## Synthetic rods: a specificity probe, not a background
+
+Generating rod-like structures and pairing letters into them is easy, and
+screening the result with RNAfold is a sound check. It still cannot supply a
+false-positive rate, because both round-1 features break, in opposite
+directions.
+
+`structure` becomes a dial. It is RNAalifold consensus pairs across a FAMILY,
+so synthetic families need evolved members, and the compensatory substitution
+rate is a free parameter. Raise it and the families show strong covariation and
+score high; lower it and they separate trivially. The resulting FP rate is the
+one chosen, so it measures the generator.
+
+`recurrence` is trivially zero. It is a cross-cluster nhmmer outlier ratio, so
+it fires when a window's model finds relatives in OTHER clusters. Independently
+generated families share no ancestry, so recurrence is zero by construction and
+they separate trivially, underestimating the FP rate and inflating precision.
+Real non-ribozyme rod families do have cross-cluster relatives. Supplying that
+would mean simulating a phylogeny of circles with realistic homology depth
+across families, which is many guessed parameters.
+
+What synthetic rods can do is answer a question real data cannot touch: does
+rbzness detect ribozymes, or any conserved structured element embedded in a
+rod? A synthetic rod carrying a deliberately inserted, compensatorily conserved
+hairpin that is definitely not a ribozyme is the control that separates those,
+because anything conserved and structured in a real rod might be a ribozyme not
+yet annotated. If the score fires as hard on that as on real ribozymes, the
+feature is structural conservation and the claim needs restating.
+
 ## What this means for the design
 
 The background is a mixture and always was. Labelling every family by whether
 a CM finds a ribozyme in it, and pooling the positives whatever their source,
 is the right response and is already what the pipeline does.
 
-The remaining choice is which mismatch to accept, since rodness and length
-cannot both be matched at useful scale:
+A rodness-matched background with dez-like diversity does not exist in ROD, so
+the usable options are both second-best:
 
-- accept the length mismatch, 292 against 548, and normalise windows per
-  family, since a shorter circle yields fewer windows and so a lower
-  family-level maximum, which biases in the anti-conservative direction
-- accept rodness about 0.18 at matched length, still far better than 0.248
-- stratify by length and take the best rodness available within each stratum,
-  which matches the length distribution exactly and makes the rodness gap as
-  small as supply allows, at the cost of a gap that varies by stratum
+- run against the 400 CM-negative rod-like families and report a LOWER BOUND.
+  Both confounds run the conservative way: a near-identical family scores
+  HIGHER on structure, attempt 1 gave median 11.0 consensus pairs at W=50
+  against dez's 3.0, so FPs score high and precision comes out pessimistic; and
+  the CM-negatives certainly contain undiscovered positives, counted as FPs.
+  An earlier note in this file called such a run a measurement of the artifact.
+  That was too strong: the direction is known, so the number is a real bound.
+- keep the current identity-matched background and carry the rodness mismatch
+  as a stated limitation, which is where the committed results stand.
 
-The third is being tried next. Whatever is chosen, the rodness of the final
-families must be measured AFTER dereplication rather than taken from the
-screen: the current background was depleted to 0.4% dez-like where random ROD
-clusters are 6 to 7%, and the step responsible has never been identified.
+Whatever is chosen, the rodness of the final families must be measured AFTER
+dereplication rather than taken from the screen: the current background was
+depleted to 0.4% dez-like where random ROD clusters are 6 to 7%, and the step
+responsible has never been identified.

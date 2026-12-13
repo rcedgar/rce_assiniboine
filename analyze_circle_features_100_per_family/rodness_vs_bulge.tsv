@@ -1,0 +1,6 @@
+family	n	rodness_auc	pct_bulge_auc	median_rodness	median_pct_bulge
+ambivirus	93	0.9881	0.9866	0.0372	23.00
+obelisk	89	0.9840	0.9886	0.0835	21.70
+pospiviroid	93	0.9933	0.9888	0.0044	23.90
+ribozyvirus	95	0.9979	0.9817	0.0030	21.70
+zetavirus	5	0.9909	0.9913	0.0654	21.20

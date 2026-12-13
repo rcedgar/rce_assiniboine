@@ -1,0 +1,20 @@
+1475 circles with both rodness and features: 375 VLE, 1100 DECOY
+
+overall, VLE vs DECOY (oriented so higher = more VLE-like)
+  rodness    AUC 0.9909
+  pct_bulge  AUC 0.9864
+
+per VLE family, against ALL pooled decoys
+        family    n   rodness AUC  pct_bulge AUC  med rodness  med bulge
+     ambivirus   93        0.9881         0.9866        0.037       23.0
+       obelisk   89        0.9840         0.9886        0.083       21.7
+   pospiviroid   93        0.9933         0.9888        0.004       23.9
+   ribozyvirus   95        0.9979         0.9817        0.003       21.7
+     zetavirus    5        0.9909         0.9913        0.065       21.2
+   DECOY (ref) 1100                                     0.301       10.7
+
+combination, score = w*bulge_z + (1-w)*(-rodness)_z
+  w=0.0  AUC 0.9909
+  w=0.5  AUC 0.9937
+  w=1.0  AUC 0.9864
+  best w=0.4  AUC 0.9938
