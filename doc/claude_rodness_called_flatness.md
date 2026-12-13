@@ -105,7 +105,7 @@ The honest summary is recall at a FIXED precision, since rules compared at
 different operating points cannot be ranked. Flatness roughly doubles
 pct_bulge's recall wherever both can operate:
 
-| precision target | flatness | pct_bulge | conjunction, cross-validated |
+| precision target | flatness | pct_bulge | both thresholds, cross-validated |
 |---|---|---|---|
 | >= 30% | 47.8% | 30.2% | 47.0% |
 | >= 50% | 37.9% | 18.5% | 37.6% |
@@ -115,17 +115,23 @@ The thresholds at 50% precision are flatness <= 0.088 and pct_bulge >= 24.5.
 
 Two things follow. At the operating points a screen would actually use,
 flatness is the better feature by about a factor of two in recall, and the
-conjunction adds nothing: 37.6% against 37.9%. Only above about 60% precision
-does pct_bulge contribute something flatness cannot reach at any threshold,
-which is where the non-monotonic tail bites.
+both-threshold rule adds nothing: 37.6% against 37.9%. Only above about 60%
+precision does pct_bulge contribute something flatness cannot reach at any
+threshold, which is where the non-monotonic tail bites.
 
-The conjunction figures are 2-fold cross-validated because a 2D threshold
-search overfits. An in-sample search returned 71.0% precision for
-flatness <= 0.02 AND pct_bulge >= 25; held out, the same procedure delivers
+"Both thresholds" here means a circle is kept only if flatness <= a AND
+pct_bulge >= b, with a and b chosen together.
+
+The both-threshold figures are 2-fold cross-validated because searching over
+two thresholds at once overfits. An in-sample search returned 71.0% precision
+for flatness <= 0.02 AND pct_bulge >= 25; held out, the same procedure delivers
 62.1%. Treat any single quoted threshold pair here as optimistic.
 
-A linear combination does not help either, best weight 0 by AUC, since a
-weighted sum cannot express an AND.
+Adding the two features instead of requiring both does not help. Scoring each
+circle by w*pct_bulge_z + (1-w)*(-flatness_z) and sweeping w, the best weight
+is 0, which is flatness on its own. A sum lets a very flat circle make up for
+having few bulges; requiring both thresholds refuses that trade, which is why
+the two rules behave differently.
 
 ## Where the advantage is real on the curated benchmark
 
