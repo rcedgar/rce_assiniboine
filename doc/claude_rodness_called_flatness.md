@@ -133,6 +133,82 @@ is 0, which is flatness on its own. A sum lets a very flat circle make up for
 having few bulges; requiring both thresholds refuses that trade, which is why
 the two rules behave differently.
 
+## A single score, for one threshold downstream
+
+Setting two thresholds in post-processing is awkward, and a weighted sum of the
+two features does not work: the best weight is 0, which is flatness alone.
+Scoring in log-odds does work, and fixes both of the reasons the sum failed.
+
+    score = LLR(flatness) + LLR(pct_bulge)
+
+Each term is an empirical log-likelihood ratio read from a binned table,
+log(P(bin | ribozyme) / P(bin | not)). Twenty numbers in total, one addition at
+runtime, one threshold afterwards.
+
+Why this and not a sum of the features. Adding log-odds multiplies odds, which
+is the soft form of requiring both features to be favourable: a strongly
+negative term cannot be bought off by a strongly positive one, as it can in a
+linear sum. Binning assumes nothing about monotonicity, so flatness's dip below
+0.002 is read off the data rather than fought. And a likelihood ratio carries no
+prior, so it transfers to a population with a different base rate; add
+log(prior odds) for calibrated probabilities.
+
+Recall at fixed precision, 5-fold cross-validated:
+
+| rule | prec >= 30% | prec >= 50% | prec >= 70% |
+|---|---|---|---|
+| flatness alone | 47.8% | 37.9% | 0.0% |
+| pct_bulge alone | 30.2% | 18.5% | 10.5% |
+| sum of log-odds | 45.0% | 39.2% | 19.5% |
+
+The gain is at the strict end. Flatness alone cannot reach 70% precision at any
+threshold; the combined score does. Out-of-fold operating points, base rate
+3.07%, score range -1.72 to 9.31:
+
+| score >= | kept | TP | recall | precision | enrichment |
+|---|---|---|---|---|---|
+| 7.0 | 129 | 103 | 11.2% | 79.8% | 26x |
+| 6.0 | 252 | 178 | 19.3% | 70.6% | 23x |
+| 5.0 | 354 | 230 | 25.0% | 65.0% | 21x |
+| 4.0 | 469 | 288 | 31.3% | 61.4% | 20x |
+| 3.0 | 661 | 353 | 38.4% | 53.4% | 17x |
+| 2.0 | 833 | 361 | 39.2% | 43.3% | 14x |
+
+Threshold 3.0 is a reasonable default: 53% precision at 38% recall, matching
+flatness alone at its best while remaining a single number.
+
+Fitting it also turned up something the per-feature analysis had missed.
+pct_bulge is U-shaped, not monotonic:
+
+    flatness                      pct_bulge
+    [0.000, 0.002)  +2.290        [  0,   5)  +0.707
+    [0.002, 0.005)  +3.798        [  5,   8)  +0.746
+    [0.005, 0.010)  +4.675        [  8,  10)  +0.384
+    [0.010, 0.020)  +3.207        [ 10,  12)  -0.426
+    [0.020, 0.040)  +3.144        [ 12,  15)  -0.779
+    [0.040, 0.080)  +2.777        [ 15,  18)  -0.985
+    [0.080, 0.130)  +1.694        [ 18,  21)  +0.234
+    [0.130, 0.200)  -0.520        [ 21,  24)  +1.735
+    [0.200, 0.300)  -0.680        [ 24,  27)  +2.658
+    [0.300, 1.010)  -0.515        [ 27, 101)  +4.487
+
+Low bulge below 10 is positive evidence, the middle is negative, and high bulge
+is strongly positive. The low lobe is very likely the branched population:
+avsunviroids sit at median pct_bulge 7.4 against the decoys' 10.7. So this
+score reaches both the rod-like VLEs and some of the branched ones that any
+monotonic use of pct_bulge discards, which is a partial answer to the
+avsunviroid gap described above. It has not been confirmed on labelled
+avsunviroids in ROD.
+
+The table is fitted on ROD circles of 400 to 900 nt at a 3.07% base rate and
+should be refitted outside that. It is fitted against CM-detectable ribozymes,
+so it inherits the answer key's hammerhead bias.
+
+Implementation: py/rbz_flatness_bulge_score.py, which fits the table,
+cross-validates, and prints it with --emit-table. The bin edges are explicit
+rather than quantiles because the informative part of flatness is its low tail:
+circles below 0.002 are 0.1% of the data and quantile bins would bury them.
+
 ## Where the advantage is real on the curated benchmark
 
 All numbers below come from the 100-per-family benchmark,
@@ -203,8 +279,12 @@ from the decoys being 2 to 5 kb viruses, which are trivially not rods.
 | analyze_circle_features_100_per_family/rodness_vs_bulge_all.tsv | per-VLE-family AUC for flatness and pct_bulge, all families |
 | analyze_circle_features_100_per_family/rodness_vs_bulge.tsv | the same restricted to the committed, avsunviroid-free feature table |
 | analyze_circle_features_100_per_family/feature_ranking.tsv | the original 24-feature ranking, which excluded avsunviroids |
+| dez_rbz_background_null/fvb_features.tsv | flatness and pct_bulge for the 30,000-circle ROD sample, the input to the combined score |
+| dez_rbz_background_null/fvb.log | how that sample was drawn |
 
-Scripts: py/rbz_rodness_vs_bulge_all.py for the AUCs,
+Scripts: py/rbz_flatness_bulge_score.py for the combined score,
+py/rbz_flatness_vs_bulge_rod.py and bash/dez_rbz_flatness_vs_bulge_rod.bash to
+build the ROD sample, py/rbz_rodness_vs_bulge_all.py for the AUCs,
 py/rbz_family_feature_distributions_all.py for the figure,
 py/rbz_rodness_from_folds.py to compute flatness at scale from precomputed
 RNAfold output.
