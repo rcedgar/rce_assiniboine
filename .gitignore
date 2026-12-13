@@ -75,3 +75,10 @@ dez_rbz_background_null/centroids/
 dez_rbz_background_null/stats_nr*.tsv
 dez_rbz_background_null/*.done
 dez_rbz_background_null/d85/
+
+# rodness-matched background work (bash/dez_rbz_rodness_*.bash)
+dez_rbz_background_null/rodpool/
+dez_rbz_background_null/rodbg/
+dez_rbz_background_null/rodrate/
+dez_rbz_background_null/matched34/
+dez_rbz_background_null/ctrl/
