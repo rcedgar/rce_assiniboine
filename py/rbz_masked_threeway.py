@@ -52,6 +52,7 @@ def parse_args():
     p.add_argument("--hi", type=float, default=0.9)
     p.add_argument("--out", required=True)
     p.add_argument("--flagged", required=True)
+    p.add_argument("--scores-out", help="label<TAB>score, for the plots")
     return p.parse_args()
 
 
@@ -169,6 +170,14 @@ def main():
                   f'{r["n_seqs"]}\t{r["n_cmpos"]}\t{r["frac"]:.3f}\t'
                   f'{"yes" if r["on"] else "no"}\t{r["cms"]}\t'
                   f'{r["rbzness"]:.3f}', file=fh)
+    if args.scores_out:
+        pset, nset = set(id(r) for r in new_pos), set(id(r) for r in new_neg)
+        with open(args.scores_out, "w") as fh:
+            for r in rows:
+                lab = ("pos" if id(r) in pset
+                       else "neg" if id(r) in nset else "flag")
+                print(f'{lab}\t{r["rbzness"]:.4f}', file=fh)
+        print(f"wrote {args.scores_out}")
     print(f"\nwrote {args.out} and {args.flagged}")
 
 

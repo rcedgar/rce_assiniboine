@@ -17,21 +17,38 @@
 cd "$(dirname "$0")"
 
 py=~/miniconda3/envs/std/bin
-out=../dez_window_grid
-clusters=../dez_denovo/min_id60/clusters
-threads=8
+out=${GRID_OUT:-../dez_window_grid}
+clusters=${GRID_CLUSTERS:-../dez_denovo/min_id60/clusters}
+rbz=${GRID_RBZ:-../dez_denovo/min_id60/ribozymes.tsv}
+threads=${GRID_THREADS:-8}
 
 # 1. the grid, and the doubled search database
 if [ ! -s $out/manifest.tsv ] ; then
 	python3 ../py/rbz_window_grid.py --clusters $clusters \
-		--ribozymes ../dez_denovo/min_id60/ribozymes.tsv --outdir $out
+		--ribozymes $rbz --outdir $out
 fi
+
+# 1b. the search database: every cluster member, labelled with its cluster and
+# DOUBLED so an element crossing the rotation origin is still found. This was
+# previously built by hand outside any script, so a run against a fresh output
+# directory silently searched nothing: nhmmer found no database, every .tbl came
+# back empty and the scorer reported 0 cross-cluster hits rather than failing.
+if [ ! -s $out/db_doubled.fa ] ; then
+	for fa in $clusters/cluster*.fna ; do
+		cn=$(basename $fa .fna | sed 's/cluster//')
+		awk -v cn=$cn '/^>/ { if (s != "") print s s
+		                      print ">c" cn "|" substr($1, 2); s = ""; next }
+		               { s = s $0 }
+		               END { if (s != "") print s s }' $fa
+	done > $out/db_doubled.fa
+fi
+echo "search db: $(grep -c '^>' $out/db_doubled.fa) doubled sequences"
 
 # 2. one profile HMM per window, one hmmbuild per cluster
 search_cluster() {
 	set -e
 	py=~/miniconda3/envs/std/bin
-	out=../dez_window_grid
+	out=${GRID_OUT:-../dez_window_grid}
 	sto=$1
 	cn=$(basename $sto .sto)
 	if [ -s $out/$cn.tbl ] ; then
@@ -42,6 +59,7 @@ search_cluster() {
 		$out/$cn.hmm $out/db_doubled.fa 2>/dev/null
 }
 export -f search_cluster
+export GRID_OUT
 
 ls $out/cluster*.sto | xargs -P $threads -I{} bash -c "search_cluster {}"
 
