@@ -2,11 +2,16 @@ usage: vleness [--threads N] [--rnafold | --tsv I,J | --lsc]
                [--keep-full-label] [--log FILE] [--maxerror N]
                [--minscore X] input output.tsv
 
-Score each circular dot-bracket. pct_bulge is the percent of the circle
-in unpaired gaps inside composite stems (helices joined across at most
-five unpaired nucleotides on a strand). S = (pct_bulge - 12) / 5.21.
-pct_bulge is printed with one decimal place and S with four.
-Rows with S below --minscore are omitted (default 0.75).
+Score each circular dot-bracket. flatness is the circular spread of the
+base-pair midpoints (i + j) / 2 taken modulo L / 2: 0 for a perfect rod,
+near 1 for scattered pairs, 1 when nothing pairs. pct_bulge is the percent
+of the circle in unpaired gaps inside composite stems (helices joined
+across at most five unpaired nucleotides on a strand).
+S = LLR(flatness) + LLR(pct_bulge), each a binned log-likelihood ratio for
+carrying a ribozyme, fitted on ROD circles of 400 to 900 nt. S runs from
+about -1.7 to 9.3; S >= 3 gave 53% precision at 38% recall there.
+flatness and S are printed with four decimal places, pct_bulge with one.
+Rows with S below --minscore are omitted (default 3.0).
 An LSC row is kept when the larger of S1 and S2 reaches that cutoff.
 
 The first byte selects the format: '>' is RNAfold, anything else is TSV.
@@ -17,7 +22,8 @@ cut at the first whitespace unless --keep-full-label is set.
 dot-bracket (default 1,2). A first row whose structure field is not a
 dot-bracket is a header and is skipped.
 --lsc reads label, MFE, dot-bracket, MFE, dot-bracket and writes
-label, length, pct_bulge1, pct_bulge2, S1, S2, max(S1, S2) with no header.
+label, length, flatness1, flatness2, pct_bulge1, pct_bulge2, S1, S2,
+max(S1, S2) with no header.
 LSC is also chosen automatically when the first TSV row has dot-brackets
 in fields 3 and 5. --rnafold, --tsv, and --lsc are mutually exclusive.
 

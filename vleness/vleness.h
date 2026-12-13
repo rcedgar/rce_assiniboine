@@ -2,10 +2,12 @@
 
 #include <string>
 
-// One circle scored by the published one-term VLE formula
-// S = (pct_bulge - 12) / 5.21.
+// One circle scored by flatness and pct_bulge, combined as a sum of binned
+// log-likelihood ratios: score = LLR(flatness) + LLR(pct_bulge).
+// See doc/claude_rodness_called_flatness.md.
 struct VlenessScore {
     int length;
+    double flatness;
     double pct_bulge;
     double score;
 };

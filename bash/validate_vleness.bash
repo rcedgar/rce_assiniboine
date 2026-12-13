@@ -8,7 +8,8 @@ mkdir -p validate_vleness
 
 make -C vleness
 bin=vleness/vleness
-# Score checks keep every row. The default cutoff is 0.75.
+# Score checks keep every row. The default cutoff is 3.0.
+# The reference is py/vleness_reference.py.
 keep=(--minscore -1000)
 
 "$bin" > validate_vleness/usage.txt
@@ -22,7 +23,7 @@ fi
 python3 - <<'PY'
 import sys
 sys.path.insert(0, "py")
-from dotbracket_circular_features import extract_circular_rna_features
+from vleness_reference import HEADER, ref_row
 
 rows = [
     ("hairpin", "(((...)))"),
@@ -33,12 +34,10 @@ rows = [
 ]
 with open("validate_vleness/quick.tsv", "w", newline="\n") as raw, \
      open("validate_vleness/quick_expected.tsv", "w", newline="\n") as exp:
-    exp.write("label\tlength\tpct_bulge\tS\n")
+    exp.write(HEADER + "\n")
     for label, db in rows:
         raw.write("%s\t%s\n" % (label, db))
-        pct = extract_circular_rna_features(db)["pct_bulge"]
-        score = (pct - 12.0) / 5.21
-        exp.write("%s\t%d\t%.1f\t%.4f\n" % (label, len(db), pct, score))
+        exp.write(ref_row(label, db) + "\n")
 PY
 
 "$bin" "${keep[@]}" --threads 1 validate_vleness/quick.tsv validate_vleness/quick_vleness.tsv
@@ -46,7 +45,7 @@ PY
 cmp -s validate_vleness/quick_vleness.tsv validate_vleness/quick_threads.tsv
 cmp -s validate_vleness/quick_vleness.tsv validate_vleness/quick_expected.tsv
 "$bin" validate_vleness/quick.tsv validate_vleness/quick_default.tsv
-awk 'NR==1 || $1=="internal"' validate_vleness/quick_expected.tsv > validate_vleness/quick_default_expected.tsv
+awk -F '\t' 'NR==1 || $5 >= 3.0' validate_vleness/quick_expected.tsv > validate_vleness/quick_default_expected.tsv
 cmp -s validate_vleness/quick_default.tsv validate_vleness/quick_default_expected.tsv
 
 # RNAfold: full label is cut at the first space, and the energy is stripped.
@@ -70,9 +69,9 @@ bulge_db=$(awk -F '\t' '$1=="bulge" { print $2; exit }' validate_vleness/quick.t
 cmp -s validate_vleness/lsc.tsv validate_vleness/lsc_auto.tsv
 python3 - "$bulge_line" <<'PY'
 import sys
-label, length, pct, score = sys.argv[1].split("\t")
+label, length, flat, pct, score = sys.argv[1].split("\t")
 open("validate_vleness/lsc_expected.tsv", "w", newline="\n").write(
-    "%s\t%s\t%s\t%s\t%s\t%s\t%s\n" % (label, length, pct, pct, score, score, score)
+    "\t".join([label, length, flat, flat, pct, pct, score, score, score]) + "\n"
 )
 PY
 cmp -s validate_vleness/lsc.tsv validate_vleness/lsc_expected.tsv
@@ -85,7 +84,8 @@ cmp -s validate_vleness/stdin.tsv validate_vleness/quick_expected.tsv
 # is a warning, and --maxerror 0 stops the run after writing accepted rows.
 printf 'name\tfold\nok\t((...))\n' > validate_vleness/header.tsv
 "$bin" "${keep[@]}" validate_vleness/header.tsv validate_vleness/header.out
-cmp -s validate_vleness/header.out <(printf 'label\tlength\tpct_bulge\tS\nok\t7\t0.0\t-2.3033\n')
+cmp -s validate_vleness/header.out \
+    <(printf 'label\tlength\tflatness\tpct_bulge\tS\n%s\n' "$(python3 py/vleness_reference.py ok '((...))')")
 printf 'good\t((.))\nbad\t((.)\n' > validate_vleness/warn.tsv
 set +e
 "$bin" "${keep[@]}" --maxerror 0 --log validate_vleness/warn.log \
@@ -97,7 +97,8 @@ if [[ "$warn_status" -eq 0 ]]; then
     echo "maxerror 0 exited 0" >&2
     exit 1
 fi
-cmp -s validate_vleness/warn.out <(printf 'label\tlength\tpct_bulge\tS\ngood\t5\t0.0\t-2.3033\n')
+cmp -s validate_vleness/warn.out \
+    <(printf 'label\tlength\tflatness\tpct_bulge\tS\n%s\n' "$(python3 py/vleness_reference.py good '((.))')")
 grep -q $'^warning\tbad\t' validate_vleness/warn.err
 grep -q $'^fatal\t' validate_vleness/warn.err
 grep -q $'^start\t' validate_vleness/warn.log
@@ -144,19 +145,17 @@ END {
 python3 - <<'PY'
 import sys
 sys.path.insert(0, "py")
-from dotbracket_circular_features import extract_circular_rna_features
+from vleness_reference import HEADER, ref_row
 
 with open("validate_vleness/input.tsv", "r", encoding="utf-8", newline="") as inp, \
      open("validate_vleness/python.tsv", "w", encoding="utf-8", newline="\n") as out:
-    out.write("label\tlength\tpct_bulge\tS\n")
+    out.write(HEADER + "\n")
     for line in inp:
         line = line.rstrip("\n").rstrip("\r")
         if not line:
             continue
         label, _sequence, dot_bracket = line.split("\t")
-        pct = extract_circular_rna_features(dot_bracket)["pct_bulge"]
-        score = (pct - 12.0) / 5.21
-        out.write("%s\t%d\t%.1f\t%.4f\n" % (label, len(dot_bracket), pct, score))
+        out.write(ref_row(label, dot_bracket) + "\n")
 PY
 
 if cmp -s validate_vleness/vleness.tsv validate_vleness/python.tsv; then

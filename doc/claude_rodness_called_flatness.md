@@ -209,6 +209,16 @@ cross-validates, and prints it with --emit-table. The bin edges are explicit
 rather than quantiles because the informative part of flatness is its low tail:
 circles below 0.002 are 0.1% of the data and quantile bins would bury them.
 
+The score is built into vleness (vleness/vleness.cpp), which replaces the
+earlier one-term S = (pct_bulge - 12) / 5.21. It writes label, length,
+flatness, pct_bulge and S, where S is the sum of log-odds above with the table
+hard-coded. The default --minscore is 3.0. In --lsc mode it writes flatness1,
+flatness2, pct_bulge1, pct_bulge2, S1, S2 and max(S1, S2). Scoring the 30,000
+fitting circles with vleness reproduces flatness exactly and gives, in sample,
+674 circles at S >= 3 with 357 ribozymes (53.0% precision, 38.8% recall). The
+Python reference is py/vleness_reference.py, and bash/validate_vleness.bash
+checks vleness against it. If the table is refitted, update it in both files.
+
 ## Where the advantage is real on the curated benchmark
 
 All numbers below come from the 100-per-family benchmark,

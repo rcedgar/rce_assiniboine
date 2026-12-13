@@ -1,2 +1,2 @@
-label	length	pct_bulge	S
-internal	7	28.6	3.1807
+label	length	flatness	pct_bulge	S
+internal	7	0.0000	28.6	6.7770

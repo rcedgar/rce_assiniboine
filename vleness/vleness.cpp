@@ -1,5 +1,6 @@
-// Score circular RNA dot-brackets with the published VLE formula
-// S = (pct_bulge - 12) / 5.21.
+// Score circular RNA dot-brackets by flatness and pct_bulge, combined as
+// S = LLR(flatness) + LLR(pct_bulge), each term read from a binned table.
+// See doc/claude_rodness_called_flatness.md.
 //
 // vleness [--threads N] [--rnafold | --tsv I,J | --lsc] [--keep-full-label]
 //         [--log FILE] [--maxerror N] [--minscore X] input output.tsv
@@ -22,21 +23,44 @@
 #include <vector>
 
 static const int kGap = 5;
-static const double kBulgeMedian = 12.0;
-static const double kBulgeIqr = 5.21;
 static const int kDefaultMaxError = 1000;
-static const double kDefaultMinScore = 0.75;
+static const double kDefaultMinScore = 3.0;
+static const double kPi = 3.14159265358979323846;
+
+// Empirical log(P(bin | ribozyme) / P(bin | not)), fitted by
+// py/rbz_flatness_bulge_score.py --emit-table on 30,000 uniformly sampled ROD
+// circles of 400 to 900 nt, labelled by cmsearch (base rate 3.07%). Bins are
+// half-open [lo, hi); a value past the last edge falls in the last bin.
+// Refit outside that population.
+static const int kBins = 10;
+static const double kFlatEdges[kBins + 1] = {
+    0.0, 0.002, 0.005, 0.01, 0.02, 0.04, 0.08, 0.13, 0.20, 0.30, 1.01,
+};
+static const double kFlatLlr[kBins] = {
+    2.290, 3.798, 4.675, 3.207, 3.144, 2.777, 1.694, -0.520, -0.680, -0.515,
+};
+static const double kBulgeEdges[kBins + 1] = {
+    0.0, 5.0, 8.0, 10.0, 12.0, 15.0, 18.0, 21.0, 24.0, 27.0, 101.0,
+};
+static const double kBulgeLlr[kBins] = {
+    0.707, 0.746, 0.384, -0.426, -0.779, -0.985, 0.234, 1.735, 2.658, 4.487,
+};
 
 static const char* kUsage =
     "usage: vleness [--threads N] [--rnafold | --tsv I,J | --lsc]\n"
     "               [--keep-full-label] [--log FILE] [--maxerror N]\n"
     "               [--minscore X] input output.tsv\n"
     "\n"
-    "Score each circular dot-bracket. pct_bulge is the percent of the circle\n"
-    "in unpaired gaps inside composite stems (helices joined across at most\n"
-    "five unpaired nucleotides on a strand). S = (pct_bulge - 12) / 5.21.\n"
-    "pct_bulge is printed with one decimal place and S with four.\n"
-    "Rows with S below --minscore are omitted (default 0.75).\n"
+    "Score each circular dot-bracket. flatness is the circular spread of the\n"
+    "base-pair midpoints (i + j) / 2 taken modulo L / 2: 0 for a perfect rod,\n"
+    "near 1 for scattered pairs, 1 when nothing pairs. pct_bulge is the percent\n"
+    "of the circle in unpaired gaps inside composite stems (helices joined\n"
+    "across at most five unpaired nucleotides on a strand).\n"
+    "S = LLR(flatness) + LLR(pct_bulge), each a binned log-likelihood ratio for\n"
+    "carrying a ribozyme, fitted on ROD circles of 400 to 900 nt. S runs from\n"
+    "about -1.7 to 9.3; S >= 3 gave 53% precision at 38% recall there.\n"
+    "flatness and S are printed with four decimal places, pct_bulge with one.\n"
+    "Rows with S below --minscore are omitted (default 3.0).\n"
     "An LSC row is kept when the larger of S1 and S2 reaches that cutoff.\n"
     "\n"
     "The first byte selects the format: '>' is RNAfold, anything else is TSV.\n"
@@ -47,7 +71,8 @@ static const char* kUsage =
     "dot-bracket (default 1,2). A first row whose structure field is not a\n"
     "dot-bracket is a header and is skipped.\n"
     "--lsc reads label, MFE, dot-bracket, MFE, dot-bracket and writes\n"
-    "label, length, pct_bulge1, pct_bulge2, S1, S2, max(S1, S2) with no header.\n"
+    "label, length, flatness1, flatness2, pct_bulge1, pct_bulge2, S1, S2,\n"
+    "max(S1, S2) with no header.\n"
     "LSC is also chosen automatically when the first TSV row has dot-brackets\n"
     "in fields 3 and 5. --rnafold, --tsv, and --lsc are mutually exclusive.\n"
     "\n"
@@ -82,6 +107,8 @@ struct Job {
     std::string db1;
     std::string db2;
     int length;
+    double flat1;
+    double flat2;
     double pct1;
     double pct2;
     double s1;
@@ -369,6 +396,53 @@ static int bulge_bases(const std::string& db, const std::vector<int>& partner) {
     return total;
 }
 
+// Circular standard deviation of the pair midpoints on a circle of
+// circumference n / 2, normalised so a uniform scatter approaches 1.
+// Same arithmetic, in the same order, as rod_ends() in
+// py/rbz_window_rod_geometry.py.
+static double flatness_of(const std::vector<int>& partner) {
+    const int n = static_cast<int>(partner.size());
+    const double half = static_cast<double>(n) / 2.0;
+    double sum_cos = 0.0;
+    double sum_sin = 0.0;
+    int pairs = 0;
+    for (int i = 0; i < n; ++i) {
+        int j = partner[static_cast<size_t>(i)];
+        if (j < i) {
+            continue;
+        }
+        double mid = std::fmod(static_cast<double>(i + j) / 2.0, half);
+        double angle = 2.0 * kPi * mid / half;
+        sum_cos += std::cos(angle);
+        sum_sin += std::sin(angle);
+        pairs += 1;
+    }
+    if (pairs == 0) {
+        return 1.0;
+    }
+    double c = sum_cos / pairs;
+    double s = sum_sin / pairs;
+    double r = std::sqrt(c * c + s * s);
+    if (r < 1e-12) {
+        r = 1e-12;
+    }
+    double v = -2.0 * std::log(r);
+    // Also maps -0.0, from a perfect rod's log(1), to +0.0.
+    if (!(v > 0.0)) {
+        v = 0.0;
+    }
+    return std::sqrt(v) / (2.0 * kPi);
+}
+
+static int bin_of(double value, const double* edges) {
+    for (int b = 0; b < kBins; ++b) {
+        if (edges[b] <= value && value < edges[b + 1]) {
+            return b;
+        }
+    }
+    return kBins - 1;
+}
+
 bool vleness_score(const std::string& dot_bracket, VlenessScore* score, std::string* error) {
     asserta(score != 0);
     const char* problem = 0;
@@ -382,8 +456,10 @@ bool vleness_score(const std::string& dot_bracket, VlenessScore* score, std::str
     const int n = static_cast<int>(dot_bracket.size());
     const int bases = bulge_bases(dot_bracket, partner);
     score->length = n;
+    score->flatness = flatness_of(partner);
     score->pct_bulge = 100.0 * static_cast<double>(bases) / static_cast<double>(n);
-    score->score = (score->pct_bulge - kBulgeMedian) / kBulgeIqr;
+    score->score = kFlatLlr[bin_of(score->flatness, kFlatEdges)] +
+                   kBulgeLlr[bin_of(score->pct_bulge, kBulgeEdges)];
     return true;
 }
 
@@ -506,6 +582,8 @@ struct Reader {
         job.db1 = db1;
         job.db2 = db2;
         job.length = static_cast<int>(db1.size());
+        job.flat1 = 0.0;
+        job.flat2 = 0.0;
         job.pct1 = 0.0;
         job.s1 = 0.0;
         job.pct2 = 0.0;
@@ -643,10 +721,12 @@ static void score_range(std::vector<Job>* jobs, size_t begin, size_t end) {
         std::string error;
         asserta(vleness_score(job->db1, &score, &error));
         job->length = score.length;
+        job->flat1 = score.flatness;
         job->pct1 = score.pct_bulge;
         job->s1 = score.score;
         if (job->lsc) {
             asserta(vleness_score(job->db2, &score, &error));
+            job->flat2 = score.flatness;
             job->pct2 = score.pct_bulge;
             job->s2 = score.score;
         }
@@ -668,7 +748,7 @@ static bool write_output(const char* path, const std::vector<Job>& jobs, bool ls
         return false;
     }
     if (!lsc) {
-        std::fputs("label\tlength\tpct_bulge\tS\n", out);
+        std::fputs("label\tlength\tflatness\tpct_bulge\tS\n", out);
     }
     for (size_t i = 0; i < jobs.size(); ++i) {
         const Job& job = jobs[i];
@@ -679,9 +759,11 @@ static bool write_output(const char* path, const std::vector<Job>& jobs, bool ls
             double best = job.s1 > job.s2 ? job.s1 : job.s2;
             std::fprintf(
                 out,
-                "%s\t%d\t%.1f\t%.1f\t%.4f\t%.4f\t%.4f\n",
+                "%s\t%d\t%.4f\t%.4f\t%.1f\t%.1f\t%.4f\t%.4f\t%.4f\n",
                 job.label.c_str(),
                 job.length,
+                job.flat1,
+                job.flat2,
                 job.pct1,
                 job.pct2,
                 job.s1,
@@ -691,9 +773,10 @@ static bool write_output(const char* path, const std::vector<Job>& jobs, bool ls
         } else {
             std::fprintf(
                 out,
-                "%s\t%d\t%.1f\t%.4f\n",
+                "%s\t%d\t%.4f\t%.1f\t%.4f\n",
                 job.label.c_str(),
                 job.length,
+                job.flat1,
                 job.pct1,
                 job.s1
             );

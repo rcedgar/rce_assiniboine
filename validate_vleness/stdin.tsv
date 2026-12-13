@@ -1,6 +1,6 @@
-label	length	pct_bulge	S
-hairpin	9	0.0	-2.3033
-bulge	8	12.5	0.0960
-internal	7	28.6	3.1807
-dots	6	0.0	-2.3033
-stack	8	0.0	-2.3033
+label	length	flatness	pct_bulge	S
+hairpin	9	0.0000	0.0	2.9970
+bulge	8	0.0633	12.5	1.9980
+internal	7	0.0000	28.6	6.7770
+dots	6	1.0000	0.0	0.1920
+stack	8	0.0000	0.0	2.9970
