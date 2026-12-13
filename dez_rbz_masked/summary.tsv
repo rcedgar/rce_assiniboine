@@ -1,0 +1,12 @@
+metric	value
+windows	17784
+positives	4116
+negatives	13488
+dropped_partial	180
+base_rate	0.2338
+recall_at_prec_50	0.6115
+recall_at_prec_70	0.4125
+recall_at_prec_80	0.3382
+recall_at_prec_90	0.2342
+family_top1	0.8682
+family_top3	0.9147

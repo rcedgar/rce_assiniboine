@@ -1,0 +1,5 @@
+feature	auc	recall_at_50	recall_at_70	recall_at_80
+structure	0.7218	0.0000	0.0000	0.0000
+rec_both	0.7208	0.5561	0.4616	0.4108
+rec_plus	0.7170	0.5637	0.4645	0.4006
+rec_minus	0.7095	0.5185	0.4230	0.3814

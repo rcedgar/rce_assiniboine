@@ -269,6 +269,114 @@ because anything conserved and structured in a real rod might be a ribozyme not
 yet annotated. If the score fires as hard on that as on real ribozymes, the
 feature is structural conservation and the claim needs restating.
 
+## The resolution: mask dez against itself, and split the problem in two
+
+The search for one background that answers everything was the mistake. A screen
+does two different things and each has a negative set of its own.
+
+  stage 1   is this circle VLE-like?      negatives: all other ROD circles
+  stage 2   where is the ribozyme in it?  negatives: CM-free windows of the
+                                          SAME families
+
+Stage 2 is dez masked against itself. The negatives are windows of the same
+families, so length, within-family identity, flatness, family size, composition
+and real cross-cluster homology all match by construction, and recurrence still
+means something, which it would not for synthetic families. Nothing had to be
+built; the grid was already labelled.
+
+Masking has to be stricter than the manifest's on_target flag, which is a
+coverage threshold. 4,116 windows are on target, 13,488 list no CM at all, and
+180 are flagged no while still overlapping a hit by up to 0.498 of their width.
+Those 180 hold part of a ribozyme and are dropped rather than counted as
+negatives.
+
+| | |
+|---|---|
+| positives, on a CM hit | 4,116 |
+| negatives, no CM at all | 13,488 |
+| dropped, partial overlap | 180 |
+| base rate | 23.4% |
+
+This also fixes the resolution problem that blocked every tail measurement:
+13,488 negatives resolve a false-positive rate to 7.3e-5, against 1/257 =
+0.0039 for the 258-family background, about 53 times finer.
+
+Results, with rbzness as committed:
+
+| precision | recall |
+|---|---|
+| 50% | 61.2% |
+| 70% | 41.3% |
+| 80% | 33.8% |
+| 90% | 23.4% |
+
+Per family, which is what a user sees: the top-ranked window is a ribozyme for
+112 of 129 families, 86.8%, and a ribozyme is in the top 3 for 118 of 129,
+91.5%.
+
+Two limits. It measures localisation inside a VLE, not the genome-wide
+false-positive rate, which is stage 1's job. And the negatives are conservative,
+because a VLE's non-ribozyme regions carry other functional signal, replication
+elements, the ambisense ORF, processing sites, so they are harder than a true
+null. Against that, structure and recurrence were chosen while looking at dez,
+so the numbers are optimistic in the other direction; the 320 CM-positive
+rod-like ROD families are an independent positive set and have not been used.
+
+Scripts: py/rbz_dez_masked.py, bash/dez_rbz_masked.bash, output in
+dez_rbz_masked/.
+
+## recurrence is not broken, but structure has no tail
+
+The top-scoring CM-free windows are almost pure recurrence, 24.3, 18.8, 17.5,
+with structure at or below zero, which suggested recurrence was counting rod
+reverse-complementarity as homology. Cross-cluster reach does split almost
+exactly evenly by strand, 38,359 plus against 38,787 minus.
+
+That hypothesis is wrong. Rebuilding outlier from one strand at a time:
+
+| feature | AUC | recall at 50% precision |
+|---|---|---|
+| structure | 0.7218 | 0.0% |
+| recurrence, both strands | 0.7208 | 55.6% |
+| recurrence, plus only | 0.7170 | 56.4% |
+| recurrence, minus only | 0.7095 | 51.8% |
+
+Minus-strand reach discriminates nearly as well as plus, and the minus share of
+reach is 0.50 for ribozyme and non-ribozyme windows alike. The even split is
+redundancy, not contamination: a rod matches its own reverse complement, so each
+homologous cluster is found twice. Dropping minus hits changes almost nothing.
+
+The real finding is in the first row. structure and recurrence have the same
+AUC to within 0.001, and structure has NO usable tail: 0% recall at 50%
+precision on its own, against recurrence's 55.6%. AUC averages over every
+threshold and a screen only runs in the tail.
+
+That matters because the earlier weight sweep was scored on AUC and preferred
+w = 0.75 toward structure. Re-swept on recall at fixed precision, masked dez,
+5-fold cross-validated by cluster:
+
+| w, structure | recall at 50% | at 70% | at 80% |
+|---|---|---|---|
+| 0.0 | 55.1% | 46.0% | 40.0% |
+| 0.3 | 59.3% | 46.1% | 39.6% |
+| 0.5, committed | 61.2% | 41.3% | 33.8% |
+| 0.75, the AUC pick | 55.5% | 26.1% | 19.1% |
+| 1.0 | 0.0% | 0.0% | 0.0% |
+
+Adopting the AUC pick would have cost 15 points of recall at 70 to 80%
+precision. Cross-validated picks are w about 0.6 at 50% precision and about 0.2
+at 70 to 80%. Family-level localisation is insensitive across the whole range
+below 0.7, top-1 85 to 87% and top-3 91.5%, and only collapses at w = 1.0,
+where top-1 falls to 59.7%.
+
+Recommendation: keep the unweighted mean for family-level work, and use w about
+0.3 when operating at high precision on windows, which gives up 2 points at 50%
+precision to gain 5 to 6 at 70 to 80%. Do not adopt the AUC-chosen weight. This
+is the third time in this thread that an AUC comparison has pointed the wrong
+way about the tail.
+
+Scripts: py/rbz_recurrence_strand.py, py/rbz_weight_sweep_precision.py.
+
 ## What this means for the design
 
 The background is a mixture and always was. Labelling every family by whether

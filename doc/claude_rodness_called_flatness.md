@@ -9,8 +9,8 @@ beats pct_bulge and where it does not.
 The short version. Flatness is the better single feature on real ROD data by
 AUC, 0.719 against 0.619, and at moderate selectivity. It is NOT better in the
 high-precision tail, where pct_bulge wins, and it is non-monotonic: precision
-peaks near flatness 0.01 and falls to 21.9% below 0.002, because a too-perfect
-rod is a low-complexity artifact rather than a viroid. At the operating points a screen
+peaks near flatness 0.01 and appears to fall below 0.002, though that dip rests
+on 23 circles and should be treated as provisional. At the operating points a screen
 would use, flatness is about twice as good: at 50% precision it recalls 37.9%
 of ribozyme-bearing circles where pct_bulge recalls 18.5%. Combining the two
 adds nothing there. pct_bulge only reaches precision above about 60%, which
@@ -95,11 +95,31 @@ Flatness is non-monotonic, which is the substantive finding:
 | <= 0.005 | 149 | 112 | 57.1% |
 | <= 0.002 | 7 | 25 | 21.9% |
 
-Precision peaks near 0.01 and collapses at the extreme. A viroid-like rod is an
-IMPERFECT duplex; a flawless one is more often a tandem repeat or other
-low-complexity sequence. That imperfection is what pct_bulge measures and
-flatness is blind to, which is why the two carry different information despite
-a correlation of only -0.25.
+Precision peaks near 0.01. The apparent collapse below 0.002 rests on 23
+circles, two pairs of which are near-duplicate contigs, so treat it as
+provisional rather than as a finding.
+
+An earlier version of this file explained that collapse by saying the flattest
+circles are tandem repeats or other low-complexity sequence. That was asserted,
+not measured, and it is wrong. Measured on the same sample, the flattest band
+has a 10-mer repeat fraction of 0.000 and dinucleotide entropy 3.92, the
+highest of any band, against 0.009 and 3.82 for circles at flatness 0.25 to
+0.35. Low complexity is MORE common at high flatness, not less. Of the 23
+circles below 0.002 exactly one looks artifactual, at pct_bulge 0.2 and
+pct_paired 97.4.
+
+Filtering on pct_paired does not change the picture, because there is nothing
+artifactual to remove: a cut at 80 drops 23 of 30,000 circles and leaves the
+dip in place, and a cut at 70 drops 13% of the data including 358 ribozymes.
+If obvious artifacts are to be filtered, that belongs in preprocessing, and on
+this evidence it would not alter the flatness response.
+
+What does hold, and is what the combined score exploits, is that flatness is
+informative band-wise rather than as a cumulative threshold: the 0.005 to 0.01
+band reaches 77.9% precision on 122 circles, while a threshold at <= 0.01 gets
+only 62.9% because it also sweeps in everything below. pct_bulge measures the
+duplex imperfection that flatness is blind to, which is why the two carry
+different information despite a correlation of only -0.25.
 
 The honest summary is recall at a FIXED precision, since rules compared at
 different operating points cannot be ranked. Flatness roughly doubles
@@ -201,7 +221,9 @@ avsunviroid gap described above. It has not been confirmed on labelled
 avsunviroids in ROD.
 
 The table is fitted on ROD circles of 400 to 900 nt at a 3.07% base rate and
-should be refitted outside that. It is fitted against CM-detectable ribozymes,
+should be refitted outside that. The sample contains near-duplicate contigs, so
+effective sample size is smaller than the counts suggest and the thinner bins,
+flatness below 0.005 in particular, are correspondingly uncertain. It is fitted against CM-detectable ribozymes,
 so it inherits the answer key's hammerhead bias.
 
 Implementation: py/rbz_flatness_bulge_score.py, which fits the table,

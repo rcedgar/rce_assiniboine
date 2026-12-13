@@ -91,3 +91,5 @@ dez_rbz_background_null/rodctrl.fa
 dez_rbz_background_null/rodctrl_rbz.tbl
 dez_rbz_background_null/fvb_sample.fa
 dez_rbz_background_null/fvb_rbz.tbl
+dez_window_grid/other_clusters_by_strand.tsv
+dez_rbz_background_null/fvb_features_paired.tsv
