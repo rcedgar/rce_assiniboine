@@ -94,6 +94,12 @@ def load_grid(d, source, tag=None):
                                 width=int(man[m]["window"]),
                                 tp=man[m]["on_target"] == "yes",
                                 cms=man[m].get("cms", ""),
+                                # fraction of the window's OWN members with an
+                                # overlapping CM hit; absent in grids built
+                                # before rbz_window_grid emitted it
+                                frac=(float(man[m]["frac_cmpos"])
+                                      if man[m].get("frac_cmpos") not in
+                                      (None, "") else None),
                                 npairs=-float(ali[m]["n_pairs"]),
                                 cross=-float(win[m]["outlier"]),
                                 sp=sp[m], ed=ed[m]))
