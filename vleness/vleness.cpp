@@ -1,5 +1,6 @@
 // Score circular RNA dot-brackets by flatness and pct_bulge, combined as
-// S = LLR(flatness) + LLR(pct_bulge), each term read from a binned table.
+// S = a * (LLR(flatness) + LLR(pct_bulge)) + b, calibrated log-odds of
+// carrying a ribozyme, with one table and one (a, b) per length bin.
 // See doc/claude_rodness_called_flatness.md.
 //
 // vleness [--threads N] [--rnafold | --tsv I,J | --lsc] [--keep-full-label]
@@ -24,26 +25,43 @@
 
 static const int kGap = 5;
 static const int kDefaultMaxError = 1000;
-static const double kDefaultMinScore = 3.0;
+static const double kDefaultMinScore = 0.0;
 static const double kPi = 3.14159265358979323846;
 
-// Empirical log(P(bin | ribozyme) / P(bin | not)), fitted by
-// py/rbz_flatness_bulge_score.py --emit-table on 30,000 uniformly sampled ROD
-// circles of 400 to 900 nt, labelled by cmsearch (base rate 3.07%). Bins are
-// half-open [lo, hi); a value past the last edge falls in the last bin.
-// Refit outside that population.
+// Per length bin, empirical log(P(bin | ribozyme) / P(bin | not)) for each
+// feature, then a logistic recalibration S = a * (sum) + b fitted on
+// out-of-fold sums, which corrects naive-Bayes overconfidence and adds the
+// prior. Fitted by bash/fit_vleness_by_length.bash on 70% circuclust
+// centroids of ROD v1.1 (one circle per family), weighted to the full
+// centroid pool and labelled by significant cmsearch hits to the answer-key
+// CMs. Generated into fit_vleness_by_length/vleness_tables.cpp.inc; keep
+// py/vleness_reference.py in step. Feature bins are half-open [lo, hi); a
+// value past the last edge falls in the last bin. A length bin covers
+// lengths up to and including kLenBinMax.
 static const int kBins = 10;
 static const double kFlatEdges[kBins + 1] = {
     0.0, 0.002, 0.005, 0.01, 0.02, 0.04, 0.08, 0.13, 0.20, 0.30, 1.01,
 };
-static const double kFlatLlr[kBins] = {
-    2.290, 3.798, 4.675, 3.207, 3.144, 2.777, 1.694, -0.520, -0.680, -0.515,
-};
 static const double kBulgeEdges[kBins + 1] = {
     0.0, 5.0, 8.0, 10.0, 12.0, 15.0, 18.0, 21.0, 24.0, 27.0, 101.0,
 };
-static const double kBulgeLlr[kBins] = {
-    0.707, 0.746, 0.384, -0.426, -0.779, -0.985, 0.234, 1.735, 2.658, 4.487,
+static const int kLenBins = 5;
+static const int kLenBinMax[kLenBins] = {399, 900, 1500, 3000, 1000000000};
+static const double kScale[kLenBins] = {0.635, 0.628, 0.552, 0.615, 0.622};
+static const double kOffset[kLenBins] = {-7.438, -4.178, -3.695, -4.140, -2.866};
+static const double kFlatLlr[kLenBins][kBins] = {
+    {-1.885, 2.217, 2.201, 1.141, 1.144, 0.686, 0.389, -0.260, -0.390, -0.061},  // <400
+    {-0.881, 4.231, 4.392, 3.164, 2.477, 2.602, 1.231, -0.404, -0.805, -0.292},  // 400-900
+    {1.093, 2.014, 2.235, 2.572, 2.470, 2.948, 2.800, 0.342, -0.934, -0.302},  // 901-1500
+    {2.843, 4.110, 4.749, 3.571, 3.307, 3.120, 2.407, 0.605, -0.455, 0.110},  // 1501-3000
+    {2.150, 5.369, 6.500, 5.929, 6.000, 5.389, 4.165, 3.204, -1.447, -1.906},  // >3000
+};
+static const double kBulgeLlr[kLenBins][kBins] = {
+    {-0.496, 0.113, -0.027, 0.067, -0.163, -0.573, -0.114, 0.597, 1.418, 2.884},  // <400
+    {-1.673, -0.017, -0.042, -0.518, -0.834, -0.782, 0.655, 2.521, 4.153, 4.768},  // 400-900
+    {-2.257, -1.184, -0.457, -0.240, -0.743, -0.484, 1.647, 2.614, 2.696, 2.732},  // 901-1500
+    {-1.003, -1.821, 0.061, 0.689, -0.638, -0.452, 2.353, 3.740, 3.662, 3.651},  // 1501-3000
+    {0.501, -2.950, -2.650, -1.214, -1.903, 1.032, 5.411, 4.705, 5.234, 5.264},  // >3000
 };
 
 static const char* kUsage =
@@ -56,11 +74,15 @@ static const char* kUsage =
     "near 1 for scattered pairs, 1 when nothing pairs. pct_bulge is the percent\n"
     "of the circle in unpaired gaps inside composite stems (helices joined\n"
     "across at most five unpaired nucleotides on a strand).\n"
-    "S = LLR(flatness) + LLR(pct_bulge), each a binned log-likelihood ratio for\n"
-    "carrying a ribozyme, fitted on ROD circles of 400 to 900 nt. S runs from\n"
-    "about -1.7 to 9.3; S >= 3 gave 53% precision at 38% recall there.\n"
+    "S is the calibrated log-odds that the circle carries a ribozyme, from\n"
+    "binned likelihood ratios of flatness and pct_bulge, with one table per\n"
+    "length bin (<400, 400-900, 901-1500, 1501-3000, >3000 nt). It is fitted\n"
+    "on one circle per 70% ROD family, so S = 0 means a 50% chance for a\n"
+    "circle drawn that way. On that population S >= 0 kept 4,939 of 5.6M\n"
+    "families at 64% precision and 18% recall. Below 400 nt S stays under -4:\n"
+    "ribozymes are too rare there for any cutoff to be useful.\n"
     "flatness and S are printed with four decimal places, pct_bulge with one.\n"
-    "Rows with S below --minscore are omitted (default 3.0).\n"
+    "Rows with S below --minscore are omitted (default 0).\n"
     "An LSC row is kept when the larger of S1 and S2 reaches that cutoff.\n"
     "\n"
     "The first byte selects the format: '>' is RNAfold, anything else is TSV.\n"
@@ -434,6 +456,15 @@ static double flatness_of(const std::vector<int>& partner) {
     return std::sqrt(v) / (2.0 * kPi);
 }
 
+static int len_bin_of(int length) {
+    for (int k = 0; k < kLenBins; ++k) {
+        if (length <= kLenBinMax[k]) {
+            return k;
+        }
+    }
+    return kLenBins - 1;
+}
+
 static int bin_of(double value, const double* edges) {
     for (int b = 0; b < kBins; ++b) {
         if (edges[b] <= value && value < edges[b + 1]) {
@@ -458,8 +489,10 @@ bool vleness_score(const std::string& dot_bracket, VlenessScore* score, std::str
     score->length = n;
     score->flatness = flatness_of(partner);
     score->pct_bulge = 100.0 * static_cast<double>(bases) / static_cast<double>(n);
-    score->score = kFlatLlr[bin_of(score->flatness, kFlatEdges)] +
-                   kBulgeLlr[bin_of(score->pct_bulge, kBulgeEdges)];
+    const int k = len_bin_of(n);
+    const double llr = kFlatLlr[k][bin_of(score->flatness, kFlatEdges)] +
+                       kBulgeLlr[k][bin_of(score->pct_bulge, kBulgeEdges)];
+    score->score = kScale[k] * llr + kOffset[k];
     return true;
 }
 

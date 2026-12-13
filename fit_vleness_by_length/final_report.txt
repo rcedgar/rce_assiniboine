@@ -1,0 +1,78 @@
+Calibrated S = a * (LLR(flatness) + LLR(pct_bulge)) + b, one table and
+one (a, b) per length bin. Tables are fitted on 70% circuclust centroids
+weighted to the full centroid pool; (a, b) is a logistic fit to the
+out-of-fold LLR sums, so S is calibrated log-odds of carrying a
+ribozyme. Positives are significant (!) cmsearch hits. Out-of-fold, 5
+folds; counts are weighted to the ROD centroid pool.
+
+all lengths
+  pool 5587662 circles, 17582 ribozymes, base rate 0.315%
+  S >=	kept	ribozymes	precision	recall	expected_precision
+  -6	1021594	15284	1.5%	86.9%	1.5%
+  -5	652443	13455	2.1%	76.5%	2.0%
+  -4	76155	7779	10.2%	44.2%	10.2%
+  -3	24839	6582	26.5%	37.4%	26.2%
+  -2	14054	5804	41.3%	33.0%	40.9%
+  -1	8944	4752	53.1%	27.0%	53.4%
+  0	4939	3170	64.2%	18.0%	69.5%
+  1	2724	1970	72.3%	11.2%	80.5%
+  2	311	301	96.8%	1.7%	97.4%
+  3	283	275	97.2%	1.6%	97.8%
+
+length <400
+  pool 4616009 circles, 2609 ribozymes, base rate 0.057%
+  S >=	kept	ribozymes	precision	recall	expected_precision
+  -6	50108	311	0.6%	11.9%	0.6%
+  -5	12250	142	1.2%	5.4%	1.2%
+  -4	563	0	0.0%	0.0%	2.0%
+
+length 400-900
+  pool 810153 circles, 11358 ribozymes, base rate 1.402%
+  S >=	kept	ribozymes	precision	recall	expected_precision
+  -6	810153	11358	1.4%	100.0%	1.4%
+  -5	491706	9738	2.0%	85.7%	2.0%
+  -4	49962	5582	11.2%	49.1%	11.3%
+  -3	18204	4845	26.6%	42.7%	26.3%
+  -2	9471	4310	45.5%	37.9%	44.2%
+  -1	6246	3629	58.1%	32.0%	58.2%
+  0	4521	2819	62.4%	24.8%	67.7%
+  1	2398	1661	69.3%	14.6%	78.3%
+
+length 901-1500
+  pool 107463 circles, 2544 ribozymes, base rate 2.367%
+  S >=	kept	ribozymes	precision	recall	expected_precision
+  -6	107463	2544	2.4%	100.0%	2.4%
+  -5	106883	2542	2.4%	99.9%	2.4%
+  -4	16214	1498	9.2%	58.9%	9.1%
+  -3	5665	1275	22.5%	50.1%	22.0%
+  -2	3917	1053	26.9%	41.4%	28.4%
+  -1	2105	696	33.1%	27.4%	33.2%
+
+length 1501-3000
+  pool 44465 circles, 654 ribozymes, base rate 1.471%
+  S >=	kept	ribozymes	precision	recall	expected_precision
+  -6	44465	654	1.5%	100.0%	1.5%
+  -5	38386	640	1.7%	97.9%	1.6%
+  -4	8667	330	3.8%	50.5%	3.4%
+  -3	482	100	20.7%	15.3%	23.8%
+  -2	230	84	36.5%	12.8%	42.7%
+  -1	174	75	43.1%	11.5%	50.1%
+  0	85	38	44.7%	5.8%	60.4%
+  1	4	3	75.0%	0.5%	76.7%
+
+length >3000
+  pool 9572 circles, 417 ribozymes, base rate 4.356%
+  S >=	kept	ribozymes	precision	recall	expected_precision
+  -6	9405	416	4.4%	99.8%	4.4%
+  -5	3218	393	12.2%	94.2%	12.1%
+  -4	749	369	49.3%	88.5%	48.9%
+  -3	488	362	74.2%	86.8%	73.1%
+  -2	436	357	81.9%	85.6%	81.1%
+  -1	419	352	84.0%	84.4%	83.8%
+  0	333	313	94.0%	75.1%	95.7%
+  1	322	306	95.0%	73.4%	96.6%
+  2	311	301	96.8%	72.2%	97.4%
+  3	283	275	97.2%	65.9%	97.8%
+
+tables fitted on all data
+scale a, offset b	<400 0.635 -7.438	400-900 0.628 -4.178	901-1500 0.552 -3.695	1501-3000 0.615 -4.140	>3000 0.622 -2.866

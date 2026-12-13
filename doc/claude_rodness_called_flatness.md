@@ -6,15 +6,21 @@ the ROD contig set, the rod-like structural class, and the rod_ends function.
 This file documents the measure under the new name and records exactly where it
 beats pct_bulge and where it does not.
 
-The short version. Flatness is the better single feature on real ROD data by
-AUC, 0.719 against 0.619, and at moderate selectivity. It is NOT better in the
-high-precision tail, where pct_bulge wins, and it is non-monotonic: precision
-peaks near flatness 0.01 and appears to fall below 0.002, though that dip rests
-on 23 circles and should be treated as provisional. At the operating points a screen
-would use, flatness is about twice as good: at 50% precision it recalls 37.9%
-of ribozyme-bearing circles where pct_bulge recalls 18.5%. Combining the two
-adds nothing there. pct_bulge only reaches precision above about 60%, which
-flatness cannot attain at any threshold.
+The short version. Neither feature is good alone; the useful object is the
+combined, length-binned score that vleness reports. Flatness is non-monotonic:
+the near-perfect rods below 0.002 rarely carry a ribozyme at 400 to 900 nt.
+On one circle per ROD family that dip is decisive, 14 of 2,540 (0.6%)
+against 49.6% in the next band. Because of it, flatness used as a threshold
+never reaches 30% precision there, while pct_bulge reaches 34% recall at that
+precision. The response also changes with length, so one table cannot serve
+every length. See "Refit on one circle per family, by length" below, which
+supersedes the 400 to 900 nt results that follow it in this file.
+
+Most of the ROD-data numbers below come from an earlier sample. It drew
+members of clusters with at least 8 members, which over-weights large
+families. Its claims that flatness roughly doubles pct_bulge's recall, and that
+pct_bulge has a positive low lobe, do not survive the move to one circle per
+family.
 
 An earlier draft of this file claimed the opposite about the tail, on the
 strength of the curated VLE benchmark. That benchmark is misleading here: its
@@ -95,9 +101,11 @@ Flatness is non-monotonic, which is the substantive finding:
 | <= 0.005 | 149 | 112 | 57.1% |
 | <= 0.002 | 7 | 25 | 21.9% |
 
-Precision peaks near 0.01. The apparent collapse below 0.002 rests on 23
-circles, two pairs of which are near-duplicate contigs, so treat it as
-provisional rather than as a finding.
+Precision peaks near 0.01. In this sample the collapse below 0.002 rests on
+23 circles, two pairs of which are near-duplicate contigs. The one-per-family
+refit below confirms it at 400 to 900 nt on 2,540 circles: 0.6% carry a
+ribozyme, against 49.6% at 0.002 to 0.005. What those circles are has not been
+measured.
 
 An earlier version of this file explained that collapse by saying the flattest
 circles are tandem repeats or other low-complexity sequence. That was asserted,
@@ -122,8 +130,10 @@ duplex imperfection that flatness is blind to, which is why the two carry
 different information despite a correlation of only -0.25.
 
 The honest summary is recall at a FIXED precision, since rules compared at
-different operating points cannot be ranked. Flatness roughly doubles
-pct_bulge's recall wherever both can operate:
+different operating points cannot be ranked. In this sample flatness roughly
+doubled pct_bulge's recall wherever both can operate. That does not hold for
+one circle per family, where flatness alone reaches 30% precision at no
+threshold; see the refit below.
 
 | precision target | flatness | pct_bulge | both thresholds, cross-validated |
 |---|---|---|---|
@@ -197,8 +207,8 @@ threshold; the combined score does. Out-of-fold operating points, base rate
 Threshold 3.0 is a reasonable default: 53% precision at 38% recall, matching
 flatness alone at its best while remaining a single number.
 
-Fitting it also turned up something the per-feature analysis had missed.
-pct_bulge is U-shaped, not monotonic:
+This fit appeared to show that pct_bulge is U-shaped, not monotonic. That
+did not hold up; see below.
 
     flatness                      pct_bulge
     [0.000, 0.002)  +2.290        [  0,   5)  +0.707
@@ -212,34 +222,154 @@ pct_bulge is U-shaped, not monotonic:
     [0.200, 0.300)  -0.680        [ 24,  27)  +2.658
     [0.300, 1.010)  -0.515        [ 27, 101)  +4.487
 
-Low bulge below 10 is positive evidence, the middle is negative, and high bulge
-is strongly positive. The low lobe is very likely the branched population:
-avsunviroids sit at median pct_bulge 7.4 against the decoys' 10.7. So this
-score reaches both the rod-like VLEs and some of the branched ones that any
-monotonic use of pct_bulge discards, which is a partial answer to the
-avsunviroid gap described above. It has not been confirmed on labelled
-avsunviroids in ROD.
+In this fit, pct_bulge below 10 was positive evidence, the middle was
+negative, and high bulge was strongly positive. The low lobe was read as the
+branched, avsunviroid-like population. One circle per family removes it: below
+5% bulge the evidence is negative in every length bin from 400 nt up, -1.67 at
+400 to 900 nt. The lobe came from a few large families, not from a branched
+population, and this score is no answer to the avsunviroid gap.
 
-The table is fitted on ROD circles of 400 to 900 nt at a 3.07% base rate and
-should be refitted outside that. The sample contains near-duplicate contigs, so
-effective sample size is smaller than the counts suggest and the thinner bins,
-flatness below 0.005 in particular, are correspondingly uncertain. It is fitted against CM-detectable ribozymes,
-so it inherits the answer key's hammerhead bias.
+This table was fitted on cluster members of 400 to 900 nt at a 3.07% base
+rate. It is no longer used. Implementation: py/rbz_flatness_bulge_score.py,
+which fits it, cross-validates, and prints it with --emit-table. The bin edges
+are explicit rather than quantiles because the informative part of flatness is
+its low tail, which quantile bins would bury. The refit below keeps the same
+edges.
 
-Implementation: py/rbz_flatness_bulge_score.py, which fits the table,
-cross-validates, and prints it with --emit-table. The bin edges are explicit
-rather than quantiles because the informative part of flatness is its low tail:
-circles below 0.002 are 0.1% of the data and quantile bins would bury them.
+## Refit on one circle per family, by length
 
-The score is built into vleness (vleness/vleness.cpp), which replaces the
-earlier one-term S = (pct_bulge - 12) / 5.21. It writes label, length,
-flatness, pct_bulge and S, where S is the sum of log-odds above with the table
-hard-coded. The default --minscore is 3.0. In --lsc mode it writes flatness1,
-flatness2, pct_bulge1, pct_bulge2, S1, S2 and max(S1, S2). Scoring the 30,000
-fitting circles with vleness reproduces flatness exactly and gives, in sample,
-674 circles at S >= 3 with 357 ribozymes (53.0% precision, 38.8% recall). The
-Python reference is py/vleness_reference.py, and bash/validate_vleness.bash
-checks vleness against it. If the table is refitted, update it in both files.
+The table above had two problems. It was fitted only on 400 to 900 nt, while
+83% of ROD is shorter than 400 nt. Its sample drew members of large clusters,
+which over-weights big families. The refit, bash/fit_vleness_by_length.bash,
+samples 70% circuclust centroids (dez_rbz_background_null/clusters.tsv, 5.59M
+families) uniformly within length bins. It folds nothing new: features come
+from big_output/ROD_v1.1_dotbracket.tsv. Labels are significant (!) cmsearch
+hits to the answer-key CMs on doubled sequences. Weak (?) hits are excluded;
+counting them changes no conclusion (report_any_hit.txt).
+
+| length | centroids | sampled | ribozymes | base rate |
+|---|---|---|---|---|
+| 100-249 | 2,155,815 | 400,000 | 61 | 0.02% |
+| 250-399 | 2,460,194 | 150,000 | 139 | 0.09% |
+| 400-900 | 810,153 | 100,000 | 1,402 | 1.40% |
+| 901-1500 | 107,463 | 107,463 | 2,544 | 2.37% |
+| 1501-3000 | 44,465 | 44,465 | 654 | 1.47% |
+| 3001-6000 | 9,572 | 9,572 | 417 | 4.36% |
+
+At 400 to 900 nt the one-per-family base rate is 1.40%, under half the 3.07%
+of the earlier sample.
+
+Cross-validated AUC, and recall at precision >= 30%:
+
+| length | flatness alone | pct_bulge alone | old table | per-bin refit |
+|---|---|---|---|---|
+| 100-249 | 0.452, 0% | 0.384, 0% | 0.545, 0% | 0.525, 0% |
+| 250-399 | 0.634, 0% | 0.563, 0% | 0.685, 0% | 0.680, 0% |
+| 400-900 | 0.693, 0% | 0.682, 34.4% | 0.773, 41.2% | 0.778, 41.8% |
+| 901-1500 | 0.691, 0% | 0.720, 2.3% | 0.740, 0.6% | 0.786, 31.7% |
+| 1501-3000 | 0.500, 12.2% | 0.548, 12.8% | 0.607, 12.1% | 0.740, 13.8% |
+| 3001-6000 | 0.924, 84.2% | 0.938, 88.0% | 0.848, 76.7% | 0.953, 90.2% |
+
+Four things follow.
+
+- Below 400 nt nothing works. Ribozymes are too rare for any rule to reach
+  30% precision, and AUC is near chance.
+- At 400 to 900 nt the old table holds up, except at the strict end: at >= 70%
+  precision the refit recalls 17.5% against 12.2%.
+- Above 900 nt the old table fails and a per-bin table is needed. At 901 to
+  1500 nt recall at 30% precision goes from 0.6% to 31.7%. Above 3 kb the old
+  table is worse than either feature alone.
+- Flatness alone never reaches 30% precision at 400 to 1500 nt. It ranks the
+  flattest circles first, and these rarely carry a ribozyme.
+
+The flatness response changes with length. Fraction carrying a ribozyme, by
+flatness band (sample counts):
+
+| flatness | 400-900 | 901-1500 | 1501-3000 | >3000 |
+|---|---|---|---|---|
+| < 0.002 | 14/2,540 (0.6%) | 39/589 (6.6%) | 12/61 (20%) | 1/5 |
+| 0.002-0.005 | 190/383 (49.6%) | 146/951 (15.4%) | 11/23 (48%) | 19/20 |
+| 0.005-0.01 | 146/272 (53.7%) | 52/284 (18.3%) | 13/20 (65%) | 30/30 |
+| 0.01-0.02 | 39/156 (25.0%) | 35/147 (23.8%) | 6/18 (33%) | 34/35 |
+| 0.02-0.13 | 281/3,529 (8.0%) | 884/3,045 (29.0%) | 51/257 (20%) | 220/241 (91%) |
+| >= 0.13 | 732/93,120 (0.8%) | 1,388/102,447 (1.4%) | 561/44,086 (1.3%) | 113/9,241 (1.2%) |
+
+At 400 to 900 nt the useful band is narrow, 0.002 to 0.01. At 901 to 1500 nt
+precision rises with flatness up to 0.13, so longer ribozyme-bearing circles
+are less flat. Above 3 kb almost anything below 0.13 carries a ribozyme.
+
+### The score vleness reports
+
+vleness uses five length bins: <400, 400-900, 901-1500, 1501-3000 and >3000 nt.
+Each has its own flatness and pct_bulge tables, using the bin edges above. The
+<400 table merges the two short sample bins, weighted by pool size. Summing the
+two log-likelihood ratios is naive Bayes, and it is overconfident: at a summed
+score of 0, the claimed precision was 85% and the observed precision 47%. The
+two features are not independent given the class. So each bin also has a
+logistic recalibration, fitted on out-of-fold sums:
+
+    S = a_k * (LLR_k(flatness) + LLR_k(pct_bulge)) + b_k
+
+Here b_k carries the bin's prior. S is then the calibrated log-odds that a
+circle carries a ribozyme: S = 0 is 50%, S = -2 is 12%. The scales a_k are
+0.55 to 0.64, so the sum over-counts by about 60%. Out of fold, weighted to all
+5.59M centroids (base rate 0.315%):
+
+| S >= | families kept | ribozymes | precision | recall | precision S implies |
+|---|---|---|---|---|---|
+| -4 | 76,155 | 7,779 | 10.2% | 44.2% | 10.2% |
+| -3 | 24,839 | 6,582 | 26.5% | 37.4% | 26.2% |
+| -2 | 14,054 | 5,804 | 41.3% | 33.0% | 40.9% |
+| -1 | 8,944 | 4,752 | 53.1% | 27.0% | 53.4% |
+| 0 | 4,939 | 3,170 | 64.2% | 18.0% | 69.5% |
+| 1 | 2,724 | 1,970 | 72.3% | 11.2% | 80.5% |
+
+The default --minscore is 0: keep a circle when a ribozyme is more likely than
+not. A broader screen would use -2. Calibration is close up to S = -1. Above
+that, S overstates precision by 5 to 9 points, as at 400 to 900 nt, where
+S >= 1 implies 78% and delivers 69%. The error is larger at 1501-3000, where
+few circles remain. In the <400 bin S rarely exceeds -4: 563 of 4.6M
+families do, weighted, and none of them carries a ribozyme. That is the
+honest answer for short circles: no cutoff selects them usefully.
+
+S is calibrated for one circle per 70% family. Members of large ribozyme
+families are more likely to carry one than S says, as the 3.07% base rate of
+the earlier member sample shows. Relative ranking within a length bin is
+unaffected.
+
+### What vleness/vleness.cpp reports
+
+vleness now reports three values for every circle: flatness, pct_bulge and
+the calibrated score S. S replaces the earlier published formula
+S = (pct_bulge - 12) / 5.21. With TSV or RNAfold input, the output has a
+header row and these columns:
+
+| column | meaning | format |
+|---|---|---|
+| label | input label, cut at the first whitespace for RNAfold input unless --keep-full-label | text |
+| length | circle length in nt, which also selects the length bin | integer |
+| flatness | circular spread of pair midpoints, 0 for a perfect rod, 1 when nothing pairs | 4 decimals |
+| pct_bulge | percent of the circle in unpaired gaps inside composite stems | 1 decimal |
+| S | a_k * (LLR_k(flatness) + LLR_k(pct_bulge)) + b_k, calibrated log-odds of carrying a ribozyme | 4 decimals |
+
+In --lsc mode there is no header. Each row holds two structures for one
+circle, with columns label, length, flatness1, flatness2, pct_bulge1,
+pct_bulge2, S1, S2 and max(S1, S2).
+
+Rows with S below --minscore are dropped; the default is 0. In --lsc mode a
+row is kept when max(S1, S2) reaches the cutoff. Use --minscore -1000 to keep
+every row. Output that predates this change has the columns label, length,
+pct_bulge and the old S, and its S is on a different scale, so old cutoffs
+such as 0.75 or 3.0 do not carry over.
+
+The tables are generated into fit_vleness_by_length/vleness_tables.cpp.inc and
+vleness_tables.py.inc, and copied into vleness/vleness.cpp and
+py/vleness_reference.py. bash/validate_vleness.bash checks the two against
+each other exactly. A refit must update both files.
+
+The labels are CM-detectable ribozymes, so the score inherits the answer key's
+hammerhead bias. It is a ribozyme score, not a VLE score: on the curated
+benchmark, S >= 0 keeps 165 of 507 VLEs and none of 1,100 decoys.
 
 ## Where the advantage is real on the curated benchmark
 
@@ -313,13 +443,18 @@ from the decoys being 2 to 5 kb viruses, which are trivially not rods.
 | analyze_circle_features_100_per_family/feature_ranking.tsv | the original 24-feature ranking, which excluded avsunviroids |
 | dez_rbz_background_null/fvb_features.tsv | flatness and pct_bulge for the 30,000-circle ROD sample, the input to the combined score |
 | dez_rbz_background_null/fvb.log | how that sample was drawn |
+| fit_vleness_by_length/report.txt | per-length-bin comparison of single features, old table, pooled and per-bin refits |
+| fit_vleness_by_length/final_report.txt | the calibrated vleness score, out of fold, per bin and overall |
+| fit_vleness_by_length/vleness_tables.tsv | the five per-length tables with scale and offset |
 
 Scripts: py/rbz_flatness_bulge_score.py for the combined score,
 py/rbz_flatness_vs_bulge_rod.py and bash/dez_rbz_flatness_vs_bulge_rod.bash to
 build the ROD sample, py/rbz_rodness_vs_bulge_all.py for the AUCs,
 py/rbz_family_feature_distributions_all.py for the figure,
 py/rbz_rodness_from_folds.py to compute flatness at scale from precomputed
-RNAfold output.
+RNAfold output. bash/fit_vleness_by_length.bash and
+py/fit_vleness_by_length.py for the length-binned refit and the vleness
+tables.
 
 ## Key numbers
 
@@ -335,7 +470,15 @@ RNAfold output.
 | median, pospiviroid | 0.005 | 23.7 |
 | median, decoys | 0.301 | 10.7 |
 
-Real ROD data, 30,000 circles of 400 to 900 nt, base rate 3.07%:
+One circle per ROD family (70% centroids), 400 to 900 nt, base rate 1.40%,
+cross-validated:
+
+| quantity | flatness | pct_bulge | vleness S |
+|---|---|---|---|
+| AUC | 0.693 | 0.682 | 0.778 |
+| recall at 30% precision | 0% | 34.4% | 41.8% |
+
+Earlier member sample, 30,000 circles of 400 to 900 nt, base rate 3.07%:
 
 | quantity | flatness | pct_bulge |
 |---|---|---|

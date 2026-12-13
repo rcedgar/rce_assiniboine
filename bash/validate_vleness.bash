@@ -8,7 +8,7 @@ mkdir -p validate_vleness
 
 make -C vleness
 bin=vleness/vleness
-# Score checks keep every row. The default cutoff is 3.0.
+# Score checks keep every row. The default cutoff is 0.
 # The reference is py/vleness_reference.py.
 keep=(--minscore -1000)
 
@@ -32,6 +32,12 @@ rows = [
     ("dots", "......"),
     ("stack", "(((())))"),
 ]
+# A 520 nt imperfect rod: bulges every 3rd pair on one arm and every 4th on
+# the other. It is the one row that clears the default cutoff of 0.
+rows.append(("rod",
+             "".join("(" + ("." if i % 3 == 2 else "") for i in range(200)) +
+             "...." +
+             "".join(("." if i % 4 == 3 else "") + ")" for i in range(200))))
 with open("validate_vleness/quick.tsv", "w", newline="\n") as raw, \
      open("validate_vleness/quick_expected.tsv", "w", newline="\n") as exp:
     exp.write(HEADER + "\n")
@@ -45,7 +51,7 @@ PY
 cmp -s validate_vleness/quick_vleness.tsv validate_vleness/quick_threads.tsv
 cmp -s validate_vleness/quick_vleness.tsv validate_vleness/quick_expected.tsv
 "$bin" validate_vleness/quick.tsv validate_vleness/quick_default.tsv
-awk -F '\t' 'NR==1 || $5 >= 3.0' validate_vleness/quick_expected.tsv > validate_vleness/quick_default_expected.tsv
+awk -F '\t' 'NR==1 || $5 >= 0' validate_vleness/quick_expected.tsv > validate_vleness/quick_default_expected.tsv
 cmp -s validate_vleness/quick_default.tsv validate_vleness/quick_default_expected.tsv
 
 # RNAfold: full label is cut at the first space, and the energy is stripped.

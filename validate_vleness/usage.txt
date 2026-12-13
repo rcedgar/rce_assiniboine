@@ -7,11 +7,15 @@ base-pair midpoints (i + j) / 2 taken modulo L / 2: 0 for a perfect rod,
 near 1 for scattered pairs, 1 when nothing pairs. pct_bulge is the percent
 of the circle in unpaired gaps inside composite stems (helices joined
 across at most five unpaired nucleotides on a strand).
-S = LLR(flatness) + LLR(pct_bulge), each a binned log-likelihood ratio for
-carrying a ribozyme, fitted on ROD circles of 400 to 900 nt. S runs from
-about -1.7 to 9.3; S >= 3 gave 53% precision at 38% recall there.
+S is the calibrated log-odds that the circle carries a ribozyme, from
+binned likelihood ratios of flatness and pct_bulge, with one table per
+length bin (<400, 400-900, 901-1500, 1501-3000, >3000 nt). It is fitted
+on one circle per 70% ROD family, so S = 0 means a 50% chance for a
+circle drawn that way. On that population S >= 0 kept 4,939 of 5.6M
+families at 64% precision and 18% recall. Below 400 nt S stays under -4:
+ribozymes are too rare there for any cutoff to be useful.
 flatness and S are printed with four decimal places, pct_bulge with one.
-Rows with S below --minscore are omitted (default 3.0).
+Rows with S below --minscore are omitted (default 0).
 An LSC row is kept when the larger of S1 and S2 reaches that cutoff.
 
 The first byte selects the format: '>' is RNAfold, anything else is TSV.

@@ -2,8 +2,9 @@
 
 #include <string>
 
-// One circle scored by flatness and pct_bulge, combined as a sum of binned
-// log-likelihood ratios: score = LLR(flatness) + LLR(pct_bulge).
+// One circle scored by flatness and pct_bulge. score is the calibrated
+// log-odds of carrying a ribozyme, a * (LLR(flatness) + LLR(pct_bulge)) + b,
+// with one table and one (a, b) per length bin.
 // See doc/claude_rodness_called_flatness.md.
 struct VlenessScore {
     int length;
