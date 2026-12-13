@@ -644,6 +644,104 @@ work here rather than being a default worth replacing with either feature alone.
 Scripts: py/rbz_localisation.py. Figure: vle_window_grid/localisation.png,
 numbers in vle_window_grid/localisation.tsv.
 
+## Tested and negative: invariant-but-unpaired columns
+
+Every feature in the score measures STRUCTUREDNESS. structure asks whether a
+family agrees on a fold, recurrence whether a window has relatives elsewhere,
+the MFE Z-score whether a window folds better than its shuffles. A conserved rod
+duplex satisfies all three, which is why the background is hard.
+
+None asks what makes a ribozyme a ribozyme. A self-cleaving ribozyme is a few
+near-invariant nucleotides in a precise arrangement, and they are mostly NOT
+base-paired: the hammerhead core sits in junctions and loops while the stems
+around it vary freely so long as they keep pairing. So the catalytic signature
+should be sequence invariance that base pairing does not explain, and in a rod
+the opposite should hold, conserved because paired, with loops the least
+conserved part. The feature is then
+
+    mean conservation of unpaired columns - mean conservation of paired columns
+
+negative for rod background, near zero or positive for a catalytic core. It is
+intrinsic to one window's own alignment, so it is immune to the database
+asymmetry that inflated recurrence and to the rare-family ceiling any abundance
+statistic has by construction. It also turns the earlier covariation failure
+into a signal rather than merely coexisting with it: covariation needs
+substitutions at paired positions and a catalytic core has none to offer, so
+invariance is not the absence of the signal, it is the signal, measured on the
+columns covariation must ignore.
+
+It does not work. 900 positive and 900 background VLE windows, capped at 8 per
+family, folded with RNAalifold:
+
+| feature | AUC |
+|---|---|
+| unpaired minus paired conservation | 0.4570 |
+| invariant unpaired columns per column | 0.4934 |
+| conservation of unpaired columns | 0.4661 |
+| structure, same windows | 0.5986 |
+| recurrence, same windows | 0.5582 |
+
+At chance, and the contrast runs slightly the wrong way, -0.125 for positives
+against -0.108 for background.
+
+It is not starved for divergence, which was the obvious excuse. Split by how
+conserved the window is overall, the contrast scores 0.4571 in the most diverse
+quartile and 0.5516 in the most conserved, so if anything it does better where
+there is LESS variation, the opposite of what starvation predicts.
+
+One real limit on that conclusion. Conservation of unpaired columns runs from
+0.703 at the 10th percentile to 0.874 at the 90th, so even the diverse quartile
+is 71% conserved. Clustering at 60% identity guarantees similarity, and we never
+observe a family whose stems have actually diverged. The idea is refuted for
+alignments we can build, not for the underlying biology.
+
+Script: py/rbz_catalytic_core.py. Data: vle_window_grid/catalytic_core.tsv.
+
+## The high-precision tail was entirely recurrence
+
+AUC hides tails, which this thread has established three times, so the null
+correction needs restating in tail terms. Measured on dez, using only INTRINSIC
+features, structure and the de-confounded MFE Z-score, neither of which touches
+the cross-cluster database, so the asymmetry does not apply to the comparison:
+
+| score, base rate 23.1% | top-50 precision | lift | recall at 50% precision |
+|---|---|---|---|
+| structure | 32.0% | 1.4x | 0.0% |
+| Z alone | 40.0% | 1.7x | 0.4% |
+| structure + Z | 48.0% | 2.1x | 8.9% |
+| recurrence, inflated | 100.0% | 4.3x | 54.8% |
+
+Every usable tail rbzness ever had came from recurrence, and recurrence is the
+feature that collapses once positives and negatives share a database. The
+intrinsic features have no tail worth having: structure + Z never reaches 70%
+precision at any depth, and this is dez, the easier set. On VLE with the shared
+database nothing reaches 50% precision anywhere.
+
+Adding Z to the score was proposed on the strength of structure + recurrence + Z
+scoring AUC 0.8071 against 0.7901. That proposal is withdrawn. The comparison
+was run on dez and rests on the inflated recurrence, and the honest intrinsic
+gain, 32% to 48% top-50 precision, moves from a worthless baseline to an
+unusable one. Computing Z over the 81,127 VLE windows is not worth the hours.
+
+## The benchmark base rate flatters every number in it
+
+A deeper problem with reading precision off these benchmarks. The dez window base
+rate is 23.1% and VLE's is 5.0%, because both start from curated sets already
+known to be dense in ribozymes. A de novo scan over the 11.3M ROD contigs has a
+base rate orders of magnitude lower, and precision falls roughly as base rate
+times lift, so a 2x lift is worth nothing there.
+
+This also reprices the project's stated target of 90% sensitivity at 25%
+precision. At a 23.1% window base rate, flagging EVERY window scores 23.1%
+precision at 100% sensitivity, so the target sits essentially at the base rate
+and is not a meaningful bar on this benchmark. Quote lift against the base rate,
+and state the base rate, or the number means nothing.
+
+What survives all of this is narrow: localisation within a circle already known
+to carry a ribozyme, 6.6x lift in the stratum where the ribozyme is under a tenth
+of the element. The discriminative per-window approach has failed and no feature
+now in hand rescues it.
+
 ## What this means for the design
 
 The background is a mixture and always was. Labelling every family by whether
