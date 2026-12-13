@@ -428,6 +428,46 @@ is still worth running, reported per feature rather than through rbzness alone.
 Scripts: py/rbz_masked_by_cm.py, bash/dez_rbz_masked_by_cm.bash, output in
 dez_rbz_masked/by_cm_family.tsv.
 
+## Why structure has no tail, and why it cannot be fixed by residualising harder
+
+The tail behaviour of the two features is not a close call. Ranked on the masked
+dez benchmark at a 23.4% base rate:
+
+| | top 50 | top 200 | top 1000 |
+|---|---|---|---|
+| structure | 32.0% | 34.0% | 37.1% |
+| recurrence | 100.0% | 98.5% | 91.1% |
+
+structure's best 50 windows are barely above the base rate. Its AUC of 0.7218
+is earned entirely in the bulk of the distribution, and it has no
+high-confidence regime at all.
+
+The apparent cause was a residual rod-end artifact. structure's top windows sit
+at median end_dist 0.34 to 0.41 against 0.505 overall, biased toward rod ends,
+while recurrence's sit at 0.64 to 0.68, away from them. A window at a rod end
+contains both halves of the duplex and folds well for reasons that have nothing
+to do with function, which is what the linear residualisation on end_dist and
+self_paired is meant to remove, and it evidently does not remove it.
+
+Residualising non-parametrically instead, z-scoring within (width, end_dist
+decile, self_paired tercile) bins, makes it WORSE, not better: AUC falls to
+0.6711, the top 50 drops to 22.0%, at the base rate, and the combined score
+falls from 61.2% to 48.8% recall at 50% precision and to zero at 70%.
+
+The reason is that end_dist is not purely a nuisance variable. Where a ribozyme
+sits in the rod is itself informative, so conditioning on position removes
+genuine signal along with the artifact. structure's weak tail is therefore
+intrinsic, not a correctable bias. A plausible mechanism is that the dez
+families are too conserved for RNAalifold covariation to say much, and that a
+rod's duplex dominates the consensus structure at every window regardless.
+
+What structure does contribute is confined to the moderate-precision regime.
+Recurrence alone gives 55.1% recall at 50% precision; adding structure at
+w = 0.5 raises that to 61.2%. At 70 to 80% precision it adds nothing at all,
+46.0% to 46.1% and 40.0% to 39.6%. That is exactly the shape the weight sweep
+found and is why the precision-optimal weight moves toward recurrence as the
+precision target rises.
+
 ## What this means for the design
 
 The background is a mixture and always was. Labelling every family by whether
