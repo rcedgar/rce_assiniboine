@@ -10,10 +10,11 @@ The short version. Flatness is the better single feature on real ROD data by
 AUC, 0.719 against 0.619, and at moderate selectivity. It is NOT better in the
 high-precision tail, where pct_bulge wins, and it is non-monotonic: precision
 peaks near flatness 0.01 and falls to 21.9% below 0.002, because a too-perfect
-rod is a low-complexity artifact rather than a viroid. The two are
-complementary, and the best rule found uses both: flatness <= 0.02 AND
-pct_bulge >= 25 gives 71% precision where flatness alone gives 57% at
-comparable recall.
+rod is a low-complexity artifact rather than a viroid. At the operating points a screen
+would use, flatness is about twice as good: at 50% precision it recalls 37.9%
+of ribozyme-bearing circles where pct_bulge recalls 18.5%. Combining the two
+adds nothing there. pct_bulge only reaches precision above about 60%, which
+flatness cannot attain at any threshold.
 
 An earlier draft of this file claimed the opposite about the tail, on the
 strength of the curated VLE benchmark. That benchmark is misleading here: its
@@ -100,16 +101,31 @@ low-complexity sequence. That imperfection is what pct_bulge measures and
 flatness is blind to, which is why the two carry different information despite
 a correlation of only -0.25.
 
-Combining them beats either:
+The honest summary is recall at a FIXED precision, since rules compared at
+different operating points cannot be ranked. Flatness roughly doubles
+pct_bulge's recall wherever both can operate:
 
-| rule | recall | precision |
-|---|---|---|
-| flatness <= 0.005 | 16.2% | 57.1% |
-| flatness <= 0.13 | 47.2% | 31.7% |
-| flatness <= 0.02 AND pct_bulge >= 25 | 14.3% | 71.0% |
+| precision target | flatness | pct_bulge | conjunction, cross-validated |
+|---|---|---|---|
+| >= 30% | 47.8% | 30.2% | 47.0% |
+| >= 50% | 37.9% | 18.5% | 37.6% |
+| >= 70% | unreachable | 10.5% | 18.1% at 62% precision |
 
-A linear combination does not help, best weight 0 by AUC; the useful
-combination is conjunctive, which a weighted sum cannot express.
+The thresholds at 50% precision are flatness <= 0.088 and pct_bulge >= 24.5.
+
+Two things follow. At the operating points a screen would actually use,
+flatness is the better feature by about a factor of two in recall, and the
+conjunction adds nothing: 37.6% against 37.9%. Only above about 60% precision
+does pct_bulge contribute something flatness cannot reach at any threshold,
+which is where the non-monotonic tail bites.
+
+The conjunction figures are 2-fold cross-validated because a 2D threshold
+search overfits. An in-sample search returned 71.0% precision for
+flatness <= 0.02 AND pct_bulge >= 25; held out, the same procedure delivers
+62.1%. Treat any single quoted threshold pair here as optimistic.
+
+A linear combination does not help either, best weight 0 by AUC, since a
+weighted sum cannot express an AND.
 
 ## Where the advantage is real on the curated benchmark
 
@@ -196,6 +212,8 @@ RNAfold output.
 | AUC, avsunviroid only | 0.766 | 0.129 |
 | recall of rod-like VLEs at 5% decoy FPR | 90.0% | 93.2% |
 | recall of rod-like VLEs at 0.2% decoy FPR | 42.2% | 8.0% |
+| ROD recall at 50% precision | 37.9% | 18.5% |
+| ROD recall at 30% precision | 47.8% | 30.2% |
 | median, pospiviroid | 0.005 | 23.7 |
 | median, decoys | 0.301 | 10.7 |
 
