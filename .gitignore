@@ -101,3 +101,9 @@ fit_vleness_by_length/doubled_*.fa
 dez_rod_merged.fa
 dez_rod_denovo/
 dez_rod_denovo_run.log
+vle_positive_set/all_genomes.fa
+vle_positive_set/all_doubled.fa
+vle_positive_set/rbz.tbl
+vle_positive_set/all_clean.fa
+vle_denovo/
+vle_denovo_run.log

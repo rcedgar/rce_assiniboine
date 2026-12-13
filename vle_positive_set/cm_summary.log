@@ -1,0 +1,25 @@
+17,836 of 50,370 sequences carry a CM hit at E <= 0.001  (35.4%)
+
+VLE family    seqs  with CM    rate  hammerhead  other only   both
+ambi           795      739   93.0%         527         212    142
+avsun          111       92   82.9%          92           0      6
+mito         3,343       20    0.6%          11           9      1
+obelisk     30,874    3,045    9.9%       3,045           0      0
+pospi          228        0    0.0%           0           0      0
+ribozy      14,235   13,449   94.5%      10,687       2,762    940
+uncsat         224       45   20.1%          44           1      2
+uncvir         560      446   79.6%         437           9     45
+
+CM                        sequences  VLE families
+hhr_all_270322               14,684             7
+hairpin-meta                  1,443             5   <- not hammerhead
+twister-P1                    1,189             4   <- not hammerhead
+new_vs5                       1,017             4   <- not hammerhead
+dvr_rdva2                       650             4   <- not hammerhead
+DVR4                            245             2   <- not hammerhead
+newhhr2_b                       147             2
+fusarihhr1_NCBI_2_10             45             4
+Hammerhead_II                     4             1
+
+4,129 sequences carry a NON-hammerhead CM (8.2% of all, 23.1% of CM-positive)
+wrote 17,836 CM-positive labels to vle_positive_set/cmpos_labels.txt

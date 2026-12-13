@@ -112,7 +112,8 @@ def main():
     n_loci = 0
     man = open(os.path.join(args.outdir, "manifest.tsv"), "w")
     print("cluster", "model", "window", "offset", "col_lo", "col_hi", "n_seqs",
-          "n_annot", "cover", "on_target", "cms", sep="\t", file=man)
+          "n_annot", "cover", "on_target", "cms", "n_cmpos", "frac_cmpos",
+          sep="\t", file=man)
 
     n_models = n_on = 0
     clusters = sorted(
@@ -190,10 +191,13 @@ def main():
                 model = f"c{cn}_w{w:03d}_o{off:04d}"
 
                 rows = []
-                for nm, s in zip(names, seqs):
+
+                row_idx = []
+                for ri, (nm, s) in enumerate(zip(names, seqs)):
                     sub = s[lo:hi + 1]
                     if sum(1 for c in sub if c not in GAPS) >= 0.5 * w:
                         rows.append((nm, sub))
+                        row_idx.append(ri)
                 if len(rows) < 4:
                     continue
 
@@ -213,6 +217,24 @@ def main():
                 covers.sort()
                 cover = covers[len(covers) // 2] if covers else 0.0
                 on = "yes" if cover >= args.min_cover else "no"
+
+                # How many of the sequences IN THIS WINDOW carry any CM hit
+                # overlapping it. occupancy in rbz_loci.tsv divides by the
+                # annotated count and so says nothing about the CM-negative
+                # members, which are exactly the ones of interest: in a window
+                # where some members are CM-positive and others are not, the
+                # negatives may be diverged variants the model fails to hit.
+                # Such a window is unusable as background AND unusable as a
+                # clean positive, so it is flagged rather than counted.
+                n_cmpos = 0
+                for ri2 in row_idx:
+                    if ri2 not in annot:
+                        continue
+                    pos = {maps[ri2][c] for c in range(lo, hi + 1)
+                           if maps[ri2][c] >= 0}
+                    if any(pos & rpos for rpos, _ in annot[ri2]):
+                        n_cmpos += 1
+                frac_cmpos = n_cmpos / max(1, len(rows))
                 n_on += on == "yes"
                 n_models += 1
 
@@ -225,6 +247,7 @@ def main():
 
                 print(cn, model, w, off, lo, hi, len(rows), len(annot),
                       f"{cover:.3f}", on, ",".join(sorted(cms)),
+                      n_cmpos, f"{frac_cmpos:.3f}",
                       sep="\t", file=man)
         sto.close()
     man.close()
