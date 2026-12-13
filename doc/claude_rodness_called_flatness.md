@@ -1,0 +1,215 @@
+# Flatness: how flat a circle's fold is, and what it is good for
+
+Flatness is the measure this repo previously called "rodness" in
+py/rbz_window_rod_geometry.py. The old name is overloaded: "rod" already names
+the ROD contig set, the rod-like structural class, and the rod_ends function.
+This file documents the measure under the new name and records exactly where it
+beats pct_bulge and where it does not.
+
+The short version. Flatness is the better single feature on real ROD data by
+AUC, 0.719 against 0.619, and at moderate selectivity. It is NOT better in the
+high-precision tail, where pct_bulge wins, and it is non-monotonic: precision
+peaks near flatness 0.01 and falls to 21.9% below 0.002, because a too-perfect
+rod is a low-complexity artifact rather than a viroid. The two are
+complementary, and the best rule found uses both: flatness <= 0.02 AND
+pct_bulge >= 25 gives 71% precision where flatness alone gives 57% at
+comparable recall.
+
+An earlier draft of this file claimed the opposite about the tail, on the
+strength of the curated VLE benchmark. That benchmark is misleading here: its
+decoys are 2 to 5 kb viruses containing almost no rods, so flatness's extreme
+tail looked pure. Real ROD contains many excellent rods with no ribozyme, which
+is the whole reason a rodness-matched background could not be built.
+
+## How it is calculated
+
+A viroid-like circle folds as a long imperfect duplex, so position i pairs with
+C - i for a constant C, and every base pair therefore shares the same midpoint
+(i + j)/2. Flatness is the spread of those midpoints. A perfect rod has one
+midpoint and zero spread.
+
+Given a dot-bracket string for a circle of length L:
+
+1. Build the pair table. For each pair (i, j) with j > i, take the midpoint
+   m = ((i + j) / 2) mod (L / 2).
+   The modulus is L/2, not L, because a midpoint is ambiguous by half a
+   circumference: C/2 and C/2 + L/2 are the two ends of the same rod.
+2. Treat each m as an angle on a circle of circumference L/2,
+   a = 2*pi*m / (L/2), and take the mean resultant length
+   R = sqrt(mean(cos a)^2 + mean(sin a)^2).
+3. flatness = sqrt(-2 * ln R) / (2*pi), the circular standard deviation,
+   normalised so a uniform scatter of midpoints approaches 1.
+
+R is floored at 1e-12, which caps flatness near 0.84 rather than letting it
+diverge, so the measure saturates for genuinely unstructured sequences.
+
+The implementation is rod_ends() in py/rbz_window_rod_geometry.py, which returns
+the two rod ends, the equator separation and the flatness together. The ends
+come from a single pair, the one of greatest circular separation, while flatness
+comes from all of them, so the end positions are much noisier than the flatness
+value: one spurious long-range pair relocates both ends while barely moving
+flatness.
+
+## Properties and limits
+
+Rotation invariant. A constant shift moves every midpoint equally, so flatness
+does not depend on where the circle was linearised. Measured directly, folding
+with RNAfold -circ instead of linearly moves the median on 400 dez rods from
+0.053 to 0.051.
+
+Unweighted over pairs. A circle with one long clean duplex plus many short local
+hairpins is scored by pair count, not pair span, so local noise can outvote the
+rod.
+
+Blind to antipodal symmetry. Because the modulus is L/2, a structure whose
+midpoints cluster at two values half a circumference apart scores as flat.
+
+Cheap. One fold, then a linear pass over the pair table. No alignment, no
+covariance model, no homology search.
+
+## On real ROD data, which is the case that matters
+
+A uniform random sample of 30,000 ROD circles of 400 to 900 nt, both features
+computed from the same precomputed dot-bracket, labelled by cmsearch with the
+answer-key CMs. Base rate 3.07%. The sample is uniform rather than stratified
+on purpose: dez_rbz_background_null/rodctrl.fa was drawn stratified by flatness
+band and would inflate flatness's apparent separation.
+
+| decoy FPR | flatness recall | pct_bulge recall | flatness precision | pct_bulge precision |
+|---|---|---|---|---|
+| 5% | 49.9% | 38.2% | 24.0% | 19.4% |
+| 1% | 35.1% | 21.0% | 52.5% | 39.9% |
+| 0.2% | 4.3% | 12.6% | 40.8% | 66.7% |
+| 0.05% | 0.5% | 6.4% | 23.8% | 80.8% |
+
+AUC is flatness 0.719, pct_bulge 0.619. Flatness leads down to about 1% FP
+rate and loses below it.
+
+Flatness is non-monotonic, which is the substantive finding:
+
+| flatness cut | ribozyme | not | precision |
+|---|---|---|---|
+| <= 0.020 | 247 | 156 | 61.3% |
+| <= 0.010 | 234 | 138 | 62.9% |
+| <= 0.005 | 149 | 112 | 57.1% |
+| <= 0.002 | 7 | 25 | 21.9% |
+
+Precision peaks near 0.01 and collapses at the extreme. A viroid-like rod is an
+IMPERFECT duplex; a flawless one is more often a tandem repeat or other
+low-complexity sequence. That imperfection is what pct_bulge measures and
+flatness is blind to, which is why the two carry different information despite
+a correlation of only -0.25.
+
+Combining them beats either:
+
+| rule | recall | precision |
+|---|---|---|
+| flatness <= 0.005 | 16.2% | 57.1% |
+| flatness <= 0.13 | 47.2% | 31.7% |
+| flatness <= 0.02 AND pct_bulge >= 25 | 14.3% | 71.0% |
+
+A linear combination does not help, best weight 0 by AUC; the useful
+combination is conjunctive, which a weighted sum cannot express.
+
+## Where the advantage is real on the curated benchmark
+
+All numbers below come from the 100-per-family benchmark,
+big_output/controls_folds_100_per_family.tsv: 6 VLE families and 11 decoy
+families, every family n = 100 except zetavirus at 7. Because the families are
+equal sized, a pooled AUC is already the equal-weight family mean; the fully
+balanced mean over all 5 x 11 family pairs reproduces the pooled value to four
+decimals.
+
+By AUC over rod-like VLE families only, the two measures are tied, and
+pct_bulge is marginally ahead:
+
+| VLE family | flatness | pct_bulge |
+|---|---|---|
+| pospiviroid | 0.984 | 0.972 |
+| ribozyvirus | 0.973 | 0.972 |
+| ambivirus | 0.969 | 0.976 |
+| obelisk | 0.944 | 0.963 |
+| pooled | 0.967 | 0.971 |
+
+Flatness wins 5 of the 11 decoy families, pct_bulge the other 6. On that
+evidence alone there is nothing to choose between them.
+
+The tail is where they separate. Recall of rod-like VLEs at a matched decoy
+false-positive rate:
+
+| decoy FPR | flatness | pct_bulge |
+|---|---|---|
+| 5% | 90.0% | 93.2% |
+| 1% | 66.8% | 75.5% |
+| 0.2% | 42.2% | 8.0% |
+
+pct_bulge is better at loose thresholds and collapses at tight ones. Per family
+at 0.2%, flatness recalls 73% of pospiviroids against 15%, and 73% of
+ribozyviruses against 0%. The reason is that a true rod sits at flatness 0.003
+to 0.005 while the decoy median is 0.301, so the extreme tail of flatness is
+almost pure rod, whereas the high tail of pct_bulge still contains decoys that
+happen to carry many bulges.
+
+The second advantage is robustness. Over all VLE families, including the
+branched ones, flatness scores AUC 0.927 against pct_bulge's 0.803. That gap is
+produced entirely by avsunviroids, where pct_bulge is anti-predictive at AUC
+0.129: a branched fold has multiloops where a rod has bulges, so avsunviroids
+carry fewer bulges than random circles and pct_bulge ranks them below the
+decoys. Flatness merely degrades to chance there, 0.458 after length adjustment.
+Degrading to chance is recoverable; inverting is not.
+
+## What flatness does not do
+
+It does not find branched VLEs. At a matched 5% decoy FP rate both measures
+recall 3 to 4% of avsunviroids, against 86 to 95% for the other families. No
+whole-circle shape feature reaches them, and that is a job for local
+conserved-structure scanning rather than for a global prior.
+
+Its margin over pct_bulge shrinks against short decoys. Against humancirc, the
+shortest decoy family at a median 280 nt, flatness scores 0.888 and pct_bulge
+0.916. humancirc supplies about 60% of all false positives at a 5% cut for both
+measures. Much of flatness's apparent strength against the full decoy set comes
+from the decoys being 2 to 5 kb viruses, which are trivially not rods.
+
+## Figures and tables
+
+| file | what it shows |
+|---|---|
+| analyze_circle_features_per_family/family_feature_distributions_all.png | per-family distributions of flatness and the five bulge features, every decoy family separate, filter cuts drawn in |
+| analyze_circle_features_per_family/family_feature_stats_all.tsv | the same as numbers: median, median length, dBIC, fraction below each cut |
+| analyze_circle_features_per_family/family_feature_distributions.png | the earlier version with decoys pooled, kept for comparison |
+| analyze_circle_features_100_per_family/rodness_vs_bulge_all.tsv | per-VLE-family AUC for flatness and pct_bulge, all families |
+| analyze_circle_features_100_per_family/rodness_vs_bulge.tsv | the same restricted to the committed, avsunviroid-free feature table |
+| analyze_circle_features_100_per_family/feature_ranking.tsv | the original 24-feature ranking, which excluded avsunviroids |
+
+Scripts: py/rbz_rodness_vs_bulge_all.py for the AUCs,
+py/rbz_family_feature_distributions_all.py for the figure,
+py/rbz_rodness_from_folds.py to compute flatness at scale from precomputed
+RNAfold output.
+
+## Key numbers
+
+| quantity | flatness | pct_bulge |
+|---|---|---|
+| AUC, all VLE families | 0.927 | 0.803 |
+| AUC, rod-like VLE families only | 0.967 | 0.971 |
+| AUC, avsunviroid only | 0.766 | 0.129 |
+| recall of rod-like VLEs at 5% decoy FPR | 90.0% | 93.2% |
+| recall of rod-like VLEs at 0.2% decoy FPR | 42.2% | 8.0% |
+| median, pospiviroid | 0.005 | 23.7 |
+| median, decoys | 0.301 | 10.7 |
+
+Real ROD data, 30,000 circles of 400 to 900 nt, base rate 3.07%:
+
+| quantity | flatness | pct_bulge |
+|---|---|---|
+| AUC | 0.719 | 0.619 |
+| recall at 1% FPR | 35.1% | 21.0% |
+| recall at 0.05% FPR | 0.5% | 6.4% |
+| precision at 0.05% FPR | 23.8% | 80.8% |
+
+On the earlier 41% figure. That was measured on members of clusters holding at
+least 11 rod-like sequences, a more selective population than a random draw. A
+uniform random sample of the same length band gives 31.7% at flatness <= 0.13,
+consistent with the 33.0% from the flatness-band control. Quote 32% for a
+random circle and reserve 41% for the clustered selection.
