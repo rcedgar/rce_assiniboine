@@ -1,0 +1,12 @@
+cluster459.png: 10 sequences, x axis is ribozy_SRR6960799;NODE_57390_length_647_cov_8.364111, 574 nt (3.2% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	30 annotations
+pairing: 239 columns with consensus, 152 paired, 138 in 9 blocks
+block	61-65	570-574	5 pairs
+block	116-125	534-543	10 pairs
+block	130-141	326-337	11 pairs
+block	149-153	321-325	5 pairs
+block	364-372	377-383	7 pairs
+block	394-398	406-410	5 pairs
+block	476-486	520-530	11 pairs
+block	487-498	502-512	10 pairs
+block	547-551	559-563	5 pairs

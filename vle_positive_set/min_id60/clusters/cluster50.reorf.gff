@@ -1,0 +1,48 @@
+##gff-version 3
+# ORFs of cluster50.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region pospi_AY372393.1 1 375
+##sequence-region pospi_DQ471994.1 1 369
+##sequence-region pospi_KF437621.1 1 364
+##sequence-region pospi_KJ956800.1 1 364
+##sequence-region pospi_KY473931.1 1 369
+##sequence-region pospi_MH771135.1 1 380
+##sequence-region pospi_MW312740.1 1 360
+##sequence-region pospi_PQ872191.1 1 348
+##sequence-region pospi_PV714165.1 1 374
+##sequence-region pospi_PV928523.1 1 374
+##sequence-region pospi_S67442.1 1 463
+##sequence-region pospi_X53716.1 1 372
+##sequence-region pospi_X95293.1 1 360
+pospi_KF437621.1	reorf	CDS	217	364	.	-	0	ID=pospi_KF437621.1_orf1;Name=orf1;orf_length=85;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_KF437621.1	reorf	CDS	1	107	.	-	0	ID=pospi_KF437621.1_orf1;Name=orf1;orf_length=85;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_S67442.1	reorf	CDS	266	463	.	-	0	ID=pospi_S67442.1_orf1;Name=orf1;orf_length=91;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_S67442.1	reorf	CDS	1	75	.	-	0	ID=pospi_S67442.1_orf1;Name=orf1;orf_length=91;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_PQ872191.1	reorf	CDS	248	348	.	-	0	ID=pospi_PQ872191.1_orf1;Name=orf1;orf_length=116;frame=-3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+pospi_PQ872191.1	reorf	CDS	1	247	.	-	0	ID=pospi_PQ872191.1_orf1;Name=orf1;orf_length=116;frame=-3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+pospi_KJ956800.1	reorf	CDS	272	364	.	-	0	ID=pospi_KJ956800.1_orf1;Name=orf1;orf_length=69;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_KJ956800.1	reorf	CDS	1	114	.	-	0	ID=pospi_KJ956800.1_orf1;Name=orf1;orf_length=69;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_KY473931.1	reorf	CDS	250	369	.	+	0	ID=pospi_KY473931.1_orf1;Name=orf1;orf_length=83;frame=+1;genetic_code=1;Note=spans circular origin
+pospi_KY473931.1	reorf	CDS	1	129	.	+	0	ID=pospi_KY473931.1_orf1;Name=orf1;orf_length=83;frame=+1;genetic_code=1;Note=spans circular origin
+pospi_KY473931.1	reorf	CDS	112	369	.	-	0	ID=pospi_KY473931.1_orf2;Name=orf2;orf_length=96;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_KY473931.1	reorf	CDS	1	30	.	-	0	ID=pospi_KY473931.1_orf2;Name=orf2;orf_length=96;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_MH771135.1	reorf	CDS	177	380	.	-	0	ID=pospi_MH771135.1_orf1;Name=orf1;orf_length=78;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_MH771135.1	reorf	CDS	1	30	.	-	0	ID=pospi_MH771135.1_orf1;Name=orf1;orf_length=78;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_X53716.1	reorf	CDS	247	372	.	+	0	ID=pospi_X53716.1_orf1;Name=orf1;orf_length=86;frame=+1;genetic_code=1;Note=spans circular origin
+pospi_X53716.1	reorf	CDS	1	132	.	+	0	ID=pospi_X53716.1_orf1;Name=orf1;orf_length=86;frame=+1;genetic_code=1;Note=spans circular origin
+pospi_X53716.1	reorf	CDS	3	372	.	+	0	ID=pospi_X53716.1_orf2;Name=orf2;orf_length=124;frame=+3;genetic_code=1;reorf_flags=Cem;Note=spans circular origin
+pospi_X53716.1	reorf	CDS	1	2	.	+	0	ID=pospi_X53716.1_orf2;Name=orf2;orf_length=124;frame=+3;genetic_code=1;reorf_flags=Cem;Note=spans circular origin
+pospi_X53716.1	reorf	CDS	130	372	.	-	0	ID=pospi_X53716.1_orf3;Name=orf3;orf_length=90;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_X53716.1	reorf	CDS	1	27	.	-	0	ID=pospi_X53716.1_orf3;Name=orf3;orf_length=90;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_DQ471994.1	reorf	CDS	2	369	.	+	0	ID=pospi_DQ471994.1_orf1;Name=orf1;orf_length=123;frame=+2;genetic_code=1;reorf_flags=Cem;Note=spans circular origin
+pospi_DQ471994.1	reorf	CDS	1	1	.	+	0	ID=pospi_DQ471994.1_orf1;Name=orf1;orf_length=123;frame=+2;genetic_code=1;reorf_flags=Cem;Note=spans circular origin
+pospi_AY372393.1	reorf	CDS	139	375	.	-	0	ID=pospi_AY372393.1_orf1;Name=orf1;orf_length=89;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_AY372393.1	reorf	CDS	1	30	.	-	0	ID=pospi_AY372393.1_orf1;Name=orf1;orf_length=89;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_X95293.1	reorf	CDS	234	360	.	-	0	ID=pospi_X95293.1_orf1;Name=orf1;orf_length=120;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+pospi_X95293.1	reorf	CDS	1	233	.	-	0	ID=pospi_X95293.1_orf1;Name=orf1;orf_length=120;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+pospi_PV928523.1	reorf	CDS	234	374	.	+	0	ID=pospi_PV928523.1_orf1;Name=orf1;orf_length=100;frame=+1;genetic_code=1;Note=spans circular origin
+pospi_PV928523.1	reorf	CDS	1	159	.	+	0	ID=pospi_PV928523.1_orf1;Name=orf1;orf_length=100;frame=+1;genetic_code=1;Note=spans circular origin
+pospi_PV714165.1	reorf	CDS	87	374	.	-	0	ID=pospi_PV714165.1_orf1;Name=orf1;orf_length=106;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_PV714165.1	reorf	CDS	1	30	.	-	0	ID=pospi_PV714165.1_orf1;Name=orf1;orf_length=106;frame=-1;genetic_code=1;Note=spans circular origin
+pospi_MW312740.1	reorf	CDS	1	360	.	+	0	ID=pospi_MW312740.1_orf1;Name=orf1;orf_length=120;frame=+1;genetic_code=1;reorf_flags=Cem

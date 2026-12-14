@@ -1,0 +1,27 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster249.png: 12 sequences, x axis is mito_NC_076575.1, 2506 nt (0.9% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ORF + 225-458, 78 codons, 100%	#009900	12 ORFs in 12 sequences
+ORF + 525-863, 113 codons, 100%, 3 stops	#002bff	12 ORFs in 12 sequences
+ORF + 1530-2039, 170 codons, 100%, 6 stops	#ff2a00	18 ORFs in 12 sequences
+other ORF	#a0a0a0	0 ORFs
+pairing: 672 columns with consensus, 472 paired, 438 in 19 blocks
+block	384-394	398-409	11 pairs
+block	480-520	527-570	16 pairs
+block	594-624	631-662	19 pairs
+block	695-702	718-725	8 pairs
+block	945-956	960-972	10 pairs
+block	984-988	1030-1034	5 pairs
+block	1112-1117	1194-1199	6 pairs
+block	1201-1234	1244-1276	14 pairs
+block	1298-1306	1325-1333	7 pairs
+block	1338-1378	1387-1428	26 pairs
+block	1456-1465	1470-1479	9 pairs
+block	1530-1546	1552-1567	14 pairs
+block	1574-1590	1598-1614	9 pairs
+block	1617-1621	1628-1632	5 pairs
+block	1665-1684	1689-1708	16 pairs
+block	1735-1755	1797-1817	10 pairs
+block	1889-1894	1984-1989	6 pairs
+block	2009-2032	2066-2090	11 pairs
+block	2092-2115	2140-2163	17 pairs

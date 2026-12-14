@@ -1,0 +1,17 @@
+cluster20.png: 48 sequences, x axis is ribozy_SRR7090828;NODE_1546_length_1366_cov_36.723898, 1293 nt (6.8% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	95 annotations
+ORF - 1198-1002, 66 codons, 52%, 2 stops	#009900	25 ORFs in 25 sequences
+other ORF	#a0a0a0	47 ORFs
+pairing: 330 columns with consensus, 206 paired, 180 in 12 blocks
+block	2-12	1278-1289	11 pairs
+block	16-20	25-29	5 pairs
+block	35-40	1271-1276	6 pairs
+block	276-283	630-637	8 pairs
+block	475-485	491-501	9 pairs
+block	504-511	622-627	5 pairs
+block	542-549	556-563	8 pairs
+block	677-683	983-989	7 pairs
+block	754-759	808-813	6 pairs
+block	780-787	794-800	7 pairs
+block	832-841	910-920	10 pairs
+block	1236-1247	1256-1267	8 pairs

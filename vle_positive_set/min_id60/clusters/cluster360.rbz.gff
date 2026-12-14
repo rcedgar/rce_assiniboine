@@ -1,0 +1,19 @@
+##gff-version 3
+# ribozyme CM hits of cluster360.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+ambi_SRR10080823;NODE_203_length_4733_cov_5.927626_1	cmsearch	ribozyme	3985	4064	51	+	.	ID=ambi_SRR10080823;NODE_203_length_4733_cov_5.927626_1_rbz1;Name=dvr_rdva2;evalue=2.2e-06
+ambi_SRR11541447;NODE_14_length_4878_cov_6.440257	cmsearch	ribozyme	3990	4069	50.6	+	.	ID=ambi_SRR11541447;NODE_14_length_4878_cov_6.440257_rbz2;Name=dvr_rdva2;evalue=2.7e-06
+ambi_SRR11541447;NODE_14_length_4878_cov_6.440257	cmsearch	ribozyme	4397	4471	42.5	-	.	ID=ambi_SRR11541447;NODE_14_length_4878_cov_6.440257_rbz3;Name=dvr_rdva2;evalue=0.00013
+ambi_SRR11541451;NODE_12_length_4910_cov_473.213331	cmsearch	ribozyme	3999	4078	43.8	+	.	ID=ambi_SRR11541451;NODE_12_length_4910_cov_473.213331_rbz4;Name=dvr_rdva2;evalue=6.9e-05
+ambi_SRR5212071;NODE_9_length_4887_cov_4.452846	cmsearch	ribozyme	4003	4083	51.9	+	.	ID=ambi_SRR5212071;NODE_9_length_4887_cov_4.452846_rbz5;Name=dvr_rdva2;evalue=1.5e-06
+ambi_SRR5212071;NODE_9_length_4887_cov_4.452846	cmsearch	ribozyme	4378	4448	39.6	-	.	ID=ambi_SRR5212071;NODE_9_length_4887_cov_4.452846_rbz6;Name=dvr_rdva2;evalue=0.00051
+ambi_SRR6255866;NODE_2628_length_4736_cov_12.977268	cmsearch	ribozyme	3983	4065	45.6	+	.	ID=ambi_SRR6255866;NODE_2628_length_4736_cov_12.977268_rbz7;Name=dvr_rdva2;evalue=2.9e-05
+ambi_SRR6255866;NODE_2628_length_4736_cov_12.977268	cmsearch	ribozyme	4233	4304	42.3	-	.	ID=ambi_SRR6255866;NODE_2628_length_4736_cov_12.977268_rbz8;Name=dvr_rdva2;evalue=0.00014
+ambi_SRR6826344;NODE_216_length_4839_cov_95.057868	cmsearch	ribozyme	4002	4081	49.7	+	.	ID=ambi_SRR6826344;NODE_216_length_4839_cov_95.057868_rbz9;Name=dvr_rdva2;evalue=4e-06
+ambi_SRR6826344;NODE_216_length_4839_cov_95.057868	cmsearch	ribozyme	4368	4439	39.6	-	.	ID=ambi_SRR6826344;NODE_216_length_4839_cov_95.057868_rbz10;Name=dvr_rdva2;evalue=0.0005
+ambi_SRR7067802;NODE_1065_length_4738_cov_107.578349	cmsearch	ribozyme	3983	4065	45.6	+	.	ID=ambi_SRR7067802;NODE_1065_length_4738_cov_107.578349_rbz11;Name=dvr_rdva2;evalue=2.9e-05
+ambi_SRR7067802;NODE_1065_length_4738_cov_107.578349	cmsearch	ribozyme	4235	4306	42.3	-	.	ID=ambi_SRR7067802;NODE_1065_length_4738_cov_107.578349_rbz12;Name=dvr_rdva2;evalue=0.00014
+ambi_SRR8100032;NODE_838_length_4746_cov_33.538840_1	cmsearch	ribozyme	3981	4061	51.1	+	.	ID=ambi_SRR8100032;NODE_838_length_4746_cov_33.538840_1_rbz13;Name=dvr_rdva2;evalue=2.1e-06
+ambi_SRR8100032;NODE_838_length_4746_cov_33.538840_1	cmsearch	ribozyme	4243	4318	42.2	-	.	ID=ambi_SRR8100032;NODE_838_length_4746_cov_33.538840_1_rbz14;Name=dvr_rdva2;evalue=0.00015
+ambi_SRR8202186;NODE_336_length_4804_cov_10.598605	cmsearch	ribozyme	3991	4073	50.6	+	.	ID=ambi_SRR8202186;NODE_336_length_4804_cov_10.598605_rbz15;Name=dvr_rdva2;evalue=2.7e-06
+ambi_SRR8436478;NODE_2062_length_4750_cov_19.831944	cmsearch	ribozyme	3982	4062	47.2	+	.	ID=ambi_SRR8436478;NODE_2062_length_4750_cov_19.831944_rbz16;Name=dvr_rdva2;evalue=1.3e-05

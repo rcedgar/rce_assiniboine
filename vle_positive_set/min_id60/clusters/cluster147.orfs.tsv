@@ -1,0 +1,2 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster147.afa	17	pospi_MK795637.1	ORF + 30-218, 64 codons, 29%, 5 stops	+	30	218	64	29.4	5	0.0366	9.17	3.21		0	no	0	no

@@ -1,0 +1,38 @@
+##gff-version 3
+# ORFs of cluster186.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region obelisk_hhrObelisk_000265_000011_000001 1 186
+##sequence-region obelisk_hhrObelisk_000329_000001_000008 1 232
+##sequence-region obelisk_hhrObelisk_000384_000009_000001 1 203
+##sequence-region obelisk_hhrObelisk_000401_000002_000005 1 195
+##sequence-region obelisk_hhrObelisk_000653_000001_000009 1 207
+##sequence-region obelisk_hhrObelisk_000885_000002_000002 1 190
+##sequence-region obelisk_hhrObelisk_000885_000004_000001 1 198
+##sequence-region obelisk_hhrObelisk_000937_000003_000001 1 219
+##sequence-region obelisk_hhrObelisk_001098_000002_000003 1 198
+##sequence-region obelisk_hhrObelisk_001517_000001_000001 1 226
+##sequence-region obelisk_hhrObelisk_002396_000001_000002 1 202
+##sequence-region obelisk_hhrObelisk_003843_000001_000001 1 189
+obelisk_hhrObelisk_000384_000009_000001	reorf	CDS	193	193	.	-	0	ID=obelisk_hhrObelisk_000384_000009_000001_orf1;Name=orf1;orf_length=68;frame=-1;genetic_code=1
+obelisk_hhrObelisk_000885_000004_000001	reorf	CDS	1	198	.	+	0	ID=obelisk_hhrObelisk_000885_000004_000001_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1;reorf_flags=Cem
+obelisk_hhrObelisk_000653_000001_000009	reorf	CDS	1	207	.	+	0	ID=obelisk_hhrObelisk_000653_000001_000009_orf1;Name=orf1;orf_length=69;frame=+1;genetic_code=1;reorf_flags=Cem
+obelisk_hhrObelisk_003843_000001_000001	reorf	CDS	2	189	.	+	0	ID=obelisk_hhrObelisk_003843_000001_000001_orf1;Name=orf1;orf_length=63;frame=+2;genetic_code=1;reorf_flags=Cem;Note=spans circular origin
+obelisk_hhrObelisk_003843_000001_000001	reorf	CDS	1	1	.	+	0	ID=obelisk_hhrObelisk_003843_000001_000001_orf1;Name=orf1;orf_length=63;frame=+2;genetic_code=1;reorf_flags=Cem;Note=spans circular origin
+obelisk_hhrObelisk_000265_000011_000001	reorf	CDS	3	186	.	+	0	ID=obelisk_hhrObelisk_000265_000011_000001_orf1;Name=orf1;orf_length=62;frame=+3;genetic_code=1;reorf_flags=Cem;Note=spans circular origin
+obelisk_hhrObelisk_000265_000011_000001	reorf	CDS	1	2	.	+	0	ID=obelisk_hhrObelisk_000265_000011_000001_orf1;Name=orf1;orf_length=62;frame=+3;genetic_code=1;reorf_flags=Cem;Note=spans circular origin
+obelisk_hhrObelisk_000329_000001_000008	reorf	CDS	187	212	.	+	0	ID=obelisk_hhrObelisk_000329_000001_000008_orf1;Name=orf1;orf_length=86;frame=+1;genetic_code=1
+obelisk_hhrObelisk_001517_000001_000001	reorf	CDS	187	226	.	+	0	ID=obelisk_hhrObelisk_001517_000001_000001_orf1;Name=orf1;orf_length=110;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_001517_000001_000001	reorf	CDS	1	64	.	+	0	ID=obelisk_hhrObelisk_001517_000001_000001_orf1;Name=orf1;orf_length=110;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000937_000003_000001	reorf	CDS	1	219	.	+	0	ID=obelisk_hhrObelisk_000937_000003_000001_orf1;Name=orf1;orf_length=73;frame=+1;genetic_code=1;reorf_flags=Cem
+obelisk_hhrObelisk_000401_000002_000005	reorf	CDS	3	195	.	+	0	ID=obelisk_hhrObelisk_000401_000002_000005_orf1;Name=orf1;orf_length=65;frame=+3;genetic_code=1;reorf_flags=Cem;Note=spans circular origin
+obelisk_hhrObelisk_000401_000002_000005	reorf	CDS	1	2	.	+	0	ID=obelisk_hhrObelisk_000401_000002_000005_orf1;Name=orf1;orf_length=65;frame=+3;genetic_code=1;reorf_flags=Cem;Note=spans circular origin
+obelisk_hhrObelisk_000401_000002_000005	reorf	CDS	191	195	.	-	0	ID=obelisk_hhrObelisk_000401_000002_000005_orf2;Name=orf2;orf_length=65;frame=-3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+obelisk_hhrObelisk_000401_000002_000005	reorf	CDS	1	190	.	-	0	ID=obelisk_hhrObelisk_000401_000002_000005_orf2;Name=orf2;orf_length=65;frame=-3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+obelisk_hhrObelisk_002396_000001_000002	reorf	CDS	198	202	.	+	0	ID=obelisk_hhrObelisk_002396_000001_000002_orf1;Name=orf1;orf_length=91;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_002396_000001_000002	reorf	CDS	1	66	.	+	0	ID=obelisk_hhrObelisk_002396_000001_000002_orf1;Name=orf1;orf_length=91;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_001098_000002_000003	reorf	CDS	1	198	.	+	0	ID=obelisk_hhrObelisk_001098_000002_000003_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1;reorf_flags=Cem
+obelisk_hhrObelisk_000885_000002_000002	reorf	CDS	2	48	.	+	0	ID=obelisk_hhrObelisk_000885_000002_000002_orf1;Name=orf1;orf_length=79;frame=+1;genetic_code=1
+##gff-version 3
+# ribozyme CM hits of cluster186.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.

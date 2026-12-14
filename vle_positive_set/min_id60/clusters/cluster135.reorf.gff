@@ -1,0 +1,78 @@
+##gff-version 3
+# ORFs of cluster135.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region mito_MN539766.1 1 2459
+##sequence-region mito_MN557013.1 1 2485
+##sequence-region mito_MN625253.1 1 2362
+##sequence-region mito_MZ209933.1 1 2079
+##sequence-region mito_NC_076900.1 1 2471
+##sequence-region mito_ON001533.1 1 2380
+##sequence-region mito_ON605606.1 1 2386
+##sequence-region mito_OR714797.1 1 2388
+##sequence-region mito_PQ180895.1 1 2444
+##sequence-region mito_PQ180897.1 1 2298
+##sequence-region mito_PQ180898.1 1 2120
+##sequence-region mito_PQ180913.1 1 2368
+##sequence-region mito_PQ180914.1 1 2335
+##sequence-region mito_PQ180915.1 1 2353
+##sequence-region mito_PX620816.1 1 2382
+##sequence-region mito_PZ130471.1 1 2371
+##sequence-region mito_PZ600027.1 1 2363
+mito_PZ130471.1	reorf	CDS	212	409	.	+	0	ID=mito_PZ130471.1_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1
+mito_PZ130471.1	reorf	CDS	572	1042	.	+	0	ID=mito_PZ130471.1_orf2;Name=orf2;orf_length=157;frame=+1;genetic_code=1
+mito_PZ130471.1	reorf	CDS	1673	2296	.	+	0	ID=mito_PZ130471.1_orf3;Name=orf3;orf_length=208;frame=+1;genetic_code=1
+mito_PZ130471.1	reorf	CDS	190	375	.	-	0	ID=mito_PZ130471.1_orf4;Name=orf4;orf_length=62;frame=-1;genetic_code=1
+mito_MN557013.1	reorf	CDS	293	472	.	+	0	ID=mito_MN557013.1_orf1;Name=orf1;orf_length=60;frame=+1;genetic_code=1
+mito_MN557013.1	reorf	CDS	782	1084	.	+	0	ID=mito_MN557013.1_orf2;Name=orf2;orf_length=101;frame=+1;genetic_code=1
+mito_MN557013.1	reorf	CDS	1646	2041	.	+	0	ID=mito_MN557013.1_orf3;Name=orf3;orf_length=132;frame=+1;genetic_code=1
+mito_MN557013.1	reorf	CDS	1843	2031	.	-	0	ID=mito_MN557013.1_orf4;Name=orf4;orf_length=63;frame=-1;genetic_code=1
+mito_MZ209933.1	reorf	CDS	215	412	.	+	0	ID=mito_MZ209933.1_orf1;Name=orf1;orf_length=66;frame=+2;genetic_code=1
+mito_MZ209933.1	reorf	CDS	749	1021	.	+	0	ID=mito_MZ209933.1_orf2;Name=orf2;orf_length=91;frame=+2;genetic_code=1
+mito_MZ209933.1	reorf	CDS	1703	2079	.	+	0	ID=mito_MZ209933.1_orf3;Name=orf3;orf_length=180;frame=+2;genetic_code=1;Note=spans circular origin
+mito_MZ209933.1	reorf	CDS	1	163	.	+	0	ID=mito_MZ209933.1_orf3;Name=orf3;orf_length=180;frame=+2;genetic_code=1;Note=spans circular origin
+mito_MN539766.1	reorf	CDS	765	1088	.	+	0	ID=mito_MN539766.1_orf1;Name=orf1;orf_length=108;frame=+1;genetic_code=1
+mito_MN539766.1	reorf	CDS	1677	2024	.	+	0	ID=mito_MN539766.1_orf2;Name=orf2;orf_length=116;frame=+1;genetic_code=1
+mito_ON001533.1	reorf	CDS	214	411	.	+	0	ID=mito_ON001533.1_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1
+mito_ON001533.1	reorf	CDS	574	1020	.	+	0	ID=mito_ON001533.1_orf2;Name=orf2;orf_length=149;frame=+1;genetic_code=1
+mito_ON001533.1	reorf	CDS	1705	2301	.	+	0	ID=mito_ON001533.1_orf3;Name=orf3;orf_length=199;frame=+1;genetic_code=1
+mito_PZ600027.1	reorf	CDS	194	391	.	+	0	ID=mito_PZ600027.1_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1
+mito_PZ600027.1	reorf	CDS	554	1024	.	+	0	ID=mito_PZ600027.1_orf2;Name=orf2;orf_length=157;frame=+1;genetic_code=1
+mito_PZ600027.1	reorf	CDS	1655	2278	.	+	0	ID=mito_PZ600027.1_orf3;Name=orf3;orf_length=208;frame=+1;genetic_code=1
+mito_PX620816.1	reorf	CDS	213	410	.	+	0	ID=mito_PX620816.1_orf1;Name=orf1;orf_length=66;frame=+3;genetic_code=1
+mito_PX620816.1	reorf	CDS	573	1019	.	+	0	ID=mito_PX620816.1_orf2;Name=orf2;orf_length=149;frame=+3;genetic_code=1
+mito_PX620816.1	reorf	CDS	1677	2294	.	+	0	ID=mito_PX620816.1_orf3;Name=orf3;orf_length=206;frame=+3;genetic_code=1
+mito_NC_076900.1	reorf	CDS	261	458	.	+	0	ID=mito_NC_076900.1_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1
+mito_NC_076900.1	reorf	CDS	621	1067	.	+	0	ID=mito_NC_076900.1_orf2;Name=orf2;orf_length=149;frame=+1;genetic_code=1
+mito_NC_076900.1	reorf	CDS	1761	2387	.	+	0	ID=mito_NC_076900.1_orf3;Name=orf3;orf_length=209;frame=+1;genetic_code=1
+mito_PQ180898.1	reorf	CDS	213	410	.	+	0	ID=mito_PQ180898.1_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1
+mito_PQ180898.1	reorf	CDS	573	1043	.	+	0	ID=mito_PQ180898.1_orf2;Name=orf2;orf_length=157;frame=+1;genetic_code=1
+mito_PQ180898.1	reorf	CDS	1674	2120	.	+	0	ID=mito_PQ180898.1_orf3;Name=orf3;orf_length=149;frame=+1;genetic_code=1
+mito_OR714797.1	reorf	CDS	197	394	.	+	0	ID=mito_OR714797.1_orf1;Name=orf1;orf_length=66;frame=+2;genetic_code=1
+mito_OR714797.1	reorf	CDS	557	1003	.	+	0	ID=mito_OR714797.1_orf2;Name=orf2;orf_length=149;frame=+2;genetic_code=1
+mito_OR714797.1	reorf	CDS	1658	2281	.	+	0	ID=mito_OR714797.1_orf3;Name=orf3;orf_length=208;frame=+2;genetic_code=1
+mito_PQ180915.1	reorf	CDS	213	410	.	+	0	ID=mito_PQ180915.1_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1
+mito_PQ180915.1	reorf	CDS	573	1043	.	+	0	ID=mito_PQ180915.1_orf2;Name=orf2;orf_length=157;frame=+1;genetic_code=1
+mito_PQ180915.1	reorf	CDS	1698	2294	.	+	0	ID=mito_PQ180915.1_orf3;Name=orf3;orf_length=199;frame=+1;genetic_code=1
+mito_PQ180897.1	reorf	CDS	197	394	.	+	0	ID=mito_PQ180897.1_orf1;Name=orf1;orf_length=66;frame=+2;genetic_code=1
+mito_PQ180897.1	reorf	CDS	557	1024	.	+	0	ID=mito_PQ180897.1_orf2;Name=orf2;orf_length=156;frame=+2;genetic_code=1
+mito_PQ180897.1	reorf	CDS	1655	2278	.	+	0	ID=mito_PQ180897.1_orf3;Name=orf3;orf_length=208;frame=+2;genetic_code=1
+mito_PQ180897.1	reorf	CDS	292	471	.	-	0	ID=mito_PQ180897.1_orf4;Name=orf4;orf_length=60;frame=-1;genetic_code=1
+mito_PQ180913.1	reorf	CDS	214	411	.	+	0	ID=mito_PQ180913.1_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1
+mito_PQ180913.1	reorf	CDS	574	1020	.	+	0	ID=mito_PQ180913.1_orf2;Name=orf2;orf_length=149;frame=+1;genetic_code=1
+mito_PQ180913.1	reorf	CDS	1705	2301	.	+	0	ID=mito_PQ180913.1_orf3;Name=orf3;orf_length=199;frame=+1;genetic_code=1
+mito_PQ180913.1	reorf	CDS	2274	2368	.	-	0	ID=mito_PQ180913.1_orf4;Name=orf4;orf_length=66;frame=-1;genetic_code=1;Note=spans circular origin
+mito_PQ180913.1	reorf	CDS	1	103	.	-	0	ID=mito_PQ180913.1_orf4;Name=orf4;orf_length=66;frame=-1;genetic_code=1;Note=spans circular origin
+mito_MN625253.1	reorf	CDS	196	393	.	+	0	ID=mito_MN625253.1_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1
+mito_MN625253.1	reorf	CDS	556	1026	.	+	0	ID=mito_MN625253.1_orf2;Name=orf2;orf_length=157;frame=+1;genetic_code=1
+mito_MN625253.1	reorf	CDS	1657	2280	.	+	0	ID=mito_MN625253.1_orf3;Name=orf3;orf_length=208;frame=+1;genetic_code=1
+mito_PQ180914.1	reorf	CDS	202	399	.	+	0	ID=mito_PQ180914.1_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1
+mito_PQ180914.1	reorf	CDS	736	1008	.	+	0	ID=mito_PQ180914.1_orf2;Name=orf2;orf_length=91;frame=+1;genetic_code=1
+mito_PQ180914.1	reorf	CDS	1612	2286	.	+	0	ID=mito_PQ180914.1_orf3;Name=orf3;orf_length=225;frame=+1;genetic_code=1
+mito_PQ180914.1	reorf	CDS	2236	2335	.	-	0	ID=mito_PQ180914.1_orf4;Name=orf4;orf_length=89;frame=-1;genetic_code=1;Note=spans circular origin
+mito_PQ180914.1	reorf	CDS	1	167	.	-	0	ID=mito_PQ180914.1_orf4;Name=orf4;orf_length=89;frame=-1;genetic_code=1;Note=spans circular origin
+mito_ON605606.1	reorf	CDS	219	416	.	+	0	ID=mito_ON605606.1_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1
+mito_ON605606.1	reorf	CDS	579	1025	.	+	0	ID=mito_ON605606.1_orf2;Name=orf2;orf_length=149;frame=+1;genetic_code=1
+mito_ON605606.1	reorf	CDS	1710	2306	.	+	0	ID=mito_ON605606.1_orf3;Name=orf3;orf_length=199;frame=+1;genetic_code=1
+mito_PQ180895.1	reorf	CDS	743	1045	.	+	0	ID=mito_PQ180895.1_orf1;Name=orf1;orf_length=101;frame=+1;genetic_code=1
+mito_PQ180895.1	reorf	CDS	1607	2002	.	+	0	ID=mito_PQ180895.1_orf2;Name=orf2;orf_length=132;frame=+1;genetic_code=1

@@ -1,0 +1,5 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster512.png: 8 sequences, x axis is obelisk_hhrObelisk_001837_000001_000003, 151 nt (1.5% of the letters of the other sequences are in insertions, not shown), 6 sequences without annotations
+pairing: 27 columns with consensus, 18 paired, 18 in 1 blocks
+block	10-21	26-36	9 pairs

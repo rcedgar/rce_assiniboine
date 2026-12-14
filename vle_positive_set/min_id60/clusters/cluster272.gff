@@ -1,0 +1,92 @@
+##gff-version 3
+# ORFs of cluster272.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505 1 465
+##sequence-region ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922 1 486
+##sequence-region ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712 1 444
+##sequence-region ribozy_SRR1027978;NODE_43785_length_514_cov_20.860215 1 465
+##sequence-region ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000 1 480
+##sequence-region ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210 1 486
+##sequence-region ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656 1 465
+##sequence-region ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250 1 480
+##sequence-region ribozy_SRR6928338;NODE_90010_length_559_cov_248.786008 1 486
+##sequence-region ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251 1 486
+##sequence-region ribozy_SRR7550490;NODE_89181_length_550_cov_36.767296 1 477
+##sequence-region ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774 1 477
+ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250	reorf	CDS	146	480	.	+	0	ID=ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250_orf1;Name=orf1;orf_length=160;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250	reorf	CDS	1	145	.	+	0	ID=ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250_orf1;Name=orf1;orf_length=160;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250	reorf	CDS	148	480	.	-	0	ID=ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250_orf2;Name=orf2;orf_length=160;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250	reorf	CDS	1	147	.	-	0	ID=ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250_orf2;Name=orf2;orf_length=160;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505	reorf	CDS	161	465	.	+	0	ID=ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505_orf1;Name=orf1;orf_length=155;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505	reorf	CDS	1	160	.	+	0	ID=ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505_orf1;Name=orf1;orf_length=155;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505	reorf	CDS	439	465	.	-	0	ID=ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505_orf2;Name=orf2;orf_length=155;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505	reorf	CDS	1	438	.	-	0	ID=ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505_orf2;Name=orf2;orf_length=155;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210	reorf	CDS	145	486	.	+	0	ID=ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210_orf1;Name=orf1;orf_length=162;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210	reorf	CDS	1	144	.	+	0	ID=ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210_orf1;Name=orf1;orf_length=162;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210	reorf	CDS	64	276	.	-	0	ID=ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210_orf2;Name=orf2;orf_length=71;frame=-1;genetic_code=1
+ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210	reorf	CDS	147	486	.	-	0	ID=ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210_orf3;Name=orf3;orf_length=162;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210	reorf	CDS	1	146	.	-	0	ID=ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210_orf3;Name=orf3;orf_length=162;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774	reorf	CDS	227	477	.	+	0	ID=ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774_orf1;Name=orf1;orf_length=159;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774	reorf	CDS	1	226	.	+	0	ID=ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774_orf1;Name=orf1;orf_length=159;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774	reorf	CDS	475	477	.	-	0	ID=ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774_orf2;Name=orf2;orf_length=159;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774	reorf	CDS	1	474	.	-	0	ID=ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774_orf2;Name=orf2;orf_length=159;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR1027978;NODE_43785_length_514_cov_20.860215	reorf	CDS	164	465	.	+	0	ID=ribozy_SRR1027978;NODE_43785_length_514_cov_20.860215_orf1;Name=orf1;orf_length=155;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR1027978;NODE_43785_length_514_cov_20.860215	reorf	CDS	1	163	.	+	0	ID=ribozy_SRR1027978;NODE_43785_length_514_cov_20.860215_orf1;Name=orf1;orf_length=155;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR1027978;NODE_43785_length_514_cov_20.860215	reorf	CDS	301	465	.	-	0	ID=ribozy_SRR1027978;NODE_43785_length_514_cov_20.860215_orf2;Name=orf2;orf_length=155;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR1027978;NODE_43785_length_514_cov_20.860215	reorf	CDS	1	300	.	-	0	ID=ribozy_SRR1027978;NODE_43785_length_514_cov_20.860215_orf2;Name=orf2;orf_length=155;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251	reorf	CDS	145	486	.	+	0	ID=ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251_orf1;Name=orf1;orf_length=162;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251	reorf	CDS	1	144	.	+	0	ID=ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251_orf1;Name=orf1;orf_length=162;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251	reorf	CDS	147	486	.	-	0	ID=ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251_orf2;Name=orf2;orf_length=162;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251	reorf	CDS	1	146	.	-	0	ID=ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251_orf2;Name=orf2;orf_length=162;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR6928338;NODE_90010_length_559_cov_248.786008	reorf	CDS	145	486	.	+	0	ID=ribozy_SRR6928338;NODE_90010_length_559_cov_248.786008_orf1;Name=orf1;orf_length=162;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR6928338;NODE_90010_length_559_cov_248.786008	reorf	CDS	1	144	.	+	0	ID=ribozy_SRR6928338;NODE_90010_length_559_cov_248.786008_orf1;Name=orf1;orf_length=162;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR6928338;NODE_90010_length_559_cov_248.786008	reorf	CDS	456	486	.	-	0	ID=ribozy_SRR6928338;NODE_90010_length_559_cov_248.786008_orf2;Name=orf2;orf_length=162;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR6928338;NODE_90010_length_559_cov_248.786008	reorf	CDS	1	455	.	-	0	ID=ribozy_SRR6928338;NODE_90010_length_559_cov_248.786008_orf2;Name=orf2;orf_length=162;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712	reorf	CDS	150	444	.	+	0	ID=ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712_orf1;Name=orf1;orf_length=148;frame=+3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712	reorf	CDS	1	149	.	+	0	ID=ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712_orf1;Name=orf1;orf_length=148;frame=+3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712	reorf	CDS	152	444	.	-	0	ID=ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712_orf2;Name=orf2;orf_length=148;frame=-3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712	reorf	CDS	1	151	.	-	0	ID=ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712_orf2;Name=orf2;orf_length=148;frame=-3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR7550490;NODE_89181_length_550_cov_36.767296	reorf	CDS	134	477	.	+	0	ID=ribozy_SRR7550490;NODE_89181_length_550_cov_36.767296_orf1;Name=orf1;orf_length=159;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR7550490;NODE_89181_length_550_cov_36.767296	reorf	CDS	1	133	.	+	0	ID=ribozy_SRR7550490;NODE_89181_length_550_cov_36.767296_orf1;Name=orf1;orf_length=159;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR7550490;NODE_89181_length_550_cov_36.767296	reorf	CDS	475	477	.	-	0	ID=ribozy_SRR7550490;NODE_89181_length_550_cov_36.767296_orf2;Name=orf2;orf_length=159;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR7550490;NODE_89181_length_550_cov_36.767296	reorf	CDS	1	474	.	-	0	ID=ribozy_SRR7550490;NODE_89181_length_550_cov_36.767296_orf2;Name=orf2;orf_length=159;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922	reorf	CDS	145	486	.	+	0	ID=ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922_orf1;Name=orf1;orf_length=162;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922	reorf	CDS	1	144	.	+	0	ID=ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922_orf1;Name=orf1;orf_length=162;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922	reorf	CDS	474	486	.	-	0	ID=ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922_orf2;Name=orf2;orf_length=162;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922	reorf	CDS	1	473	.	-	0	ID=ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922_orf2;Name=orf2;orf_length=162;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000	reorf	CDS	286	480	.	+	0	ID=ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000_orf1;Name=orf1;orf_length=105;frame=+1;genetic_code=1;Note=spans circular origin
+ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000	reorf	CDS	1	120	.	+	0	ID=ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000_orf1;Name=orf1;orf_length=105;frame=+1;genetic_code=1;Note=spans circular origin
+ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000	reorf	CDS	20	480	.	+	0	ID=ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000_orf2;Name=orf2;orf_length=160;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000	reorf	CDS	1	19	.	+	0	ID=ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000_orf2;Name=orf2;orf_length=160;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000	reorf	CDS	307	480	.	-	0	ID=ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000_orf3;Name=orf3;orf_length=160;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000	reorf	CDS	1	306	.	-	0	ID=ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000_orf3;Name=orf3;orf_length=160;frame=-1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000	reorf	CDS	74	271	.	-	0	ID=ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000_orf4;Name=orf4;orf_length=66;frame=-3;genetic_code=1
+ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656	reorf	CDS	145	465	.	+	0	ID=ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656_orf1;Name=orf1;orf_length=155;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656	reorf	CDS	1	144	.	+	0	ID=ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656_orf1;Name=orf1;orf_length=155;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656	reorf	CDS	147	465	.	-	0	ID=ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656_orf2;Name=orf2;orf_length=155;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656	reorf	CDS	1	146	.	-	0	ID=ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656_orf2;Name=orf2;orf_length=155;frame=-2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+##gff-version 3
+# ribozyme CM hits of cluster272.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505	cmsearch	ribozyme	47	98	36.7	-	.	ID=ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505_rbz1;Name=hhr_all_270322;evalue=3.8e-07
+ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505	cmsearch	ribozyme	354	409	39.7	+	.	ID=ribozy_ERR1352904;NODE_134596_length_514_cov_15.021505_rbz2;Name=hhr_all_270322;evalue=3.7e-08
+ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922	cmsearch	ribozyme	30	82	28.4	-	.	ID=ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922_rbz3;Name=hhr_all_270322;evalue=0.0002
+ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922	cmsearch	ribozyme	374	429	39.9	+	.	ID=ribozy_ERR2809114;NODE_37000_length_559_cov_8.032922_rbz4;Name=hhr_all_270322;evalue=3.1e-08
+ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712	cmsearch	ribozyme	36	87	26.7	-	.	ID=ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712_rbz5;Name=hhr_all_270322;evalue=0.00076
+ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712	cmsearch	ribozyme	340	395	39.7	+	.	ID=ribozy_ERR4147385;NODE_9427_length_493_cov_8.211712_rbz6;Name=hhr_all_270322;evalue=3.7e-08
+ribozy_SRR1027978;NODE_43785_length_514_cov_20.860215	cmsearch	ribozyme	360	415	36.9	+	.	ID=ribozy_SRR1027978;NODE_43785_length_514_cov_20.860215_rbz7;Name=hhr_all_270322;evalue=3.1e-07
+ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000	cmsearch	ribozyme	27	80	31.4	-	.	ID=ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000_rbz8;Name=hhr_all_270322;evalue=2.1e-05
+ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000	cmsearch	ribozyme	372	427	32.2	+	.	ID=ribozy_SRR10854863;NODE_155880_length_553_cov_104.250000_rbz9;Name=hhr_all_270322;evalue=1.1e-05
+ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210	cmsearch	ribozyme	36	87	33.5	-	.	ID=ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210_rbz10;Name=hhr_all_270322;evalue=4.2e-06
+ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210	cmsearch	ribozyme	377	432	37	+	.	ID=ribozy_SRR5050801;NODE_49695_length_523_cov_39.043210_rbz11;Name=hhr_all_270322;evalue=2.9e-07
+ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656	cmsearch	ribozyme	31	82	36.2	-	.	ID=ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656_rbz12;Name=hhr_all_270322;evalue=5.4e-07
+ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656	cmsearch	ribozyme	341	396	39.7	+	.	ID=ribozy_SRR5500241;NODE_7600_length_538_cov_76.823656_rbz13;Name=hhr_all_270322;evalue=3.7e-08
+ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250	cmsearch	ribozyme	31	83	39.7	-	.	ID=ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250_rbz14;Name=hhr_all_270322;evalue=3.8e-08
+ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250	cmsearch	ribozyme	375	430	36.5	+	.	ID=ribozy_SRR5868316;NODE_41879_length_529_cov_14.331250_rbz15;Name=hhr_all_270322;evalue=4.4e-07
+ribozy_SRR6928338;NODE_90010_length_559_cov_248.786008	cmsearch	ribozyme	374	429	34.8	+	.	ID=ribozy_SRR6928338;NODE_90010_length_559_cov_248.786008_rbz16;Name=hhr_all_270322;evalue=1.6e-06
+ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251	cmsearch	ribozyme	31	82	37	-	.	ID=ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251_rbz17;Name=hhr_all_270322;evalue=3e-07
+ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251	cmsearch	ribozyme	377	433	39.5	+	.	ID=ribozy_SRR6928339;NODE_83220_length_559_cov_21.473251_rbz18;Name=hhr_all_270322;evalue=4.4e-08
+ribozy_SRR7550490;NODE_89181_length_550_cov_36.767296	cmsearch	ribozyme	366	421	34.4	+	.	ID=ribozy_SRR7550490;NODE_89181_length_550_cov_36.767296_rbz19;Name=hhr_all_270322;evalue=2.1e-06
+ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774	cmsearch	ribozyme	20	71	34.4	-	.	ID=ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774_rbz20;Name=hhr_all_270322;evalue=2.1e-06
+ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774	cmsearch	ribozyme	363	418	33.2	+	.	ID=ribozy_SRR7550490;NODE_89188_length_550_cov_17.603774_rbz21;Name=hhr_all_270322;evalue=5.2e-06

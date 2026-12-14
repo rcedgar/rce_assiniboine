@@ -1,0 +1,3 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster100.afa	20	obelisk_Ob001419_S000002_N000001	ORF + 99-796, 218 codons, 95%, 15 stops	+	99	796	218	95.0	15	0.0541	0.000542	1.75e+05	ORF - 620-415, 67 codons, 35%, 6 stops	30	no	15	no
+cluster100.afa	20	obelisk_Ob001419_S000002_N000001	ORF - 620-415, 67 codons, 35%, 6 stops	-	620	415	67	35.0	6	0.0554	2.2	15.9	ORF + 99-796, 218 codons, 95%, 15 stops	100	yes	5	no

@@ -1,0 +1,702 @@
+cluster	msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+1	cluster1.afa	191	ribozy_MN984457.1	ORF + 894-1494, 209 codons, 30%, 3 stops	+	894	1494	209	30.4	3	0.0319	0.115	265	ORF - 1601-1017, 213 codons, 92%, 2 stops	80	yes	84	no
+1	cluster1.afa	191	ribozy_MN984457.1	ORF + 998-1210, 73 codons, 46%, 4 stops	+	998	1210	73	46.1	4	0.0319	9.4	4.9	ORF - 1601-1017, 213 codons, 92%, 2 stops	91	yes	82	no
+1	cluster1.afa	191	ribozy_MN984457.1	ORF + 1090-1296, 69 codons, 60%	+	1090	1296	69	60.2	1	0.0319	10.7	5.63	ORF - 1601-1017, 213 codons, 92%, 2 stops	100	yes	81	no
+1	cluster1.afa	191	ribozy_MN984457.1	ORF + 1441-1644, 68 codons, 40%, 3 stops	+	1441	1644	68	39.8	3	0.0319	11	3.6	ORF - 1601-1017, 213 codons, 92%, 2 stops	79	yes	97	no
+1	cluster1.afa	191	ribozy_MN984457.1	ORF - 1601-1017, 213 codons, 92%, 2 stops	-	1601	1017	213	91.6	2	0.0334	0.0716	1.28e+03	ORF + 894-1494, 209 codons, 30%, 3 stops	82	no	83	yes
+4	cluster4.afa	101	obelisk_Ob001960_S000007_N000001	ORF + 63-686, 212 codons, 98%	+	63	686	212	98.0	1	0.0426	0.00984	9.97e+03		0	no	69	yes
+6	cluster6.afa	80	obelisk_Ga0401332_004484	ORF - 716-132, 195 codons, 81%, 12 stops	-	716	132	195	81.2	12	0.0620	0.000383	2.12e+05		0	no	31	no
+6	cluster6.afa	80	obelisk_Ga0401332_004484	ORF + 868-91, 75 codons, 88%, 5 stops	+	868	91	75	87.5	5	0.0607	0.91	96.1		0	no	0	no
+9	cluster9.afa	67	obelisk_hhrObelisk_001291_000001_000001	ORF + 57-468, 125 codons, 31%	+	57	468	125	31.3	1	0.0625	0.0315	996	ORF - 302-71, 78 codons, 70%, 15 stops	56	yes	17	no
+9	cluster9.afa	67	obelisk_hhrObelisk_001291_000001_000001	ORF - 302-71, 78 codons, 70%, 15 stops	-	302	71	78	70.1	15	0.0602	0.79	88.8	ORF + 57-468, 125 codons, 31%	100	no	0	no
+9	cluster9.afa	67	obelisk_hhrObelisk_001291_000001_000001	ORF + 465-57, 213 codons, 43%, 9 stops	+	465	57	213	43.3	9	0.0625	0.000108	4.02e+05		0	no	17	no
+11	cluster11.afa	63	obelisk_hhrObelisk_000348_000001_000001	ORF - 472-248, 77 codons, 49%, 11 stops	-	472	248	77	49.2	11	0.0624	0.703	70		0	no	0	no
+11	cluster11.afa	63	obelisk_hhrObelisk_000348_000001_000001	ORF + 575-171, 217 codons, 43%, 12 stops	+	575	171	217	42.9	12	0.0642	5.63e-05	7.62e+05		0	no	59	no
+12	cluster12.afa	58	obelisk_Ob000624_S000019_N000001	ORF + 182-610, 153 codons, 52%, 8 stops	+	182	610	153	51.7	8	0.0594	0.00848	6.1e+03		0	no	72	no
+12	cluster12.afa	58	obelisk_Ob000624_S000019_N000001	ORF + 672-1016, 115 codons, 78%, 6 stops	+	672	1016	115	77.6	6	0.0594	0.087	892		0	no	0	no
+13	cluster13.afa	58	obelisk_Ob001905_S000001_N000001	ORF - 860-228, 211 codons, 100%, 3 stops	-	860	228	211	100.0	3	0.0408	0.0151	6.62e+03		0	no	58	yes
+16	cluster16.afa	54	obelisk_Ob000024_S000002_N000001	ORF - 738-47, 230 codons, 93%	-	738	47	230	92.6	1	0.0607	5.57e-05	1.66e+06		0	no	61	yes
+19	cluster19.afa	51	ribozy_SRR6943224;NODE_40585_length_628_cov_1.800000	ORF - 323-544, 106 codons, 27%, 3 stops	-	323	544	106	27.5	3	0.0464	0.651	42.2		0	no	86	no
+20	cluster20.afa	48	ribozy_SRR7090828;NODE_1546_length_1366_cov_36.723898	ORF - 1198-1002, 66 codons, 52%, 2 stops	-	1198	1002	66	52.1	2	0.0533	2.69	19.4		0	no	0	no
+21	cluster21.afa	54	obelisk_3300002406_JGI24499J29688_1002097	ORF + 565-434, 223 codons, 85%, 9 stops	+	565	434	223	85.2	9	0.0547	0.000357	2.38e+05		0	no	59	no
+23	cluster23.afa	43	ribozy_SRR7004590;NODE_2310_length_653_cov_3.060345	ORF - 161-223, 168 codons, 74%, 5 stops	-	161	223	168	74.4	5	0.0386	0.135	551	ORF + 340-305, 100 codons, 56%, 6 stops	93	no	83	no
+23	cluster23.afa	43	ribozy_SRR7004590;NODE_2310_length_653_cov_3.060345	ORF + 340-305, 100 codons, 56%, 6 stops	+	340	305	100	55.8	6	0.0388	1.91	29.2	ORF - 161-223, 168 codons, 74%, 5 stops	89	yes	84	no
+26	cluster26.afa	41	obelisk_Ob001960_S000041_N000002	ORF + 83-382, 100 codons, 98%	+	83	382	100	97.6	1	0.0410	1.52	64.2		0	no	31	no
+27	cluster27.afa	41	obelisk_Ob003972_S000001_N000001	ORF + 135-773, 212 codons, 98%	+	135	773	212	97.6	1	0.0442	0.00688	1.42e+04		0	no	78	yes
+27	cluster27.afa	41	obelisk_Ob003972_S000001_N000001	ORF + 869-1369, 166 codons, 29%, 3 stops	+	869	1369	166	29.3	3	0.0442	0.0551	531		0	no	0	no
+32	cluster32.afa	36	obelisk_Ob001489_S000001_N000001	ORF + 78-325, 88 codons, 28%, 3 stops	+	78	325	88	27.8	3	0.0557	0.647	43		0	no	21	no
+32	cluster32.afa	36	obelisk_Ob001489_S000001_N000001	ORF + 510-378, 224 codons, 100%	+	510	378	224	100.0	1	0.0557	0.000267	3.74e+05		0	no	23	yes
+33	cluster33.afa	38	obelisk_Ob000918_S000001_N000031	ORF + 291-713, 196 codons, 79%, 9 stops	+	291	713	196	78.9	9	0.0513	0.00326	2.42e+04		0	no	71	no
+33	cluster33.afa	38	obelisk_Ob000918_S000001_N000031	ORF + 724-947, 75 codons, 76%, 10 stops	+	724	947	75	76.3	10	0.0513	1.92	39.8		0	no	98	no
+34	cluster34.afa	35	obelisk_Ob000753_S000006_N000001	ORF - 758-48, 236 codons, 91%, 2 stops	-	758	48	236	91.4	2	0.0475	0.00104	8.8e+04		0	no	13	yes
+36	cluster36.afa	34	obelisk_Ob001831_S000001_N000001	ORF + 203-745, 211 codons, 97%	+	203	745	211	97.1	1	0.0412	0.0141	6.9e+03		0	no	80	yes
+38	cluster38.afa	33	obelisk_3300010143_Ga0126322_1207490	ORF + 53-730, 226 codons, 94%	+	53	730	226	93.9	1	0.0563	0.000207	4.53e+05		0	no	54	yes
+40	cluster40.afa	32	obelisk_Ob001352_S000018_N000001	ORF + 77-792, 231 codons, 88%, 15 stops	+	77	792	231	87.5	15	0.0488	0.000961	9.1e+04	ORF - 77-500, 101 codons, 34%, 3 stops	41	no	50	no
+40	cluster40.afa	32	obelisk_Ob001352_S000018_N000001	ORF - 77-500, 101 codons, 34%, 3 stops	-	77	500	101	34.4	3	0.0458	0.883	38.9	ORF + 77-792, 231 codons, 88%, 15 stops	64	yes	42	no
+41	cluster41.afa	32	ribozy_SRR7526018;NODE_50829_length_827_cov_39.782493_1	ORF - 442-42, 66 codons, 50%	-	442	42	66	50.0	1	0.0470	4.16	12	ORF + 592-489, 216 codons, 25%, 3 stops	100	no	98	no
+41	cluster41.afa	32	ribozy_SRR7526018;NODE_50829_length_827_cov_39.782493_1	ORF + 592-489, 216 codons, 25%, 3 stops	+	592	489	216	25.0	3	0.0472	0.00291	8.6e+03	ORF - 442-42, 66 codons, 50%	62	yes	70	no
+43	cluster43.afa	32	obelisk_Ob000669_S000008_N000001	ORF + 51-758, 238 codons, 91%, 3 stops	+	51	758	238	90.6	3	0.0690	4.07e-06	2.22e+07		0	no	19	yes
+44	cluster44.afa	32	obelisk_Ob000357_S000001_N000014	ORF - 727-72, 217 codons, 100%, 3 stops	-	727	72	217	100.0	3	0.0529	0.000755	1.32e+05		0	no	85	yes
+44	cluster44.afa	32	obelisk_Ob000357_S000001_N000014	ORF - 1145-877, 89 codons, 50%, 9 stops	-	1145	877	89	50.0	9	0.0529	0.793	63.1		0	no	0	no
+46	cluster46.afa	31	obelisk_Ob003979_S000001_N000001	ORF + 480-385, 232 codons, 84%, 16 stops	+	480	385	232	83.9	16	0.0549	0.000204	4.12e+05		0	no	47	no
+47	cluster47.afa	33	obelisk_Ob000887_S000011_N000001	ORF + 157-663, 169 codons, 94%	+	157	663	169	93.9	1	0.0569	0.00503	1.87e+04		0	no	98	yes
+49	cluster49.afa	31	obelisk_3300019219_Ga0179942_1214306	ORF + 49-732, 226 codons, 84%, 6 stops	+	49	732	226	83.9	6	0.0503	0.000857	9.78e+04		0	no	16	no
+53	cluster53.afa	31	obelisk_Ga0527526_01492	ORF + 1-642, 214 codons, 45%, 4 stops	+	1	642	214	45.2	4	0.0639	7.3e-05	6.18e+05		0	no	19	no
+53	cluster53.afa	31	obelisk_Ga0527526_01492	ORF + 650-4, 128 codons, 52%	+	650	4	128	51.6	1	0.0639	0.0214	2.42e+03	ORF - 717-671, 104 codons, 87%, 19 stops	12	no	95	no
+53	cluster53.afa	31	obelisk_Ga0527526_01492	ORF - 717-671, 104 codons, 87%, 19 stops	-	717	671	104	87.1	19	0.0610	0.144	605	ORF + 650-4, 128 codons, 52%	100	no	100	no
+54	cluster54.afa	29	obelisk_Ob000624_S000050_N000002	ORF + 215-566, 134 codons, 45%, 4 stops	+	215	566	134	44.8	4	0.0592	0.028	1.6e+03		0	no	38	no
+54	cluster54.afa	29	obelisk_Ob000624_S000050_N000002	ORF + 628-165, 87 codons, 38%, 4 stops	+	628	165	87	37.9	4	0.0592	0.493	76.9		0	no	0	no
+56	cluster56.afa	29	obelisk_Ga0499911_025635	ORF + 430-612, 68 codons, 52%, 4 stops	+	430	612	68	51.7	4	0.0469	3.82	13.5	ORF - 651-31, 206 codons, 93%	100	yes	100	no
+56	cluster56.afa	29	obelisk_Ga0499911_025635	ORF + 476-675, 66 codons, 55%, 6 stops	+	476	675	66	55.2	6	0.0469	4.2	13.1	ORF - 651-31, 206 codons, 93%	88	yes	100	no
+56	cluster56.afa	29	obelisk_Ga0499911_025635	ORF - 651-31, 206 codons, 93%	-	651	31	206	93.1	1	0.0494	0.00293	3.18e+04	ORF + 430-612, 68 codons, 52%, 4 stops	29	no	98	yes
+57	cluster57.afa	28	obelisk_Ob001245_S000008_N000001	ORF + 52-817, 231 codons, 68%, 8 stops	+	52	817	231	67.9	8	0.0610	4.87e-05	1.39e+06		0	no	16	no
+59	cluster59.afa	28	obelisk_Ob001960_S000006_N000001	ORF - 913-278, 212 codons, 96%, 2 stops	-	913	278	212	96.4	2	0.0426	0.00987	9.77e+03		0	no	39	yes
+60	cluster60.afa	27	obelisk_Ob000453_S000011_N000001	ORF + 181-459, 102 codons, 41%	+	181	459	102	40.7	1	0.0591	0.2	204		0	no	17	no
+63	cluster63.afa	29	ribozy_SRR8959259;NODE_1230_length_1114_cov_132.845204	ORF - 16-859, 71 codons, 28%, 3 stops	-	16	859	71	27.6	3	0.0587	1.37	20.2	ORF + 952-540, 214 codons, 59%	56	yes	57	no
+63	cluster63.afa	29	ribozy_SRR8959259;NODE_1230_length_1114_cov_132.845204	ORF + 594-959, 121 codons, 48%, 3 stops	+	594	959	121	48.3	3	0.0627	0.0397	1.22e+03	ORF - 851-600, 92 codons, 72%, 13 stops	69	yes	39	no
+63	cluster63.afa	29	ribozy_SRR8959259;NODE_1230_length_1114_cov_132.845204	ORF - 851-600, 92 codons, 72%, 13 stops	-	851	600	92	72.4	13	0.0587	0.384	189	ORF + 594-959, 121 codons, 48%, 3 stops	100	no	11	no
+63	cluster63.afa	29	ribozy_SRR8959259;NODE_1230_length_1114_cov_132.845204	ORF + 952-540, 214 codons, 59%	+	952	540	214	58.6	1	0.0627	9.66e-05	6.07e+05	ORF - 16-859, 71 codons, 28%, 3 stops	18	no	26	no
+64	cluster64.afa	27	obelisk_Ob001758_S000008_N000017	ORF + 77-430, 117 codons, 93%	+	77	430	117	92.6	1	0.0375	1.15	80.6		0	no	7	no
+65	cluster65.afa	26	ribozy_SRR7007035;NODE_74743_length_690_cov_23.559157	ORF + 95-95, 142 codons, 42%, 5 stops	+	95	95	142	42.3	5	0.0478	0.0952	444	ORF - 168-300, 136 codons, 42%, 2 stops	100	yes	100	no
+65	cluster65.afa	26	ribozy_SRR7007035;NODE_74743_length_690_cov_23.559157	ORF - 168-300, 136 codons, 42%, 2 stops	-	168	300	136	42.3	2	0.0486	0.113	373	ORF + 95-95, 142 codons, 42%, 5 stops	0	no	78	no
+68	cluster68.afa	26	obelisk_Ob000020_S000002_N000001	ORF - 329-462, 221 codons, 88%, 6 stops	-	329	462	221	88.5	6	0.0622	6.86e-05	1.29e+06		0	no	93	no
+69	cluster69.afa	26	obelisk_Ob001410_S000001_N000004	ORF + 676-380, 176 codons, 92%	+	676	380	176	92.3	1	0.0570	0.00329	2.8e+04		0	no	36	yes
+73	cluster73.afa	27	obelisk_3300004591_Ga0066499_1093767	ORF + 25-231, 69 codons, 93%, 6 stops	+	25	231	69	92.6	6	0.0617	1.24	74.8		0	no	0	no
+73	cluster73.afa	27	obelisk_3300004591_Ga0066499_1093767	ORF - 873-299, 189 codons, 70%, 7 stops	-	873	299	189	70.4	7	0.0618	0.000583	1.21e+05		0	no	4	no
+74	cluster74.afa	25	obelisk_3300007228_Ga0075175_1044865	ORF + 681-250, 235 codons, 92%, 7 stops	+	681	250	235	92.0	7	0.0648	1.44e-05	6.39e+06		0	no	31	no
+78	cluster78.afa	23	obelisk_3300010112_Ga0127458_1068819	ORF - 157-482, 164 codons, 74%, 3 stops	-	157	482	164	73.9	3	0.0627	0.00243	3.04e+04		0	no	46	no
+79	cluster79.afa	23	ribozy_SRR6943136;NODE_52375_length_625_cov_60.860507	ORF - 210-210, 73 codons, 57%, 8 stops	-	210	210	73	56.5	8	0.0481	2.73	20.7		0	no	100	no
+80	cluster80.afa	23	obelisk_Ob000899_S000018_N000001	ORF + 64-306, 81 codons, 48%, 2 stops	+	64	306	81	47.8	2	0.0445	2.5	19.1		0	no	0	no
+86	cluster86.afa	23	obelisk_3300019273_Ga0187794_1314020	ORF + 225-29, 263 codons, 96%, 4 stops	+	225	29	263	95.7	4	0.0521	7.82e-05	1.22e+06		0	no	56	no
+87	cluster87.afa	25	obelisk_3300007324_Ga0099777_1057099	ORF - 632-396, 79 codons, 92%, 3 stops	-	632	396	79	92.0	3	0.0588	0.836	110		0	no	90	yes
+87	cluster87.afa	25	obelisk_3300007324_Ga0099777_1057099	ORF + 745-366, 208 codons, 68%, 6 stops	+	745	366	208	68.0	6	0.0626	0.000145	4.68e+05		0	no	21	no
+88	cluster88.afa	22	obelisk_3300034653_Ga0316599_038630	ORF + 1-798, 266 codons, 95%	+	1	798	266	95.5	1	0.0597	7.74e-06	1.23e+07		0	no	44	yes
+89	cluster89.afa	22	obelisk_Ob003972_S000002_N000017	ORF + 290-592, 144 codons, 86%	+	290	592	144	86.4	1	0.0456	0.121	713		0	no	30	no
+90	cluster90.afa	22	obelisk_3300024534_Ga0256357_1026600	ORF + 1-552, 184 codons, 91%, 2 stops	+	1	552	184	90.9	2	0.0648	0.000442	2.06e+05		0	no	14	yes
+90	cluster90.afa	22	obelisk_3300024534_Ga0256357_1026600	ORF - 852-625, 76 codons, 91%, 2 stops	-	852	625	76	90.9	2	0.0626	0.736	123		0	no	0	yes
+91	cluster91.afa	21	obelisk_obeliskC_000005_000001_000001	ORF + 53-850, 268 codons, 100%, 3 stops	+	53	850	268	100.0	3	0.0571	1.43e-05	6.99e+06		0	no	60	yes
+96	cluster96.afa	21	ambi_SRR11565178;NODE_102_length_4718_cov_53.272121	ORF + 1117-3331, 717 codons, 29%, 3 stops	+	1117	3331	717	28.6	3	0.0529	1.19e-15	2.4e+16		0	no	44	no
+97	cluster97.afa	20	obelisk_obeliskC_000112_000001_000001	ORF - 291-61, 75 codons, 90%, 8 stops	-	291	61	75	90.0	8	0.0635	0.732	123		0	no	98	no
+97	cluster97.afa	20	obelisk_obeliskC_000112_000001_000001	ORF - 1123-356, 256 codons, 100%, 2 stops	-	1123	356	256	100.0	2	0.0635	5.14e-06	1.95e+07		0	no	79	yes
+99	cluster99.afa	20	obelisk_hhrObelisk_000283_000003_000001	ORF + 47-114, 65 codons, 35%, 7 stops	+	47	114	65	35.0	7	0.0624	1.52	23		0	no	0	no
+100	cluster100.afa	20	obelisk_Ob001419_S000002_N000001	ORF + 99-796, 218 codons, 95%, 15 stops	+	99	796	218	95.0	15	0.0541	0.000542	1.75e+05	ORF - 620-415, 67 codons, 35%, 6 stops	30	no	15	no
+100	cluster100.afa	20	obelisk_Ob001419_S000002_N000001	ORF - 620-415, 67 codons, 35%, 6 stops	-	620	415	67	35.0	6	0.0554	2.2	15.9	ORF + 99-796, 218 codons, 95%, 15 stops	100	yes	5	no
+101	cluster101.afa	20	obelisk_Ob001740_S000007_N000001	ORF + 244-121, 196 codons, 95%	+	244	121	196	95.0	1	0.0587	0.000713	1.33e+05		0	no	16	yes
+105	cluster105.afa	20	obelisk_Ob000541_S000009_N000004	ORF - 817-59, 230 codons, 95%, 2 stops	-	817	59	230	95.0	2	0.0581	0.000106	8.96e+05		0	no	56	yes
+107	cluster107.afa	20	obelisk_Ob000517_S000003_N000018	ORF + 51-641, 197 codons, 95%, 2 stops	+	51	641	197	95.0	2	0.0734	3e-05	3.17e+06		0	no	78	yes
+110	cluster110.afa	19	obelisk_hhrObelisk_000006_000006_000002	ORF + 160-90, 38 codons, 32%, 6 stops	+	160	90	38	31.6	6	0.0683	6.81	4.64		0	no	0	no
+111	cluster111.afa	19	obelisk_3300022363_Ga0210375_101735	ORF - 348-889, 96 codons, 47%, 9 stops	-	348	889	96	47.4	9	0.0501	0.722	65.6	ORF + 983-771, 265 codons, 100%	80	yes	39	no
+111	cluster111.afa	19	obelisk_3300022363_Ga0210375_101735	ORF + 983-771, 265 codons, 100%	+	983	771	265	100.0	1	0.0510	9.57e-05	1.04e+06	ORF - 348-889, 96 codons, 47%, 9 stops	46	no	41	yes
+112	cluster112.afa	19	obelisk_Ob000384_S000001_N000001	ORF + 356-624, 85 codons, 74%, 11 stops	+	356	624	85	73.7	11	0.0744	0.14	528		0	no	0	no
+112	cluster112.afa	19	obelisk_Ob000384_S000001_N000001	ORF + 768-236, 219 codons, 89%, 10 stops	+	768	236	219	89.5	10	0.0744	4.4e-06	2.03e+07		0	no	31	no
+113	cluster113.afa	19	obelisk_Ob001420_S000004_N000001	ORF - 751-87, 221 codons, 95%	-	751	87	221	94.7	1	0.0531	0.000584	1.62e+05		0	no	100	yes
+114	cluster114.afa	20	obelisk_3300024551_Ga0255302_1028357	ORF + 286-909, 208 codons, 90%, 3 stops	+	286	909	208	90.0	3	0.0419	0.0137	6.56e+03	ORF - 749-519, 77 codons, 45%, 3 stops	37	no	5	no
+114	cluster114.afa	20	obelisk_3300024551_Ga0255302_1028357	ORF - 749-519, 77 codons, 45%, 3 stops	-	749	519	77	45.0	3	0.0424	3.55	12.7	ORF + 286-909, 208 codons, 90%, 3 stops	100	yes	10	no
+115	cluster115.afa	19	obelisk_Ob001074_S000007_N000001	ORF + 531-196, 198 codons, 89%	+	531	196	198	89.5	1	0.0548	0.00141	6.34e+04		0	no	12	no
+116	cluster116.afa	19	obelisk_Ob000010_S000005_N000001	ORF - 267-501, 165 codons, 100%, 3 stops	-	267	501	165	100.0	3	0.0505	0.0193	5.18e+03		0	no	36	yes
+119	cluster119.afa	19	ribozy_SRR6253256;NODE_27308_length_676_cov_57.374793	ORF - 185-95, 149 codons, 32%	-	185	95	149	31.6	1	0.0461	0.0885	357		0	no	96	no
+120	cluster120.afa	18	obelisk_Ob001292_S000002_N000001	ORF + 477-662, 87 codons, 28%, 5 stops	+	477	662	87	27.8	5	0.0560	0.663	41.9	ORF - 694-104, 197 codons, 61%	100	yes	0	no
+120	cluster120.afa	18	obelisk_Ob001292_S000002_N000001	ORF - 694-104, 197 codons, 61%	-	694	104	197	61.1	1	0.0572	0.000906	6.75e+04	ORF + 477-662, 87 codons, 28%, 5 stops	31	no	22	no
+121	cluster121.afa	18	obelisk_3300009581_Ga0115600_1088816	ORF + 241-501, 87 codons, 28%, 2 stops	+	241	501	87	27.8	2	0.0422	2.35	11.8	ORF - 557-303, 85 codons, 28%, 3 stops	76	no	0	no
+121	cluster121.afa	18	obelisk_3300009581_Ga0115600_1088816	ORF - 557-303, 85 codons, 28%, 3 stops	-	557	303	85	27.8	3	0.0427	2.46	11.3	ORF + 740-664, 193 codons, 83%, 4 stops	100	yes	0	no
+121	cluster121.afa	18	obelisk_3300009581_Ga0115600_1088816	ORF + 740-664, 193 codons, 83%, 4 stops	+	740	664	193	83.3	4	0.0422	0.0243	3.44e+03	ORF - 557-303, 85 codons, 28%, 3 stops	31	no	2	no
+123	cluster123.afa	18	obelisk_Ob000918_S000023_N000001	ORF - 243-223, 86 codons, 33%, 4 stops	-	243	223	86	33.3	4	0.0514	1.07	31.1	ORF + 326-233, 87 codons, 44%, 8 stops	52	yes	0	no
+123	cluster123.afa	18	obelisk_Ob000918_S000023_N000001	ORF + 326-233, 87 codons, 44%, 8 stops	+	326	233	87	44.4	8	0.0501	1.15	38.8	ORF - 366-142, 82 codons, 61%, 3 stops	33	no	0	no
+123	cluster123.afa	18	obelisk_Ob000918_S000023_N000001	ORF - 366-142, 82 codons, 61%, 3 stops	-	366	142	82	61.1	3	0.0514	1.32	46.2	ORF + 326-233, 87 codons, 44%, 8 stops	59	no	10	no
+124	cluster124.afa	18	ribozy_SRR7007636;NODE_34425_length_821_cov_3.144385	ORF + 544-713, 54 codons, 44%	+	544	713	54	44.4	1	0.0494	6.47	6.87		0	no	56	no
+125	cluster125.afa	18	obelisk_Ob000948_S000023_N000001	ORF + 344-314, 102 codons, 44%, 5 stops	+	344	314	102	44.4	5	0.0605	0.172	258		0	no	0	no
+127	cluster127.afa	18	obelisk_Ob002607_S000018_N000001	ORF - 493-149, 115 codons, 78%, 7 stops	-	493	149	115	77.8	7	0.0572	0.115	679		0	no	0	no
+128	cluster128.afa	18	obelisk_Ga0401977_001130	ORF + 1-780, 262 codons, 100%, 3 stops	+	1	780	262	100.0	3	0.0705	4.82e-07	2.08e+08	ORF - 827-509, 78 codons, 28%, 5 stops	35	no	37	yes
+128	cluster128.afa	18	obelisk_Ga0401977_001130	ORF - 827-509, 78 codons, 28%, 5 stops	-	827	509	78	27.8	5	0.0636	0.593	46.8	ORF + 1-780, 262 codons, 100%, 3 stops	85	yes	61	no
+128	cluster128.afa	18	obelisk_Ga0401977_001130	ORF + 875-1149, 74 codons, 33%, 5 stops	+	875	1149	74	33.3	5	0.0705	0.448	74.5		0	no	0	no
+128	cluster128.afa	18	obelisk_Ga0401977_001130	ORF + 892-1148, 70 codons, 39%, 4 stops	+	892	1148	70	38.9	4	0.0705	0.6	64.9		0	no	0	no
+130	cluster130.afa	18	obelisk_hhrObelisk_000095_000001_000004	ORF + 58-19, 100 codons, 50%, 8 stops	+	58	19	100	50.0	8	0.0635	0.141	355		0	no	6	no
+132	cluster132.afa	18	obelisk_Ob000934_S000008_N000001	ORF + 159-647, 163 codons, 94%, 3 stops	+	159	647	163	94.4	3	0.0558	0.00855	1.1e+04		0	no	96	yes
+133	cluster133.afa	18	obelisk_Ga0499922_014138	ORF + 360-660, 86 codons, 39%, 6 stops	+	360	660	86	38.9	6	0.0623	0.396	98.2		0	no	53	no
+133	cluster133.afa	18	obelisk_Ga0499922_014138	ORF + 667-876, 70 codons, 94%, 5 stops	+	667	876	70	94.4	5	0.0623	1.11	85.2		0	no	4	no
+133	cluster133.afa	18	obelisk_Ga0499922_014138	ORF + 1021-580, 200 codons, 100%, 3 stops	+	1021	580	200	100.0	3	0.0623	0.000259	3.86e+05		0	no	61	yes
+134	cluster134.afa	18	obelisk_Ob000994_S000003_N000001	ORF + 40-744, 235 codons, 89%	+	40	744	235	88.9	1	0.0668	8.71e-06	1.02e+07		0	no	38	no
+135	cluster135.afa	17	mito_NC_076900.1	ORF + 261-458, 66 codons, 88%	+	261	458	66	88.2	1	0.0838	0.311	284		0	no	39	no
+135	cluster135.afa	17	mito_NC_076900.1	ORF + 621-1067, 149 codons, 100%, 2 stops	+	621	1067	149	100.0	2	0.0838	0.000219	4.58e+05		0	no	8	yes
+135	cluster135.afa	17	mito_NC_076900.1	ORF + 1761-2387, 199 codons, 100%, 4 stops	+	1761	2387	199	100.0	4	0.0838	2.75e-06	3.63e+07		0	no	30	no
+136	cluster136.afa	17	obelisk_3300007228_Ga0075175_1025713	ORF + 64-589, 188 codons, 94%	+	64	589	188	94.1	1	0.0606	0.00078	1.21e+05		0	no	3	yes
+136	cluster136.afa	17	obelisk_3300007228_Ga0075175_1025713	ORF + 558-61, 72 codons, 41%, 7 stops	+	558	61	72	41.2	7	0.0606	1.11	37.2		0	no	6	no
+137	cluster137.afa	17	uncsat_KC161999.1	ORF + 278-1028, 245 codons, 94%, 4 stops	+	278	1028	245	94.1	4	0.0403	0.00424	2.22e+04	ORF - 754-510, 104 codons, 88%, 10 stops	33	no	34	no
+137	cluster137.afa	17	uncsat_KC161999.1	ORF - 754-510, 104 codons, 88%, 10 stops	-	754	510	104	88.2	10	0.0370	1.99	44.3	ORF + 278-1028, 245 codons, 94%, 4 stops	100	yes	24	no
+142	cluster142.afa	17	ribozy_SRR7007033;NODE_29068_length_854_cov_13.085787	ORF + 601-770, 56 codons, 65%	+	601	770	56	64.7	1	0.0514	5.22	12.4		0	no	74	no
+143	cluster143.afa	17	obelisk_hhrObelisk_001156_000001_000001	ORF - 140-898, 88 codons, 88%, 5 stops	-	140	898	88	88.2	5	0.0623	0.347	254	ORF + 921-295, 130 codons, 76%, 7 stops	91	no	0	no
+143	cluster143.afa	17	obelisk_hhrObelisk_001156_000001_000001	ORF + 271-900, 209 codons, 94%, 8 stops	+	271	900	209	94.1	8	0.0632	0.00012	7.87e+05	ORF - 902-616, 99 codons, 41%, 4 stops	45	no	11	no
+143	cluster143.afa	17	obelisk_hhrObelisk_001156_000001_000001	ORF - 902-616, 99 codons, 41%, 4 stops	-	902	616	99	41.2	4	0.0623	0.171	241	ORF + 271-900, 209 codons, 94%, 8 stops	99	yes	2	no
+143	cluster143.afa	17	obelisk_hhrObelisk_001156_000001_000001	ORF - 902-627, 99 codons, 53%, 4 stops	-	902	627	99	52.9	4	0.0623	0.171	309	ORF + 271-900, 209 codons, 94%, 8 stops	99	yes	2	no
+143	cluster143.afa	17	obelisk_hhrObelisk_001156_000001_000001	ORF + 921-295, 130 codons, 76%, 7 stops	+	921	295	130	76.5	7	0.0632	0.0207	3.69e+03	ORF - 140-898, 88 codons, 88%, 5 stops	61	yes	0	no
+145	cluster145.afa	17	obelisk_3300009581_Ga0115600_1021183	ORF - 329-813, 204 codons, 100%, 5 stops	-	329	813	204	100.0	5	0.0650	0.000112	8.94e+05		0	no	79	no
+145	cluster145.afa	17	obelisk_3300009581_Ga0115600_1021183	ORF - 958-734, 78 codons, 65%, 6 stops	-	958	734	78	64.7	6	0.0650	0.53	122		0	no	10	no
+146	cluster146.afa	18	ribozy_SRR11097768;NODE_10017_length_1245_cov_15.957338	ORF + 588-863, 83 codons, 50%, 8 stops	+	588	863	83	50.0	8	0.0552	0.897	55.7	ORF - 598-191, 174 codons, 94%, 9 stops	4	no	9	no
+146	cluster146.afa	18	ribozy_SRR11097768;NODE_10017_length_1245_cov_15.957338	ORF - 598-191, 174 codons, 94%, 9 stops	-	598	191	174	94.4	9	0.0525	0.00841	1.12e+04	ORF + 588-863, 83 codons, 50%, 8 stops	3	no	0	no
+147	cluster147.afa	17	pospi_MK795637.1	ORF + 30-218, 64 codons, 29%, 5 stops	+	30	218	64	29.4	5	0.0366	9.17	3.21		0	no	0	no
+148	cluster148.afa	17	ribozy_SRR4021770;NODE_23778_length_676_cov_3.182421	ORF - 512-183, 110 codons, 59%, 2 stops	-	512	183	110	58.8	2	0.0435	0.75	78.4		0	no	83	no
+149	cluster149.afa	17	obelisk_Ob000033_S000002_N000001	ORF + 363-264, 233 codons, 94%, 9 stops	+	363	264	233	94.1	9	0.0547	0.000201	4.69e+05		0	no	57	no
+150	cluster150.afa	18	obelisk_3300023700_Ga0228707_1017731	ORF - 17-258, 239 codons, 89%, 6 stops	-	17	258	239	88.9	6	0.0556	0.000116	7.68e+05		0	no	16	no
+151	cluster151.afa	16	obelisk_Ob001946_S000007_N000001	ORF + 351-773, 141 codons, 88%, 5 stops	+	351	773	141	87.5	5	0.0493	0.0802	1.09e+03	ORF - 779-573, 80 codons, 31%, 3 stops	48	no	25	no
+151	cluster151.afa	16	obelisk_Ob001946_S000007_N000001	ORF - 779-573, 80 codons, 31%, 3 stops	-	779	573	80	31.2	3	0.0464	2.24	13.9	ORF + 351-773, 141 codons, 88%, 5 stops	97	yes	21	no
+151	cluster151.afa	16	obelisk_Ob001946_S000007_N000001	ORF + 858-219, 203 codons, 50%, 5 stops	+	858	219	203	50.0	5	0.0493	0.00349	1.43e+04		0	no	28	no
+152	cluster152.afa	16	obelisk_Ob002039_S000003_N000001	ORF - 87-207, 221 codons, 88%, 6 stops	-	87	207	221	87.5	6	0.0575	0.000207	4.23e+05		0	no	23	no
+154	cluster154.afa	16	obelisk_3300007232_Ga0075183_10372942	ORF + 542-431, 215 codons, 100%, 10 stops	+	542	431	215	100.0	10	0.0512	0.00123	8.15e+04		0	no	20	no
+155	cluster155.afa	16	obelisk_Ob000505_S000001_N000001	ORF + 55-626, 190 codons, 81%, 10 stops	+	55	626	190	81.2	10	0.0588	0.000995	8.16e+04	ORF - 596-358, 80 codons, 50%, 9 stops	42	no	51	no
+155	cluster155.afa	16	obelisk_Ob000505_S000001_N000001	ORF + 134-388, 85 codons, 25%, 3 stops	+	134	388	85	25.0	3	0.0588	0.578	43.2	ORF - 596-358, 80 codons, 50%, 9 stops	12	no	66	no
+155	cluster155.afa	16	obelisk_Ob000505_S000001_N000001	ORF - 596-358, 80 codons, 50%, 9 stops	-	596	358	80	50.0	9	0.0528	1.3	38.5	ORF + 55-626, 190 codons, 81%, 10 stops	100	yes	52	no
+155	cluster155.afa	16	obelisk_Ob000505_S000001_N000001	ORF + 666-1030, 120 codons, 88%, 2 stops	+	666	1030	120	87.5	2	0.0588	0.0693	1.26e+03		0	no	0	no
+157	cluster157.afa	16	obelisk_Ob001155_S000009_N000001	ORF - 405-663, 208 codons, 100%, 3 stops	-	405	663	208	100.0	3	0.0543	0.000906	1.1e+05		0	no	22	yes
+159	cluster159.afa	16	obelisk_hhrObelisk_001146_000003_000001	ORF + 55-94, 58 codons, 50%, 7 stops	+	55	94	58	50.0	7	0.0632	2.27	22.1		0	no	0	no
+160	cluster160.afa	16	obelisk_Ob001591_S000001_N000001	ORF - 539-658, 160 codons, 94%, 3 stops	-	539	658	160	93.8	3	0.0642	0.00244	3.84e+04		0	no	34	yes
+161	cluster161.afa	16	obelisk_Ob001134_S000014_N000001	ORF + 479-667, 61 codons, 31%, 4 stops	+	479	667	61	31.2	4	0.0504	4.28	7.3	ORF - 640-13, 209 codons, 56%	86	yes	53	no
+161	cluster161.afa	16	obelisk_Ob001134_S000014_N000001	ORF - 640-13, 209 codons, 56%	-	640	13	209	56.2	1	0.0545	0.000823	6.83e+04	ORF + 479-667, 61 codons, 31%, 4 stops	26	no	78	no
+165	cluster165.afa	16	obelisk_hhrObelisk_000006_000007_000001	ORF - 30-672, 145 codons, 56%, 4 stops	-	30	672	145	56.2	4	0.0691	0.00309	1.82e+04	ORF + 822-32, 90 codons, 100%, 9 stops	66	yes	7	no
+165	cluster165.afa	16	obelisk_hhrObelisk_000006_000007_000001	ORF + 336-527, 64 codons, 62%	+	336	527	64	62.5	1	0.0647	1.39	45.1	ORF - 672-34, 215 codons, 88%, 9 stops	100	yes	39	no
+165	cluster165.afa	16	obelisk_hhrObelisk_000006_000007_000001	ORF + 362-760, 141 codons, 56%, 6 stops	+	362	760	141	56.2	6	0.0647	0.00805	6.99e+03	ORF - 672-34, 215 codons, 88%, 9 stops	78	yes	37	no
+165	cluster165.afa	16	obelisk_hhrObelisk_000006_000007_000001	ORF - 482-669, 138 codons, 38%	-	482	669	138	37.5	1	0.0691	0.00511	7.34e+03	ORF + 822-32, 90 codons, 100%, 9 stops	32	no	21	no
+165	cluster165.afa	16	obelisk_hhrObelisk_000006_000007_000001	ORF - 672-34, 215 codons, 88%, 9 stops	-	672	34	215	87.5	9	0.0691	2.06e-05	4.25e+06	ORF + 362-760, 141 codons, 56%, 6 stops	49	no	32	no
+165	cluster165.afa	16	obelisk_hhrObelisk_000006_000007_000001	ORF + 822-32, 90 codons, 100%, 9 stops	+	822	32	90	100.0	9	0.0647	0.244	410	ORF - 482-669, 138 codons, 38%	100	no	0	no
+166	cluster166.afa	16	ribozy_ERR3588793;NODE_93252_length_1074_cov_34.870130	ORF - 437-849, 189 codons, 100%, 9 stops	-	437	849	189	100.0	9	0.0662	0.00024	4.17e+05		0	no	39	no
+166	cluster166.afa	16	ribozy_ERR3588793;NODE_93252_length_1074_cov_34.870130	ORF + 592-802, 75 codons, 94%, 6 stops	+	592	802	75	93.8	6	0.0625	0.791	119		0	no	0	no
+169	cluster169.afa	15	obelisk_Ob000865_S000012_N000001	ORF + 314-274, 96 codons, 53%, 2 stops	+	314	274	96	53.3	2	0.0615	0.225	237		0	no	0	no
+170	cluster170.afa	15	obelisk_Ob000201_S000011_N000002	ORF - 95-1118, 84 codons, 100%	-	95	1118	84	100.0	1	0.0720	0.188	533		0	no	56	yes
+170	cluster170.afa	15	obelisk_Ob000201_S000011_N000002	ORF - 881-192, 229 codons, 100%	-	881	192	229	100.0	1	0.0720	3.69e-06	2.71e+07		0	no	34	yes
+171	cluster171.afa	15	obelisk_Ob002171_S000001_N000001	ORF + 96-372, 89 codons, 93%, 10 stops	+	96	372	89	93.3	10	0.0652	0.249	375		0	no	42	no
+171	cluster171.afa	15	obelisk_Ob002171_S000001_N000001	ORF + 377-11, 217 codons, 100%, 10 stops	+	377	11	217	100.0	10	0.0652	4.46e-05	2.24e+06		0	no	48	no
+172	cluster172.afa	15	obelisk_Ob000657_S000001_N000011	ORF - 769-254, 172 codons, 100%	-	769	254	172	100.0	1	0.0717	0.000278	3.6e+05		0	no	72	yes
+173	cluster173.afa	15	obelisk_Ob001991_S000002_N000001	ORF + 508-1146, 213 codons, 100%	+	508	1146	213	100.0	1	0.0649	6.23e-05	1.61e+06		0	no	80	yes
+173	cluster173.afa	15	obelisk_Ob001991_S000002_N000001	ORF + 1300-287, 103 codons, 47%, 5 stops	+	1300	287	103	46.7	5	0.0649	0.0998	468		0	no	0	no
+174	cluster174.afa	15	obelisk_hhrObelisk_001165_000003_000001	ORF + 52-128, 26 codons, 27%, 2 stops	+	52	128	26	26.7	2	0.0605	19.8	1.35		0	no	0	no
+175	cluster175.afa	15	obelisk_hhrObelisk_000094_000015_000001	ORF - 231-268, 78 codons, 27%, 4 stops	-	231	268	78	26.7	4	0.0638	0.583	45.8		0	no	0	no
+176	cluster176.afa	15	obelisk_SAMEA2619970_k119_37487	ORF - 485-784, 201 codons, 100%, 8 stops	-	485	784	201	100.0	8	0.0578	0.000641	1.56e+05		0	no	38	no
+178	cluster178.afa	15	obelisk_Ob000753_S000011_N000001	ORF + 50-760, 237 codons, 100%, 2 stops	+	50	760	237	100.0	2	0.0496	0.000579	1.73e+05		0	no	20	yes
+179	cluster179.afa	15	obelisk_Ob001831_S000013_N000001	ORF + 248-14, 180 codons, 87%, 3 stops	+	248	14	180	86.7	3	0.0386	0.0831	1.04e+03	ORF - 643-301, 73 codons, 33%, 3 stops	64	no	65	no
+179	cluster179.afa	15	obelisk_Ob001831_S000013_N000001	ORF - 643-301, 73 codons, 33%, 3 stops	-	643	301	73	33.3	3	0.0370	6.37	5.24	ORF + 248-14, 180 codons, 87%, 3 stops	100	yes	87	no
+184	cluster184.afa	15	obelisk_Ob000753_S000025_N000001	ORF + 12-246, 87 codons, 33%, 4 stops	+	12	246	87	33.3	4	0.0443	1.94	17.2	ORF - 289-62, 76 codons, 60%, 3 stops	79	yes	0	no
+184	cluster184.afa	15	obelisk_Ob000753_S000025_N000001	ORF - 289-62, 76 codons, 60%, 3 stops	-	289	62	76	60.0	3	0.0491	2.18	27.5	ORF + 12-246, 87 codons, 33%, 4 stops	81	no	0	no
+185	cluster185.afa	15	obelisk_Ob003078_S000001_N000001	ORF - 376-534, 252 codons, 100%, 8 stops	-	376	534	252	100.0	8	0.0620	9.88e-06	1.01e+07	ORF + 596-898, 80 codons, 27%, 4 stops	38	no	29	no
+185	cluster185.afa	15	obelisk_Ob003078_S000001_N000001	ORF + 596-898, 80 codons, 27%, 4 stops	+	596	898	80	26.7	4	0.0586	0.796	33.5	ORF - 376-534, 252 codons, 100%, 8 stops	100	yes	23	no
+190	cluster190.afa	16	obelisk_Ga0583557_012562	ORF + 43-681, 213 codons, 100%, 4 stops	+	43	681	213	100.0	4	0.0710	1.54e-05	6.51e+06		0	no	94	no
+190	cluster190.afa	16	obelisk_Ga0583557_012562	ORF + 775-996, 74 codons, 69%, 4 stops	+	775	996	74	68.8	4	0.0710	0.429	160		0	no	0	no
+191	cluster191.afa	18	uncsat_NV_6cd7d19323133657	ORF + 602-1139, 202 codons, 94%, 9 stops	+	602	1139	202	94.4	9	0.0560	0.000877	1.08e+05		0	no	0	no
+192	cluster192.afa	17	ribozy_SRR7687102;NODE_30360_length_1061_cov_903.069838	ORF - 527-607, 203 codons, 76%, 4 stops	-	527	607	203	76.5	4	0.0598	0.000366	2.09e+05		0	no	88	no
+193	cluster193.afa	14	obelisk_Ob000018_S000005_N000001	ORF + 294-744, 148 codons, 86%, 3 stops	+	294	744	148	85.7	3	0.0498	0.0521	1.64e+03		0	no	14	no
+194	cluster194.afa	14	obelisk_obeliskC_000163_000001_000001	ORF + 1021-760, 259 codons, 100%, 5 stops	+	1021	760	259	100.0	5	0.0598	1.16e-05	8.65e+06		0	no	47	no
+195	cluster195.afa	14	obelisk_Ob000432_S000001_N000001	ORF + 604-842, 98 codons, 43%, 6 stops	+	604	842	98	42.9	6	0.0519	0.537	79.8	ORF - 849-190, 219 codons, 93%, 7 stops	100	yes	42	no
+195	cluster195.afa	14	obelisk_Ob000432_S000001_N000001	ORF - 849-190, 219 codons, 93%, 7 stops	-	849	190	219	92.9	7	0.0527	0.000705	1.32e+05	ORF + 604-842, 98 codons, 43%, 6 stops	36	no	43	no
+200	cluster200.afa	14	obelisk_hhrObelisk_002821_000001_000001	ORF + 62-91, 106 codons, 29%, 4 stops	+	62	91	106	28.6	4	0.0638	0.0927	308		0	no	0	no
+203	cluster203.afa	14	obelisk_hhrObelisk_000172_000001_000003	ORF + 61-158, 153 codons, 36%, 5 stops	+	61	158	153	35.7	5	0.0643	0.00381	9.37e+03		0	no	0	no
+205	cluster205.afa	15	ribozy_SRR2089060;NODE_164_length_1259_cov_41.856198	ORF + 471-1184, 255 codons, 73%, 5 stops	+	471	1184	255	73.3	5	0.0581	2.33e-05	3.14e+06		0	no	7	no
+205	cluster205.afa	15	ribozy_SRR2089060;NODE_164_length_1259_cov_41.856198	ORF + 721-1184, 174 codons, 27%, 2 stops	+	721	1184	174	26.7	2	0.0581	0.00298	8.94e+03		0	no	0	no
+206	cluster206.afa	14	obelisk_Ob002529_S000013_N000001	ORF + 553-1022, 160 codons, 100%, 7 stops	+	553	1022	160	100.0	7	0.0698	0.000946	1.06e+05		0	no	42	no
+206	cluster206.afa	14	obelisk_Ob002529_S000013_N000001	ORF + 950-66, 77 codons, 43%, 2 stops	+	950	66	77	42.9	2	0.0698	0.382	112		0	no	16	no
+207	cluster207.afa	14	obelisk_Ob000624_S000077_N000002	ORF - 179-231, 119 codons, 36%, 3 stops	-	179	231	119	35.7	3	0.0569	0.0942	379	ORF + 206-369, 69 codons, 50%, 6 stops	35	no	0	no
+207	cluster207.afa	14	obelisk_Ob000624_S000077_N000002	ORF + 206-369, 69 codons, 50%, 6 stops	+	206	369	69	50.0	6	0.0485	3.23	15.5	ORF - 179-231, 119 codons, 36%, 3 stops	85	no	0	no
+208	cluster208.afa	14	obelisk_Ob000997_S000002_N000001	ORF - 832-167, 229 codons, 93%, 2 stops	-	832	167	229	92.9	2	0.0605	6.15e-05	1.51e+06		0	no	56	yes
+210	cluster210.afa	15	ribozy_SRR8406488;NODE_5815_length_622_cov_3.105647	ORF + 266-529, 88 codons, 67%	+	266	529	88	66.7	1	0.0446	1.8	37.1		0	no	95	no
+211	cluster211.afa	14	ribozy_SRR1027978;NODE_37746_length_552_cov_110.075547	ORF - 287-82, 73 codons, 57%, 7 stops	-	287	82	73	57.1	7	0.0469	3.01	19		0	no	23	no
+214	cluster214.afa	14	obelisk_Ob001970_S000001_N000001	ORF + 294-1001, 203 codons, 100%, 4 stops	+	294	1001	203	100.0	4	0.0486	0.00405	2.47e+04		0	no	41	no
+216	cluster216.afa	13	obelisk_Ob000006_S000003_N000001	ORF - 44-886, 60 codons, 31%, 3 stops	-	44	886	60	30.8	3	0.0589	2.62	11.7		0	no	56	no
+216	cluster216.afa	13	obelisk_Ob000006_S000003_N000001	ORF - 213-346, 280 codons, 85%, 3 stops	-	213	346	280	84.6	3	0.0589	4.16e-06	2.03e+07		0	no	33	no
+217	cluster217.afa	13	obelisk_Ob000721_S000001_N000005	ORF + 110-394, 95 codons, 69%, 3 stops	+	110	394	95	69.2	3	0.0630	0.207	335		0	no	13	no
+218	cluster218.afa	13	mito_MN035389.1	ORF + 775-1122, 116 codons, 85%, 4 stops	+	775	1122	116	84.6	4	0.0828	0.00442	1.92e+04		0	no	24	no
+218	cluster218.afa	13	mito_MN035389.1	ORF + 1363-2136, 113 codons, 92%, 5 stops	+	1363	2136	113	92.3	5	0.0828	0.00573	1.61e+04		0	no	30	no
+218	cluster218.afa	13	mito_MN035389.1	ORF + 2260-1338, 74 codons, 31%, 4 stops	+	2260	1338	74	30.8	4	0.0828	0.167	185		0	no	17	no
+219	cluster219.afa	13	obelisk_Ob000100_S000001_N000002	ORF - 1200-565, 212 codons, 92%, 4 stops	-	1200	565	212	92.3	4	0.0756	5.81e-06	1.59e+07		0	no	80	no
+220	cluster220.afa	13	obelisk_Ga0499910_036587	ORF + 423-169, 170 codons, 100%	+	423	169	170	100.0	1	0.0624	0.00175	5.71e+04		0	no	65	yes
+221	cluster221.afa	13	obelisk_Ob001901_S000006_N000003	ORF + 289-726, 149 codons, 54%, 5 stops	+	289	726	149	53.8	5	0.0646	0.00479	1.12e+04		0	no	0	no
+222	cluster222.afa	13	obelisk_3300022718_Ga0242675_1017807	ORF - 451-239, 160 codons, 100%, 2 stops	-	451	239	160	100.0	2	0.0470	0.045	2.22e+03		0	no	19	yes
+224	cluster224.afa	13	obelisk_Ob001905_S000018_N000002	ORF - 423-70, 144 codons, 100%, 4 stops	-	423	70	144	100.0	4	0.0411	0.239	419		0	no	5	no
+228	cluster228.afa	13	obelisk_Ob000357_S000019_N000001	ORF - 203-687, 94 codons, 38%, 5 stops	-	203	687	94	38.5	5	0.0484	0.945	40.7	ORF + 536-407, 132 codons, 92%, 6 stops	100	yes	8	no
+228	cluster228.afa	13	obelisk_Ob000357_S000019_N000001	ORF + 536-407, 132 codons, 92%, 6 stops	+	536	407	132	92.3	6	0.0528	0.0779	1.18e+03	ORF - 203-687, 94 codons, 38%, 5 stops	46	no	12	no
+233	cluster233.afa	13	obelisk_Ob003485_S000003_N000001	ORF + 641-491, 95 codons, 54%, 8 stops	+	641	491	95	53.8	8	0.0582	0.335	161	ORF - 924-187, 246 codons, 85%, 2 stops	73	yes	22	no
+233	cluster233.afa	13	obelisk_Ob003485_S000003_N000001	ORF - 924-187, 246 codons, 85%, 2 stops	-	924	187	246	84.6	2	0.0646	7.37e-06	1.15e+07	ORF + 641-491, 95 codons, 54%, 8 stops	80	no	40	no
+234	cluster234.afa	13	obelisk_hhrObelisk_000188_000004_000001	ORF - 378-158, 84 codons, 62%, 7 stops	-	378	158	84	61.5	7	0.0617	0.475	130		0	no	5	no
+235	cluster235.afa	13	obelisk_Ob002347_S000013_N000001	ORF - 189-615, 73 codons, 62%, 8 stops	-	189	615	73	61.5	8	0.0661	0.678	90.7		0	no	7	no
+235	cluster235.afa	13	obelisk_Ob002347_S000013_N000001	ORF - 670-56, 203 codons, 77%, 4 stops	-	670	56	203	76.9	4	0.0661	9.32e-05	8.26e+05		0	no	52	no
+236	cluster236.afa	13	obelisk_hhrObelisk_000359_000006_000001	ORF + 141-57, 27 codons, 31%, 4 stops	+	141	57	27	30.8	4	0.0593	19.2	1.6		0	no	16	no
+239	cluster239.afa	15	ribozy_SRR6684602;NODE_12997_length_1094_cov_185.221352	ORF + 107-762, 219 codons, 67%, 6 stops	+	107	762	219	66.7	6	0.0495	0.00149	4.47e+04	ORF - 642-376, 105 codons, 27%, 2 stops	41	no	22	no
+239	cluster239.afa	15	ribozy_SRR6684602;NODE_12997_length_1094_cov_185.221352	ORF - 642-376, 105 codons, 27%, 2 stops	-	642	376	105	26.7	2	0.0480	0.569	46.9	ORF + 107-762, 219 codons, 67%, 6 stops	100	yes	22	no
+239	cluster239.afa	15	ribozy_SRR6684602;NODE_12997_length_1094_cov_185.221352	ORF + 769-1020, 84 codons, 60%, 3 stops	+	769	1020	84	60.0	3	0.0495	1.41	42.6		0	no	0	no
+241	cluster241.afa	13	obelisk_Ga0526651_002685	ORF + 359-805, 141 codons, 85%	+	359	805	141	84.6	1	0.0603	0.0156	5.41e+03		0	no	53	no
+243	cluster243.afa	12	obelisk_3300030927_Ga0315873_103409	ORF + 1-780, 260 codons, 100%	+	1	780	260	100.0	1	0.0530	7.02e-05	1.42e+06	ORF - 429-216, 68 codons, 33%, 3 stops	27	no	62	yes
+243	cluster243.afa	12	obelisk_3300030927_Ga0315873_103409	ORF - 429-216, 68 codons, 33%, 3 stops	-	429	216	68	33.3	3	0.0505	2.95	11.3	ORF + 1-780, 260 codons, 100%	100	yes	81	no
+244	cluster244.afa	12	obelisk_Ob000244_S000010_N000001	ORF - 249-1133, 91 codons, 50%, 4 stops	-	249	1133	91	50.0	4	0.0397	2.52	19.9	ORF + 1216-429, 156 codons, 67%	78	yes	18	no
+244	cluster244.afa	12	obelisk_Ob000244_S000010_N000001	ORF + 496-1113, 203 codons, 92%, 5 stops	+	496	1113	203	91.7	5	0.0410	0.0205	4.46e+03	ORF - 509-179, 99 codons, 25%, 3 stops	2	no	17	no
+244	cluster244.afa	12	obelisk_Ob000244_S000010_N000001	ORF - 509-179, 99 codons, 25%, 3 stops	-	509	179	99	25.0	3	0.0397	1.82	13.7	ORF + 1216-429, 156 codons, 67%	76	yes	11	no
+244	cluster244.afa	12	obelisk_Ob000244_S000010_N000001	ORF + 1216-429, 156 codons, 67%	+	1216	429	156	66.7	1	0.0410	0.147	455	ORF - 249-1133, 91 codons, 50%, 4 stops	61	no	9	no
+245	cluster245.afa	12	obelisk_3300010974_Ga0138314_1159082	ORF - 14-883, 82 codons, 92%, 5 stops	-	14	883	82	91.7	5	0.0588	0.697	132	ORF + 850-116, 127 codons, 92%, 5 stops	100	no	74	no
+245	cluster245.afa	12	obelisk_3300010974_Ga0138314_1159082	ORF + 153-884, 243 codons, 100%, 3 stops	+	153	884	243	100.0	3	0.0614	2.03e-05	4.92e+06	ORF - 14-883, 82 codons, 92%, 5 stops	0	no	16	yes
+245	cluster245.afa	12	obelisk_3300010974_Ga0138314_1159082	ORF + 850-116, 127 codons, 92%, 5 stops	+	850	116	127	91.7	5	0.0614	0.0318	2.88e+03	ORF - 14-883, 82 codons, 92%, 5 stops	65	no	83	no
+246	cluster246.afa	12	obelisk_3300021860_Ga0213851_1380062	ORF - 187-297, 278 codons, 100%	-	187	297	278	100.0	1	0.0469	0.000159	6.29e+05	ORF + 340-600, 87 codons, 42%, 4 stops	31	no	55	yes
+246	cluster246.afa	12	obelisk_3300021860_Ga0213851_1380062	ORF + 340-600, 87 codons, 42%, 4 stops	+	340	600	87	41.7	4	0.0479	1.39	29.9	ORF - 187-297, 278 codons, 100%	100	yes	50	no
+246	cluster246.afa	12	obelisk_3300021860_Ga0213851_1380062	ORF + 865-130, 85 codons, 25%, 3 stops	+	865	130	85	25.0	3	0.0479	1.54	16.3	ORF - 187-297, 278 codons, 100%	100	yes	40	no
+247	cluster247.afa	12	obelisk_Ob000669_S000016_N000001	ORF + 225-459, 117 codons, 67%, 3 stops	+	225	459	117	66.7	3	0.0651	0.038	1.75e+03		0	no	7	no
+247	cluster247.afa	12	obelisk_Ob000669_S000016_N000001	ORF + 359-459, 33 codons, 25%, 2 stops	+	359	459	33	25.0	2	0.0651	10.8	2.3		0	no	16	no
+248	cluster248.afa	12	obelisk_3300019213_Ga0179950_1192015	ORF - 980-279, 234 codons, 100%, 3 stops	-	980	279	234	100.0	3	0.0626	2.67e-05	3.74e+06		0	no	54	yes
+249	cluster249.afa	12	mito_NC_076575.1	ORF + 225-458, 78 codons, 100%	+	225	458	78	100.0	1	0.0826	0.12	832		0	no	10	yes
+249	cluster249.afa	12	mito_NC_076575.1	ORF + 525-863, 113 codons, 100%, 3 stops	+	525	863	113	100.0	3	0.0826	0.00589	1.7e+04		0	no	36	yes
+249	cluster249.afa	12	mito_NC_076575.1	ORF + 1530-2039, 170 codons, 100%, 6 stops	+	1530	2039	170	100.0	6	0.0826	4.33e-05	2.31e+06		0	no	38	no
+250	cluster250.afa	12	obelisk_Ob003485_S000010_N000003	ORF + 21-302, 99 codons, 58%, 2 stops	+	21	302	99	58.3	2	0.0581	0.266	219		0	no	6	no
+252	cluster252.afa	12	obelisk_Ob003493_S000004_N000001	ORF + 116-336, 87 codons, 25%, 3 stops	+	116	336	87	25.0	3	0.0392	3.07	8.13		0	no	32	no
+252	cluster252.afa	12	obelisk_Ob003493_S000004_N000001	ORF + 131-684, 183 codons, 83%, 5 stops	+	131	684	183	83.3	5	0.0392	0.0659	1.26e+03		0	no	29	no
+253	cluster253.afa	12	mito_PP172557.1	ORF - 61-1484, 71 codons, 25%	-	61	1484	71	25.0	1	0.0582	1.42	17.6	ORF + 753-381, 375 codons, 42%, 5 stops	100	yes	27	no
+253	cluster253.afa	12	mito_PP172557.1	ORF + 753-381, 375 codons, 42%, 5 stops	+	753	381	375	41.7	5	0.0579	1.93e-08	2.16e+09	ORF - 61-1484, 71 codons, 25%	17	no	23	no
+253	cluster253.afa	12	mito_PP172557.1	ORF + 844-1026, 63 codons, 25%, 3 stops	+	844	1026	63	25.0	3	0.0579	2.33	10.7	ORF - 950-595, 91 codons, 25%, 4 stops	58	no	19	no
+253	cluster253.afa	12	mito_PP172557.1	ORF - 950-595, 91 codons, 25%, 4 stops	-	950	595	91	25.0	4	0.0582	0.428	58.4	ORF + 753-381, 375 codons, 42%, 5 stops	56	yes	13	no
+255	cluster255.afa	12	obelisk_Ga0494081_03112	ORF - 299-72, 75 codons, 83%, 7 stops	-	299	72	75	83.3	7	0.0694	0.455	183		0	no	0	no
+255	cluster255.afa	12	obelisk_Ga0494081_03112	ORF - 1039-384, 220 codons, 100%, 7 stops	-	1039	384	220	100.0	7	0.0694	1.35e-05	7.41e+06		0	no	34	no
+256	cluster256.afa	12	obelisk_Ob000696_S000005_N000001	ORF - 536-301, 81 codons, 25%, 3 stops	-	536	301	81	25.0	3	0.0469	2.05	12.2		0	no	51	no
+256	cluster256.afa	12	obelisk_Ob000696_S000005_N000001	ORF - 844-679, 75 codons, 42%, 6 stops	-	844	679	75	41.7	6	0.0469	2.73	15.3		0	no	77	no
+256	cluster256.afa	12	obelisk_Ob000696_S000005_N000001	ORF + 891-284, 117 codons, 100%, 12 stops	+	891	284	117	100.0	12	0.0520	0.194	515	ORF - 1050-806, 85 codons, 42%, 3 stops	33	no	24	no
+256	cluster256.afa	12	obelisk_Ob000696_S000005_N000001	ORF - 1050-806, 85 codons, 42%, 3 stops	-	1050	806	85	41.7	3	0.0469	1.69	24.7	ORF + 891-284, 117 codons, 100%, 12 stops	65	yes	55	no
+258	cluster258.afa	12	obelisk_Ob002607_S000001_N000001	ORF + 68-976, 302 codons, 92%, 5 stops	+	68	976	302	91.7	5	0.0575	1.71e-06	5.37e+07	ORF - 155-495, 239 codons, 42%, 3 stops	63	no	60	no
+258	cluster258.afa	12	obelisk_Ob002607_S000001_N000001	ORF - 155-495, 239 codons, 42%, 3 stops	-	155	495	239	41.7	3	0.0518	0.000305	1.37e+05	ORF + 68-976, 302 codons, 92%, 5 stops	75	yes	38	no
+259	cluster259.afa	12	obelisk_Ob005153_S000001_N000001	ORF + 8-657, 218 codons, 100%, 6 stops	+	8	657	218	100.0	6	0.0728	7e-06	1.43e+07		0	no	70	no
+260	cluster260.afa	12	obelisk_hhrObelisk_000244_000001_000001	ORF - 304-113, 87 codons, 33%, 4 stops	-	304	113	87	33.3	4	0.0627	0.357	93.3		0	no	55	no
+260	cluster260.afa	12	obelisk_hhrObelisk_000244_000001_000001	ORF + 682-701, 231 codons, 83%, 6 stops	+	682	701	231	83.3	6	0.0709	4.22e-06	1.98e+07		0	no	0	no
+260	cluster260.afa	12	obelisk_hhrObelisk_000244_000001_000001	ORF + 694-1125, 118 codons, 75%, 4 stops	+	694	1125	118	75.0	4	0.0709	0.0171	4.39e+03		0	no	0	no
+261	cluster261.afa	12	ribozy_ERR2017129;NODE_1226_length_598_cov_65.074488	ORF + 149-448, 100 codons, 25%, 2 stops	+	149	448	100	25.0	2	0.0461	0.894	28		0	no	49	no
+263	cluster263.afa	12	obelisk_Ob001155_S000012_N000001	ORF - 531-184, 116 codons, 100%, 2 stops	-	531	184	116	100.0	2	0.0549	0.143	699		0	no	6	yes
+265	cluster265.afa	12	ribozy_SRR12632506;NODE_8969_length_797_cov_4.729620	ORF + 589-34, 60 codons, 58%, 4 stops	+	589	34	60	58.3	4	0.0498	4.67	12.5		0	no	94	no
+267	cluster267.afa	12	ribozy_SRR6943224;NODE_35025_length_661_cov_3.212585	ORF + 234-451, 75 codons, 58%, 3 stops	+	234	451	75	58.3	3	0.0454	3.06	19		0	no	85	no
+268	cluster268.afa	12	obelisk_hhrObelisk_001557_000001_000001	ORF + 208-591, 195 codons, 92%, 5 stops	+	208	591	195	91.7	5	0.0614	0.000433	2.11e+05		0	no	37	no
+268	cluster268.afa	12	obelisk_hhrObelisk_001557_000001_000001	ORF - 870-655, 73 codons, 100%, 3 stops	-	870	655	73	100.0	3	0.0587	1.2	83.1		0	no	61	no
+269	cluster269.afa	12	obelisk_hhrObelisk_001375_000001_000002	ORF + 115-19, 63 codons, 25%, 3 stops	+	115	19	63	25.0	3	0.0649	1.46	17.1		0	no	5	no
+271	cluster271.afa	12	obelisk_hhrObelisk_000423_000001_000003	ORF - 299-409, 106 codons, 75%, 7 stops	-	299	409	106	75.0	7	0.0625	0.107	698	ORF + 477-144, 27 codons, 58%, 5 stops	41	no	15	no
+271	cluster271.afa	12	obelisk_hhrObelisk_000423_000001_000003	ORF + 477-144, 27 codons, 58%, 5 stops	+	477	144	27	58.3	5	0.0663	15.7	3.72	ORF - 299-409, 106 codons, 75%, 7 stops	100	yes	0	no
+273	cluster273.afa	12	obelisk_Ob002175_S000006_N000003	ORF - 30-83, 108 codons, 25%, 3 stops	-	30	83	108	25.0	3	0.0562	0.194	129		0	no	0	no
+273	cluster273.afa	12	obelisk_Ob002175_S000006_N000003	ORF - 192-294, 72 codons, 42%, 5 stops	-	192	294	72	41.7	5	0.0562	1.56	26.8		0	no	0	no
+276	cluster276.afa	12	obelisk_Ob000483_S000002_N000001	ORF + 4-624, 205 codons, 92%, 4 stops	+	4	624	205	91.7	4	0.0753	1.07e-05	8.61e+06		0	no	8	no
+277	cluster277.afa	13	obelisk_Ga0527522_01140	ORF + 1-588, 196 codons, 77%, 3 stops	+	1	588	196	76.9	3	0.0642	0.000223	3.45e+05	ORF - 317-1001, 110 codons, 62%, 5 stops	54	no	66	no
+277	cluster277.afa	13	obelisk_Ga0527522_01140	ORF - 317-1001, 110 codons, 62%, 5 stops	-	317	1001	110	61.5	5	0.0612	0.096	641	ORF + 1-588, 196 codons, 77%, 3 stops	96	yes	70	no
+277	cluster277.afa	13	obelisk_Ga0527522_01140	ORF + 644-4, 125 codons, 77%, 4 stops	+	644	4	125	76.9	4	0.0642	0.0249	3.09e+03	ORF - 886-617, 93 codons, 85%, 3 stops	65	yes	26	no
+277	cluster277.afa	13	obelisk_Ga0527522_01140	ORF - 886-617, 93 codons, 85%, 3 stops	-	886	617	93	84.6	3	0.0612	0.281	301	ORF + 644-4, 125 codons, 77%, 4 stops	90	no	13	no
+278	cluster278.afa	13	obelisk_Ob000944_S000004_N000001	ORF + 471-755, 88 codons, 38%, 2 stops	+	471	755	88	38.5	2	0.0600	0.434	88.7	ORF - 814-149, 222 codons, 100%, 6 stops	100	yes	41	no
+278	cluster278.afa	13	obelisk_Ob000944_S000004_N000001	ORF - 814-149, 222 codons, 100%, 6 stops	-	814	149	222	100.0	6	0.0683	1.52e-05	6.57e+06	ORF + 471-755, 88 codons, 38%, 2 stops	43	no	29	no
+282	cluster282.afa	12	ribozy_ERR2809127;NODE_7792_length_1029_cov_334.550209	ORF + 332-556, 74 codons, 92%	+	332	556	74	91.7	1	0.0662	0.631	145		0	no	0	yes
+282	cluster282.afa	12	ribozy_ERR2809127;NODE_7792_length_1029_cov_334.550209	ORF - 955-602, 118 codons, 75%, 2 stops	-	955	602	118	75.0	2	0.0677	0.0256	2.93e+03		0	no	14	no
+283	cluster283.afa	11	mito_MZ969054.1	ORF + 134-586, 151 codons, 91%, 2 stops	+	134	586	151	90.9	2	0.0674	0.00268	3.4e+04		0	no	65	yes
+283	cluster283.afa	11	mito_MZ969054.1	ORF + 764-1027, 88 codons, 91%, 3 stops	+	764	1027	88	90.9	3	0.0674	0.216	420		0	no	32	yes
+283	cluster283.afa	11	mito_MZ969054.1	ORF + 1301-1729, 122 codons, 100%, 3 stops	+	1301	1729	122	100.0	3	0.0674	0.0202	4.95e+03		0	no	67	yes
+283	cluster283.afa	11	mito_MZ969054.1	ORF + 1787-2017, 77 codons, 100%, 3 stops	+	1787	2017	77	100.0	3	0.0674	0.466	215		0	no	51	yes
+284	cluster284.afa	11	obelisk_3300012761_Ga0138288_1141418	ORF + 162-533, 116 codons, 55%, 4 stops	+	162	533	116	54.5	4	0.0674	0.0303	1.8e+03	ORF - 397-182, 72 codons, 64%, 2 stops	58	yes	98	no
+284	cluster284.afa	11	obelisk_3300012761_Ga0138288_1141418	ORF - 182-435, 229 codons, 55%, 5 stops	-	182	435	229	54.5	5	0.0610	5.49e-05	9.93e+05	ORF + 518-161, 213 codons, 55%, 4 stops	86	yes	35	no
+284	cluster284.afa	11	obelisk_3300012761_Ga0138288_1141418	ORF - 397-182, 72 codons, 64%, 2 stops	-	397	182	72	63.6	2	0.0610	1.08	59.1	ORF + 162-533, 116 codons, 55%, 4 stops	100	no	97	no
+284	cluster284.afa	11	obelisk_3300012761_Ga0138288_1141418	ORF + 518-161, 213 codons, 55%, 4 stops	+	518	161	213	54.5	4	0.0674	3.47e-05	1.57e+06	ORF - 182-435, 229 codons, 55%, 5 stops	100	no	25	no
+285	cluster285.afa	11	obelisk_Ob000464_S000004_N000001	ORF - 281-23, 79 codons, 73%, 3 stops	-	281	23	79	72.7	3	0.0771	0.177	412		0	no	0	no
+285	cluster285.afa	11	obelisk_Ob000464_S000004_N000001	ORF - 1051-416, 210 codons, 91%, 3 stops	-	1051	416	210	90.9	3	0.0771	4.8e-06	1.89e+07		0	no	44	yes
+286	cluster286.afa	11	mito_PX730590.1	ORF + 194-424, 77 codons, 91%, 3 stops	+	194	424	77	90.9	3	0.0714	0.333	273	ORF - 607-403, 64 codons, 55%, 4 stops	10	no	18	yes
+286	cluster286.afa	11	mito_PX730590.1	ORF - 607-403, 64 codons, 55%, 4 stops	-	607	403	64	54.5	4	0.0714	0.875	62.3	ORF + 194-424, 77 codons, 91%, 3 stops	11	no	20	no
+286	cluster286.afa	11	mito_PX730590.1	ORF + 944-1333, 130 codons, 100%, 2 stops	+	944	1333	130	100.0	2	0.0714	0.00658	1.52e+04		0	no	12	yes
+286	cluster286.afa	11	mito_PX730590.1	ORF + 1604-1963, 120 codons, 27%, 2 stops	+	1604	1963	120	27.3	2	0.0714	0.0138	1.98e+03	ORF - 1971-1774, 66 codons, 45%, 3 stops	53	yes	46	no
+286	cluster286.afa	11	mito_PX730590.1	ORF - 1971-1774, 66 codons, 45%, 3 stops	-	1971	1774	66	45.5	3	0.0714	0.755	60.2	ORF + 1604-1963, 120 codons, 27%, 2 stops	96	no	52	no
+286	cluster286.afa	11	mito_PX730590.1	ORF + 2255-2515, 87 codons, 45%	+	2255	2515	87	45.5	1	0.0714	0.159	286		0	no	5	no
+288	cluster288.afa	11	ribozy_SRR6204827;NODE_99167_length_610_cov_27.379888	ORF + 206-485, 88 codons, 36%, 3 stops	+	206	485	88	36.4	3	0.0461	1.57	23.1		0	no	22	no
+289	cluster289.afa	11	obelisk_Ob000004_S000001_N000086	ORF - 358-725, 80 codons, 55%, 6 stops	-	358	725	80	54.5	6	0.0667	0.401	136		0	no	0	no
+289	cluster289.afa	11	obelisk_Ob000004_S000001_N000086	ORF - 639-385, 100 codons, 27%, 2 stops	-	639	385	100	27.3	2	0.0667	0.101	270		0	no	0	no
+290	cluster290.afa	11	obelisk_hhrObelisk_000332_000003_000002	ORF - 166-275, 86 codons, 27%, 2 stops	-	166	275	86	27.3	2	0.0653	0.301	90.5		0	no	6	no
+291	cluster291.afa	11	obelisk_Ob001117_S000008_N000001	ORF + 736-239, 88 codons, 64%, 7 stops	+	736	239	88	63.6	7	0.0433	2.03	31.4	ORF - 737-144, 198 codons, 100%, 2 stops	23	no	23	no
+291	cluster291.afa	11	obelisk_Ob001117_S000008_N000001	ORF - 737-144, 198 codons, 100%, 2 stops	-	737	144	198	100.0	2	0.0448	0.0113	8.82e+03	ORF + 736-239, 88 codons, 64%, 7 stops	16	no	94	yes
+292	cluster292.afa	11	mito_MN036196.1	ORF - 55-3921, 80 codons, 27%, 3 stops	-	55	3921	80	27.3	3	0.0450	2.52	10.8		0	no	0	no
+292	cluster292.afa	11	mito_MN036196.1	ORF + 1680-2396, 415 codons, 100%, 13 stops	+	1680	2396	415	100.0	13	0.0487	1.01e-07	9.93e+08	ORF - 2484-2269, 72 codons, 55%	18	no	59	no
+292	cluster292.afa	11	mito_MN036196.1	ORF - 2484-2269, 72 codons, 55%	-	2484	2269	72	54.5	1	0.0450	3.65	15	ORF + 1680-2396, 415 codons, 100%, 13 stops	59	yes	82	no
+292	cluster292.afa	11	mito_MN036196.1	ORF - 2578-2375, 68 codons, 64%, 2 stops	-	2578	2375	68	63.6	2	0.0450	4.38	14.5	ORF + 1680-2396, 415 codons, 100%, 13 stops	11	no	69	no
+292	cluster292.afa	11	mito_MN036196.1	ORF - 3891-3631, 74 codons, 27%, 2 stops	-	3891	3631	74	27.3	2	0.0450	3.33	8.2		0	no	0	no
+293	cluster293.afa	11	obelisk_Ob001021_S000003_N000001	ORF - 71-808, 70 codons, 27%, 3 stops	-	71	808	70	27.3	3	0.0504	2.68	10.2	ORF + 923-753, 257 codons, 91%, 3 stops	45	no	20	no
+293	cluster293.afa	11	obelisk_Ob001021_S000003_N000001	ORF + 923-753, 257 codons, 91%, 3 stops	+	923	753	257	90.9	3	0.0568	3e-05	3.03e+06	ORF - 71-808, 70 codons, 27%, 3 stops	12	no	75	yes
+294	cluster294.afa	11	obelisk_Ob000091_S000002_N000018	ORF - 266-12, 83 codons, 45%	-	266	12	83	45.5	1	0.0607	0.555	82		0	no	0	no
+295	cluster295.afa	11	obelisk_Ob002536_S000002_N000001	ORF - 447-182, 175 codons, 100%, 4 stops	-	447	182	175	100.0	4	0.0602	0.00191	5.22e+04		0	no	8	no
+296	cluster296.afa	11	obelisk_3300006398_Ga0079067_1023062	ORF - 34-927, 80 codons, 64%, 4 stops	-	34	927	80	63.6	4	0.0691	0.326	195		0	no	0	no
+296	cluster296.afa	11	obelisk_3300006398_Ga0079067_1023062	ORF - 775-128, 216 codons, 91%	-	775	128	216	90.9	1	0.0691	1.93e-05	4.72e+06		0	no	0	yes
+297	cluster297.afa	11	obelisk_Ob000258_S000007_N000001	ORF + 202-837, 211 codons, 100%	+	202	837	211	100.0	1	0.0771	4.4e-06	2.27e+07		0	no	68	yes
+299	cluster299.afa	11	ribozy_SRR7976299;NODE_14315_length_1104_cov_386.058196	ORF + 1-620, 207 codons, 82%, 6 stops	+	1	620	207	81.8	6	0.0669	5.98e-05	1.37e+06	ORF - 293-942, 106 codons, 27%, 3 stops	47	no	42	no
+299	cluster299.afa	11	ribozy_SRR7976299;NODE_14315_length_1104_cov_386.058196	ORF - 293-942, 106 codons, 27%, 3 stops	-	293	942	106	27.3	3	0.0599	0.144	190	ORF + 1-620, 207 codons, 82%, 6 stops	77	yes	44	no
+299	cluster299.afa	11	ribozy_SRR7976299;NODE_14315_length_1104_cov_386.058196	ORF + 641-911, 89 codons, 82%, 5 stops	+	641	911	89	81.8	5	0.0669	0.211	388		0	no	0	no
+302	cluster302.afa	11	ribozy_SRR5252952;NODE_25041_length_681_cov_6.799342	ORF - 67-463, 76 codons, 91%, 3 stops	-	67	463	76	90.9	3	0.0417	3.91	23.2	ORF + 258-212, 129 codons, 45%, 4 stops	100	no	52	no
+302	cluster302.afa	11	ribozy_SRR5252952;NODE_25041_length_681_cov_6.799342	ORF + 258-212, 129 codons, 45%, 4 stops	+	258	212	129	45.5	4	0.0426	0.363	125	ORF - 67-463, 76 codons, 91%, 3 stops	38	no	53	no
+303	cluster303.afa	11	obelisk_3300005506_Ga0068912_11281163	ORF - 1056-376, 224 codons, 100%	-	1056	376	224	100.0	1	0.0476	0.0018	5.56e+04		0	no	88	yes
+304	cluster304.afa	11	mito_PX730549.1	ORF - 392-156, 79 codons, 45%, 3 stops	-	392	156	79	45.5	3	0.0822	0.114	400		0	no	43	no
+304	cluster304.afa	11	mito_PX730549.1	ORF - 899-597, 90 codons, 55%, 3 stops	-	899	597	90	54.5	3	0.0822	0.0442	1.23e+03		0	no	11	no
+305	cluster305.afa	11	mito_NV_e6fbb2e86bb51b5f	ORF - 53-859, 82 codons, 36%	-	53	859	82	36.4	1	0.0618	0.533	68.3	ORF + 498-438, 138 codons, 55%, 2 stops	100	yes	74	no
+305	cluster305.afa	11	mito_NV_e6fbb2e86bb51b5f	ORF + 435-31, 217 codons, 91%, 7 stops	+	435	31	217	90.9	7	0.0604	0.000135	6.74e+05	ORF - 53-859, 82 codons, 36%	35	no	63	no
+305	cluster305.afa	11	mito_NV_e6fbb2e86bb51b5f	ORF + 498-438, 138 codons, 55%, 2 stops	+	498	438	138	54.5	2	0.0604	0.0185	2.95e+03	ORF - 526-85, 103 codons, 100%, 11 stops	38	no	73	no
+305	cluster305.afa	11	mito_NV_e6fbb2e86bb51b5f	ORF - 498-344, 64 codons, 27%, 3 stops	-	498	344	64	27.3	3	0.0618	1.68	16.2	ORF + 498-438, 138 codons, 55%, 2 stops	62	yes	83	no
+305	cluster305.afa	11	mito_NV_e6fbb2e86bb51b5f	ORF - 526-85, 103 codons, 100%, 11 stops	-	526	85	103	100.0	11	0.0618	0.139	717	ORF + 498-438, 138 codons, 55%, 2 stops	87	no	87	no
+306	cluster306.afa	11	obelisk_hhrObelisk_000005_000009_000001	ORF + 30-76, 81 codons, 27%, 3 stops	+	30	76	81	27.3	3	0.0576	0.818	33.3		0	no	0	no
+308	cluster308.afa	11	obelisk_3300034652_Ga0316598_046944	ORF + 48-830, 260 codons, 100%, 2 stops	+	48	830	260	100.0	2	0.0612	7.39e-06	1.35e+07		0	no	58	yes
+311	cluster311.afa	11	obelisk_3300031899_Ga0326507_1078936	ORF - 522-950, 202 codons, 100%	-	522	950	202	100.0	1	0.0628	0.000203	4.92e+05		0	no	93	yes
+311	cluster311.afa	11	obelisk_3300031899_Ga0326507_1078936	ORF + 576-833, 77 codons, 27%, 2 stops	+	576	833	77	27.3	2	0.0570	1.09	24.9	ORF - 866-654, 71 codons, 100%, 2 stops	70	yes	36	no
+311	cluster311.afa	11	obelisk_3300031899_Ga0326507_1078936	ORF - 866-654, 71 codons, 100%, 2 stops	-	866	654	71	100.0	2	0.0628	0.999	100	ORF + 576-833, 77 codons, 27%, 2 stops	85	no	26	yes
+314	cluster314.afa	11	obelisk_Ga0395766_0030001	ORF + 369-778, 90 codons, 27%, 3 stops	+	369	778	90	27.3	3	0.0729	0.11	248		0	no	0	no
+314	cluster314.afa	11	obelisk_Ga0395766_0030001	ORF + 942-254, 216 codons, 100%, 6 stops	+	942	254	216	100.0	6	0.0729	7.93e-06	1.26e+07		0	no	37	no
+315	cluster315.afa	11	ribozy_SRR5829965;NODE_39896_length_566_cov_6.774848	ORF - 176-416, 84 codons, 55%, 3 stops	-	176	416	84	54.5	3	0.0462	1.87	29.1		0	no	36	no
+315	cluster315.afa	11	ribozy_SRR5829965;NODE_39896_length_566_cov_6.774848	ORF - 209-416, 95 codons, 36%, 3 stops	-	209	416	95	36.4	3	0.0462	1.11	32.7		0	no	44	no
+316	cluster316.afa	11	obelisk_Ob000519_S000003_N000001	ORF + 457-688, 79 codons, 82%, 6 stops	+	457	688	79	81.8	6	0.0749	0.213	384		0	no	0	no
+316	cluster316.afa	11	obelisk_Ob000519_S000003_N000001	ORF + 840-341, 206 codons, 100%, 6 stops	+	840	341	206	100.0	6	0.0749	1.08e-05	9.26e+06		0	no	68	no
+317	cluster317.afa	11	obelisk_Ob003972_S000006_N000002	ORF + 315-217, 90 codons, 36%, 3 stops	+	315	217	90	36.4	3	0.0387	2.87	12.7	ORF - 350-48, 100 codons, 91%, 2 stops	68	yes	22	no
+317	cluster317.afa	11	obelisk_Ob003972_S000006_N000002	ORF - 350-48, 100 codons, 91%, 2 stops	-	350	48	100	90.9	2	0.0400	1.68	54	ORF + 315-217, 90 codons, 36%, 3 stops	68	no	22	no
+318	cluster318.afa	11	obelisk_Ob000624_S000075_N000001	ORF + 82-339, 81 codons, 27%, 3 stops	+	82	339	81	27.3	3	0.0478	1.89	14.5	ORF - 463-86, 143 codons, 27%, 3 stops	98	no	0	no
+318	cluster318.afa	11	obelisk_Ob000624_S000075_N000001	ORF - 463-86, 143 codons, 27%, 3 stops	-	463	86	143	27.3	3	0.0566	0.024	1.13e+03	ORF + 82-339, 81 codons, 27%, 3 stops	67	no	0	no
+319	cluster319.afa	11	obelisk_hhrObelisk_000008_000017_000002	ORF + 100-312, 67 codons, 27%, 3 stops	+	100	312	67	27.3	3	0.0607	1.51	18.1	ORF - 168-336, 86 codons, 36%	32	no	0	no
+319	cluster319.afa	11	obelisk_hhrObelisk_000008_000017_000002	ORF - 168-336, 86 codons, 36%	-	168	336	86	36.4	1	0.0617	0.417	87.3	ORF + 100-312, 67 codons, 27%, 3 stops	25	no	0	no
+321	cluster321.afa	11	obelisk_hhrObelisk_000047_000005_000002	ORF + 186-151, 83 codons, 36%, 3 stops	+	186	151	83	36.4	3	0.0627	0.464	78.4		0	no	10	no
+324	cluster324.afa	11	obelisk_hhrObelisk_000527_000004_000001	ORF + 37-508, 173 codons, 27%, 3 stops	+	37	508	173	27.3	3	0.0615	0.00169	1.61e+04		0	no	0	no
+326	cluster326.afa	12	obelisk_Ob001054_S000001_N000001	ORF - 236-433, 64 codons, 50%, 4 stops	-	236	433	64	50.0	4	0.0518	3.33	15	ORF + 361-840, 160 codons, 100%, 2 stops	55	yes	89	no
+326	cluster326.afa	12	obelisk_Ob001054_S000001_N000001	ORF + 361-840, 160 codons, 100%, 2 stops	+	361	840	160	100.0	2	0.0573	0.00799	1.25e+04	ORF - 236-433, 64 codons, 50%, 4 stops	85	no	96	yes
+326	cluster326.afa	12	obelisk_Ob001054_S000001_N000001	ORF - 554-327, 76 codons, 75%, 3 stops	-	554	327	76	75.0	3	0.0518	1.76	42.6	ORF + 361-840, 160 codons, 100%, 2 stops	85	yes	96	no
+326	cluster326.afa	12	obelisk_Ob001054_S000001_N000001	ORF + 933-225, 76 codons, 100%, 2 stops	+	933	225	76	100.0	2	0.0573	1.13	88.4	ORF - 236-433, 64 codons, 50%, 4 stops	100	no	74	no
+327	cluster327.afa	11	obelisk_Ob001352_S000030_N000002	ORF + 307-738, 144 codons, 91%, 7 stops	+	307	738	144	90.9	7	0.0477	0.0881	1.03e+03		0	no	14	no
+329	cluster329.afa	11	obelisk_3300028620_Ga0257139_1018813	ORF + 419-1120, 235 codons, 100%, 7 stops	+	419	1120	235	100.0	7	0.0738	1.49e-06	6.7e+07		0	no	10	no
+330	cluster330.afa	11	obelisk_3300028647_Ga0272412_1109717	ORF + 387-605, 74 codons, 91%, 3 stops	+	387	605	74	90.9	3	0.0460	3.06	29.7	ORF - 525-167, 126 codons, 91%, 7 stops	63	no	41	no
+330	cluster330.afa	11	obelisk_3300028647_Ga0272412_1109717	ORF - 525-167, 126 codons, 91%, 7 stops	-	525	167	126	90.9	7	0.0509	0.138	656	ORF + 387-605, 74 codons, 91%, 3 stops	39	no	35	no
+331	cluster331.afa	11	obelisk_3300033527_Ga0316586_1023814	ORF - 293-796, 131 codons, 82%, 4 stops	-	293	796	131	81.8	4	0.0633	0.0191	4.28e+03		0	no	44	no
+331	cluster331.afa	11	obelisk_3300033527_Ga0316586_1023814	ORF - 844-636, 68 codons, 27%, 3 stops	-	844	636	68	27.3	3	0.0633	1.17	23.2		0	no	27	no
+332	cluster332.afa	12	obelisk_3300034672_Ga0314797_008853	ORF + 372-702, 105 codons, 58%, 4 stops	+	372	702	105	58.3	4	0.0493	0.493	118		0	no	0	no
+332	cluster332.afa	12	obelisk_3300034672_Ga0314797_008853	ORF + 456-717, 71 codons, 33%, 2 stops	+	456	717	71	33.3	2	0.0493	2.75	12.1		0	no	0	no
+332	cluster332.afa	12	obelisk_3300034672_Ga0314797_008853	ORF + 849-1025, 69 codons, 33%, 3 stops	+	849	1025	69	33.3	3	0.0493	3.05	10.9		0	no	39	no
+332	cluster332.afa	12	obelisk_3300034672_Ga0314797_008853	ORF + 860-254, 215 codons, 100%	+	860	254	215	100.0	1	0.0493	0.00189	5.3e+04		0	no	63	yes
+333	cluster333.afa	11	obelisk_Ga0509130_027587	ORF + 645-530, 237 codons, 100%, 5 stops	+	645	530	237	100.0	5	0.0623	2.38e-05	4.21e+06		0	no	40	no
+334	cluster334.afa	11	ribozy_SRR6943202;NODE_112140_length_616_cov_6.674033	ORF + 260-19, 110 codons, 45%, 2 stops	+	260	19	110	45.5	2	0.0449	0.639	71.2		0	no	95	no
+335	cluster335.afa	10	obelisk_Ob000180_S000001_N000001	ORF + 860-1228, 123 codons, 100%, 2 stops	+	860	1228	123	100.0	2	0.0673	0.0189	5.29e+03		0	no	26	yes
+335	cluster335.afa	10	obelisk_Ob000180_S000001_N000001	ORF + 957-1136, 60 codons, 40%, 2 stops	+	957	1136	60	40.0	2	0.0673	1.53	26.2		0	no	0	no
+335	cluster335.afa	10	obelisk_Ob000180_S000001_N000001	ORF + 1284-348, 121 codons, 100%	+	1284	348	121	100.0	1	0.0673	0.0217	4.61e+03		0	no	69	yes
+336	cluster336.afa	10	obelisk_Ga0499923_010323	ORF + 51-635, 195 codons, 100%	+	51	635	195	100.0	1	0.0660	0.000166	6.01e+05	ORF - 98-1099, 62 codons, 30%	8	no	94	yes
+336	cluster336.afa	10	obelisk_Ga0499923_010323	ORF - 98-1099, 62 codons, 30%	-	98	1099	62	30.0	1	0.0575	2.55	11.8	ORF + 51-635, 195 codons, 100%	26	no	63	no
+336	cluster336.afa	10	obelisk_Ga0499923_010323	ORF + 635-860, 75 codons, 40%, 2 stops	+	635	860	75	40.0	2	0.0660	0.599	66.8		0	no	20	no
+337	cluster337.afa	10	obelisk_3300007253_Ga0075182_11255564	ORF + 19-441, 141 codons, 60%, 4 stops	+	19	441	141	60.0	4	0.0658	0.0068	8.82e+03		0	no	83	no
+337	cluster337.afa	10	obelisk_3300007253_Ga0075182_11255564	ORF + 440-1178, 245 codons, 80%	+	440	1178	245	80.0	1	0.0658	5.73e-06	1.4e+07	ORF - 958-713, 82 codons, 50%, 3 stops	33	no	47	no
+337	cluster337.afa	10	obelisk_3300007253_Ga0075182_11255564	ORF - 958-713, 82 codons, 50%, 3 stops	-	958	713	82	50.0	3	0.0643	0.429	116	ORF + 440-1178, 245 codons, 80%	100	yes	97	no
+338	cluster338.afa	10	mito_MW454887.1	ORF + 299-853, 185 codons, 100%, 2 stops	+	299	853	185	100.0	2	0.0691	0.000176	5.68e+05		0	no	14	yes
+338	cluster338.afa	10	mito_MW454887.1	ORF + 866-1177, 104 codons, 100%, 2 stops	+	866	1177	104	100.0	2	0.0691	0.0582	1.72e+03		0	no	51	yes
+338	cluster338.afa	10	mito_MW454887.1	ORF + 1352-1588, 79 codons, 70%	+	1352	1588	79	70.0	1	0.0691	0.349	201		0	no	70	no
+338	cluster338.afa	10	mito_MW454887.1	ORF + 2046-2245, 66 codons, 60%	+	2046	2245	66	60.0	1	0.0691	0.885	67.8		0	no	38	no
+339	cluster339.afa	10	obelisk_Ob001283_S000002_N000001	ORF - 657-52, 203 codons, 100%, 4 stops	-	657	52	203	100.0	4	0.0443	0.0102	9.83e+03		0	no	32	no
+340	cluster340.afa	10	obelisk_Ob002184_S000002_N000001	ORF + 413-1045, 211 codons, 90%, 5 stops	+	413	1045	211	90.0	5	0.0788	3.03e-06	2.97e+07		0	no	75	no
+341	cluster341.afa	10	ribozy_SRR6201738;NODE_132885_length_622_cov_8.754098	ORF + 203-391, 61 codons, 50%, 2 stops	+	203	391	61	50.0	2	0.0485	4.82	10.4		0	no	0	no
+342	cluster342.afa	10	obelisk_Ob000358_S000005_N000001	ORF - 129-693, 212 codons, 80%	-	129	693	212	80.0	1	0.0821	1.31e-06	6.13e+07		0	no	86	no
+343	cluster343.afa	10	obelisk_Ob001221_S000002_N000001	ORF - 568-673, 252 codons, 100%, 5 stops	-	568	673	252	100.0	5	0.0590	2.22e-05	4.5e+06		0	no	36	no
+344	cluster344.afa	10	obelisk_Ob000873_S000004_N000001	ORF + 279-535, 133 codons, 100%	+	279	535	133	100.0	1	0.0660	0.0115	8.73e+03		0	no	6	yes
+344	cluster344.afa	10	obelisk_Ob000873_S000004_N000001	ORF + 594-194, 75 codons, 70%, 5 stops	+	594	194	75	70.0	5	0.0660	0.599	117		0	no	7	no
+345	cluster345.afa	10	obelisk_Ob002367_S000003_N000001	ORF + 90-425, 113 codons, 90%, 3 stops	+	90	425	113	90.0	3	0.0620	0.0724	1.24e+03		0	no	1	no
+345	cluster345.afa	10	obelisk_Ob002367_S000003_N000001	ORF + 614-68, 178 codons, 80%, 5 stops	+	614	68	178	80.0	5	0.0620	0.00113	7.07e+04		0	no	38	no
+351	cluster351.afa	10	obelisk_Ob000747_S000005_N000001	ORF + 284-216, 72 codons, 40%, 4 stops	+	284	216	72	40.0	4	0.0496	2.56	15.6	ORF - 392-30, 120 codons, 90%, 5 stops	62	yes	0	no
+351	cluster351.afa	10	obelisk_Ob000747_S000005_N000001	ORF - 392-30, 120 codons, 90%, 5 stops	-	392	30	120	90.0	5	0.0591	0.0668	1.35e+03	ORF + 284-216, 72 codons, 40%, 4 stops	82	no	0	no
+354	cluster354.afa	10	obelisk_Ob000379_S000008_N000001	ORF - 383-753, 221 codons, 100%, 5 stops	-	383	753	221	100.0	5	0.0735	4.71e-06	2.13e+07		0	no	56	no
+356	cluster356.afa	10	obelisk_obeliskC_000002_000001_000001	ORF - 291-65, 76 codons, 80%, 7 stops	-	291	65	76	80.0	7	0.0632	0.699	115		0	no	0	no
+356	cluster356.afa	10	obelisk_obeliskC_000002_000001_000001	ORF - 1129-359, 257 codons, 100%, 2 stops	-	1129	359	257	100.0	2	0.0632	5.13e-06	1.95e+07		0	no	68	yes
+357	cluster357.afa	10	obelisk_hhrObelisk_000603_000003_000001	ORF + 1-206, 76 codons, 30%, 3 stops	+	1	206	76	30.0	3	0.0657	0.57	52.6		0	no	0	no
+359	cluster359.afa	10	mito_KF913887.1	ORF - 885-715, 62 codons, 40%, 2 stops	-	885	715	62	40.0	2	0.0545	3.09	12.9		0	no	0	no
+359	cluster359.afa	10	mito_KF913887.1	ORF + 928-1760, 139 codons, 100%, 7 stops	+	928	1760	139	100.0	7	0.0520	0.0593	1.69e+03	ORF - 1196-834, 121 codons, 30%	32	no	0	no
+359	cluster359.afa	10	mito_KF913887.1	ORF - 1196-834, 121 codons, 30%	-	1196	834	121	30.0	1	0.0545	0.113	265	ORF + 928-1760, 139 codons, 100%, 7 stops	74	yes	0	no
+359	cluster359.afa	10	mito_KF913887.1	ORF - 1973-1743, 77 codons, 60%, 2 stops	-	1973	1743	77	60.0	2	0.0545	1.33	45	ORF + 928-1760, 139 codons, 100%, 7 stops	8	no	0	no
+359	cluster359.afa	10	mito_KF913887.1	ORF + 2293-2515, 70 codons, 60%, 2 stops	+	2293	2515	70	60.0	2	0.0520	2.37	25.3		0	no	0	no
+360	cluster360.afa	10	ambi_SRR8202186;NODE_336_length_4804_cov_10.598605	ORF + 916-2296, 1100 codons, 100%, 10 stops	+	916	2296	1100	100.0	10	0.0489	1.17e-22	8.58e+23	ORF - 2448-3953, 1112 codons, 100%, 9 stops	100	yes	41	no
+360	cluster360.afa	10	ambi_SRR8202186;NODE_336_length_4804_cov_10.598605	ORF - 2448-3953, 1112 codons, 100%, 9 stops	-	2448	3953	1112	100.0	9	0.0499	1.91e-23	5.23e+24	ORF + 916-2296, 1100 codons, 100%, 10 stops	43	no	33	no
+361	cluster361.afa	10	obelisk_3300019273_Ga0187794_1312804	ORF + 850-599, 78 codons, 60%, 5 stops	+	850	599	78	60.0	5	0.0481	2.14	28.1	ORF - 1040-201, 280 codons, 100%	70	yes	48	no
+361	cluster361.afa	10	obelisk_3300019273_Ga0187794_1312804	ORF - 1040-201, 280 codons, 100%	-	1040	201	280	100.0	1	0.0499	5.98e-05	1.67e+06	ORF + 850-599, 78 codons, 60%, 5 stops	70	no	62	yes
+362	cluster362.afa	10	obelisk_Ob002529_S000023_N000002	ORF + 253-495, 157 codons, 60%, 2 stops	+	253	495	157	60.0	2	0.0741	0.000567	1.06e+05		0	no	0	no
+367	cluster367.afa	10	obelisk_3300003938_Ga0063230_11800509	ORF + 837-1116, 75 codons, 40%, 2 stops	+	837	1116	75	40.0	2	0.0676	0.523	76.5		0	no	0	no
+367	cluster367.afa	10	obelisk_3300003938_Ga0063230_11800509	ORF + 1234-765, 257 codons, 100%, 7 stops	+	1234	765	257	100.0	7	0.0676	1.52e-06	6.58e+07		0	no	46	no
+369	cluster369.afa	10	ribozy_SRR11678449;NODE_82879_length_616_cov_4.454880	ORF + 284-116, 129 codons, 40%, 3 stops	+	284	116	129	40.0	3	0.0395	0.551	72.5		0	no	66	no
+371	cluster371.afa	10	ribozy_SRR12756242;NODE_29414_length_789_cov_10.416201	ORF - 267-119, 48 codons, 70%, 2 stops	-	267	119	48	70.0	2	0.0522	7.61	9.2		0	no	52	no
+372	cluster372.afa	10	obelisk_hhrObelisk_000142_000003_000003	ORF + 283-231, 77 codons, 30%, 3 stops	+	283	231	77	30.0	3	0.0663	0.506	59.3		0	no	0	no
+373	cluster373.afa	10	obelisk_Ob000624_S000028_N000003	ORF + 98-457, 130 codons, 60%, 5 stops	+	98	457	130	60.0	5	0.0597	0.0334	1.8e+03		0	no	11	no
+373	cluster373.afa	10	obelisk_Ob000624_S000028_N000003	ORF + 488-838, 116 codons, 100%, 6 stops	+	488	838	116	100.0	6	0.0597	0.0791	1.26e+03		0	no	0	no
+374	cluster374.afa	10	obelisk_Ob004594_S000001_N000001	ORF - 414-223, 66 codons, 50%, 3 stops	-	414	223	66	50.0	3	0.0564	2.17	23.1	ORF + 743-446, 215 codons, 90%, 2 stops	100	yes	14	no
+374	cluster374.afa	10	obelisk_Ob004594_S000001_N000001	ORF + 442-627, 62 codons, 80%, 5 stops	+	442	627	62	80.0	5	0.0664	1.41	56.6		0	no	22	no
+374	cluster374.afa	10	obelisk_Ob004594_S000001_N000001	ORF + 743-446, 215 codons, 90%, 2 stops	+	743	446	215	90.0	2	0.0664	3.85e-05	2.34e+06	ORF - 414-223, 66 codons, 50%, 3 stops	30	no	55	no
+375	cluster375.afa	10	obelisk_Ga0501340_004032	ORF + 313-10, 161 codons, 100%, 6 stops	+	313	10	161	100.0	6	0.0612	0.00382	2.62e+04		0	no	34	no
+375	cluster375.afa	10	obelisk_Ga0501340_004032	ORF + 622-22, 60 codons, 30%, 2 stops	+	622	22	60	30.0	2	0.0612	2.26	13.3		0	no	49	no
+376	cluster376.afa	10	obelisk_3300024532_Ga0256352_1022737	ORF - 580-26, 185 codons, 90%, 4 stops	-	580	26	185	90.0	4	0.0643	0.000455	1.98e+05		0	no	32	no
+376	cluster376.afa	10	obelisk_3300024532_Ga0256352_1022737	ORF + 726-962, 79 codons, 90%, 2 stops	+	726	962	79	90.0	2	0.0616	0.658	137		0	no	54	no
+377	cluster377.afa	10	obelisk_Ob002263_S000004_N000001	ORF - 1000-357, 213 codons, 90%, 2 stops	-	1000	357	213	90.0	2	0.0547	0.000629	1.43e+05		0	no	44	no
+378	cluster378.afa	10	obelisk_Ob000344_S000001_N000006	ORF + 367-975, 203 codons, 100%	+	367	975	203	100.0	1	0.0759	1.11e-05	9.01e+06	ORF - 602-342, 86 codons, 60%, 4 stops	39	no	93	yes
+378	cluster378.afa	10	obelisk_Ob000344_S000001_N000006	ORF - 602-342, 86 codons, 60%, 4 stops	-	602	342	86	60.0	4	0.0664	0.271	222	ORF + 367-975, 203 codons, 100%	90	yes	93	no
+379	cluster379.afa	10	ribozy_SRR6943233;NODE_79123_length_664_cov_4.108291	ORF - 417-52, 127 codons, 70%, 4 stops	-	417	52	127	70.0	4	0.0492	0.165	425		0	no	58	no
+380	cluster380.afa	11	obelisk_3300019215_Ga0179945_1279059	ORF + 185-652, 210 codons, 100%, 3 stops	+	185	652	210	100.0	3	0.0567	0.000475	2.1e+05		0	no	23	yes
+381	cluster381.afa	10	obelisk_Ga0401938_01500	ORF + 342-729, 117 codons, 80%, 5 stops	+	342	729	117	80.0	5	0.0539	0.153	521	ORF - 672-62, 145 codons, 80%, 6 stops	85	no	56	no
+381	cluster381.afa	10	obelisk_Ga0401938_01500	ORF - 672-62, 145 codons, 80%, 6 stops	-	672	62	145	80.0	6	0.0533	0.0354	2.26e+03	ORF + 820-490, 119 codons, 50%, 4 stops	70	no	63	no
+381	cluster381.afa	10	obelisk_Ga0401938_01500	ORF + 820-490, 119 codons, 50%, 4 stops	+	820	490	119	50.0	4	0.0539	0.137	364	ORF - 672-62, 145 codons, 80%, 6 stops	63	yes	60	no
+381	cluster381.afa	10	obelisk_Ga0401938_01500	ORF + 836-48, 73 codons, 80%	+	836	48	73	80.0	1	0.0539	1.76	45.6		0	no	31	no
+382	cluster382.afa	10	obelisk_Ga0509085_005963	ORF + 143-920, 262 codons, 90%, 5 stops	+	143	920	262	90.0	5	0.0615	6.01e-06	1.5e+07	ORF - 805-166, 214 codons, 80%, 4 stops	82	no	33	no
+382	cluster382.afa	10	obelisk_Ga0509085_005963	ORF - 144-805, 128 codons, 90%, 2 stops	-	144	805	128	90.0	2	0.0606	0.0336	2.68e+03	ORF + 920-123, 82 codons, 100%	65	yes	18	no
+382	cluster382.afa	10	obelisk_Ga0509085_005963	ORF - 805-166, 214 codons, 80%, 4 stops	-	805	166	214	80.0	4	0.0606	0.000156	5.13e+05	ORF + 143-920, 262 codons, 90%, 5 stops	100	yes	32	no
+382	cluster382.afa	10	obelisk_Ga0509085_005963	ORF + 920-123, 82 codons, 100%	+	920	123	82	100.0	1	0.0615	0.549	182	ORF - 144-805, 128 codons, 90%, 2 stops	100	no	8	yes
+383	cluster383.afa	10	ribozy_SRR7007035;NODE_96271_length_625_cov_23.277174	ORF - 72-156, 154 codons, 90%, 7 stops	-	72	156	154	90.0	7	0.0420	0.135	669	ORF + 243-168, 79 codons, 60%, 5 stops	84	no	93	no
+383	cluster383.afa	10	ribozy_SRR7007035;NODE_96271_length_625_cov_23.277174	ORF + 243-168, 79 codons, 60%, 5 stops	+	243	168	79	60.0	5	0.0421	3.34	18	ORF - 72-156, 154 codons, 90%, 7 stops	83	yes	93	no
+384	cluster384.afa	10	obelisk_C3Obelisk_000019_000001_000001	ORF + 343-101, 219 codons, 100%, 5 stops	+	343	101	219	100.0	5	0.0474	0.00242	4.14e+04		0	no	49	no
+385	cluster385.afa	10	obelisk_3300011333_Ga0127502_10634616	ORF - 91-1248, 78 codons, 30%, 2 stops	-	91	1248	78	30.0	2	0.0365	5.52	5.43	ORF + 1086-326, 210 codons, 100%	100	yes	43	no
+385	cluster385.afa	10	obelisk_3300011333_Ga0127502_10634616	ORF + 448-880, 144 codons, 80%, 3 stops	+	448	880	144	80.0	3	0.0392	0.316	253	ORF - 674-421, 71 codons, 50%, 3 stops	52	no	55	no
+385	cluster385.afa	10	obelisk_3300011333_Ga0127502_10634616	ORF - 674-421, 71 codons, 50%, 3 stops	-	674	421	71	50.0	3	0.0365	7.16	6.98	ORF + 448-880, 144 codons, 80%, 3 stops	89	yes	50	no
+385	cluster385.afa	10	obelisk_3300011333_Ga0127502_10634616	ORF + 1086-326, 210 codons, 100%	+	1086	326	210	100.0	1	0.0392	0.0226	4.43e+03	ORF - 91-1248, 78 codons, 30%, 2 stops	37	no	41	yes
+387	cluster387.afa	9	ribozy_MK333205.1	ORF + 470-340, 81 codons, 78%, 5 stops	+	470	340	81	77.8	5	0.0213	17.5	4.43	ORF - 645-61, 194 codons, 44%, 2 stops	88	no	0	no
+387	cluster387.afa	9	ribozy_MK333205.1	ORF - 645-61, 194 codons, 44%, 2 stops	-	645	61	194	44.4	2	0.0340	0.123	363	ORF + 470-340, 81 codons, 78%, 5 stops	78	yes	0	no
+388	cluster388.afa	9	obelisk_3300024342_Ga0255061_10094984	ORF + 171-764, 198 codons, 100%, 3 stops	+	171	764	198	100.0	3	0.0721	3.69e-05	2.71e+06		0	no	96	yes
+389	cluster389.afa	9	obelisk_Ga0395766_0086429	ORF + 101-499, 133 codons, 100%	+	101	499	133	100.0	1	0.0590	0.0309	3.24e+03		0	no	31	yes
+391	cluster391.afa	9	mito_MZ679837.1	ORF + 472-2898, 809 codons, 100%, 3 stops	+	472	2898	809	100.0	3	0.0477	6.63e-16	1.51e+17	ORF - 950-464, 149 codons, 44%, 4 stops	20	no	35	yes
+391	cluster391.afa	9	mito_MZ679837.1	ORF - 950-464, 149 codons, 44%, 4 stops	-	950	464	149	44.4	4	0.0422	0.162	274	ORF + 472-2898, 809 codons, 100%, 3 stops	98	yes	38	no
+391	cluster391.afa	9	mito_MZ679837.1	ORF - 1424-1170, 85 codons, 33%, 2 stops	-	1424	1170	85	33.3	2	0.0422	2.56	13	ORF + 472-2898, 809 codons, 100%, 3 stops	100	yes	31	no
+391	cluster391.afa	9	mito_MZ679837.1	ORF - 1809-1576, 77 codons, 33%, 2 stops	-	1809	1576	77	33.3	2	0.0422	3.62	9.22	ORF + 472-2898, 809 codons, 100%, 3 stops	100	yes	38	no
+391	cluster391.afa	9	mito_MZ679837.1	ORF - 2750-2415, 105 codons, 89%, 6 stops	-	2750	2415	105	88.9	6	0.0422	1.08	82.2	ORF + 472-2898, 809 codons, 100%, 3 stops	100	yes	28	no
+391	cluster391.afa	9	mito_MZ679837.1	ORF - 2916-2701, 72 codons, 33%	-	2916	2701	72	33.3	1	0.0422	4.48	7.43	ORF + 472-2898, 809 codons, 100%, 3 stops	92	yes	34	no
+392	cluster392.afa	9	obelisk_3300012966_Ga0129341_1318732	ORF - 669-310, 120 codons, 100%, 2 stops	-	669	310	120	100.0	2	0.0646	0.033	3.03e+03		0	no	57	yes
+392	cluster392.afa	9	obelisk_3300012966_Ga0129341_1318732	ORF + 728-68, 73 codons, 78%, 2 stops	+	728	68	73	77.8	2	0.0645	0.767	101		0	no	89	no
+393	cluster393.afa	9	mito_MN035376.1	ORF + 191-2428, 449 codons, 100%, 8 stops	+	191	2428	449	100.0	8	0.0491	1.53e-08	6.54e+09	ORF - 576-176, 88 codons, 78%, 7 stops	17	no	60	no
+393	cluster393.afa	9	mito_MN035376.1	ORF - 576-176, 88 codons, 78%, 7 stops	-	576	176	88	77.8	7	0.0469	1.46	53.1	ORF + 191-2428, 449 codons, 100%, 8 stops	96	yes	79	no
+393	cluster393.afa	9	mito_MN035376.1	ORF - 2153-1944, 70 codons, 33%	-	2153	1944	70	33.3	1	0.0469	3.47	9.59	ORF + 191-2428, 449 codons, 100%, 8 stops	100	yes	62	no
+394	cluster394.afa	9	obelisk_Ob000233_S000003_N000001	ORF - 466-104, 121 codons, 100%, 2 stops	-	466	104	121	100.0	2	0.0720	0.0118	8.46e+03		0	no	69	yes
+394	cluster394.afa	9	obelisk_Ob000233_S000003_N000001	ORF - 939-526, 138 codons, 100%	-	939	526	138	100.0	1	0.0720	0.00332	3.01e+04		0	no	59	yes
+395	cluster395.afa	9	mito_MN557012.1	ORF + 392-843, 150 codons, 89%, 3 stops	+	392	843	150	88.9	3	0.0730	0.00116	7.65e+04	ORF - 803-453, 117 codons, 56%, 3 stops	78	no	63	no
+395	cluster395.afa	9	mito_MN557012.1	ORF - 803-453, 117 codons, 56%, 3 stops	-	803	453	117	55.6	3	0.0745	0.0116	4.8e+03	ORF + 392-843, 150 codons, 89%, 3 stops	100	yes	59	no
+395	cluster395.afa	9	mito_MN557012.1	ORF + 1420-1743, 108 codons, 100%, 4 stops	+	1420	1743	108	100.0	4	0.0730	0.028	3.57e+03		0	no	51	no
+396	cluster396.afa	9	obelisk_3300010146_Ga0126320_1299836	ORF + 75-336, 84 codons, 78%, 7 stops	+	75	336	84	77.8	7	0.0479	1.62	48		0	no	18	no
+396	cluster396.afa	9	obelisk_3300010146_Ga0126320_1299836	ORF + 75-353, 93 codons, 33%	+	75	353	93	33.3	1	0.0479	1.04	32		0	no	23	no
+396	cluster396.afa	9	obelisk_3300010146_Ga0126320_1299836	ORF - 964-386, 193 codons, 100%	-	964	386	193	100.0	1	0.0464	0.0103	9.67e+03		0	no	93	yes
+397	cluster397.afa	9	obelisk_Ob002205_S000005_N000001	ORF - 302-72, 77 codons, 33%, 2 stops	-	302	72	77	33.3	2	0.0613	0.764	43.6	ORF + 661-462, 141 codons, 89%, 3 stops	100	yes	14	no
+397	cluster397.afa	9	obelisk_Ob002205_S000005_N000001	ORF + 661-462, 141 codons, 89%, 3 stops	+	661	462	141	88.9	3	0.0592	0.0183	4.86e+03	ORF - 302-72, 77 codons, 33%, 2 stops	32	no	9	no
+399	cluster399.afa	9	obelisk_3300021860_Ga0213851_1823379	ORF - 227-644, 223 codons, 78%, 5 stops	-	227	644	223	77.8	5	0.0673	1.8e-05	4.32e+06		0	no	22	no
+399	cluster399.afa	9	obelisk_3300021860_Ga0213851_1823379	ORF + 350-574, 77 codons, 89%, 6 stops	+	350	574	77	88.9	6	0.0641	0.611	146	ORF - 658-227, 132 codons, 33%, 2 stops	100	no	4	no
+399	cluster399.afa	9	obelisk_3300021860_Ga0213851_1823379	ORF - 658-227, 132 codons, 33%, 2 stops	-	658	227	132	33.3	2	0.0673	0.0102	3.27e+03	ORF + 350-574, 77 codons, 89%, 6 stops	52	yes	17	no
+400	cluster400.afa	9	mito_PP172138.1	ORF - 1075-644, 142 codons, 100%, 5 stops	-	1075	644	142	100.0	5	0.0823	0.000508	1.97e+05		0	no	32	no
+400	cluster400.afa	9	mito_PP172138.1	ORF + 2055-2267, 82 codons, 78%, 4 stops	+	2055	2267	82	77.8	4	0.0805	0.103	757	ORF - 2320-1454, 203 codons, 100%, 3 stops	100	yes	46	no
+400	cluster400.afa	9	mito_PP172138.1	ORF - 2320-1454, 203 codons, 100%, 3 stops	-	2320	1454	203	100.0	3	0.0823	2.7e-06	3.7e+07	ORF + 2055-2267, 82 codons, 78%, 4 stops	25	no	41	yes
+401	cluster401.afa	9	obelisk_Ob001019_S000003_N000003	ORF + 204-671, 158 codons, 100%, 5 stops	+	204	671	158	100.0	5	0.0683	0.00139	7.2e+04		0	no	87	no
+403	cluster403.afa	9	obelisk_Ob002022_S000004_N000001	ORF + 37-657, 209 codons, 100%, 3 stops	+	37	657	209	100.0	3	0.0524	0.00131	7.65e+04		0	no	47	yes
+404	cluster404.afa	9	obelisk_Ob000436_S000007_N000001	ORF - 145-532, 182 codons, 67%	-	145	532	182	66.7	1	0.0638	0.000614	1.09e+05		0	no	36	no
+404	cluster404.afa	9	obelisk_Ob000436_S000007_N000001	ORF - 468-187, 87 codons, 56%, 3 stops	-	468	187	87	55.6	3	0.0638	0.323	172		0	no	33	no
+405	cluster405.afa	9	obelisk_Ob000876_S000002_N000001	ORF - 406-813, 203 codons, 100%	-	406	813	203	100.0	1	0.0523	0.00182	5.5e+04		0	no	85	yes
+405	cluster405.afa	9	obelisk_Ob000876_S000002_N000001	ORF - 664-416, 88 codons, 56%, 3 stops	-	664	416	88	55.6	3	0.0523	0.881	63		0	no	27	no
+406	cluster406.afa	9	obelisk_hhrObelisk_003024_000001_000001	ORF + 15-1, 71 codons, 33%, 2 stops	+	15	1	71	33.3	2	0.0566	1.6	20.8		0	no	0	no
+407	cluster407.afa	9	obelisk_3300019270_Ga0181512_1232658	ORF - 243-474, 234 codons, 100%	-	243	474	234	100.0	1	0.0595	5.81e-05	1.72e+06		0	no	41	yes
+408	cluster408.afa	9	obelisk_3300022373_Ga0210319_1004602	ORF - 739-248, 174 codons, 100%, 3 stops	-	739	248	174	100.0	3	0.0623	0.00137	7.3e+04		0	no	50	yes
+409	cluster409.afa	9	obelisk_Ob001286_S000003_N000001	ORF - 596-713, 248 codons, 89%, 5 stops	-	596	713	248	88.9	5	0.0528	0.000145	6.12e+05		0	no	54	no
+410	cluster410.afa	9	ribozy_SRR8549472;NODE_4598_length_767_cov_2.773775	ORF - 336-127, 71 codons, 89%, 5 stops	-	336	127	71	88.9	5	0.0385	6.17	14.4		0	no	94	no
+410	cluster410.afa	9	ribozy_SRR8549472;NODE_4598_length_767_cov_2.773775	ORF + 472-679, 69 codons, 44%, 2 stops	+	472	679	69	44.4	2	0.0377	7.03	6.32		0	no	94	no
+410	cluster410.afa	9	ribozy_SRR8549472;NODE_4598_length_767_cov_2.773775	ORF + 623-681, 19 codons, 56%, 3 stops	+	623	681	19	55.6	3	0.0377	48.1	1.15		0	no	75	no
+411	cluster411.afa	9	obelisk_Ob003494_S000001_N000001	ORF - 73-945, 76 codons, 100%, 5 stops	-	73	945	76	100.0	5	0.0562	1.23	81.1		0	no	75	no
+411	cluster411.afa	9	obelisk_Ob003494_S000001_N000001	ORF - 548-1032, 204 codons, 100%, 2 stops	-	548	1032	204	100.0	2	0.0562	0.000751	1.33e+05		0	no	89	yes
+412	cluster412.afa	9	obelisk_Ob002221_S000002_N000001	ORF + 735-1046, 79 codons, 33%, 3 stops	+	735	1046	79	33.3	3	0.0589	0.828	40.3		0	no	0	no
+412	cluster412.afa	9	obelisk_Ob002221_S000002_N000001	ORF + 1196-613, 221 codons, 100%, 2 stops	+	1196	613	221	100.0	2	0.0589	0.00015	6.68e+05		0	no	75	yes
+413	cluster413.afa	9	obelisk_Ob003954_S000001_N000001	ORF + 323-224, 257 codons, 89%, 7 stops	+	323	224	257	88.9	7	0.0504	0.000171	5.2e+05	ORF - 540-299, 80 codons, 33%, 3 stops	28	no	47	no
+413	cluster413.afa	9	obelisk_Ob003954_S000001_N000001	ORF - 540-299, 80 codons, 33%, 3 stops	-	540	299	80	33.3	3	0.0477	2	16.7	ORF + 323-224, 257 codons, 89%, 7 stops	90	yes	62	no
+414	cluster414.afa	9	obelisk_Ob002219_S000008_N000006	ORF - 309-47, 88 codons, 44%, 3 stops	-	309	47	88	44.4	3	0.0585	0.496	89.6		0	no	0	no
+415	cluster415.afa	9	obelisk_Ob003537_S000001_N000001	ORF + 250-42, 193 codons, 100%	+	250	42	193	100.0	1	0.0650	0.000233	4.3e+05		0	no	12	yes
+416	cluster416.afa	9	obelisk_hhrObelisk_000069_000017_000001	ORF - 191-214, 74 codons, 44%, 4 stops	-	191	214	74	44.4	4	0.0583	1.18	37.8		0	no	48	no
+417	cluster417.afa	9	obelisk_Ob003070_S000001_N000001	ORF + 35-250, 72 codons, 100%, 3 stops	+	35	250	72	100.0	3	0.0658	0.744	134		0	no	0	yes
+417	cluster417.afa	9	obelisk_Ob003070_S000001_N000001	ORF + 999-342, 282 codons, 100%, 5 stops	+	999	342	282	100.0	5	0.0658	4.6e-07	2.18e+08		0	no	23	no
+417	cluster417.afa	9	obelisk_Ob003070_S000001_N000001	ORF + 1099-1269, 62 codons, 33%	+	1099	1269	62	33.3	1	0.0658	1.47	22.7		0	no	61	no
+418	cluster418.afa	9	obelisk_Ob003600_S000002_N000002	ORF + 285-676, 131 codons, 89%	+	285	676	131	88.9	1	0.0538	0.0713	1.25e+03		0	no	0	no
+419	cluster419.afa	9	obelisk_Ob001009_S000010_N000001	ORF - 503-194, 102 codons, 56%, 3 stops	-	503	194	102	55.6	3	0.0531	0.381	146		0	no	4	no
+420	cluster420.afa	9	obelisk_3300031899_Ga0326507_1080420	ORF + 610-915, 102 codons, 100%, 3 stops	+	610	915	102	100.0	3	0.0604	0.174	575		0	no	11	yes
+420	cluster420.afa	9	obelisk_3300031899_Ga0326507_1080420	ORF + 966-192, 95 codons, 44%, 4 stops	+	966	192	95	44.4	4	0.0604	0.269	165		0	no	0	no
+421	cluster421.afa	9	obelisk_Ob001021_S000002_N000008	ORF + 142-429, 96 codons, 67%, 2 stops	+	142	429	96	66.7	2	0.0497	0.747	89.3		0	no	4	no
+423	cluster423.afa	9	ribozy_SRR10904364;NODE_31225_length_855_cov_4.278772_1	ORF + 440-254, 101 codons, 33%, 3 stops	+	440	254	101	33.3	3	0.0496	0.585	56.9		0	no	17	no
+424	cluster424.afa	9	obelisk_hhrObelisk_000431_000003_000001	ORF + 135-170, 103 codons, 67%, 7 stops	+	135	170	103	66.7	7	0.0592	0.186	359	ORF - 428-168, 85 codons, 78%, 4 stops	8	no	0	no
+424	cluster424.afa	9	obelisk_hhrObelisk_000431_000003_000001	ORF - 428-168, 85 codons, 78%, 4 stops	-	428	168	85	77.8	4	0.0626	0.41	190	ORF + 135-170, 103 codons, 67%, 7 stops	1	no	4	no
+426	cluster426.afa	9	obelisk_Ob000146_S000001_N000001	ORF - 159-1097, 84 codons, 67%, 6 stops	-	159	1097	84	66.7	6	0.0521	1.12	59.5	ORF + 722-1099, 126 codons, 100%, 5 stops	1	no	38	no
+426	cluster426.afa	9	obelisk_Ob000146_S000001_N000001	ORF + 287-667, 181 codons, 100%	+	287	667	181	100.0	1	0.0582	0.00193	5.17e+04		0	no	40	yes
+426	cluster426.afa	9	obelisk_Ob000146_S000001_N000001	ORF + 722-1099, 126 codons, 100%, 5 stops	+	722	1099	126	100.0	5	0.0582	0.0523	1.91e+03	ORF - 1026-695, 110 codons, 56%, 5 stops	81	no	3	no
+426	cluster426.afa	9	obelisk_Ob000146_S000001_N000001	ORF - 1026-695, 110 codons, 56%, 5 stops	-	1026	695	110	55.6	5	0.0521	0.279	199	ORF + 722-1099, 126 codons, 100%, 5 stops	92	yes	3	no
+429	cluster429.afa	9	obelisk_Ob001676_S000003_N000001	ORF + 690-569, 182 codons, 89%, 2 stops	+	690	569	182	88.9	2	0.0643	0.000558	1.59e+05		0	no	20	no
+430	cluster430.afa	9	obelisk_Ob004607_S000003_N000001	ORF + 69-704, 212 codons, 78%	+	69	704	212	77.8	1	0.0488	0.00248	3.13e+04	ORF - 560-211, 110 codons, 89%, 3 stops	55	yes	76	no
+430	cluster430.afa	9	obelisk_Ob004607_S000003_N000001	ORF - 560-211, 110 codons, 89%, 3 stops	-	560	211	110	88.9	3	0.0444	0.676	132	ORF + 69-704, 212 codons, 78%	100	no	99	no
+430	cluster430.afa	9	obelisk_Ob004607_S000003_N000001	ORF + 629-373, 140 codons, 33%, 3 stops	+	629	373	140	33.3	3	0.0488	0.091	366	ORF - 560-211, 110 codons, 89%, 3 stops	19	no	33	no
+434	cluster434.afa	9	obelisk_hhrObelisk_000418_000003_000001	ORF + 60-45, 76 codons, 33%, 3 stops	+	60	45	76	33.3	3	0.0661	0.552	60.4		0	no	0	no
+435	cluster435.afa	9	obelisk_Ob003292_S000001_N000001	ORF - 627-23, 201 codons, 100%	-	627	23	201	100.0	1	0.0509	0.00275	3.64e+04		0	no	60	yes
+436	cluster436.afa	9	obelisk_3300007250_Ga0075165_1981058	ORF - 100-520, 226 codons, 89%, 4 stops	-	100	520	226	88.9	4	0.0544	0.000327	2.72e+05	ORF + 788-1030, 81 codons, 44%, 2 stops	35	no	21	no
+436	cluster436.afa	9	obelisk_3300007250_Ga0075165_1981058	ORF + 788-1030, 81 codons, 44%, 2 stops	+	788	1030	81	44.4	2	0.0464	2.13	20.8	ORF - 100-520, 226 codons, 89%, 4 stops	100	yes	15	no
+438	cluster438.afa	9	obelisk_Ob003106_S000002_N000001	ORF - 617-807, 252 codons, 100%	-	617	807	252	100.0	1	0.0642	5.41e-06	1.85e+07		0	no	20	yes
+439	cluster439.afa	9	obelisk_3300007242_Ga0075172_1132664	ORF - 32-173, 180 codons, 78%, 2 stops	-	32	173	180	77.8	2	0.0675	0.000347	2.24e+05		0	no	0	no
+442	cluster442.afa	9	obelisk_Ob004685_S000006_N000001	ORF + 219-256, 65 codons, 44%, 4 stops	+	219	256	65	44.4	4	0.0358	9.38	4.74	ORF - 317-55, 88 codons, 56%, 5 stops	100	yes	0	no
+442	cluster442.afa	9	obelisk_Ob004685_S000006_N000001	ORF - 317-55, 88 codons, 56%, 5 stops	-	317	55	88	55.6	5	0.0410	2.51	22.1	ORF + 219-256, 65 codons, 44%, 4 stops	14	no	4	no
+444	cluster444.afa	9	obelisk_Ob001064_S000004_N000001	ORF - 114-271, 231 codons, 100%	-	114	271	231	100.0	1	0.0522	0.000414	2.41e+05		0	no	25	yes
+446	cluster446.afa	9	obelisk_hhrObelisk_000239_000001_000009	ORF - 547-341, 69 codons, 56%	-	547	341	69	55.6	1	0.0608	1.32	42.1		0	no	0	no
+452	cluster452.afa	9	ribozy_SRR7080628;NODE_192358_length_734_cov_260.907716_1	ORF - 450-329, 40 codons, 33%, 2 stops	-	450	329	40	33.3	2	0.0527	11.5	2.9		0	no	36	no
+453	cluster453.afa	9	obelisk_hhrObelisk_001721_000001_000001	ORF + 66-54, 112 codons, 56%, 5 stops	+	66	54	112	55.6	5	0.0651	0.053	1.05e+03		0	no	6	no
+454	cluster454.afa	9	obelisk_Ob000948_S000009_N000001	ORF - 772-56, 237 codons, 100%, 3 stops	-	772	56	237	100.0	3	0.0634	1.8e-05	5.55e+06		0	no	9	yes
+456	cluster456.afa	9	ribozy_SRR6205429;NODE_50959_length_730_cov_6.675799	ORF + 266-105, 144 codons, 33%	+	266	105	144	33.3	1	0.0427	0.188	178		0	no	68	no
+456	cluster456.afa	9	ribozy_SRR6205429;NODE_50959_length_730_cov_6.675799	ORF + 439-105, 106 codons, 33%	+	439	105	106	33.3	1	0.0427	0.983	33.9		0	no	71	no
+461	cluster461.afa	10	ribozy_SRR8189298;NODE_16536_length_1252_cov_14.606816	ORF + 393-72, 278 codons, 100%, 9 stops	+	393	72	278	100.0	9	0.0535	2.29e-05	4.37e+06	ORF - 739-1004, 227 codons, 90%, 3 stops	70	no	49	no
+461	cluster461.afa	10	ribozy_SRR8189298;NODE_16536_length_1252_cov_14.606816	ORF - 739-1004, 227 codons, 90%, 3 stops	-	739	1004	227	90.0	3	0.0559	0.000215	4.19e+05	ORF + 393-72, 278 codons, 100%, 9 stops	66	yes	48	no
+462	cluster462.afa	9	obelisk_Ob004022_S000001_N000001	ORF - 773-397, 126 codons, 100%, 10 stops	-	773	397	126	100.0	10	0.0603	0.0397	2.52e+03		0	no	10	no
+463	cluster463.afa	10	ribozy_SRR5864108;NODE_4225_length_1292_cov_28.118950	ORF - 80-1023, 94 codons, 30%, 3 stops	-	80	1023	94	30.0	3	0.0504	0.775	38.7	ORF + 1079-121, 102 codons, 30%, 3 stops	80	no	21	no
+463	cluster463.afa	10	ribozy_SRR5864108;NODE_4225_length_1292_cov_28.118950	ORF + 1079-121, 102 codons, 30%, 3 stops	+	1079	121	102	30.0	3	0.0489	0.6	50	ORF - 80-1023, 94 codons, 30%, 3 stops	84	no	22	no
+464	cluster464.afa	9	obelisk_3300036282_Ga0373524_02369	ORF + 496-61, 232 codons, 100%, 5 stops	+	496	61	232	100.0	5	0.0597	6.22e-05	1.61e+06		0	no	51	no
+465	cluster465.afa	9	obelisk_C3Obelisk_000003_000001_000001	ORF + 265-660, 132 codons, 100%, 5 stops	+	265	660	132	100.0	5	0.0434	0.285	351		0	no	28	no
+466	cluster466.afa	9	obelisk_Ob000804_S000006_N000005	ORF + 166-423, 86 codons, 89%, 4 stops	+	166	423	86	88.9	4	0.0574	0.618	144	ORF - 317-126, 64 codons, 56%, 2 stops	59	no	89	no
+466	cluster466.afa	9	obelisk_Ob000804_S000006_N000005	ORF - 317-126, 64 codons, 56%, 2 stops	-	317	126	64	55.6	2	0.0514	3.41	16.3	ORF + 871-428, 200 codons, 100%, 2 stops	100	yes	92	no
+466	cluster466.afa	9	obelisk_Ob000804_S000006_N000005	ORF + 515-724, 70 codons, 89%, 2 stops	+	515	724	70	88.9	2	0.0574	1.59	55.8		0	no	72	no
+466	cluster466.afa	9	obelisk_Ob000804_S000006_N000005	ORF + 871-428, 200 codons, 100%, 2 stops	+	871	428	200	100.0	2	0.0574	0.000729	1.37e+05	ORF - 317-126, 64 codons, 56%, 2 stops	32	no	88	yes
+467	cluster467.afa	9	ribozy_SRR6203184;NODE_11847_length_833_cov_17.636842	ORF - 368-514, 196 codons, 33%, 3 stops	-	368	514	196	33.3	3	0.0469	0.00818	4.07e+03	ORF + 394-90, 92 codons, 78%, 3 stops	55	yes	40	no
+467	cluster467.afa	9	ribozy_SRR6203184;NODE_11847_length_833_cov_17.636842	ORF + 394-90, 92 codons, 78%, 3 stops	+	394	90	92	77.8	3	0.0435	1.67	46.6	ORF - 368-514, 196 codons, 33%, 3 stops	74	no	26	no
+468	cluster468.afa	9	obelisk_3300019221_Ga0179941_1261816	ORF + 263-442, 64 codons, 67%, 3 stops	+	263	442	64	66.7	3	0.0534	2.98	22.4	ORF - 840-196, 212 codons, 100%, 3 stops	100	yes	54	no
+468	cluster468.afa	9	obelisk_3300019221_Ga0179941_1261816	ORF - 840-196, 212 codons, 100%, 3 stops	-	840	196	212	100.0	3	0.0627	0.00011	9.08e+05	ORF + 263-442, 64 codons, 67%, 3 stops	28	no	38	yes
+469	cluster469.afa	9	obelisk_3300036484_Ga0393174_006698	ORF + 131-789, 216 codons, 89%, 5 stops	+	131	789	216	88.9	5	0.0431	0.00741	1.2e+04		0	no	43	no
+469	cluster469.afa	9	obelisk_3300036484_Ga0393174_006698	ORF + 888-51, 141 codons, 89%, 6 stops	+	888	51	141	88.9	6	0.0431	0.201	442		0	no	27	no
+470	cluster470.afa	9	obelisk_Ob000172_S000004_N000001	ORF - 1189-398, 240 codons, 100%, 5 stops	-	1189	398	240	100.0	5	0.0673	5.53e-06	1.81e+07		0	no	78	no
+471	cluster471.afa	9	obelisk_Ob002126_S000002_N000001	ORF + 223-1110, 297 codons, 89%	+	223	1110	297	88.9	1	0.0577	2.17e-06	4.09e+07	ORF - 546-665, 232 codons, 100%, 4 stops	87	yes	35	no
+471	cluster471.afa	9	obelisk_Ob002126_S000002_N000001	ORF - 546-665, 232 codons, 100%, 4 stops	-	546	665	232	100.0	4	0.0606	4.98e-05	2.01e+06	ORF + 223-1110, 297 codons, 89%	71	no	32	no
+473	cluster473.afa	8	obelisk_Ob002331_S000003_N000004	ORF - 84-441, 114 codons, 25%	-	84	441	114	25.0	1	0.0494	0.311	80.4	ORF + 428-59, 110 codons, 38%	93	yes	18	no
+473	cluster473.afa	8	obelisk_Ob002331_S000003_N000004	ORF + 428-59, 110 codons, 38%	+	428	59	110	37.5	1	0.0495	0.376	99.6	ORF - 84-441, 114 codons, 25%	96	no	11	no
+474	cluster474.afa	8	obelisk_Ob000016_S000001_N000001	ORF - 339-121, 72 codons, 25%	-	339	121	72	25.0	1	0.0630	0.926	27	ORF + 461-209, 199 codons, 100%	41	no	30	no
+474	cluster474.afa	8	obelisk_Ob000016_S000001_N000001	ORF + 461-209, 199 codons, 100%	+	461	209	199	100.0	1	0.0653	0.000146	6.86e+05	ORF - 339-121, 72 codons, 25%	15	no	57	yes
+475	cluster475.afa	8	obelisk_Ob003124_S000001_N000001	ORF + 316-528, 71 codons, 38%	+	316	528	71	37.5	1	0.0547	1.84	20.4	ORF - 1037-387, 217 codons, 100%, 5 stops	67	yes	95	no
+475	cluster475.afa	8	obelisk_Ob003124_S000001_N000001	ORF - 1037-387, 217 codons, 100%, 5 stops	-	1037	387	217	100.0	5	0.0583	0.000221	4.53e+05	ORF + 316-528, 71 codons, 38%	22	no	86	no
+476	cluster476.afa	8	obelisk_Ga0527515_003356	ORF - 47-440, 201 codons, 100%, 7 stops	-	47	440	201	100.0	7	0.0634	0.000194	5.17e+05	ORF + 568-921, 120 codons, 88%, 2 stops	57	no	31	no
+476	cluster476.afa	8	obelisk_Ga0527515_003356	ORF + 199-435, 77 codons, 75%, 2 stops	+	199	435	77	75.0	2	0.0586	0.954	78.6		0	no	6	no
+476	cluster476.afa	8	obelisk_Ga0527515_003356	ORF + 568-921, 120 codons, 88%, 2 stops	+	568	921	120	87.5	2	0.0586	0.071	1.23e+03	ORF - 47-440, 201 codons, 100%, 7 stops	100	yes	44	no
+477	cluster477.afa	8	obelisk_Ob002817_S000001_N000001	ORF + 92-344, 85 codons, 25%	+	92	344	85	25.0	1	0.0599	0.524	47.7	ORF - 672-33, 212 codons, 100%, 5 stops	100	yes	67	no
+477	cluster477.afa	8	obelisk_Ob002817_S000001_N000001	ORF - 672-33, 212 codons, 100%, 5 stops	-	672	33	212	100.0	5	0.0595	0.000224	4.46e+05	ORF + 92-344, 85 codons, 25%	40	no	53	no
+479	cluster479.afa	8	ribozy_SRR7004416;NODE_96343_length_661_cov_37.872449	ORF - 80-261, 162 codons, 75%, 5 stops	-	80	261	162	75.0	5	0.0492	0.0283	2.65e+03	ORF + 438-184, 149 codons, 25%, 2 stops	57	no	97	no
+479	cluster479.afa	8	ribozy_SRR7004416;NODE_96343_length_661_cov_37.872449	ORF + 254-350, 129 codons, 25%, 2 stops	+	254	350	129	25.0	2	0.0481	0.174	144	ORF - 80-261, 162 codons, 75%, 5 stops	93	yes	100	no
+479	cluster479.afa	8	ribozy_SRR7004416;NODE_96343_length_661_cov_37.872449	ORF + 438-184, 149 codons, 25%, 2 stops	+	438	184	149	25.0	2	0.0481	0.0648	386	ORF - 80-261, 162 codons, 75%, 5 stops	69	yes	90	no
+480	cluster480.afa	8	obelisk_Ob000316_S000005_N000001	ORF + 131-730, 222 codons, 100%, 2 stops	+	131	730	222	100.0	2	0.0611	8.32e-05	1.2e+06	ORF - 177-426, 69 codons, 25%, 2 stops	59	no	32	yes
+480	cluster480.afa	8	obelisk_Ob000316_S000005_N000001	ORF - 177-426, 69 codons, 25%, 2 stops	-	177	426	69	25.0	2	0.0588	1.53	16.4	ORF + 131-730, 222 codons, 100%, 2 stops	38	no	8	no
+480	cluster480.afa	8	obelisk_Ob000316_S000005_N000001	ORF - 945-737, 69 codons, 25%	-	945	737	69	25.0	1	0.0588	1.53	16.4		0	no	0	no
+481	cluster481.afa	8	obelisk_Ob001858_S000005_N000002	ORF + 341-754, 163 codons, 75%, 2 stops	+	341	754	163	75.0	2	0.0601	0.00409	1.83e+04		0	no	66	no
+482	cluster482.afa	8	obelisk_Ob000345_S000002_N000002	ORF - 316-125, 64 codons, 62%	-	316	125	64	62.5	1	0.0598	1.93	32.4		0	no	0	no
+483	cluster483.afa	8	obelisk_Ob001841_S000003_N000001	ORF + 12-194, 61 codons, 50%	+	12	194	61	50.0	1	0.0559	2.99	16.7		0	no	0	no
+483	cluster483.afa	8	obelisk_Ob001841_S000003_N000001	ORF + 190-966, 259 codons, 100%, 4 stops	+	190	966	259	100.0	4	0.0559	3.35e-05	2.98e+06	ORF - 425-240, 61 codons, 25%	24	no	37	no
+483	cluster483.afa	8	obelisk_Ob001841_S000003_N000001	ORF - 425-240, 61 codons, 25%	-	425	240	61	25.0	1	0.0520	3.85	6.49	ORF + 190-966, 259 codons, 100%, 4 stops	100	yes	18	no
+484	cluster484.afa	8	obelisk_hhrObelisk_000017_000005_000001	ORF + 638-634, 210 codons, 75%, 7 stops	+	638	634	210	75.0	7	0.0612	0.000175	4.27e+05	ORF - 653-1029, 219 codons, 100%, 3 stops	64	yes	33	no
+484	cluster484.afa	8	obelisk_hhrObelisk_000017_000005_000001	ORF - 653-1029, 219 codons, 100%, 3 stops	-	653	1029	219	100.0	3	0.0602	0.000126	7.96e+05	ORF + 638-634, 210 codons, 75%, 7 stops	100	no	41	yes
+484	cluster484.afa	8	obelisk_hhrObelisk_000017_000005_000001	ORF + 696-878, 60 codons, 25%	+	696	878	60	25.0	1	0.0612	2.27	11	ORF - 901-653, 83 codons, 62%	100	yes	7	no
+484	cluster484.afa	8	obelisk_hhrObelisk_000017_000005_000001	ORF - 901-653, 83 codons, 62%	-	901	653	83	62.5	1	0.0602	0.58	108	ORF + 638-634, 210 codons, 75%, 7 stops	100	yes	5	no
+485	cluster485.afa	8	obelisk_Ob001881_S000001_N000001	ORF + 119-385, 89 codons, 25%	+	119	385	89	25.0	1	0.0553	0.63	39.7	ORF - 640-43, 199 codons, 100%	100	yes	99	no
+485	cluster485.afa	8	obelisk_Ob001881_S000001_N000001	ORF - 640-43, 199 codons, 100%	-	640	43	199	100.0	1	0.0675	9.13e-05	1.1e+06	ORF + 119-385, 89 codons, 25%	45	no	99	yes
+485	cluster485.afa	8	obelisk_Ob001881_S000001_N000001	ORF - 953-750, 68 codons, 88%, 3 stops	-	953	750	68	87.5	3	0.0675	0.863	101		0	no	66	no
+486	cluster486.afa	8	obelisk_Ob002149_S000001_N000004	ORF - 157-248, 169 codons, 88%, 5 stops	-	157	248	169	87.5	5	0.0644	0.00131	6.69e+04		0	no	0	no
+487	cluster487.afa	8	obelisk_3300010146_Ga0126320_1527469	ORF + 85-657, 191 codons, 75%, 2 stops	+	85	657	191	75.0	2	0.0586	0.000971	7.72e+04		0	no	63	no
+489	cluster489.afa	8	obelisk_hhrObelisk_000428_000001_000017	ORF + 132-135, 27 codons, 25%, 2 stops	+	132	135	27	25.0	2	0.0595	19.1	1.31		0	no	0	no
+490	cluster490.afa	8	mito_NC_076901.1	ORF + 226-867, 89 codons, 100%, 4 stops	+	226	867	89	100.0	4	0.0869	0.0307	3.25e+03	ORF - 1260-2124, 76 codons, 25%, 2 stops	100	no	19	no
+490	cluster490.afa	8	mito_NC_076901.1	ORF - 1260-2124, 76 codons, 25%, 2 stops	-	1260	2124	76	25.0	2	0.0757	0.252	99.1	ORF + 226-867, 89 codons, 100%, 4 stops	41	no	15	no
+490	cluster490.afa	8	mito_NC_076901.1	ORF + 1651-1947, 99 codons, 25%	+	1651	1947	99	25.0	1	0.0869	0.0124	2.02e+03		0	no	37	no
+491	cluster491.afa	8	obelisk_hhrObelisk_002387_000001_000001	ORF - 31-163, 23 codons, 38%, 2 stops	-	31	163	23	37.5	2	0.0570	25.9	1.45		0	no	0	no
+491	cluster491.afa	8	obelisk_hhrObelisk_002387_000001_000001	ORF + 73-74, 31 codons, 25%, 2 stops	+	73	74	31	25.0	2	0.0629	13.4	1.87		0	no	0	no
+492	cluster492.afa	8	ribozy_SRR7687293;NODE_85086_length_592_cov_1002.589595	ORF - 129-332, 108 codons, 25%	-	129	332	108	25.0	1	0.0396	1.27	19.6		0	no	77	no
+493	cluster493.afa	8	obelisk_Ob000017_S000005_N000001	ORF + 270-473, 68 codons, 100%, 3 stops	+	270	473	68	100.0	3	0.0688	0.786	127		0	no	2	yes
+493	cluster493.afa	8	obelisk_Ob000017_S000005_N000001	ORF + 734-274, 237 codons, 88%, 5 stops	+	734	274	237	87.5	5	0.0688	4.62e-06	1.89e+07		0	no	30	no
+494	cluster494.afa	8	obelisk_Ob000209_S000001_N000001	ORF + 299-994, 232 codons, 100%, 2 stops	+	299	994	232	100.0	2	0.0689	6.4e-06	1.56e+07	ORF - 1021-785, 79 codons, 25%, 2 stops	30	no	55	yes
+494	cluster494.afa	8	obelisk_Ob000209_S000001_N000001	ORF - 1021-785, 79 codons, 25%, 2 stops	-	1021	785	79	25.0	2	0.0580	0.893	28	ORF + 299-994, 232 codons, 100%, 2 stops	89	yes	48	no
+494	cluster494.afa	8	obelisk_Ob000209_S000001_N000001	ORF + 1090-61, 87 codons, 100%, 4 stops	+	1090	61	87	100.0	4	0.0689	0.201	499		0	no	10	no
+495	cluster495.afa	8	obelisk_Ob000216_S000003_N000001	ORF + 344-535, 64 codons, 38%, 2 stops	+	344	535	64	37.5	2	0.0643	1.42	26.3	ORF - 669-19, 217 codons, 100%, 2 stops	100	yes	88	no
+495	cluster495.afa	8	obelisk_Ob000216_S000003_N000001	ORF - 669-19, 217 codons, 100%, 2 stops	-	669	19	217	100.0	2	0.0741	5.57e-06	1.8e+07	ORF + 344-535, 64 codons, 38%, 2 stops	29	no	90	yes
+496	cluster496.afa	8	obelisk_Ob001767_S000001_N000001	ORF + 484-393, 160 codons, 38%	+	484	393	160	37.5	1	0.0459	0.0547	685	ORF - 487-372, 74 codons, 25%, 2 stops	3	no	1	no
+496	cluster496.afa	8	obelisk_Ob001767_S000001_N000001	ORF - 487-372, 74 codons, 25%, 2 stops	-	487	372	74	25.0	2	0.0457	3.14	7.97	ORF + 484-393, 160 codons, 38%	22	no	76	no
+497	cluster497.afa	8	obelisk_Ob002047_S000003_N000001	ORF - 118-1019, 80 codons, 50%, 2 stops	-	118	1019	80	50.0	2	0.0539	1.19	42.2	ORF + 1044-201, 104 codons, 38%, 2 stops	90	no	0	no
+497	cluster497.afa	8	obelisk_Ob002047_S000003_N000001	ORF + 390-982, 201 codons, 100%, 2 stops	+	390	982	201	100.0	2	0.0565	0.000844	1.18e+05		0	no	52	yes
+497	cluster497.afa	8	obelisk_Ob002047_S000003_N000001	ORF + 1044-201, 104 codons, 38%, 2 stops	+	1044	201	104	37.5	2	0.0565	0.237	158	ORF - 118-1019, 80 codons, 50%, 2 stops	73	yes	0	no
+498	cluster498.afa	8	obelisk_hhrObelisk_000235_000002_000002	ORF + 38-12, 66 codons, 38%, 2 stops	+	38	12	66	37.5	2	0.0706	0.797	47	ORF - 192-159, 11 codons, 25%	15	no	9	no
+498	cluster498.afa	8	obelisk_hhrObelisk_000235_000002_000002	ORF - 192-159, 11 codons, 25%	-	192	159	11	25.0	1	0.0631	48.8	0.512	ORF + 38-12, 66 codons, 38%, 2 stops	100	yes	32	no
+499	cluster499.afa	8	obelisk_Ob003579_S000001_N000001	ORF + 643-254, 198 codons, 100%, 4 stops	+	643	254	198	100.0	4	0.0473	0.00685	1.46e+04		0	no	39	no
+501	cluster501.afa	8	mito_MN036235.1	ORF + 122-2337, 700 codons, 62%, 4 stops	+	122	2337	700	62.5	4	0.0558	3.42e-16	1.83e+17	ORF - 1171-935, 79 codons, 25%, 2 stops	11	no	45	no
+501	cluster501.afa	8	mito_MN036235.1	ORF - 300-68, 98 codons, 38%, 2 stops	-	300	68	98	37.5	2	0.0547	0.403	93	ORF + 122-2337, 700 codons, 62%, 4 stops	77	yes	34	no
+501	cluster501.afa	8	mito_MN036235.1	ORF - 1171-935, 79 codons, 25%, 2 stops	-	1171	935	79	25.0	2	0.0547	1.17	21.3	ORF + 122-2337, 700 codons, 62%, 4 stops	100	yes	47	no
+501	cluster501.afa	8	mito_MN036235.1	ORF + 1309-1526, 72 codons, 50%	+	1309	1526	72	50.0	1	0.0558	1.6	31.3		0	no	58	no
+504	cluster504.afa	8	obelisk_3300034653_Ga0316599_029620	ORF + 271-1059, 258 codons, 100%, 2 stops	+	271	1059	258	100.0	2	0.0682	1.22e-06	8.19e+07	ORF - 653-447, 69 codons, 25%	26	no	74	yes
+504	cluster504.afa	8	obelisk_3300034653_Ga0316599_029620	ORF - 653-447, 69 codons, 25%	-	653	447	69	25.0	1	0.0638	1.05	23.7	ORF + 271-1059, 258 codons, 100%, 2 stops	100	yes	80	no
+504	cluster504.afa	8	obelisk_3300034653_Ga0316599_029620	ORF + 1139-146, 76 codons, 38%, 3 stops	+	1139	146	76	37.5	3	0.0682	0.467	80.4		0	no	0	no
+504	cluster504.afa	8	obelisk_3300034653_Ga0316599_029620	ORF + 1143-145, 76 codons, 25%	+	1143	145	76	25.0	1	0.0682	0.467	53.6		0	no	0	no
+505	cluster505.afa	8	obelisk_Ob001918_S000001_N000002	ORF + 320-660, 138 codons, 100%, 2 stops	+	320	660	138	100.0	2	0.0692	0.005	2e+04		0	no	0	yes
+505	cluster505.afa	8	obelisk_Ob001918_S000001_N000002	ORF + 627-831, 68 codons, 25%, 2 stops	+	627	831	68	25.0	2	0.0692	0.76	32.9		0	no	0	no
+506	cluster506.afa	8	obelisk_Ob001009_S000005_N000007	ORF + 97-348, 84 codons, 62%, 2 stops	+	97	348	84	62.5	2	0.0488	1.5	41.7		0	no	2	no
+507	cluster507.afa	8	obelisk_Ob003972_S000022_N000001	ORF + 113-748, 212 codons, 100%, 2 stops	+	113	748	212	100.0	2	0.0490	0.00239	4.19e+04		0	no	67	yes
+507	cluster507.afa	8	obelisk_Ob003972_S000022_N000001	ORF + 839-139, 132 codons, 88%, 6 stops	+	839	139	132	87.5	6	0.0490	0.132	661		0	no	46	no
+508	cluster508.afa	8	obelisk_Ob000794_S000013_N000001	ORF + 243-215, 70 codons, 38%, 2 stops	+	243	215	70	37.5	2	0.0691	0.664	56.4		0	no	0	no
+509	cluster509.afa	8	ribozy_SRR5864112;NODE_7340_length_866_cov_6.810845	ORF - 179-55, 41 codons, 38%	-	179	55	41	37.5	1	0.0511	11.6	3.22		0	no	83	no
+509	cluster509.afa	8	ribozy_SRR5864112;NODE_7340_length_866_cov_6.810845	ORF + 539-592, 18 codons, 50%, 3 stops	+	539	592	18	50.0	3	0.0553	35.9	1.39		0	no	87	no
+514	cluster514.afa	8	obelisk_Ob000794_S000006_N000001	ORF + 53-664, 205 codons, 88%, 6 stops	+	53	664	205	87.5	6	0.0742	1.38e-05	6.34e+06		0	no	55	no
+514	cluster514.afa	8	obelisk_Ob000794_S000006_N000001	ORF + 664-1012, 116 codons, 100%, 6 stops	+	664	1012	116	100.0	6	0.0742	0.0131	7.61e+03		0	no	0	no
+516	cluster516.afa	8	obelisk_Ob001905_S000024_N000005	ORF - 340-50, 99 codons, 88%, 2 stops	-	340	50	99	87.5	2	0.0358	2.7	32.4		0	no	19	no
+518	cluster518.afa	8	obelisk_Ob002799_S000003_N000001	ORF + 748-448, 209 codons, 62%, 2 stops	+	748	448	209	62.5	2	0.0679	4.15e-05	1.51e+06		0	no	16	no
+519	cluster519.afa	8	obelisk_Ob002745_S000001_N000001	ORF - 67-875, 68 codons, 50%, 4 stops	-	67	875	68	50.0	4	0.0582	1.7	29.5		0	no	6	no
+519	cluster519.afa	8	obelisk_Ob002745_S000001_N000001	ORF + 120-299, 60 codons, 25%	+	120	299	60	25.0	1	0.0525	3.92	6.37	ORF - 789-163, 205 codons, 100%, 5 stops	76	yes	0	no
+519	cluster519.afa	8	obelisk_Ob002745_S000001_N000001	ORF + 327-587, 87 codons, 38%	+	327	587	87	37.5	1	0.0525	0.913	41.1	ORF - 789-163, 205 codons, 100%, 5 stops	100	yes	98	no
+519	cluster519.afa	8	obelisk_Ob002745_S000001_N000001	ORF - 789-163, 205 codons, 100%, 5 stops	-	789	163	205	100.0	5	0.0582	0.00046	2.17e+05	ORF + 327-587, 87 codons, 38%	42	no	77	no
+520	cluster520.afa	8	obelisk_Ob001819_S000003_N000001	ORF - 290-808, 243 codons, 88%, 6 stops	-	290	808	243	87.5	6	0.0634	1.24e-05	7.06e+06	ORF + 979-16, 96 codons, 25%	39	no	59	no
+520	cluster520.afa	8	obelisk_Ob001819_S000003_N000001	ORF - 685-371, 105 codons, 88%, 4 stops	-	685	371	105	87.5	4	0.0634	0.104	844		0	no	71	no
+520	cluster520.afa	8	obelisk_Ob001819_S000003_N000001	ORF + 979-16, 96 codons, 25%	+	979	16	96	25.0	1	0.0608	0.243	103	ORF - 290-808, 243 codons, 88%, 6 stops	100	yes	56	no
+521	cluster521.afa	8	obelisk_Ob000377_S000007_N000002	ORF - 373-68, 102 codons, 38%	-	373	68	102	37.5	1	0.0557	0.29	129		0	no	5	no
+522	cluster522.afa	8	obelisk_hhrObelisk_000069_000002_000008	ORF + 85-15, 66 codons, 38%, 3 stops	+	85	15	66	37.5	3	0.0657	1.13	33.2		0	no	0	no
+525	cluster525.afa	8	obelisk_Ob000010_S000001_N000237	ORF - 403-120, 94 codons, 75%, 3 stops	-	403	120	94	75.0	3	0.0515	0.691	109		0	no	0	no
+526	cluster526.afa	8	obelisk_Ob000941_S000003_N000001	ORF + 172-379, 68 codons, 25%, 2 stops	+	172	379	68	25.0	2	0.0536	2.36	10.6	ORF - 916-287, 209 codons, 100%, 2 stops	45	no	42	no
+526	cluster526.afa	8	obelisk_Ob000941_S000003_N000001	ORF - 203-916, 82 codons, 88%, 6 stops	-	203	916	82	87.5	6	0.0572	0.798	110	ORF + 377-197, 86 codons, 25%, 2 stops	98	no	20	no
+526	cluster526.afa	8	obelisk_Ob000941_S000003_N000001	ORF + 377-197, 86 codons, 25%, 2 stops	+	377	197	86	25.0	2	0.0536	0.877	28.5	ORF - 916-287, 209 codons, 100%, 2 stops	70	yes	76	no
+526	cluster526.afa	8	obelisk_Ob000941_S000003_N000001	ORF - 916-287, 209 codons, 100%, 2 stops	-	916	287	209	100.0	2	0.0572	0.000449	2.23e+05	ORF + 377-197, 86 codons, 25%, 2 stops	86	no	91	yes
+528	cluster528.afa	8	obelisk_hhrObelisk_000298_000001_000005	ORF + 57-205, 46 codons, 25%, 2 stops	+	57	205	46	25.0	2	0.0666	4.19	5.96		0	no	0	no
+528	cluster528.afa	8	obelisk_hhrObelisk_000298_000001_000005	ORF - 469-269, 131 codons, 62%, 5 stops	-	469	269	131	62.5	5	0.0642	0.0168	3.73e+03		0	no	0	no
+529	cluster529.afa	8	obelisk_hhrObelisk_000008_000014_000001	ORF - 57-358, 81 codons, 25%	-	57	358	81	25.0	1	0.0586	0.749	33.4	ORF + 182-36, 92 codons, 62%, 5 stops	91	yes	0	no
+529	cluster529.afa	8	obelisk_hhrObelisk_000008_000014_000001	ORF + 182-36, 92 codons, 62%, 5 stops	+	182	36	92	62.5	5	0.0606	0.318	197	ORF - 57-358, 81 codons, 25%	56	no	0	no
+530	cluster530.afa	8	obelisk_Ob001016_S000006_N000001	ORF - 327-88, 82 codons, 75%	-	327	88	82	75.0	1	0.0554	0.933	80.4		0	no	7	no
+531	cluster531.afa	8	obelisk_Ob000505_S000001_N000025	ORF - 297-345, 120 codons, 88%, 6 stops	-	297	345	120	87.5	6	0.0622	0.0452	1.94e+03	ORF + 366-632, 89 codons, 38%, 2 stops	34	no	19	no
+531	cluster531.afa	8	obelisk_Ob000505_S000001_N000025	ORF + 366-632, 89 codons, 38%, 2 stops	+	366	632	89	37.5	2	0.0543	0.692	54.2	ORF - 297-345, 120 codons, 88%, 6 stops	100	yes	28	no
+533	cluster533.afa	8	mito_ON164247.1	ORF + 392-598, 69 codons, 38%, 3 stops	+	392	598	69	37.5	3	0.0533	2.29	16.4		0	no	19	no
+533	cluster533.afa	8	mito_ON164247.1	ORF + 694-88, 155 codons, 38%, 3 stops	+	694	88	155	37.5	3	0.0533	0.0206	1.82e+03		0	no	2	no
+534	cluster534.afa	8	obelisk_hhrObelisk_000561_000001_000006	ORF + 169-88, 37 codons, 25%, 2 stops	+	169	88	37	25.0	2	0.0648	8.37	2.99		0	no	19	no
+535	cluster535.afa	8	ambi_SRR5237178;NODE_165_length_4357_cov_25.434076	ORF + 2214-313, 877 codons, 25%	+	2214	313	877	25.0	1	0.0513	8.82e-19	2.83e+19	ORF - 4099-1252, 997 codons, 100%, 6 stops	78	yes	32	no
+535	cluster535.afa	8	ambi_SRR5237178;NODE_165_length_4357_cov_25.434076	ORF + 2675-858, 901 codons, 75%, 5 stops	+	2675	858	901	75.0	5	0.0513	2.49e-19	3.01e+20	ORF - 4099-1252, 997 codons, 100%, 6 stops	57	yes	27	no
+535	cluster535.afa	8	ambi_SRR5237178;NODE_165_length_4357_cov_25.434076	ORF - 4099-1252, 997 codons, 100%, 6 stops	-	4099	1252	997	100.0	6	0.0487	2.5e-20	4e+21	ORF + 2214-313, 877 codons, 25%	66	no	26	no
+536	cluster536.afa	8	obelisk_Ob000100_S000004_N000010	ORF + 274-666, 208 codons, 88%, 5 stops	+	274	666	208	87.5	5	0.0735	1.28e-05	6.82e+06		0	no	8	no
+538	cluster538.afa	8	obelisk_hhrObelisk_002274_000002_000001	ORF + 91-68, 21 codons, 25%, 2 stops	+	91	68	21	25.0	2	0.0556	30.1	0.832		0	no	13	no
+539	cluster539.afa	8	obelisk_Ob002439_S000002_N000001	ORF - 336-1066, 127 codons, 75%, 5 stops	-	336	1066	127	75.0	5	0.0646	0.0207	3.62e+03		0	no	62	no
+539	cluster539.afa	8	obelisk_Ob002439_S000002_N000001	ORF - 630-334, 99 codons, 25%	-	630	334	99	25.0	1	0.0646	0.134	186		0	no	54	no
+539	cluster539.afa	8	obelisk_Ob002439_S000002_N000001	ORF - 968-398, 189 codons, 75%, 2 stops	-	968	398	189	75.0	2	0.0646	0.000329	2.28e+05		0	no	49	no
+540	cluster540.afa	8	obelisk_hhrObelisk_001636_000001_000001	ORF + 244-128, 129 codons, 50%, 4 stops	+	244	128	129	50.0	4	0.0654	0.0163	3.07e+03	ORF - 252-265, 95 codons, 25%, 2 stops	98	no	36	no
+540	cluster540.afa	8	obelisk_hhrObelisk_001636_000001_000001	ORF - 252-265, 95 codons, 25%, 2 stops	-	252	265	95	25.0	2	0.0630	0.207	121	ORF + 244-128, 129 codons, 50%, 4 stops	80	yes	30	no
+540	cluster540.afa	8	obelisk_hhrObelisk_001636_000001_000001	ORF - 483-253, 77 codons, 100%, 5 stops	-	483	253	77	100.0	5	0.0630	0.668	150	ORF + 244-128, 129 codons, 50%, 4 stops	100	no	75	no
+541	cluster541.afa	8	ribozy_ERR1356731;NODE_17954_length_1049_cov_4.766000	ORF + 247-770, 174 codons, 38%, 2 stops	+	247	770	174	37.5	2	0.0633	0.00115	3.25e+04	ORF - 615-366, 167 codons, 50%, 6 stops	48	no	55	no
+541	cluster541.afa	8	ribozy_ERR1356731;NODE_17954_length_1049_cov_4.766000	ORF - 615-366, 167 codons, 50%, 6 stops	-	615	366	167	50.0	6	0.0617	0.0024	2.08e+04	ORF + 247-770, 174 codons, 38%, 2 stops	100	no	38	no
+541	cluster541.afa	8	ribozy_ERR1356731;NODE_17954_length_1049_cov_4.766000	ORF + 824-39, 73 codons, 62%	+	824	39	73	62.5	1	0.0633	0.848	73.7		0	no	1	no
+542	cluster542.afa	8	obelisk_hhrObelisk_000569_000001_000003	ORF + 9-152, 55 codons, 50%, 4 stops	+	9	152	55	50.0	4	0.0632	2.76	18.1		0	no	14	no
+545	cluster545.afa	8	ribozy_SRR7004416;NODE_59023_length_803_cov_2.273973	ORF - 51-669, 37 codons, 38%	-	51	669	37	37.5	1	0.0500	15	2.5		0	no	95	no
+545	cluster545.afa	8	ribozy_SRR7004416;NODE_59023_length_803_cov_2.273973	ORF + 396-439, 15 codons, 100%, 5 stops	+	396	439	15	100.0	5	0.0527	44.4	2.25		0	no	100	no
+546	cluster546.afa	8	mito_MF444259.1	ORF + 613-1554, 142 codons, 100%, 6 stops	+	613	1554	142	100.0	6	0.0766	0.00122	8.17e+04		0	no	40	no
+546	cluster546.afa	8	mito_MF444259.1	ORF + 2212-2904, 104 codons, 100%, 9 stops	+	2212	2904	104	100.0	9	0.0766	0.0252	3.96e+03	ORF - 2408-2133, 68 codons, 38%, 3 stops	28	no	5	no
+546	cluster546.afa	8	mito_MF444259.1	ORF - 2408-2133, 68 codons, 38%, 3 stops	-	2408	2133	68	37.5	3	0.0760	0.464	80.8	ORF + 2212-2904, 104 codons, 100%, 9 stops	71	yes	0	no
+547	cluster547.afa	8	obelisk_hhrObelisk_001991_000001_000002	ORF - 173-227, 80 codons, 38%, 3 stops	-	173	227	80	37.5	3	0.0574	0.887	42.3		0	no	0	no
+548	cluster548.afa	8	obelisk_Ob001074_S000002_N000017	ORF - 440-183, 86 codons, 50%	-	440	183	86	50.0	1	0.0538	0.856	58.4		0	no	0	no
+549	cluster549.afa	8	obelisk_hhrObelisk_000084_000001_000015	ORF - 104-55, 16 codons, 25%, 2 stops	-	104	55	16	25.0	2	0.0504	43.7	0.572		0	no	0	no
+550	cluster550.afa	8	obelisk_hhrObelisk_000605_000001_000009	ORF + 25-70, 69 codons, 38%, 3 stops	+	25	70	69	37.5	3	0.0682	0.767	48.9		0	no	30	no
+551	cluster551.afa	8	obelisk_hhrObelisk_002297_000002_000001	ORF + 38-87, 16 codons, 25%	+	38	87	16	25.0	1	0.0668	33.1	0.755	ORF - 80-95, 32 codons, 38%, 3 stops	86	yes	0	no
+551	cluster551.afa	8	obelisk_hhrObelisk_002297_000002_000001	ORF - 80-95, 32 codons, 38%, 3 stops	-	80	95	32	37.5	3	0.0635	12.2	3.06	ORF + 38-87, 16 codons, 25%	28	no	0	no
+553	cluster553.afa	8	obelisk_Ob000488_S000007_N000001	ORF + 462-701, 78 codons, 38%, 3 stops	+	462	701	78	37.5	3	0.0793	0.159	236		0	no	0	no
+553	cluster553.afa	8	obelisk_Ob000488_S000007_N000001	ORF + 877-367, 207 codons, 100%, 8 stops	+	877	367	207	100.0	8	0.0793	3.71e-06	2.69e+07		0	no	55	no
+555	cluster555.afa	8	obelisk_Ob005031_S000001_N000001	ORF + 409-315, 279 codons, 88%, 3 stops	+	409	315	279	87.5	3	0.0636	1.09e-06	8.01e+07		0	no	56	no
+556	cluster556.afa	8	obelisk_hhrObelisk_000807_000002_000002	ORF + 20-73, 17 codons, 25%, 2 stops	+	20	73	17	25.0	2	0.0624	33.5	0.747		0	no	0	no
+558	cluster558.afa	8	obelisk_hhrObelisk_000279_000001_000001	ORF + 184-957, 257 codons, 88%, 4 stops	+	184	957	257	87.5	4	0.0665	2.08e-06	4.2e+07		0	no	32	no
+558	cluster558.afa	8	obelisk_hhrObelisk_000279_000001_000001	ORF + 941-199, 85 codons, 75%, 2 stops	+	941	199	85	75.0	2	0.0665	0.288	260		0	no	1	no
+560	cluster560.afa	8	obelisk_hhrObelisk_001177_000002_000001	ORF - 56-169, 83 codons, 50%, 3 stops	-	56	169	83	50.0	3	0.0606	0.56	89.3	ORF + 179-27, 78 codons, 62%, 3 stops	86	yes	0	no
+560	cluster560.afa	8	obelisk_hhrObelisk_001177_000002_000001	ORF + 179-27, 78 codons, 62%, 3 stops	+	179	27	78	62.5	3	0.0598	0.813	76.9	ORF - 56-169, 83 codons, 50%, 3 stops	100	no	0	no
+561	cluster561.afa	8	ribozy_SRR11450586;NODE_13980_length_824_cov_11.648469_1	ORF - 200-34, 54 codons, 75%	-	200	34	54	75.0	1	0.0497	6.36	11.8		0	no	85	no
+561	cluster561.afa	8	ribozy_SRR11450586;NODE_13980_length_824_cov_11.648469_1	ORF + 479-531, 13 codons, 38%, 2 stops	+	479	531	13	37.5	2	0.0512	50.5	0.743		0	no	100	no
+562	cluster562.afa	8	obelisk_Ob002614_S000001_N000001	ORF - 137-694, 118 codons, 25%, 2 stops	-	137	694	118	25.0	2	0.0565	0.105	239	ORF + 334-129, 237 codons, 100%, 2 stops	98	yes	13	no
+562	cluster562.afa	8	obelisk_Ob002614_S000001_N000001	ORF + 334-129, 237 codons, 100%, 2 stops	+	334	129	237	100.0	2	0.0553	0.000139	7.21e+05	ORF - 137-694, 118 codons, 25%, 2 stops	49	no	11	yes
+563	cluster563.afa	8	obelisk_Ob000331_S000001_N000001	ORF - 151-931, 148 codons, 38%, 3 stops	-	151	931	148	37.5	3	0.0585	0.0133	2.82e+03	ORF + 1011-383, 198 codons, 88%	82	yes	80	no
+563	cluster563.afa	8	obelisk_Ob000331_S000001_N000001	ORF + 440-630, 64 codons, 62%, 3 stops	+	440	630	64	62.5	3	0.0696	0.988	63.3		0	no	49	no
+563	cluster563.afa	8	obelisk_Ob000331_S000001_N000001	ORF + 1011-383, 198 codons, 88%	+	1011	383	198	87.5	1	0.0696	6.25e-05	1.4e+06	ORF - 151-931, 148 codons, 38%, 3 stops	61	no	84	no
+564	cluster564.afa	9	obelisk_3300034652_Ga0316598_035074	ORF + 51-689, 213 codons, 89%, 3 stops	+	51	689	213	88.9	3	0.0637	8.12e-05	1.09e+06	ORF - 268-83, 62 codons, 33%	29	no	77	no
+564	cluster564.afa	9	obelisk_3300034652_Ga0316598_035074	ORF - 268-83, 62 codons, 33%	-	268	83	62	33.3	1	0.0633	1.74	19.2	ORF + 51-689, 213 codons, 89%, 3 stops	100	yes	90	no
+564	cluster564.afa	9	obelisk_3300034652_Ga0316598_035074	ORF + 415-639, 75 codons, 33%	+	415	639	75	33.3	1	0.0637	0.717	46.5		0	no	75	no
+564	cluster564.afa	9	obelisk_3300034652_Ga0316598_035074	ORF + 786-1088, 100 codons, 44%, 3 stops	+	786	1088	100	44.4	3	0.0637	0.138	321		0	no	0	no
+565	cluster565.afa	9	obelisk_3300007225_Ga0099776_1061718	ORF + 322-241, 166 codons, 100%, 6 stops	+	322	241	166	100.0	6	0.0616	0.00259	3.86e+04		0	no	20	no
+567	cluster567.afa	8	mito_NC_028474.1	ORF + 527-763, 79 codons, 25%	+	527	763	79	25.0	1	0.0799	0.139	179		0	no	11	no
+567	cluster567.afa	8	mito_NC_028474.1	ORF + 1118-1387, 90 codons, 38%	+	1118	1387	90	37.5	1	0.0799	0.0558	672		0	no	72	no
+567	cluster567.afa	8	mito_NC_028474.1	ORF + 1998-2353, 118 codons, 100%	+	1998	2353	118	100.0	1	0.0799	0.00543	1.84e+04	ORF - 2559-2323, 79 codons, 38%	9	no	61	yes
+567	cluster567.afa	8	mito_NC_028474.1	ORF - 2559-2323, 79 codons, 38%	-	2559	2323	79	37.5	1	0.0708	0.303	124	ORF + 1998-2353, 118 codons, 100%	13	no	67	no
+569	cluster569.afa	8	obelisk_Ob001990_S000001_N000001	ORF + 392-51, 227 codons, 88%, 3 stops	+	392	51	227	87.5	3	0.0602	7.65e-05	1.14e+06	ORF - 657-373, 95 codons, 25%	39	no	79	no
+569	cluster569.afa	8	obelisk_Ob001990_S000001_N000001	ORF - 657-373, 95 codons, 25%	-	657	373	95	25.0	1	0.0543	0.497	50.3	ORF + 392-51, 227 codons, 88%, 3 stops	93	yes	76	no
+571	cluster571.afa	9	obelisk_Ob000864_S000003_N000001	ORF + 663-232, 161 codons, 33%, 2 stops	+	663	232	161	33.3	2	0.0557	0.00988	3.37e+03	ORF - 867-266, 90 codons, 56%, 5 stops	34	no	28	no
+571	cluster571.afa	9	obelisk_Ob000864_S000003_N000001	ORF - 867-266, 90 codons, 56%, 5 stops	-	867	266	90	55.6	5	0.0530	0.746	74.4	ORF + 663-232, 161 codons, 33%, 2 stops	34	no	26	no
+572	cluster572.afa	9	obelisk_3300007248_Ga0075168_1063807	ORF - 159-506, 223 codons, 100%	-	159	506	223	100.0	1	0.0682	1.44e-05	6.96e+06		0	no	22	yes
+580	cluster580.afa	8	obelisk_Ob002612_S000001_N000001	ORF + 82-723, 214 codons, 100%	+	82	723	214	100.0	1	0.0524	0.000995	1e+05	ORF - 182-7, 60 codons, 25%	16	no	85	yes
+580	cluster580.afa	8	obelisk_Ob002612_S000001_N000001	ORF - 182-7, 60 codons, 25%	-	182	7	60	25.0	1	0.0497	4.7	5.31	ORF + 82-723, 214 codons, 100%	57	yes	38	no
+580	cluster580.afa	8	obelisk_Ob002612_S000001_N000001	ORF + 389-599, 70 codons, 50%, 2 stops	+	389	599	70	50.0	2	0.0524	2.31	21.6		0	no	90	no
+580	cluster580.afa	8	obelisk_Ob002612_S000001_N000001	ORF + 837-1096, 94 codons, 50%, 3 stops	+	837	1096	94	50.0	3	0.0524	0.635	78.7		0	no	0	no
+581	cluster581.afa	8	obelisk_3300025746_Ga0255241_1018126	ORF - 238-460, 80 codons, 25%, 2 stops	-	238	460	80	25.0	2	0.0495	1.72	14.6	ORF + 854-607, 225 codons, 100%	65	yes	25	no
+581	cluster581.afa	8	obelisk_3300025746_Ga0255241_1018126	ORF + 330-558, 76 codons, 25%, 2 stops	+	330	558	76	25.0	2	0.0505	1.94	12.9	ORF - 238-460, 80 codons, 25%, 2 stops	43	no	35	no
+581	cluster581.afa	8	obelisk_3300025746_Ga0255241_1018126	ORF + 854-607, 225 codons, 100%	+	854	607	225	100.0	1	0.0505	0.000858	1.17e+05	ORF - 238-460, 80 codons, 25%, 2 stops	67	no	29	yes
+585	cluster585.afa	8	ribozy_SRR5212868;NODE_6968_length_870_cov_6.003764	ORF + 5-199, 65 codons, 25%	+	5	199	65	25.0	1	0.0476	4.19	5.96		0	no	67	no
+586	cluster586.afa	8	ribozy_SRR5253269;NODE_26808_length_652_cov_2.701209	ORF - 271-41, 76 codons, 38%	-	271	41	76	37.5	1	0.0494	2.13	17.6		0	no	84	no
+587	cluster587.afa	8	ribozy_SRR8438159;NODE_19333_length_1206_cov_3.072374	ORF + 608-459, 209 codons, 88%, 4 stops	+	608	459	209	87.5	4	0.0468	0.00443	1.98e+04		0	no	62	no

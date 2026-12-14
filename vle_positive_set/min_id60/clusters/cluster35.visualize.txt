@@ -1,0 +1,3 @@
+cluster35.png: 35 sequences, x axis is obelisk_hhrObelisk_003979_000001_000001, 175 nt (4.3% of the letters of the other sequences are in insertions, not shown), 7 sequences without annotations
+ribozyme	#ff00ff	27 annotations
+pairing: 6 columns with consensus, 0 paired, 0 in 0 blocks

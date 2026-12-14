@@ -1,0 +1,8 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster387.png: 9 sequences, x axis is ribozy_MK333205.1, 645 nt (0.6% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ORF + 470-340, 81 codons, 78%, 5 stops	#009900	9 ORFs in 7 sequences
+ORF - 645-61, 194 codons, 44%, 2 stops	#002bff	4 ORFs in 4 sequences
+other ORF	#a0a0a0	0 ORFs
+whole-circle ORFs dropped	.	7 ORFs covering > 95% of their sequence
+pairing: 84 columns with consensus, 0 paired, 0 in 0 blocks

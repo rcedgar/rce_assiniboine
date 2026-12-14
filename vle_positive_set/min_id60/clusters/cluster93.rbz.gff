@@ -1,0 +1,15 @@
+##gff-version 3
+# ribozyme CM hits of cluster93.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+obelisk_hhrObelisk_000024_000005_000004	cmsearch	ribozyme	247	317	31.7	+	.	ID=obelisk_hhrObelisk_000024_000005_000004_rbz1;Name=hhr_all_270322;evalue=1.7e-05
+obelisk_hhrObelisk_000130_000003_000004	cmsearch	ribozyme	225	294	34.3	+	.	ID=obelisk_hhrObelisk_000130_000003_000004_rbz2;Name=hhr_all_270322;evalue=2.4e-06
+obelisk_hhrObelisk_000147_000002_000004	cmsearch	ribozyme	225	295	33	+	.	ID=obelisk_hhrObelisk_000147_000002_000004_rbz3;Name=hhr_all_270322;evalue=6.2e-06
+obelisk_hhrObelisk_000188_000001_000008	cmsearch	ribozyme	191	260	30.1	+	.	ID=obelisk_hhrObelisk_000188_000001_000008_rbz4;Name=hhr_all_270322;evalue=5.6e-05
+obelisk_hhrObelisk_000269_000001_000017	cmsearch	ribozyme	236	305	33.9	+	.	ID=obelisk_hhrObelisk_000269_000001_000017_rbz5;Name=hhr_all_270322;evalue=3.2e-06
+obelisk_hhrObelisk_000302_000002_000003	cmsearch	ribozyme	227	294	40.8	+	.	ID=obelisk_hhrObelisk_000302_000002_000003_rbz6;Name=hhr_all_270322;evalue=1.7e-08
+obelisk_hhrObelisk_000326_000001_000004	cmsearch	ribozyme	262	332	35	+	.	ID=obelisk_hhrObelisk_000326_000001_000004_rbz7;Name=hhr_all_270322;evalue=1.4e-06
+obelisk_hhrObelisk_000523_000001_000005	cmsearch	ribozyme	232	302	36.3	+	.	ID=obelisk_hhrObelisk_000523_000001_000005_rbz8;Name=hhr_all_270322;evalue=5e-07
+obelisk_hhrObelisk_000594_000003_000001	cmsearch	ribozyme	227	294	32.9	+	.	ID=obelisk_hhrObelisk_000594_000003_000001_rbz9;Name=hhr_all_270322;evalue=6.8e-06
+obelisk_hhrObelisk_000863_000001_000004	cmsearch	ribozyme	252	322	33	+	.	ID=obelisk_hhrObelisk_000863_000001_000004_rbz10;Name=hhr_all_270322;evalue=6e-06
+obelisk_hhrObelisk_002050_000002_000001	cmsearch	ribozyme	186	255	37.6	+	.	ID=obelisk_hhrObelisk_002050_000002_000001_rbz11;Name=hhr_all_270322;evalue=1.9e-07
+obelisk_hhrObelisk_002973_000001_000001	cmsearch	ribozyme	228	297	38	+	.	ID=obelisk_hhrObelisk_002973_000001_000001_rbz12;Name=hhr_all_270322;evalue=1.4e-07

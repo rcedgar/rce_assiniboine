@@ -1,0 +1,13 @@
+cluster399.png: 9 sequences, x axis is obelisk_3300021860_Ga0213851_1823379, 1082 nt (0.6% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	13 annotations
+ORF - 227-644, 223 codons, 78%, 5 stops	#009900	7 ORFs in 7 sequences
+ORF + 350-574, 77 codons, 89%, 6 stops	#002bff	9 ORFs in 8 sequences
+ORF - 658-227, 132 codons, 33%, 2 stops	#ff2a00	3 ORFs in 3 sequences
+other ORF	#a0a0a0	0 ORFs
+whole-circle ORFs dropped	.	1 ORFs covering > 95% of their sequence
+pairing: 174 columns with consensus, 98 paired, 88 in 5 blocks
+block	122-149	841-869	6 pairs
+block	257-318	675-733	20 pairs
+block	492-496	501-505	5 pairs
+block	804-808	813-817	5 pairs
+block	1024-1032	1041-1049	8 pairs

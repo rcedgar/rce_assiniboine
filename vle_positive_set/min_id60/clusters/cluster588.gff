@@ -1,0 +1,23 @@
+##gff-version 3
+# ORFs of cluster588.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##gff-version 3
+# ribozyme CM hits of cluster588.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+ribozy_SRR10376185;NODE_252482_length_338_cov_10.958491	cmsearch	ribozyme	70	130	53.6	-	.	ID=ribozy_SRR10376185;NODE_252482_length_338_cov_10.958491_rbz1;Name=twister-P1;evalue=1.6e-10
+ribozy_SRR10376306;NODE_228696_length_338_cov_8.743396	cmsearch	ribozyme	69	130	49.6	-	.	ID=ribozy_SRR10376306;NODE_228696_length_338_cov_8.743396_rbz2;Name=twister-P1;evalue=2.2e-09
+ribozy_SRR10376306;NODE_228696_length_338_cov_8.743396	cmsearch	ribozyme	126	204	61.4	+	.	ID=ribozy_SRR10376306;NODE_228696_length_338_cov_8.743396_rbz3;Name=twister-P1;evalue=9.2e-13
+ribozy_SRR10849194;NODE_216033_length_338_cov_7.294340	cmsearch	ribozyme	69	130	45.6	-	.	ID=ribozy_SRR10849194;NODE_216033_length_338_cov_7.294340_rbz4;Name=twister-P1;evalue=3.2e-08
+ribozy_SRR10849194;NODE_216033_length_338_cov_7.294340	cmsearch	ribozyme	149	204	30.9	+	.	ID=ribozy_SRR10849194;NODE_216033_length_338_cov_7.294340_rbz5;Name=twister-P1;evalue=0.00054
+ribozy_SRR11364882;NODE_139685_length_314_cov_11.184906	cmsearch	ribozyme	70	130	53.6	-	.	ID=ribozy_SRR11364882;NODE_139685_length_314_cov_11.184906_rbz6;Name=twister-P1;evalue=1.6e-10
+ribozy_SRR11364890;NODE_151198_length_314_cov_50.656604	cmsearch	ribozyme	69	130	52	-	.	ID=ribozy_SRR11364890;NODE_151198_length_314_cov_50.656604_rbz7;Name=twister-P1;evalue=4.6e-10
+ribozy_SRR11364890;NODE_151198_length_314_cov_50.656604	cmsearch	ribozyme	126	204	56	+	.	ID=ribozy_SRR11364890;NODE_151198_length_314_cov_50.656604_rbz8;Name=twister-P1;evalue=3.3e-11
+ribozy_SRR5237253;NODE_28565_length_314_cov_9.177358	cmsearch	ribozyme	69	130	49.6	-	.	ID=ribozy_SRR5237253;NODE_28565_length_314_cov_9.177358_rbz9;Name=twister-P1;evalue=2.2e-09
+ribozy_SRR5237253;NODE_28565_length_314_cov_9.177358	cmsearch	ribozyme	126	204	58.9	+	.	ID=ribozy_SRR5237253;NODE_28565_length_314_cov_9.177358_rbz10;Name=twister-P1;evalue=4.8e-12
+ribozy_SRR8550082;NODE_78410_length_338_cov_9.177358	cmsearch	ribozyme	69	130	48.1	-	.	ID=ribozy_SRR8550082;NODE_78410_length_338_cov_9.177358_rbz11;Name=twister-P1;evalue=6.3e-09
+ribozy_SRR8550082;NODE_78410_length_338_cov_9.177358	cmsearch	ribozyme	149	204	30.8	+	.	ID=ribozy_SRR8550082;NODE_78410_length_338_cov_9.177358_rbz12;Name=twister-P1;evalue=0.00057
+ribozy_SRR8550569;NODE_50824_length_338_cov_26.083019	cmsearch	ribozyme	69	130	45.6	-	.	ID=ribozy_SRR8550569;NODE_50824_length_338_cov_26.083019_rbz13;Name=twister-P1;evalue=3.2e-08
+ribozy_SRR8550569;NODE_50824_length_338_cov_26.083019	cmsearch	ribozyme	149	204	30.9	+	.	ID=ribozy_SRR8550569;NODE_50824_length_338_cov_26.083019_rbz14;Name=twister-P1;evalue=0.00054
+ribozy_SRR9705669;NODE_90402_length_338_cov_4.415094	cmsearch	ribozyme	69	130	49.6	-	.	ID=ribozy_SRR9705669;NODE_90402_length_338_cov_4.415094_rbz15;Name=twister-P1;evalue=2.2e-09
+ribozy_SRR9705669;NODE_90402_length_338_cov_4.415094	cmsearch	ribozyme	126	204	60.9	+	.	ID=ribozy_SRR9705669;NODE_90402_length_338_cov_4.415094_rbz16;Name=twister-P1;evalue=1.3e-12

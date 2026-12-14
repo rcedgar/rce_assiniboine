@@ -1,0 +1,13 @@
+##gff-version 3
+# ribozyme CM hits of cluster589.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+ribozy_ERR1352940;NODE_90578_length_412_cov_1.234160_1	cmsearch	ribozyme	95	145	32.6	+	.	ID=ribozy_ERR1352940;NODE_90578_length_412_cov_1.234160_1_rbz1;Name=hhr_all_270322;evalue=8.2e-06
+ribozy_ERR1352940;NODE_90578_length_412_cov_1.234160_1	cmsearch	ribozyme	212	262	32.5	-	.	ID=ribozy_ERR1352940;NODE_90578_length_412_cov_1.234160_1_rbz2;Name=hhr_all_270322;evalue=8.7e-06
+ribozy_SRR5868316;NODE_71836_length_412_cov_11.121212	cmsearch	ribozyme	95	145	32.6	+	.	ID=ribozy_SRR5868316;NODE_71836_length_412_cov_11.121212_rbz3;Name=hhr_all_270322;evalue=8.2e-06
+ribozy_SRR5868316;NODE_71836_length_412_cov_11.121212	cmsearch	ribozyme	212	262	32.5	-	.	ID=ribozy_SRR5868316;NODE_71836_length_412_cov_11.121212_rbz4;Name=hhr_all_270322;evalue=8.7e-06
+ribozy_SRR7687319;NODE_112967_length_469_cov_1.472222	cmsearch	ribozyme	95	145	34.8	+	.	ID=ribozy_SRR7687319;NODE_112967_length_469_cov_1.472222_rbz5;Name=hhr_all_270322;evalue=1.6e-06
+ribozy_SRR7687319;NODE_112967_length_469_cov_1.472222	cmsearch	ribozyme	245	295	30.8	-	.	ID=ribozy_SRR7687319;NODE_112967_length_469_cov_1.472222_rbz6;Name=hhr_all_270322;evalue=3.2e-05
+ribozy_SRR7976326;NODE_80308_length_436_cov_4.231405_1	cmsearch	ribozyme	95	145	32.6	+	.	ID=ribozy_SRR7976326;NODE_80308_length_436_cov_4.231405_1_rbz7;Name=hhr_all_270322;evalue=8.2e-06
+ribozy_SRR7976326;NODE_80308_length_436_cov_4.231405_1	cmsearch	ribozyme	212	262	32.5	-	.	ID=ribozy_SRR7976326;NODE_80308_length_436_cov_4.231405_1_rbz8;Name=hhr_all_270322;evalue=8.7e-06
+ribozy_SRR8857868;NODE_149686_length_427_cov_38.257062	cmsearch	ribozyme	95	145	37.7	+	.	ID=ribozy_SRR8857868;NODE_149686_length_427_cov_38.257062_rbz9;Name=hhr_all_270322;evalue=1.7e-07
+ribozy_SRR8857871;NODE_217654_length_427_cov_1.508475	cmsearch	ribozyme	101	151	34.8	+	.	ID=ribozy_SRR8857871;NODE_217654_length_427_cov_1.508475_rbz10;Name=hhr_all_270322;evalue=1.6e-06

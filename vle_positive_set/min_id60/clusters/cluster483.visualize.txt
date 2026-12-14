@@ -1,0 +1,16 @@
+cluster483.png: 8 sequences, x axis is obelisk_Ob001841_S000003_N000001, 1042 nt (1.1% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	15 annotations
+ORF + 12-194, 61 codons, 50%	#009900	4 ORFs in 4 sequences
+ORF + 190-966, 259 codons, 100%, 4 stops	#002bff	8 ORFs in 8 sequences
+ORF - 425-240, 61 codons, 25%	#ff2a00	2 ORFs in 2 sequences
+other ORF	#a0a0a0	0 ORFs
+pairing: 361 columns with consensus, 226 paired, 196 in 9 blocks
+block	209-258	965-1015	23 pairs
+block	341-347	352-359	7 pairs
+block	458-462	466-470	5 pairs
+block	496-546	675-722	24 pairs
+block	548-568	646-666	13 pairs
+block	572-576	581-585	5 pairs
+block	587-598	611-622	9 pairs
+block	746-753	758-766	5 pairs
+block	862-869	874-882	7 pairs

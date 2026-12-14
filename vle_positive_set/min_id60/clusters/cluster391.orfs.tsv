@@ -1,0 +1,7 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster391.afa	9	mito_MZ679837.1	ORF + 472-2898, 809 codons, 100%, 3 stops	+	472	2898	809	100.0	3	0.0477	6.63e-16	1.51e+17	ORF - 950-464, 149 codons, 44%, 4 stops	20	no	35	yes
+cluster391.afa	9	mito_MZ679837.1	ORF - 950-464, 149 codons, 44%, 4 stops	-	950	464	149	44.4	4	0.0422	0.162	274	ORF + 472-2898, 809 codons, 100%, 3 stops	98	yes	38	no
+cluster391.afa	9	mito_MZ679837.1	ORF - 1424-1170, 85 codons, 33%, 2 stops	-	1424	1170	85	33.3	2	0.0422	2.56	13	ORF + 472-2898, 809 codons, 100%, 3 stops	100	yes	31	no
+cluster391.afa	9	mito_MZ679837.1	ORF - 1809-1576, 77 codons, 33%, 2 stops	-	1809	1576	77	33.3	2	0.0422	3.62	9.22	ORF + 472-2898, 809 codons, 100%, 3 stops	100	yes	38	no
+cluster391.afa	9	mito_MZ679837.1	ORF - 2750-2415, 105 codons, 89%, 6 stops	-	2750	2415	105	88.9	6	0.0422	1.08	82.2	ORF + 472-2898, 809 codons, 100%, 3 stops	100	yes	28	no
+cluster391.afa	9	mito_MZ679837.1	ORF - 2916-2701, 72 codons, 33%	-	2916	2701	72	33.3	1	0.0422	4.48	7.43	ORF + 472-2898, 809 codons, 100%, 3 stops	92	yes	34	no

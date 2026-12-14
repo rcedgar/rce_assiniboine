@@ -1,0 +1,6 @@
+cluster168.png: 18 sequences, x axis is ribozy_SRR8840780;NODE_178970_length_529_cov_20.747807, 456 nt (2.3% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	54 annotations
+pairing: 99 columns with consensus, 58 paired, 50 in 3 blocks
+block	122-128	133-139	7 pairs
+block	278-286	291-299	9 pairs
+block	396-405	420-429	9 pairs

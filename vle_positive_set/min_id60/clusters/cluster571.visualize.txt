@@ -1,0 +1,12 @@
+cluster571.png: 9 sequences, x axis is obelisk_Ob000864_S000003_N000001, 1032 nt (0.3% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	16 annotations
+ORF + 663-232, 161 codons, 33%, 2 stops	#009900	4 ORFs in 3 sequences
+ORF - 867-266, 90 codons, 56%, 5 stops	#002bff	7 ORFs in 5 sequences
+other ORF	#a0a0a0	0 ORFs
+pairing: 270 columns with consensus, 150 paired, 140 in 6 blocks
+block	205-221	999-1018	6 pairs
+block	242-339	882-979	27 pairs
+block	366-376	846-857	10 pairs
+block	378-388	393-403	9 pairs
+block	601-609	614-622	9 pairs
+block	820-829	833-842	9 pairs

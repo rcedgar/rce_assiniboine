@@ -1,0 +1,12 @@
+cluster239.png: 15 sequences, x axis is ribozy_SRR6684602;NODE_12997_length_1094_cov_185.221352, 1021 nt (1.9% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	23 annotations
+ORF + 107-762, 219 codons, 67%, 6 stops	#009900	11 ORFs in 10 sequences
+ORF - 642-376, 105 codons, 27%, 2 stops	#002bff	4 ORFs in 4 sequences
+ORF + 769-1020, 84 codons, 60%, 3 stops	#ff2a00	9 ORFs in 9 sequences
+other ORF	#a0a0a0	0 ORFs
+whole-circle ORFs dropped	.	1 ORFs covering > 95% of their sequence
+pairing: 202 columns with consensus, 122 paired, 116 in 4 blocks
+block	21-90	691-758	32 pairs
+block	154-164	615-625	9 pairs
+block	368-387	398-416	9 pairs
+block	444-451	456-463	8 pairs

@@ -1,0 +1,4 @@
+##gff-version 3
+# ribozyme CM hits of cluster71.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+obelisk_hhrObelisk_000210_000002_000001	cmsearch	ribozyme	337	388	40.5	-	.	ID=obelisk_hhrObelisk_000210_000002_000001_rbz1;Name=hhr_all_270322;evalue=2e-08

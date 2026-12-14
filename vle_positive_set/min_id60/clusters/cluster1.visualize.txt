@@ -1,0 +1,20 @@
+cluster1.png: 191 sequences, x axis is ribozy_MN984457.1, 1683 nt (1.7% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	378 annotations
+ORF + 894-1494, 209 codons, 30%, 3 stops	#009900	58 ORFs in 58 sequences
+ORF + 998-1210, 73 codons, 46%, 4 stops	#002bff	92 ORFs in 88 sequences
+ORF + 1090-1296, 69 codons, 60%	#ff2a00	115 ORFs in 115 sequences
+ORF + 1441-1644, 68 codons, 40%, 3 stops	#d4ff00	76 ORFs in 76 sequences
+ORF - 1601-1017, 213 codons, 92%, 2 stops	#00ffd4	175 ORFs in 175 sequences
+other ORF	#a0a0a0	908 ORFs
+pairing: 739 columns with consensus, 542 paired, 542 in 11 blocks
+block	2-140	1455-1600	24 pairs
+block	147-164	1433-1452	9 pairs
+block	196-275	1325-1402	30 pairs
+block	303-379	1222-1299	28 pairs
+block	384-402	1198-1219	14 pairs
+block	437-477	1117-1161	23 pairs
+block	482-488	1109-1115	7 pairs
+block	493-730	860-1107	75 pairs
+block	735-763	828-859	23 pairs
+block	768-792	800-824	18 pairs
+block	1602-1640	1646-1682	20 pairs

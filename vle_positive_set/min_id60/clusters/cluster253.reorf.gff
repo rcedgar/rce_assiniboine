@@ -1,0 +1,58 @@
+##gff-version 3
+# ORFs of cluster253.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region mito_ON164114.1 1 1353
+##sequence-region mito_ON164115.1 1 1162
+##sequence-region mito_ON164121.1 1 1434
+##sequence-region mito_ON164175.1 1 1323
+##sequence-region mito_ON164185.1 1 1236
+##sequence-region mito_ON164255.1 1 1484
+##sequence-region mito_ON164336.1 1 1289
+##sequence-region mito_ON164364.1 1 1262
+##sequence-region mito_ON164377.1 1 1129
+##sequence-region mito_ON164439.1 1 1354
+##sequence-region mito_PP172557.1 1 1635
+##sequence-region mito_PP173522.1 1 1407
+mito_ON164114.1	reorf	CDS	406	693	.	+	0	ID=mito_ON164114.1_orf1;Name=orf1;orf_length=96;frame=+1;genetic_code=1
+mito_ON164114.1	reorf	CDS	210	1353	.	+	0	ID=mito_ON164114.1_orf2;Name=orf2;orf_length=451;frame=+3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+mito_ON164114.1	reorf	CDS	1	209	.	+	0	ID=mito_ON164114.1_orf2;Name=orf2;orf_length=451;frame=+3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+mito_ON164175.1	reorf	CDS	169	1323	.	+	0	ID=mito_ON164175.1_orf1;Name=orf1;orf_length=441;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+mito_ON164175.1	reorf	CDS	1	168	.	+	0	ID=mito_ON164175.1_orf1;Name=orf1;orf_length=441;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+mito_ON164175.1	reorf	CDS	1037	1255	.	+	0	ID=mito_ON164175.1_orf2;Name=orf2;orf_length=73;frame=+2;genetic_code=1
+mito_ON164175.1	reorf	CDS	406	639	.	-	0	ID=mito_ON164175.1_orf3;Name=orf3;orf_length=78;frame=-1;genetic_code=1
+mito_ON164175.1	reorf	CDS	94	366	.	-	0	ID=mito_ON164175.1_orf4;Name=orf4;orf_length=91;frame=-1;genetic_code=1
+mito_ON164175.1	reorf	CDS	1173	1323	.	-	0	ID=mito_ON164175.1_orf5;Name=orf5;orf_length=67;frame=-2;genetic_code=1;Note=spans circular origin
+mito_ON164175.1	reorf	CDS	1	50	.	-	0	ID=mito_ON164175.1_orf5;Name=orf5;orf_length=67;frame=-2;genetic_code=1;Note=spans circular origin
+mito_PP172557.1	reorf	CDS	111	1635	.	+	0	ID=mito_PP172557.1_orf1;Name=orf1;orf_length=545;frame=+3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+mito_PP172557.1	reorf	CDS	1	110	.	+	0	ID=mito_PP172557.1_orf1;Name=orf1;orf_length=545;frame=+3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+mito_ON164115.1	reorf	CDS	271	1162	.	+	0	ID=mito_ON164115.1_orf1;Name=orf1;orf_length=303;frame=+1;genetic_code=1;Note=spans circular origin
+mito_ON164115.1	reorf	CDS	1	17	.	+	0	ID=mito_ON164115.1_orf1;Name=orf1;orf_length=303;frame=+1;genetic_code=1;Note=spans circular origin
+mito_ON164115.1	reorf	CDS	126	320	.	-	0	ID=mito_ON164115.1_orf2;Name=orf2;orf_length=65;frame=-1;genetic_code=1
+mito_ON164336.1	reorf	CDS	584	1289	.	+	0	ID=mito_ON164336.1_orf1;Name=orf1;orf_length=398;frame=+1;genetic_code=1;Note=spans circular origin
+mito_ON164336.1	reorf	CDS	1	488	.	+	0	ID=mito_ON164336.1_orf1;Name=orf1;orf_length=398;frame=+1;genetic_code=1;Note=spans circular origin
+mito_ON164336.1	reorf	CDS	332	604	.	-	0	ID=mito_ON164336.1_orf2;Name=orf2;orf_length=91;frame=-1;genetic_code=1
+mito_ON164377.1	reorf	CDS	28	1129	.	+	0	ID=mito_ON164377.1_orf1;Name=orf1;orf_length=370;frame=+1;genetic_code=1;Note=spans circular origin
+mito_ON164377.1	reorf	CDS	1	8	.	+	0	ID=mito_ON164377.1_orf1;Name=orf1;orf_length=370;frame=+1;genetic_code=1;Note=spans circular origin
+mito_ON164377.1	reorf	CDS	338	520	.	+	0	ID=mito_ON164377.1_orf2;Name=orf2;orf_length=61;frame=+1;genetic_code=1
+mito_ON164439.1	reorf	CDS	259	1354	.	+	0	ID=mito_ON164439.1_orf1;Name=orf1;orf_length=375;frame=+1;genetic_code=1;Note=spans circular origin
+mito_ON164439.1	reorf	CDS	1	29	.	+	0	ID=mito_ON164439.1_orf1;Name=orf1;orf_length=375;frame=+1;genetic_code=1;Note=spans circular origin
+mito_PP173522.1	reorf	CDS	702	1407	.	+	0	ID=mito_PP173522.1_orf1;Name=orf1;orf_length=397;frame=+3;genetic_code=1;Note=spans circular origin
+mito_PP173522.1	reorf	CDS	1	485	.	+	0	ID=mito_PP173522.1_orf1;Name=orf1;orf_length=397;frame=+3;genetic_code=1;Note=spans circular origin
+mito_PP173522.1	reorf	CDS	1256	1407	.	-	0	ID=mito_PP173522.1_orf2;Name=orf2;orf_length=71;frame=-3;genetic_code=1;Note=spans circular origin
+mito_PP173522.1	reorf	CDS	1	61	.	-	0	ID=mito_PP173522.1_orf2;Name=orf2;orf_length=71;frame=-3;genetic_code=1;Note=spans circular origin
+mito_ON164364.1	reorf	CDS	172	1262	.	+	0	ID=mito_ON164364.1_orf1;Name=orf1;orf_length=370;frame=+1;genetic_code=1;Note=spans circular origin
+mito_ON164364.1	reorf	CDS	1	19	.	+	0	ID=mito_ON164364.1_orf1;Name=orf1;orf_length=370;frame=+1;genetic_code=1;Note=spans circular origin
+mito_ON164364.1	reorf	CDS	482	670	.	+	0	ID=mito_ON164364.1_orf2;Name=orf2;orf_length=63;frame=+1;genetic_code=1
+mito_ON164364.1	reorf	CDS	1250	1262	.	-	0	ID=mito_ON164364.1_orf3;Name=orf3;orf_length=62;frame=-1;genetic_code=1;Note=spans circular origin
+mito_ON164364.1	reorf	CDS	1	173	.	-	0	ID=mito_ON164364.1_orf3;Name=orf3;orf_length=62;frame=-1;genetic_code=1;Note=spans circular origin
+mito_ON164121.1	reorf	CDS	111	1434	.	+	0	ID=mito_ON164121.1_orf1;Name=orf1;orf_length=478;frame=+3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+mito_ON164121.1	reorf	CDS	1	110	.	+	0	ID=mito_ON164121.1_orf1;Name=orf1;orf_length=478;frame=+3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+mito_ON164121.1	reorf	CDS	372	749	.	-	0	ID=mito_ON164121.1_orf2;Name=orf2;orf_length=126;frame=-2;genetic_code=1
+mito_ON164121.1	reorf	CDS	1283	1434	.	-	0	ID=mito_ON164121.1_orf3;Name=orf3;orf_length=71;frame=-3;genetic_code=1;Note=spans circular origin
+mito_ON164121.1	reorf	CDS	1	61	.	-	0	ID=mito_ON164121.1_orf3;Name=orf3;orf_length=71;frame=-3;genetic_code=1;Note=spans circular origin
+mito_ON164185.1	reorf	CDS	111	1236	.	+	0	ID=mito_ON164185.1_orf1;Name=orf1;orf_length=412;frame=+3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+mito_ON164185.1	reorf	CDS	1	110	.	+	0	ID=mito_ON164185.1_orf1;Name=orf1;orf_length=412;frame=+3;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+mito_ON164185.1	reorf	CDS	484	702	.	-	0	ID=mito_ON164185.1_orf2;Name=orf2;orf_length=73;frame=-1;genetic_code=1
+mito_ON164185.1	reorf	CDS	642	869	.	-	0	ID=mito_ON164185.1_orf3;Name=orf3;orf_length=76;frame=-2;genetic_code=1
+mito_ON164255.1	reorf	CDS	134	230	.	+	0	ID=mito_ON164255.1_orf1;Name=orf1;orf_length=527;frame=+1;genetic_code=1

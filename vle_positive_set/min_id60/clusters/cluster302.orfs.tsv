@@ -1,0 +1,3 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster302.afa	11	ribozy_SRR5252952;NODE_25041_length_681_cov_6.799342	ORF - 67-463, 76 codons, 91%, 3 stops	-	67	463	76	90.9	3	0.0417	3.91	23.2	ORF + 258-212, 129 codons, 45%, 4 stops	100	no	52	no
+cluster302.afa	11	ribozy_SRR5252952;NODE_25041_length_681_cov_6.799342	ORF + 258-212, 129 codons, 45%, 4 stops	+	258	212	129	45.5	4	0.0426	0.363	125	ORF - 67-463, 76 codons, 91%, 3 stops	38	no	53	no

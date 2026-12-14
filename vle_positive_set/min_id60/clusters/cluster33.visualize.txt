@@ -1,0 +1,13 @@
+cluster33.png: 38 sequences, x axis is obelisk_Ob000918_S000001_N000031, 997 nt (1.8% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	96 annotations
+ORF + 291-713, 196 codons, 79%, 9 stops	#009900	34 ORFs in 30 sequences
+ORF + 724-947, 75 codons, 76%, 10 stops	#002bff	29 ORFs in 29 sequences
+other ORF	#a0a0a0	47 ORFs
+pairing: 220 columns with consensus, 152 paired, 148 in 7 blocks
+block	1-83	601-685	7 pairs
+block	102-112	576-587	8 pairs
+block	114-124	129-139	6 pairs
+block	141-173	514-547	12 pairs
+block	272-342	347-414	13 pairs
+block	550-559	563-572	9 pairs
+block	686-842	847-997	19 pairs

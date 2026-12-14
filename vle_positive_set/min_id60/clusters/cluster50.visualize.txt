@@ -1,0 +1,8 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster50.png: 34 sequences, x axis is pospi_PV714165.1, 374 nt (7.7% of the letters of the other sequences are in insertions, not shown), 21 sequences without annotations
+whole-circle ORFs dropped	.	5 ORFs covering > 95% of their sequence
+pairing: 123 columns with consensus, 76 paired, 74 in 3 blocks
+block	3-13	363-371	8 pairs
+block	88-95	282-288	7 pairs
+block	149-187	192-230	22 pairs

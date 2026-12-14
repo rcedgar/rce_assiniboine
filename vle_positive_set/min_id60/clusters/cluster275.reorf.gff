@@ -1,0 +1,19 @@
+##gff-version 3
+# ORFs of cluster275.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region uncsat_JN819493.1 1 677
+##sequence-region uncsat_JN819510.1 1 683
+##sequence-region uncsat_KJ859148.1 1 691
+##sequence-region uncsat_KJ859193.1 1 694
+##sequence-region uncsat_KJ859205.1 1 676
+uncsat_JN819493.1	reorf	CDS	419	670	.	+	0	ID=uncsat_JN819493.1_orf1;Name=orf1;orf_length=84;frame=+1;genetic_code=1
+uncsat_KJ859205.1	reorf	CDS	302	514	.	+	0	ID=uncsat_KJ859205.1_orf1;Name=orf1;orf_length=71;frame=+1;genetic_code=1
+uncsat_KJ859205.1	reorf	CDS	646	676	.	-	0	ID=uncsat_KJ859205.1_orf2;Name=orf2;orf_length=65;frame=-1;genetic_code=1;Note=spans circular origin
+uncsat_KJ859205.1	reorf	CDS	1	164	.	-	0	ID=uncsat_KJ859205.1_orf2;Name=orf2;orf_length=65;frame=-1;genetic_code=1;Note=spans circular origin
+uncsat_KJ859148.1	reorf	CDS	6	209	.	+	0	ID=uncsat_KJ859148.1_orf1;Name=orf1;orf_length=68;frame=+1;genetic_code=1
+uncsat_KJ859148.1	reorf	CDS	428	622	.	+	0	ID=uncsat_KJ859148.1_orf2;Name=orf2;orf_length=65;frame=+1;genetic_code=1
+uncsat_JN819510.1	reorf	CDS	661	683	.	+	0	ID=uncsat_JN819510.1_orf1;Name=orf1;orf_length=62;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_JN819510.1	reorf	CDS	1	163	.	+	0	ID=uncsat_JN819510.1_orf1;Name=orf1;orf_length=62;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_KJ859193.1	reorf	CDS	664	694	.	-	0	ID=uncsat_KJ859193.1_orf1;Name=orf1;orf_length=65;frame=-1;genetic_code=1;Note=spans circular origin
+uncsat_KJ859193.1	reorf	CDS	1	164	.	-	0	ID=uncsat_KJ859193.1_orf1;Name=orf1;orf_length=65;frame=-1;genetic_code=1;Note=spans circular origin

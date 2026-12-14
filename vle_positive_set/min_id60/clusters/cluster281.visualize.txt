@@ -1,0 +1,6 @@
+cluster281.png: 12 sequences, x axis is ribozy_SRR6204323;NODE_147411_length_487_cov_1.835749, 414 nt (6.1% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	24 annotations
+whole-circle ORFs dropped	.	24 ORFs covering > 95% of their sequence
+pairing: 105 columns with consensus, 64 paired, 58 in 2 blocks
+block	9-100	123-214	20 pairs
+block	223-233	403-414	9 pairs

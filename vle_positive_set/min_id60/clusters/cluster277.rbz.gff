@@ -1,0 +1,28 @@
+##gff-version 3
+# ribozyme CM hits of cluster277.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+obelisk_Ga0527522_01140	cmsearch	ribozyme	542	614	35.6	+	.	ID=obelisk_Ga0527522_01140_rbz1;Name=hhr_all_270322;evalue=8.5e-07
+obelisk_Ga0527522_01140	cmsearch	ribozyme	915	966	42.5	-	.	ID=obelisk_Ga0527522_01140_rbz2;Name=hhr_all_270322;evalue=4.3e-09
+obelisk_Ga0527601_008454	cmsearch	ribozyme	542	614	43.3	+	.	ID=obelisk_Ga0527601_008454_rbz3;Name=hhr_all_270322;evalue=2.4e-09
+obelisk_Ga0527601_008454	cmsearch	ribozyme	909	960	39.5	-	.	ID=obelisk_Ga0527601_008454_rbz4;Name=hhr_all_270322;evalue=4.4e-08
+obelisk_hhrObelisk_000019_000001_000001	cmsearch	ribozyme	542	614	39.7	+	.	ID=obelisk_hhrObelisk_000019_000001_000001_rbz5;Name=hhr_all_270322;evalue=3.7e-08
+obelisk_hhrObelisk_000019_000001_000001	cmsearch	ribozyme	911	963	40.4	-	.	ID=obelisk_hhrObelisk_000019_000001_000001_rbz6;Name=hhr_all_270322;evalue=2.3e-08
+obelisk_hhrObelisk_000019_000001_000002	cmsearch	ribozyme	616	668	40.4	-	.	ID=obelisk_hhrObelisk_000019_000001_000002_rbz7;Name=hhr_all_270322;evalue=2.3e-08
+obelisk_hhrObelisk_000019_000002_000003	cmsearch	ribozyme	362	434	38.3	+	.	ID=obelisk_hhrObelisk_000019_000002_000003_rbz8;Name=hhr_all_270322;evalue=1.1e-07
+obelisk_hhrObelisk_000019_000002_000003	cmsearch	ribozyme	732	784	40.1	-	.	ID=obelisk_hhrObelisk_000019_000002_000003_rbz9;Name=hhr_all_270322;evalue=2.7e-08
+obelisk_hhrObelisk_000019_000003_000001	cmsearch	ribozyme	516	588	37.7	+	.	ID=obelisk_hhrObelisk_000019_000003_000001_rbz10;Name=hhr_all_270322;evalue=1.8e-07
+obelisk_hhrObelisk_000019_000003_000001	cmsearch	ribozyme	885	937	40.2	-	.	ID=obelisk_hhrObelisk_000019_000003_000001_rbz11;Name=hhr_all_270322;evalue=2.5e-08
+obelisk_hhrObelisk_000087_000001_000001	cmsearch	ribozyme	542	614	42.9	+	.	ID=obelisk_hhrObelisk_000087_000001_000001_rbz12;Name=hhr_all_270322;evalue=3.2e-09
+obelisk_hhrObelisk_000087_000001_000001	cmsearch	ribozyme	913	963	38.1	-	.	ID=obelisk_hhrObelisk_000087_000001_000001_rbz13;Name=hhr_all_270322;evalue=1.3e-07
+obelisk_hhrObelisk_000087_000002_000006	cmsearch	ribozyme	545	618	33.9	+	.	ID=obelisk_hhrObelisk_000087_000002_000006_rbz14;Name=hhr_all_270322;evalue=3.2e-06
+obelisk_hhrObelisk_000087_000002_000006	cmsearch	ribozyme	913	964	36.9	-	.	ID=obelisk_hhrObelisk_000087_000002_000006_rbz15;Name=hhr_all_270322;evalue=3.2e-07
+obelisk_hhrObelisk_000089_000001_000001	cmsearch	ribozyme	542	614	30.3	+	.	ID=obelisk_hhrObelisk_000089_000001_000001_rbz16;Name=hhr_all_270322;evalue=5e-05
+obelisk_hhrObelisk_000089_000001_000001	cmsearch	ribozyme	914	967	42.9	-	.	ID=obelisk_hhrObelisk_000089_000001_000001_rbz17;Name=hhr_all_270322;evalue=3.3e-09
+obelisk_hhrObelisk_000089_000002_000001	cmsearch	ribozyme	542	614	36.9	+	.	ID=obelisk_hhrObelisk_000089_000002_000001_rbz18;Name=hhr_all_270322;evalue=3.2e-07
+obelisk_hhrObelisk_000089_000002_000001	cmsearch	ribozyme	909	959	44.1	-	.	ID=obelisk_hhrObelisk_000089_000002_000001_rbz19;Name=hhr_all_270322;evalue=1.4e-09
+obelisk_hhrObelisk_000176_000003_000001	cmsearch	ribozyme	542	614	36.3	+	.	ID=obelisk_hhrObelisk_000176_000003_000001_rbz20;Name=hhr_all_270322;evalue=5e-07
+obelisk_hhrObelisk_000176_000003_000001	cmsearch	ribozyme	911	961	42.1	-	.	ID=obelisk_hhrObelisk_000176_000003_000001_rbz21;Name=hhr_all_270322;evalue=5.9e-09
+ribozy_SRR12676979;NODE_6048_length_1105_cov_6.400596	cmsearch	ribozyme	542	614	36.9	+	.	ID=ribozy_SRR12676979;NODE_6048_length_1105_cov_6.400596_rbz22;Name=hhr_all_270322;evalue=3.2e-07
+ribozy_SRR12676979;NODE_6048_length_1105_cov_6.400596	cmsearch	ribozyme	909	959	42	-	.	ID=ribozy_SRR12676979;NODE_6048_length_1105_cov_6.400596_rbz23;Name=hhr_all_270322;evalue=6.6e-09
+ribozy_SRR8512518;NODE_7676_length_1060_cov_12.900099	cmsearch	ribozyme	542	614	34.3	+	.	ID=ribozy_SRR8512518;NODE_7676_length_1060_cov_12.900099_rbz24;Name=hhr_all_270322;evalue=2.4e-06
+ribozy_SRR8512518;NODE_7676_length_1060_cov_12.900099	cmsearch	ribozyme	911	963	38.3	-	.	ID=ribozy_SRR8512518;NODE_7676_length_1060_cov_12.900099_rbz25;Name=hhr_all_270322;evalue=1.1e-07

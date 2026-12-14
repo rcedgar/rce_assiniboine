@@ -1,0 +1,7 @@
+cluster528.png: 8 sequences, x axis is obelisk_hhrObelisk_000298_000001_000005, 667 nt (4.9% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	3 annotations
+ORF + 57-205, 46 codons, 25%, 2 stops	#009900	2 ORFs in 2 sequences
+ORF - 469-269, 131 codons, 62%, 5 stops	#002bff	5 ORFs in 5 sequences
+other ORF	#a0a0a0	0 ORFs
+whole-circle ORFs dropped	.	3 ORFs covering > 95% of their sequence
+pairing: 49 columns with consensus, 0 paired, 0 in 0 blocks

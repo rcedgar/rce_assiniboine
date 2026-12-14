@@ -1,0 +1,11 @@
+##gff-version 3
+# ribozyme CM hits of cluster560.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+obelisk_hhrObelisk_000012_000003_000014	cmsearch	ribozyme	80	135	28.1	-	.	ID=obelisk_hhrObelisk_000012_000003_000014_rbz1;Name=hhr_all_270322;evalue=0.00026
+obelisk_hhrObelisk_000043_000002_000007	cmsearch	ribozyme	80	130	37.8	-	.	ID=obelisk_hhrObelisk_000043_000002_000007_rbz2;Name=hhr_all_270322;evalue=1.6e-07
+obelisk_hhrObelisk_000156_000005_000001	cmsearch	ribozyme	91	140	39.2	-	.	ID=obelisk_hhrObelisk_000156_000005_000001_rbz3;Name=hhr_all_270322;evalue=5.5e-08
+obelisk_hhrObelisk_000189_000003_000003	cmsearch	ribozyme	77	126	34.7	-	.	ID=obelisk_hhrObelisk_000189_000003_000003_rbz4;Name=hhr_all_270322;evalue=1.7e-06
+obelisk_hhrObelisk_000192_000001_000002	cmsearch	ribozyme	71	122	34.3	-	.	ID=obelisk_hhrObelisk_000192_000001_000002_rbz5;Name=hhr_all_270322;evalue=2.3e-06
+obelisk_hhrObelisk_000703_000001_000003	cmsearch	ribozyme	76	125	37.6	-	.	ID=obelisk_hhrObelisk_000703_000001_000003_rbz6;Name=hhr_all_270322;evalue=1.8e-07
+obelisk_hhrObelisk_001156_000001_000003	cmsearch	ribozyme	89	141	35	-	.	ID=obelisk_hhrObelisk_001156_000001_000003_rbz7;Name=hhr_all_270322;evalue=1.3e-06
+obelisk_hhrObelisk_001177_000002_000001	cmsearch	ribozyme	80	130	34.8	-	.	ID=obelisk_hhrObelisk_001177_000002_000001_rbz8;Name=hhr_all_270322;evalue=1.6e-06

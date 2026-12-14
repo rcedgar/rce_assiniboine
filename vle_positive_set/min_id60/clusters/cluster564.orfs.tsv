@@ -1,0 +1,5 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster564.afa	9	obelisk_3300034652_Ga0316598_035074	ORF + 51-689, 213 codons, 89%, 3 stops	+	51	689	213	88.9	3	0.0637	8.12e-05	1.09e+06	ORF - 268-83, 62 codons, 33%	29	no	77	no
+cluster564.afa	9	obelisk_3300034652_Ga0316598_035074	ORF - 268-83, 62 codons, 33%	-	268	83	62	33.3	1	0.0633	1.74	19.2	ORF + 51-689, 213 codons, 89%, 3 stops	100	yes	90	no
+cluster564.afa	9	obelisk_3300034652_Ga0316598_035074	ORF + 415-639, 75 codons, 33%	+	415	639	75	33.3	1	0.0637	0.717	46.5		0	no	75	no
+cluster564.afa	9	obelisk_3300034652_Ga0316598_035074	ORF + 786-1088, 100 codons, 44%, 3 stops	+	786	1088	100	44.4	3	0.0637	0.138	321		0	no	0	no

@@ -1,0 +1,2 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster21.afa	54	obelisk_3300002406_JGI24499J29688_1002097	ORF + 565-434, 223 codons, 85%, 9 stops	+	565	434	223	85.2	9	0.0547	0.000357	2.38e+05		0	no	59	no

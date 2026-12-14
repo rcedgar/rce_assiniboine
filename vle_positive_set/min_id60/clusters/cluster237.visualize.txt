@@ -1,0 +1,5 @@
+cluster237.png: 13 sequences, x axis is obelisk_hhrObelisk_001637_000001_000002, 258 nt (2.4% of the letters of the other sequences are in insertions, not shown), 4 sequences without annotations
+ribozyme	#ff00ff	1 annotations
+whole-circle ORFs dropped	.	7 ORFs covering > 95% of their sequence
+pairing: 32 columns with consensus, 22 paired, 22 in 1 blocks
+block	137-148	153-163	11 pairs

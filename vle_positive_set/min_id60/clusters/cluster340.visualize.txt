@@ -1,0 +1,8 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster340.png: 10 sequences, x axis is obelisk_Ob002184_S000002_N000001, 1233 nt (1.9% of the letters of the other sequences are in insertions, not shown), 1 sequences without annotations
+ORF + 413-1045, 211 codons, 90%, 5 stops	#009900	9 ORFs in 9 sequences
+other ORF	#a0a0a0	0 ORFs
+pairing: 262 columns with consensus, 190 paired, 190 in 2 blocks
+block	362-381	392-415	16 pairs
+block	470-705	715-948	79 pairs

@@ -1,0 +1,30 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster501.png: 8 sequences, x axis is mito_MN036235.1, 2633 nt (0.3% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ORF + 122-2337, 700 codons, 62%, 4 stops	#009900	5 ORFs in 5 sequences
+ORF - 300-68, 98 codons, 38%, 2 stops	#002bff	3 ORFs in 3 sequences
+ORF - 1171-935, 79 codons, 25%, 2 stops	#ff2a00	2 ORFs in 2 sequences
+ORF + 1309-1526, 72 codons, 50%	#d4ff00	4 ORFs in 4 sequences
+other ORF	#a0a0a0	0 ORFs
+whole-circle ORFs dropped	.	3 ORFs covering > 95% of their sequence
+pairing: 795 columns with consensus, 544 paired, 522 in 20 blocks
+block	14-18	30-34	5 pairs
+block	132-155	164-185	12 pairs
+block	262-285	291-314	16 pairs
+block	323-330	337-344	7 pairs
+block	392-407	591-634	10 pairs
+block	411-449	454-491	18 pairs
+block	498-541	545-587	19 pairs
+block	638-647	763-772	7 pairs
+block	649-672	677-699	17 pairs
+block	793-833	840-881	11 pairs
+block	885-930	937-978	18 pairs
+block	1041-1056	1061-1077	12 pairs
+block	1136-1189	1194-1247	32 pairs
+block	1258-1262	1299-1303	5 pairs
+block	1311-1340	1345-1372	21 pairs
+block	1425-1446	1450-1470	11 pairs
+block	1500-1524	1528-1551	18 pairs
+block	1601-1635	1642-1676	9 pairs
+block	1709-1715	1730-1736	6 pairs
+block	2096-2116	2124-2145	7 pairs

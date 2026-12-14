@@ -1,0 +1,25 @@
+cluster360.png: 10 sequences, x axis is ambi_SRR8202186;NODE_336_length_4804_cov_10.598605, 4731 nt (2.2% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	16 annotations
+ORF + 916-2296, 1100 codons, 100%, 10 stops	#009900	10 ORFs in 10 sequences
+ORF - 2448-3953, 1112 codons, 100%, 9 stops	#002bff	10 ORFs in 10 sequences
+other ORF	#a0a0a0	0 ORFs
+pairing: 964 columns with consensus, 528 paired, 460 in 19 blocks
+block	35-102	3680-3748	11 pairs
+block	173-202	3576-3606	14 pairs
+block	239-243	247-251	5 pairs
+block	289-362	3455-3524	23 pairs
+block	444-461	3354-3372	5 pairs
+block	560-569	3250-3259	6 pairs
+block	682-694	3125-3140	10 pairs
+block	791-799	3009-3017	7 pairs
+block	851-874	2930-2956	7 pairs
+block	886-970	2836-2918	24 pairs
+block	1020-1034	2777-2791	10 pairs
+block	1079-1085	2726-2732	6 pairs
+block	1191-1415	2425-2614	29 pairs
+block	1492-1566	2284-2351	13 pairs
+block	1678-1719	2124-2170	18 pairs
+block	1749-1770	2070-2091	11 pairs
+block	1820-1844	1989-2012	15 pairs
+block	3953-4012	4499-4554	10 pairs
+block	4070-4076	4437-4443	6 pairs

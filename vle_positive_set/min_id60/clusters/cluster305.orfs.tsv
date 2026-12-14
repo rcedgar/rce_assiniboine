@@ -1,0 +1,6 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster305.afa	11	mito_NV_e6fbb2e86bb51b5f	ORF - 53-859, 82 codons, 36%	-	53	859	82	36.4	1	0.0618	0.533	68.3	ORF + 498-438, 138 codons, 55%, 2 stops	100	yes	74	no
+cluster305.afa	11	mito_NV_e6fbb2e86bb51b5f	ORF + 435-31, 217 codons, 91%, 7 stops	+	435	31	217	90.9	7	0.0604	0.000135	6.74e+05	ORF - 53-859, 82 codons, 36%	35	no	63	no
+cluster305.afa	11	mito_NV_e6fbb2e86bb51b5f	ORF + 498-438, 138 codons, 55%, 2 stops	+	498	438	138	54.5	2	0.0604	0.0185	2.95e+03	ORF - 526-85, 103 codons, 100%, 11 stops	38	no	73	no
+cluster305.afa	11	mito_NV_e6fbb2e86bb51b5f	ORF - 498-344, 64 codons, 27%, 3 stops	-	498	344	64	27.3	3	0.0618	1.68	16.2	ORF + 498-438, 138 codons, 55%, 2 stops	62	yes	83	no
+cluster305.afa	11	mito_NV_e6fbb2e86bb51b5f	ORF - 526-85, 103 codons, 100%, 11 stops	-	526	85	103	100.0	11	0.0618	0.139	717	ORF + 498-438, 138 codons, 55%, 2 stops	87	no	87	no

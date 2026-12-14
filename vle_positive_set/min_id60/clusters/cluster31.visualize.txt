@@ -1,0 +1,6 @@
+cluster31.png: 43 sequences, x axis is avsun_PZ013529.1, 342 nt (2.3% of the letters of the other sequences are in insertions, not shown), 4 sequences without annotations
+ribozyme	#ff00ff	63 annotations
+whole-circle ORFs dropped	.	2 ORFs covering > 95% of their sequence
+pairing: 94 columns with consensus, 58 paired, 52 in 2 blocks
+block	151-156	161-166	6 pairs
+block	174-217	233-276	20 pairs

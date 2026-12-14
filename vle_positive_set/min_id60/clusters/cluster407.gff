@@ -1,0 +1,34 @@
+##gff-version 3
+# ORFs of cluster407.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region obelisk_3300010861_Ga0126349_1155715 1 954
+##sequence-region obelisk_3300019242_Ga0181502_1284338 1 899
+##sequence-region obelisk_3300019270_Ga0181512_1232658 1 932
+##sequence-region obelisk_3300036411_Ga0393185_009084 1 931
+##sequence-region obelisk_Ob001016_S000003_N000012 1 812
+##sequence-region obelisk_Ob001016_S000004_N000002 1 784
+##sequence-region obelisk_Ob002088_S000001_N000002 1 834
+##sequence-region obelisk_Ob002088_S000002_N000001 1 951
+##sequence-region obelisk_Ob006516_S000001_N000001 1 780
+obelisk_3300019242_Ga0181502_1284338	reorf	CDS	441	899	.	-	0	ID=obelisk_3300019242_Ga0181502_1284338_orf1;Name=orf1;orf_length=234;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_3300019242_Ga0181502_1284338	reorf	CDS	1	243	.	-	0	ID=obelisk_3300019242_Ga0181502_1284338_orf1;Name=orf1;orf_length=234;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002088_S000002_N000001	reorf	CDS	493	951	.	-	0	ID=obelisk_Ob002088_S000002_N000001_orf1;Name=orf1;orf_length=234;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002088_S000002_N000001	reorf	CDS	1	243	.	-	0	ID=obelisk_Ob002088_S000002_N000001_orf1;Name=orf1;orf_length=234;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob006516_S000001_N000001	reorf	CDS	319	780	.	-	0	ID=obelisk_Ob006516_S000001_N000001_orf1;Name=orf1;orf_length=235;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob006516_S000001_N000001	reorf	CDS	1	243	.	-	0	ID=obelisk_Ob006516_S000001_N000001_orf1;Name=orf1;orf_length=235;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002088_S000001_N000002	reorf	CDS	376	834	.	-	0	ID=obelisk_Ob002088_S000001_N000002_orf1;Name=orf1;orf_length=234;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002088_S000001_N000002	reorf	CDS	1	243	.	-	0	ID=obelisk_Ob002088_S000001_N000002_orf1;Name=orf1;orf_length=234;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_3300010861_Ga0126349_1155715	reorf	CDS	493	954	.	-	0	ID=obelisk_3300010861_Ga0126349_1155715_orf1;Name=orf1;orf_length=235;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_3300010861_Ga0126349_1155715	reorf	CDS	1	243	.	-	0	ID=obelisk_3300010861_Ga0126349_1155715_orf1;Name=orf1;orf_length=235;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob001016_S000003_N000012	reorf	CDS	354	812	.	-	0	ID=obelisk_Ob001016_S000003_N000012_orf1;Name=orf1;orf_length=233;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob001016_S000003_N000012	reorf	CDS	1	240	.	-	0	ID=obelisk_Ob001016_S000003_N000012_orf1;Name=orf1;orf_length=233;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_3300019270_Ga0181512_1232658	reorf	CDS	99	317	.	-	0	ID=obelisk_3300019270_Ga0181512_1232658_orf1;Name=orf1;orf_length=73;frame=-1;genetic_code=1
+obelisk_3300019270_Ga0181512_1232658	reorf	CDS	474	932	.	-	0	ID=obelisk_3300019270_Ga0181512_1232658_orf2;Name=orf2;orf_length=234;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_3300019270_Ga0181512_1232658	reorf	CDS	1	243	.	-	0	ID=obelisk_3300019270_Ga0181512_1232658_orf2;Name=orf2;orf_length=234;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob001016_S000004_N000002	reorf	CDS	326	742	.	-	0	ID=obelisk_Ob001016_S000004_N000002_orf1;Name=orf1;orf_length=139;frame=-1;genetic_code=1
+obelisk_3300036411_Ga0393185_009084	reorf	CDS	473	931	.	-	0	ID=obelisk_3300036411_Ga0393185_009084_orf1;Name=orf1;orf_length=234;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_3300036411_Ga0393185_009084	reorf	CDS	1	243	.	-	0	ID=obelisk_3300036411_Ga0393185_009084_orf1;Name=orf1;orf_length=234;frame=-1;genetic_code=1;Note=spans circular origin
+##gff-version 3
+# ribozyme CM hits of cluster407.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.

@@ -1,0 +1,7 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster200.png: 14 sequences, x axis is obelisk_hhrObelisk_002821_000001_000001, 388 nt (1.4% of the letters of the other sequences are in insertions, not shown), 3 sequences without annotations
+ORF + 62-91, 106 codons, 29%, 4 stops	#009900	4 ORFs in 4 sequences
+other ORF	#a0a0a0	0 ORFs
+whole-circle ORFs dropped	.	6 ORFs covering > 95% of their sequence
+pairing: 25 columns with consensus, 2 paired, 0 in 0 blocks

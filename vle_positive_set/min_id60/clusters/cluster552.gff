@@ -1,0 +1,7 @@
+##gff-version 3
+# ORFs of cluster552.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##gff-version 3
+# ribozyme CM hits of cluster552.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.

@@ -1,0 +1,2 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster96.afa	21	ambi_SRR11565178;NODE_102_length_4718_cov_53.272121	ORF + 1117-3331, 717 codons, 29%, 3 stops	+	1117	3331	717	28.6	3	0.0529	1.19e-15	2.4e+16		0	no	44	no

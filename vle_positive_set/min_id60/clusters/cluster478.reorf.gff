@@ -1,0 +1,9 @@
+##gff-version 3
+# ORFs of cluster478.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region ribozy_SRR10849174;NODE_65083_length_677_cov_4.153974 1 604
+##sequence-region ribozy_SRR9016264;NODE_23381_length_653_cov_4.698276 1 580
+ribozy_SRR10849174;NODE_65083_length_677_cov_4.153974	reorf	CDS	51	314	.	-	0	ID=ribozy_SRR10849174;NODE_65083_length_677_cov_4.153974_orf1;Name=orf1;orf_length=88;frame=-1;genetic_code=1
+ribozy_SRR9016264;NODE_23381_length_653_cov_4.698276	reorf	CDS	545	580	.	+	0	ID=ribozy_SRR9016264;NODE_23381_length_653_cov_4.698276_orf1;Name=orf1;orf_length=76;frame=+1;genetic_code=1;Note=spans circular origin
+ribozy_SRR9016264;NODE_23381_length_653_cov_4.698276	reorf	CDS	1	192	.	+	0	ID=ribozy_SRR9016264;NODE_23381_length_653_cov_4.698276_orf1;Name=orf1;orf_length=76;frame=+1;genetic_code=1;Note=spans circular origin

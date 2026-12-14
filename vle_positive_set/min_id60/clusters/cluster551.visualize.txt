@@ -1,0 +1,7 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster551.png: 8 sequences, x axis is obelisk_hhrObelisk_002297_000002_000001, 167 nt (2.6% of the letters of the other sequences are in insertions, not shown), 3 sequences without annotations
+ORF + 38-87, 16 codons, 25%	#009900	2 ORFs in 2 sequences
+ORF - 80-95, 32 codons, 38%, 3 stops	#002bff	3 ORFs in 3 sequences
+other ORF	#a0a0a0	0 ORFs
+pairing: 14 columns with consensus, 0 paired, 0 in 0 blocks

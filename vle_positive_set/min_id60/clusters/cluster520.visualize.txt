@@ -1,0 +1,19 @@
+cluster520.png: 8 sequences, x axis is obelisk_Ob001819_S000003_N000001, 1250 nt (2.2% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	16 annotations
+ORF - 290-808, 243 codons, 88%, 6 stops	#009900	7 ORFs in 7 sequences
+ORF - 685-371, 105 codons, 88%, 4 stops	#002bff	7 ORFs in 7 sequences
+ORF + 979-16, 96 codons, 25%	#ff2a00	2 ORFs in 2 sequences
+other ORF	#a0a0a0	0 ORFs
+whole-circle ORFs dropped	.	1 ORFs covering > 95% of their sequence
+pairing: 429 columns with consensus, 292 paired, 278 in 11 blocks
+block	5-60	1033-1090	15 pairs
+block	62-77	1009-1027	9 pairs
+block	82-106	979-1002	9 pairs
+block	151-164	918-930	11 pairs
+block	166-175	180-188	8 pairs
+block	193-209	870-886	7 pairs
+block	227-292	789-853	11 pairs
+block	317-372	714-765	26 pairs
+block	431-541	547-657	26 pairs
+block	1123-1135	1210-1222	8 pairs
+block	1160-1169	1174-1184	9 pairs

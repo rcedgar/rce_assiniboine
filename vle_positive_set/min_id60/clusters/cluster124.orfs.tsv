@@ -1,0 +1,2 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster124.afa	18	ribozy_SRR7007636;NODE_34425_length_821_cov_3.144385	ORF + 544-713, 54 codons, 44%	+	544	713	54	44.4	1	0.0494	6.47	6.87		0	no	56	no

@@ -1,0 +1,3 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster304.afa	11	mito_PX730549.1	ORF - 392-156, 79 codons, 45%, 3 stops	-	392	156	79	45.5	3	0.0822	0.114	400		0	no	43	no
+cluster304.afa	11	mito_PX730549.1	ORF - 899-597, 90 codons, 55%, 3 stops	-	899	597	90	54.5	3	0.0822	0.0442	1.23e+03		0	no	11	no

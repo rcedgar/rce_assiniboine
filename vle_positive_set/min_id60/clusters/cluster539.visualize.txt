@@ -1,0 +1,11 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster539.png: 8 sequences, x axis is obelisk_Ob002439_S000002_N000001, 1106 nt (2.1% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ORF - 336-1066, 127 codons, 75%, 5 stops	#009900	6 ORFs in 6 sequences
+ORF - 630-334, 99 codons, 25%	#002bff	2 ORFs in 2 sequences
+ORF - 968-398, 189 codons, 75%, 2 stops	#ff2a00	6 ORFs in 6 sequences
+other ORF	#a0a0a0	0 ORFs
+pairing: 208 columns with consensus, 142 paired, 134 in 3 blocks
+block	27-142	147-265	19 pairs
+block	362-380	1007-1026	16 pairs
+block	486-627	762-897	32 pairs

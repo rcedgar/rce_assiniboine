@@ -1,0 +1,2 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster444.afa	9	obelisk_Ob001064_S000004_N000001	ORF - 114-271, 231 codons, 100%	-	114	271	231	100.0	1	0.0522	0.000414	2.41e+05		0	no	25	yes

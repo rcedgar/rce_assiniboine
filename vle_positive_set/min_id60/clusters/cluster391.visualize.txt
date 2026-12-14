@@ -1,0 +1,39 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster391.png: 9 sequences, x axis is mito_MZ679837.1, 3638 nt (4.0% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ORF + 472-2898, 809 codons, 100%, 3 stops	#009900	9 ORFs in 9 sequences
+ORF - 950-464, 149 codons, 44%, 4 stops	#002bff	4 ORFs in 4 sequences
+ORF - 1424-1170, 85 codons, 33%, 2 stops	#ff2a00	3 ORFs in 3 sequences
+ORF - 1809-1576, 77 codons, 33%, 2 stops	#d4ff00	3 ORFs in 3 sequences
+ORF - 2750-2415, 105 codons, 89%, 6 stops	#00ffd4	8 ORFs in 8 sequences
+ORF - 2916-2701, 72 codons, 33%	#99007f	3 ORFs in 3 sequences
+other ORF	#a0a0a0	4 ORFs
+pairing: 1026 columns with consensus, 660 paired, 630 in 28 blocks
+block	213-217	225-229	5 pairs
+block	400-406	420-426	7 pairs
+block	461-467	472-478	7 pairs
+block	480-487	517-524	8 pairs
+block	546-553	558-565	8 pairs
+block	566-584	589-608	9 pairs
+block	771-785	866-879	11 pairs
+block	791-822	829-860	15 pairs
+block	882-886	943-947	5 pairs
+block	951-999	1017-1066	23 pairs
+block	1153-1158	1163-1168	6 pairs
+block	1232-1257	1262-1288	16 pairs
+block	1335-1347	1352-1364	11 pairs
+block	1479-1494	1501-1516	14 pairs
+block	1677-1721	1727-1770	21 pairs
+block	1872-1876	1914-1918	5 pairs
+block	1943-1952	2008-2017	10 pairs
+block	1958-1977	1982-2003	19 pairs
+block	2028-2068	2077-2116	18 pairs
+block	2189-2198	2204-2213	6 pairs
+block	2340-2370	2377-2406	16 pairs
+block	2623-2635	2642-2654	13 pairs
+block	2655-2665	2741-2751	9 pairs
+block	2678-2700	2705-2728	15 pairs
+block	2813-2821	2825-2833	7 pairs
+block	2896-2919	2948-2971	11 pairs
+block	3008-3020	3030-3040	11 pairs
+block	3139-3148	3156-3165	9 pairs

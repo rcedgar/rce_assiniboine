@@ -1,0 +1,94 @@
+##gff-version 3
+# ORFs of cluster245.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region obelisk_3300010974_Ga0138314_1159082 1 1114
+##sequence-region obelisk_3300011426_Ga0151147_1391519 1 1116
+##sequence-region obelisk_3300032720_Ga0352976_1235596 1 1109
+##sequence-region obelisk_hhrObelisk_000023_000001_000024 1 985
+##sequence-region obelisk_hhrObelisk_000034_000001_000013 1 872
+##sequence-region obelisk_hhrObelisk_000034_000002_000008 1 767
+##sequence-region obelisk_hhrObelisk_000034_000004_000001 1 906
+##sequence-region obelisk_hhrObelisk_000034_000006_000001 1 1110
+##sequence-region obelisk_hhrObelisk_000220_000001_000001 1 1114
+##sequence-region obelisk_hhrObelisk_000220_000002_000001 1 1106
+##sequence-region obelisk_hhrObelisk_000327_000001_000001 1 1115
+##sequence-region obelisk_hhrObelisk_001540_000001_000001 1 1108
+obelisk_3300032720_Ga0352976_1235596	reorf	CDS	148	879	.	+	0	ID=obelisk_3300032720_Ga0352976_1235596_orf1;Name=orf1;orf_length=244;frame=+1;genetic_code=1
+obelisk_3300032720_Ga0352976_1235596	reorf	CDS	578	808	.	+	0	ID=obelisk_3300032720_Ga0352976_1235596_orf2;Name=orf2;orf_length=77;frame=+1;genetic_code=1
+obelisk_3300032720_Ga0352976_1235596	reorf	CDS	845	1109	.	+	0	ID=obelisk_3300032720_Ga0352976_1235596_orf3;Name=orf3;orf_length=126;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_3300032720_Ga0352976_1235596	reorf	CDS	1	113	.	+	0	ID=obelisk_3300032720_Ga0352976_1235596_orf3;Name=orf3;orf_length=126;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_3300032720_Ga0352976_1235596	reorf	CDS	878	1109	.	-	0	ID=obelisk_3300032720_Ga0352976_1235596_orf4;Name=orf4;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_3300032720_Ga0352976_1235596	reorf	CDS	1	14	.	-	0	ID=obelisk_3300032720_Ga0352976_1235596_orf4;Name=orf4;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000001_000013	reorf	CDS	608	872	.	+	0	ID=obelisk_hhrObelisk_000034_000001_000013_orf1;Name=orf1;orf_length=127;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000001_000013	reorf	CDS	1	116	.	+	0	ID=obelisk_hhrObelisk_000034_000001_000013_orf1;Name=orf1;orf_length=127;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000001_000013	reorf	CDS	153	584	.	+	0	ID=obelisk_hhrObelisk_000034_000001_000013_orf2;Name=orf2;orf_length=144;frame=+1;genetic_code=1
+obelisk_hhrObelisk_000034_000001_000013	reorf	CDS	641	872	.	-	0	ID=obelisk_hhrObelisk_000034_000001_000013_orf3;Name=orf3;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000001_000013	reorf	CDS	1	14	.	-	0	ID=obelisk_hhrObelisk_000034_000001_000013_orf3;Name=orf3;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_001540_000001_000001	reorf	CDS	145	885	.	+	0	ID=obelisk_hhrObelisk_001540_000001_000001_orf1;Name=orf1;orf_length=247;frame=+1;genetic_code=1
+obelisk_hhrObelisk_001540_000001_000001	reorf	CDS	411	614	.	+	0	ID=obelisk_hhrObelisk_001540_000001_000001_orf2;Name=orf2;orf_length=68;frame=+1;genetic_code=1
+obelisk_hhrObelisk_001540_000001_000001	reorf	CDS	371	559	.	-	0	ID=obelisk_hhrObelisk_001540_000001_000001_orf3;Name=orf3;orf_length=63;frame=-1;genetic_code=1
+obelisk_hhrObelisk_001540_000001_000001	reorf	CDS	862	1108	.	-	0	ID=obelisk_hhrObelisk_001540_000001_000001_orf4;Name=orf4;orf_length=87;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_001540_000001_000001	reorf	CDS	1	14	.	-	0	ID=obelisk_hhrObelisk_001540_000001_000001_orf4;Name=orf4;orf_length=87;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000023_000001_000024	reorf	CDS	736	985	.	+	0	ID=obelisk_hhrObelisk_000023_000001_000024_orf1;Name=orf1;orf_length=84;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000023_000001_000024	reorf	CDS	1	2	.	+	0	ID=obelisk_hhrObelisk_000023_000001_000024_orf1;Name=orf1;orf_length=84;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000023_000001_000024	reorf	CDS	57	770	.	+	0	ID=obelisk_hhrObelisk_000023_000001_000024_orf2;Name=orf2;orf_length=238;frame=+1;genetic_code=1
+obelisk_hhrObelisk_000034_000004_000001	reorf	CDS	149	676	.	+	0	ID=obelisk_hhrObelisk_000034_000004_000001_orf1;Name=orf1;orf_length=176;frame=+2;genetic_code=1
+obelisk_hhrObelisk_000034_000004_000001	reorf	CDS	642	906	.	+	0	ID=obelisk_hhrObelisk_000034_000004_000001_orf2;Name=orf2;orf_length=127;frame=+3;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000004_000001	reorf	CDS	1	116	.	+	0	ID=obelisk_hhrObelisk_000034_000004_000001_orf2;Name=orf2;orf_length=127;frame=+3;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000004_000001	reorf	CDS	46	384	.	-	0	ID=obelisk_hhrObelisk_000034_000004_000001_orf3;Name=orf3;orf_length=113;frame=-1;genetic_code=1
+obelisk_hhrObelisk_000034_000004_000001	reorf	CDS	675	906	.	-	0	ID=obelisk_hhrObelisk_000034_000004_000001_orf4;Name=orf4;orf_length=82;frame=-2;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000004_000001	reorf	CDS	1	14	.	-	0	ID=obelisk_hhrObelisk_000034_000004_000001_orf4;Name=orf4;orf_length=82;frame=-2;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000002_000008	reorf	CDS	148	537	.	+	0	ID=obelisk_hhrObelisk_000034_000002_000008_orf1;Name=orf1;orf_length=130;frame=+1;genetic_code=1
+obelisk_hhrObelisk_000034_000002_000008	reorf	CDS	503	767	.	+	0	ID=obelisk_hhrObelisk_000034_000002_000008_orf2;Name=orf2;orf_length=126;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000002_000008	reorf	CDS	1	113	.	+	0	ID=obelisk_hhrObelisk_000034_000002_000008_orf2;Name=orf2;orf_length=126;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000002_000008	reorf	CDS	536	767	.	-	0	ID=obelisk_hhrObelisk_000034_000002_000008_orf3;Name=orf3;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000002_000008	reorf	CDS	1	14	.	-	0	ID=obelisk_hhrObelisk_000034_000002_000008_orf3;Name=orf3;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000220_000001_000001	reorf	CDS	850	1114	.	+	0	ID=obelisk_hhrObelisk_000220_000001_000001_orf1;Name=orf1;orf_length=104;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000220_000001_000001	reorf	CDS	1	47	.	+	0	ID=obelisk_hhrObelisk_000220_000001_000001_orf1;Name=orf1;orf_length=104;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000220_000001_000001	reorf	CDS	156	884	.	+	0	ID=obelisk_hhrObelisk_000220_000001_000001_orf2;Name=orf2;orf_length=243;frame=+1;genetic_code=1
+obelisk_hhrObelisk_000220_000001_000001	reorf	CDS	386	589	.	-	0	ID=obelisk_hhrObelisk_000220_000001_000001_orf3;Name=orf3;orf_length=68;frame=-1;genetic_code=1
+obelisk_hhrObelisk_000220_000001_000001	reorf	CDS	883	1114	.	-	0	ID=obelisk_hhrObelisk_000220_000001_000001_orf4;Name=orf4;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000220_000001_000001	reorf	CDS	1	14	.	-	0	ID=obelisk_hhrObelisk_000220_000001_000001_orf4;Name=orf4;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000327_000001_000001	reorf	CDS	151	885	.	+	0	ID=obelisk_hhrObelisk_000327_000001_000001_orf1;Name=orf1;orf_length=245;frame=+1;genetic_code=1
+obelisk_hhrObelisk_000327_000001_000001	reorf	CDS	851	1115	.	+	0	ID=obelisk_hhrObelisk_000327_000001_000001_orf2;Name=orf2;orf_length=127;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000327_000001_000001	reorf	CDS	1	116	.	+	0	ID=obelisk_hhrObelisk_000327_000001_000001_orf2;Name=orf2;orf_length=127;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000327_000001_000001	reorf	CDS	933	1115	.	+	0	ID=obelisk_hhrObelisk_000327_000001_000001_orf3;Name=orf3;orf_length=91;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000327_000001_000001	reorf	CDS	1	90	.	+	0	ID=obelisk_hhrObelisk_000327_000001_000001_orf3;Name=orf3;orf_length=91;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000327_000001_000001	reorf	CDS	381	590	.	-	0	ID=obelisk_hhrObelisk_000327_000001_000001_orf4;Name=orf4;orf_length=70;frame=-1;genetic_code=1
+obelisk_hhrObelisk_000327_000001_000001	reorf	CDS	869	1115	.	-	0	ID=obelisk_hhrObelisk_000327_000001_000001_orf5;Name=orf5;orf_length=108;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000327_000001_000001	reorf	CDS	1	77	.	-	0	ID=obelisk_hhrObelisk_000327_000001_000001_orf5;Name=orf5;orf_length=108;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_3300010974_Ga0138314_1159082	reorf	CDS	850	1114	.	+	0	ID=obelisk_3300010974_Ga0138314_1159082_orf1;Name=orf1;orf_length=127;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_3300010974_Ga0138314_1159082	reorf	CDS	1	116	.	+	0	ID=obelisk_3300010974_Ga0138314_1159082_orf1;Name=orf1;orf_length=127;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_3300010974_Ga0138314_1159082	reorf	CDS	153	884	.	+	0	ID=obelisk_3300010974_Ga0138314_1159082_orf2;Name=orf2;orf_length=244;frame=+1;genetic_code=1
+obelisk_3300010974_Ga0138314_1159082	reorf	CDS	883	1114	.	-	0	ID=obelisk_3300010974_Ga0138314_1159082_orf3;Name=orf3;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_3300010974_Ga0138314_1159082	reorf	CDS	1	14	.	-	0	ID=obelisk_3300010974_Ga0138314_1159082_orf3;Name=orf3;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000006_000001	reorf	CDS	149	880	.	+	0	ID=obelisk_hhrObelisk_000034_000006_000001_orf1;Name=orf1;orf_length=244;frame=+2;genetic_code=1
+obelisk_hhrObelisk_000034_000006_000001	reorf	CDS	846	1110	.	+	0	ID=obelisk_hhrObelisk_000034_000006_000001_orf2;Name=orf2;orf_length=138;frame=+3;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000006_000001	reorf	CDS	1	149	.	+	0	ID=obelisk_hhrObelisk_000034_000006_000001_orf2;Name=orf2;orf_length=138;frame=+3;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000006_000001	reorf	CDS	879	1110	.	-	0	ID=obelisk_hhrObelisk_000034_000006_000001_orf3;Name=orf3;orf_length=82;frame=-2;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000034_000006_000001	reorf	CDS	1	14	.	-	0	ID=obelisk_hhrObelisk_000034_000006_000001_orf3;Name=orf3;orf_length=82;frame=-2;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000220_000002_000001	reorf	CDS	148	876	.	+	0	ID=obelisk_hhrObelisk_000220_000002_000001_orf1;Name=orf1;orf_length=243;frame=+1;genetic_code=1
+obelisk_hhrObelisk_000220_000002_000001	reorf	CDS	842	1106	.	+	0	ID=obelisk_hhrObelisk_000220_000002_000001_orf2;Name=orf2;orf_length=110;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000220_000002_000001	reorf	CDS	1	65	.	+	0	ID=obelisk_hhrObelisk_000220_000002_000001_orf2;Name=orf2;orf_length=110;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000220_000002_000001	reorf	CDS	875	1106	.	-	0	ID=obelisk_hhrObelisk_000220_000002_000001_orf3;Name=orf3;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000220_000002_000001	reorf	CDS	1	14	.	-	0	ID=obelisk_hhrObelisk_000220_000002_000001_orf3;Name=orf3;orf_length=82;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_3300011426_Ga0151147_1391519	reorf	CDS	173	886	.	+	0	ID=obelisk_3300011426_Ga0151147_1391519_orf1;Name=orf1;orf_length=238;frame=+2;genetic_code=1
+obelisk_3300011426_Ga0151147_1391519	reorf	CDS	852	1116	.	+	0	ID=obelisk_3300011426_Ga0151147_1391519_orf2;Name=orf2;orf_length=139;frame=+3;genetic_code=1;Note=spans circular origin
+obelisk_3300011426_Ga0151147_1391519	reorf	CDS	1	152	.	+	0	ID=obelisk_3300011426_Ga0151147_1391519_orf2;Name=orf2;orf_length=139;frame=+3;genetic_code=1;Note=spans circular origin
+obelisk_3300011426_Ga0151147_1391519	reorf	CDS	885	1116	.	-	0	ID=obelisk_3300011426_Ga0151147_1391519_orf3;Name=orf3;orf_length=82;frame=-2;genetic_code=1;Note=spans circular origin
+obelisk_3300011426_Ga0151147_1391519	reorf	CDS	1	14	.	-	0	ID=obelisk_3300011426_Ga0151147_1391519_orf3;Name=orf3;orf_length=82;frame=-2;genetic_code=1;Note=spans circular origin
+##gff-version 3
+# ribozyme CM hits of cluster245.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+obelisk_3300010974_Ga0138314_1159082	cmsearch	ribozyme	55	109	48.4	-	.	ID=obelisk_3300010974_Ga0138314_1159082_rbz1;Name=hhr_all_270322;evalue=4.9e-11
+obelisk_3300011426_Ga0151147_1391519	cmsearch	ribozyme	57	112	46	-	.	ID=obelisk_3300011426_Ga0151147_1391519_rbz2;Name=hhr_all_270322;evalue=3.2e-10
+obelisk_3300032720_Ga0352976_1235596	cmsearch	ribozyme	52	106	48.4	-	.	ID=obelisk_3300032720_Ga0352976_1235596_rbz3;Name=hhr_all_270322;evalue=5.1e-11
+obelisk_hhrObelisk_000034_000001_000013	cmsearch	ribozyme	55	109	48.4	-	.	ID=obelisk_hhrObelisk_000034_000001_000013_rbz4;Name=hhr_all_270322;evalue=4.9e-11
+obelisk_hhrObelisk_000034_000002_000008	cmsearch	ribozyme	52	106	48.4	-	.	ID=obelisk_hhrObelisk_000034_000002_000008_rbz5;Name=hhr_all_270322;evalue=5.1e-11
+obelisk_hhrObelisk_000034_000004_000001	cmsearch	ribozyme	55	109	48.4	-	.	ID=obelisk_hhrObelisk_000034_000004_000001_rbz6;Name=hhr_all_270322;evalue=5e-11
+obelisk_hhrObelisk_000034_000006_000001	cmsearch	ribozyme	52	110	48.4	-	.	ID=obelisk_hhrObelisk_000034_000006_000001_rbz7;Name=hhr_all_270322;evalue=4.9e-11
+obelisk_hhrObelisk_000220_000001_000001	cmsearch	ribozyme	57	113	38.2	-	.	ID=obelisk_hhrObelisk_000220_000001_000001_rbz8;Name=hhr_all_270322;evalue=1.2e-07
+obelisk_hhrObelisk_000220_000002_000001	cmsearch	ribozyme	55	109	44.9	-	.	ID=obelisk_hhrObelisk_000220_000002_000001_rbz9;Name=hhr_all_270322;evalue=7.2e-10
+obelisk_hhrObelisk_000327_000001_000001	cmsearch	ribozyme	54	109	46.5	-	.	ID=obelisk_hhrObelisk_000327_000001_000001_rbz10;Name=hhr_all_270322;evalue=2.2e-10
+obelisk_hhrObelisk_001540_000001_000001	cmsearch	ribozyme	54	106	45.9	-	.	ID=obelisk_hhrObelisk_001540_000001_000001_rbz11;Name=hhr_all_270322;evalue=3.4e-10

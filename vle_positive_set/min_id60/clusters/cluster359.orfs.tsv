@@ -1,0 +1,6 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster359.afa	10	mito_KF913887.1	ORF - 885-715, 62 codons, 40%, 2 stops	-	885	715	62	40.0	2	0.0545	3.09	12.9		0	no	0	no
+cluster359.afa	10	mito_KF913887.1	ORF + 928-1760, 139 codons, 100%, 7 stops	+	928	1760	139	100.0	7	0.0520	0.0593	1.69e+03	ORF - 1196-834, 121 codons, 30%	32	no	0	no
+cluster359.afa	10	mito_KF913887.1	ORF - 1196-834, 121 codons, 30%	-	1196	834	121	30.0	1	0.0545	0.113	265	ORF + 928-1760, 139 codons, 100%, 7 stops	74	yes	0	no
+cluster359.afa	10	mito_KF913887.1	ORF - 1973-1743, 77 codons, 60%, 2 stops	-	1973	1743	77	60.0	2	0.0545	1.33	45	ORF + 928-1760, 139 codons, 100%, 7 stops	8	no	0	no
+cluster359.afa	10	mito_KF913887.1	ORF + 2293-2515, 70 codons, 60%, 2 stops	+	2293	2515	70	60.0	2	0.0520	2.37	25.3		0	no	0	no

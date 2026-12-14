@@ -1,0 +1,36 @@
+##gff-version 3
+# ribozyme CM hits of cluster328.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+uncvir_DQ357616.1	cmsearch	ribozyme	249	297	41.8	-	.	ID=uncvir_DQ357616.1_rbz1;Name=hhr_all_270322;evalue=7.4e-09
+uncvir_DQ357616.1	cmsearch	ribozyme	408	412	36.6	+	.	ID=uncvir_DQ357616.1_rbz2;Name=hhr_all_270322;evalue=4.1e-07
+uncvir_DQ357616.1	cmsearch	ribozyme	1	44	36.6	+	.	ID=uncvir_DQ357616.1_rbz2;Name=hhr_all_270322;evalue=4.1e-07
+uncvir_DQ357618.1	cmsearch	ribozyme	247	295	41.8	-	.	ID=uncvir_DQ357618.1_rbz3;Name=hhr_all_270322;evalue=7.4e-09
+uncvir_DQ357618.1	cmsearch	ribozyme	400	404	41.3	+	.	ID=uncvir_DQ357618.1_rbz4;Name=hhr_all_270322;evalue=1.1e-08
+uncvir_DQ357618.1	cmsearch	ribozyme	1	44	41.3	+	.	ID=uncvir_DQ357618.1_rbz4;Name=hhr_all_270322;evalue=1.1e-08
+uncvir_DQ357619.1	cmsearch	ribozyme	247	295	41.8	-	.	ID=uncvir_DQ357619.1_rbz5;Name=hhr_all_270322;evalue=7.4e-09
+uncvir_DQ357619.1	cmsearch	ribozyme	398	402	39.4	+	.	ID=uncvir_DQ357619.1_rbz6;Name=hhr_all_270322;evalue=4.7e-08
+uncvir_DQ357619.1	cmsearch	ribozyme	1	45	39.4	+	.	ID=uncvir_DQ357619.1_rbz6;Name=hhr_all_270322;evalue=4.7e-08
+uncvir_DQ357622.1	cmsearch	ribozyme	215	263	41.8	-	.	ID=uncvir_DQ357622.1_rbz7;Name=hhr_all_270322;evalue=7.4e-09
+uncvir_DQ357622.1	cmsearch	ribozyme	372	376	41.8	+	.	ID=uncvir_DQ357622.1_rbz8;Name=hhr_all_270322;evalue=7.6e-09
+uncvir_DQ357622.1	cmsearch	ribozyme	1	44	41.8	+	.	ID=uncvir_DQ357622.1_rbz8;Name=hhr_all_270322;evalue=7.6e-09
+uncvir_DQ357623.1	cmsearch	ribozyme	215	263	43.5	-	.	ID=uncvir_DQ357623.1_rbz9;Name=hhr_all_270322;evalue=2.1e-09
+uncvir_DQ357623.1	cmsearch	ribozyme	368	372	41.8	+	.	ID=uncvir_DQ357623.1_rbz10;Name=hhr_all_270322;evalue=7.6e-09
+uncvir_DQ357623.1	cmsearch	ribozyme	1	44	41.8	+	.	ID=uncvir_DQ357623.1_rbz10;Name=hhr_all_270322;evalue=7.6e-09
+uncvir_DQ357624.1	cmsearch	ribozyme	231	279	41.8	-	.	ID=uncvir_DQ357624.1_rbz11;Name=hhr_all_270322;evalue=7.4e-09
+uncvir_DQ357624.1	cmsearch	ribozyme	390	394	37.2	+	.	ID=uncvir_DQ357624.1_rbz12;Name=hhr_all_270322;evalue=2.6e-07
+uncvir_DQ357624.1	cmsearch	ribozyme	1	44	37.2	+	.	ID=uncvir_DQ357624.1_rbz12;Name=hhr_all_270322;evalue=2.6e-07
+uncvir_DQ357625.1	cmsearch	ribozyme	241	289	43.8	-	.	ID=uncvir_DQ357625.1_rbz13;Name=hhr_all_270322;evalue=1.7e-09
+uncvir_DQ357625.1	cmsearch	ribozyme	392	396	41.8	+	.	ID=uncvir_DQ357625.1_rbz14;Name=hhr_all_270322;evalue=7.6e-09
+uncvir_DQ357625.1	cmsearch	ribozyme	1	44	41.8	+	.	ID=uncvir_DQ357625.1_rbz14;Name=hhr_all_270322;evalue=7.6e-09
+uncvir_DQ357627.1	cmsearch	ribozyme	243	291	42.4	-	.	ID=uncvir_DQ357627.1_rbz15;Name=hhr_all_270322;evalue=4.9e-09
+uncvir_DQ357627.1	cmsearch	ribozyme	398	402	41.8	+	.	ID=uncvir_DQ357627.1_rbz16;Name=hhr_all_270322;evalue=7.6e-09
+uncvir_DQ357627.1	cmsearch	ribozyme	1	44	41.8	+	.	ID=uncvir_DQ357627.1_rbz16;Name=hhr_all_270322;evalue=7.6e-09
+uncvir_KF516924.1	cmsearch	ribozyme	246	294	41	-	.	ID=uncvir_KF516924.1_rbz17;Name=hhr_all_270322;evalue=1.4e-08
+uncvir_KF516924.1	cmsearch	ribozyme	408	412	34.3	+	.	ID=uncvir_KF516924.1_rbz18;Name=hhr_all_270322;evalue=2.3e-06
+uncvir_KF516924.1	cmsearch	ribozyme	1	44	34.3	+	.	ID=uncvir_KF516924.1_rbz18;Name=hhr_all_270322;evalue=2.3e-06
+uncvir_NV_67d3528fa766408c	cmsearch	ribozyme	217	265	41.8	-	.	ID=uncvir_NV_67d3528fa766408c_rbz19;Name=hhr_all_270322;evalue=7.4e-09
+uncvir_NV_67d3528fa766408c	cmsearch	ribozyme	373	377	37.1	+	.	ID=uncvir_NV_67d3528fa766408c_rbz20;Name=hhr_all_270322;evalue=2.8e-07
+uncvir_NV_67d3528fa766408c	cmsearch	ribozyme	1	44	37.1	+	.	ID=uncvir_NV_67d3528fa766408c_rbz20;Name=hhr_all_270322;evalue=2.8e-07
+uncvir_Y12833.1	cmsearch	ribozyme	288	336	41.8	-	.	ID=uncvir_Y12833.1_rbz21;Name=hhr_all_270322;evalue=7.4e-09
+uncvir_Y12833.1	cmsearch	ribozyme	447	451	37.2	+	.	ID=uncvir_Y12833.1_rbz22;Name=hhr_all_270322;evalue=2.6e-07
+uncvir_Y12833.1	cmsearch	ribozyme	1	44	37.2	+	.	ID=uncvir_Y12833.1_rbz22;Name=hhr_all_270322;evalue=2.6e-07

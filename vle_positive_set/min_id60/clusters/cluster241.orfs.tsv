@@ -1,0 +1,2 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster241.afa	13	obelisk_Ga0526651_002685	ORF + 359-805, 141 codons, 85%	+	359	805	141	84.6	1	0.0603	0.0156	5.41e+03		0	no	53	no

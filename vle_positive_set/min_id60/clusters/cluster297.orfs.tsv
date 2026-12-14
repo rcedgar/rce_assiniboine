@@ -1,0 +1,2 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster297.afa	11	obelisk_Ob000258_S000007_N000001	ORF + 202-837, 211 codons, 100%	+	202	837	211	100.0	1	0.0771	4.4e-06	2.27e+07		0	no	68	yes

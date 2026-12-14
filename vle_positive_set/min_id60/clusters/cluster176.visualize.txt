@@ -1,0 +1,12 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster176.png: 15 sequences, x axis is obelisk_SAMEA2619970_k119_37487, 918 nt (1.4% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ORF - 485-784, 201 codons, 100%, 8 stops	#009900	16 ORFs in 15 sequences
+other ORF	#a0a0a0	3 ORFs
+pairing: 186 columns with consensus, 102 paired, 92 in 6 blocks
+block	12-34	434-459	16 pairs
+block	42-76	394-430	7 pairs
+block	110-116	351-357	7 pairs
+block	120-124	340-344	5 pairs
+block	196-227	237-271	6 pairs
+block	496-520	870-893	5 pairs

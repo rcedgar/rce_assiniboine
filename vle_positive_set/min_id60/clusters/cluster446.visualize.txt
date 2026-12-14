@@ -1,0 +1,5 @@
+cluster446.png: 9 sequences, x axis is obelisk_hhrObelisk_000239_000001_000009, 597 nt (9.4% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	10 annotations
+ORF - 547-341, 69 codons, 56%	#009900	5 ORFs in 5 sequences
+other ORF	#a0a0a0	2 ORFs
+pairing: 37 columns with consensus, 0 paired, 0 in 0 blocks

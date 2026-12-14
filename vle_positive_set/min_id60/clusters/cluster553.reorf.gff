@@ -1,0 +1,33 @@
+##gff-version 3
+# ORFs of cluster553.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region obelisk_3300007248_Ga0075168_1681952 1 1191
+##sequence-region obelisk_Ga0590123_01860 1 1144
+##sequence-region obelisk_Ob000488_S000004_N000001 1 1150
+##sequence-region obelisk_Ob000488_S000006_N000001 1 1145
+##sequence-region obelisk_Ob000488_S000007_N000001 1 1145
+##sequence-region obelisk_Ob000488_S000008_N000001 1 1096
+##sequence-region obelisk_Ob000820_S000002_N000001 1 1129
+##sequence-region obelisk_Ob000820_S000003_N000002 1 1146
+obelisk_Ga0590123_01860	reorf	CDS	463	708	.	+	0	ID=obelisk_Ga0590123_01860_orf1;Name=orf1;orf_length=82;frame=+1;genetic_code=1
+obelisk_Ga0590123_01860	reorf	CDS	882	1144	.	+	0	ID=obelisk_Ga0590123_01860_orf2;Name=orf2;orf_length=207;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ga0590123_01860	reorf	CDS	1	358	.	+	0	ID=obelisk_Ga0590123_01860_orf2;Name=orf2;orf_length=207;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000488_S000004_N000001	reorf	CDS	462	713	.	+	0	ID=obelisk_Ob000488_S000004_N000001_orf1;Name=orf1;orf_length=84;frame=+1;genetic_code=1
+obelisk_Ob000488_S000004_N000001	reorf	CDS	882	1150	.	+	0	ID=obelisk_Ob000488_S000004_N000001_orf2;Name=orf2;orf_length=219;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000488_S000004_N000001	reorf	CDS	1	388	.	+	0	ID=obelisk_Ob000488_S000004_N000001_orf2;Name=orf2;orf_length=219;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000820_S000003_N000002	reorf	CDS	47	346	.	+	0	ID=obelisk_Ob000820_S000003_N000002_orf1;Name=orf1;orf_length=100;frame=+2;genetic_code=1
+obelisk_Ob000820_S000003_N000002	reorf	CDS	867	1049	.	+	0	ID=obelisk_Ob000820_S000003_N000002_orf2;Name=orf2;orf_length=61;frame=+3;genetic_code=1
+obelisk_3300007248_Ga0075168_1681952	reorf	CDS	926	1191	.	+	0	ID=obelisk_3300007248_Ga0075168_1681952_orf1;Name=orf1;orf_length=204;frame=+2;genetic_code=1;Note=spans circular origin
+obelisk_3300007248_Ga0075168_1681952	reorf	CDS	1	346	.	+	0	ID=obelisk_3300007248_Ga0075168_1681952_orf1;Name=orf1;orf_length=204;frame=+2;genetic_code=1;Note=spans circular origin
+obelisk_Ob000488_S000008_N000001	reorf	CDS	831	1096	.	+	0	ID=obelisk_Ob000488_S000008_N000001_orf1;Name=orf1;orf_length=212;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000488_S000008_N000001	reorf	CDS	1	370	.	+	0	ID=obelisk_Ob000488_S000008_N000001_orf1;Name=orf1;orf_length=212;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000488_S000008_N000001	reorf	CDS	455	664	.	+	0	ID=obelisk_Ob000488_S000008_N000001_orf2;Name=orf2;orf_length=70;frame=+1;genetic_code=1
+obelisk_Ob000488_S000006_N000001	reorf	CDS	880	1145	.	+	0	ID=obelisk_Ob000488_S000006_N000001_orf1;Name=orf1;orf_length=207;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000488_S000006_N000001	reorf	CDS	1	355	.	+	0	ID=obelisk_Ob000488_S000006_N000001_orf1;Name=orf1;orf_length=207;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000488_S000006_N000001	reorf	CDS	464	703	.	+	0	ID=obelisk_Ob000488_S000006_N000001_orf2;Name=orf2;orf_length=80;frame=+1;genetic_code=1
+obelisk_Ob000488_S000007_N000001	reorf	CDS	877	1145	.	+	0	ID=obelisk_Ob000488_S000007_N000001_orf1;Name=orf1;orf_length=210;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000488_S000007_N000001	reorf	CDS	1	361	.	+	0	ID=obelisk_Ob000488_S000007_N000001_orf1;Name=orf1;orf_length=210;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000488_S000007_N000001	reorf	CDS	462	695	.	+	0	ID=obelisk_Ob000488_S000007_N000001_orf2;Name=orf2;orf_length=78;frame=+1;genetic_code=1
+obelisk_Ob000820_S000002_N000001	reorf	CDS	864	1129	.	+	0	ID=obelisk_Ob000820_S000002_N000001_orf1;Name=orf1;orf_length=211;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000820_S000002_N000001	reorf	CDS	1	367	.	+	0	ID=obelisk_Ob000820_S000002_N000001_orf1;Name=orf1;orf_length=211;frame=+1;genetic_code=1;Note=spans circular origin

@@ -1,0 +1,19 @@
+##gff-version 3
+# ribozyme CM hits of cluster574.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+ribozy_SRR5839143;NODE_40849_length_563_cov_5.491837	cmsearch	ribozyme	193	241	39.7	+	.	ID=ribozy_SRR5839143;NODE_40849_length_563_cov_5.491837_rbz1;Name=hhr_all_270322;evalue=3.7e-08
+ribozy_SRR5839143;NODE_40849_length_563_cov_5.491837	cmsearch	ribozyme	318	419	47	-	.	ID=ribozy_SRR5839143;NODE_40849_length_563_cov_5.491837_rbz2;Name=hairpin-meta;evalue=2.9e-06
+ribozy_SRR5839143;NODE_44519_length_541_cov_9.311966	cmsearch	ribozyme	194	242	42.6	+	.	ID=ribozy_SRR5839143;NODE_44519_length_541_cov_9.311966_rbz3;Name=hhr_all_270322;evalue=4.1e-09
+ribozy_SRR5839143;NODE_44519_length_541_cov_9.311966	cmsearch	ribozyme	303	397	56.1	-	.	ID=ribozy_SRR5839143;NODE_44519_length_541_cov_9.311966_rbz4;Name=hairpin-meta;evalue=2.6e-08
+ribozy_SRR5839148;NODE_68003_length_552_cov_55.288100	cmsearch	ribozyme	194	242	39.7	+	.	ID=ribozy_SRR5839148;NODE_68003_length_552_cov_55.288100_rbz5;Name=hhr_all_270322;evalue=3.7e-08
+ribozy_SRR5839148;NODE_68003_length_552_cov_55.288100	cmsearch	ribozyme	305	409	48.4	-	.	ID=ribozy_SRR5839148;NODE_68003_length_552_cov_55.288100_rbz6;Name=hairpin-meta;evalue=1.4e-06
+ribozy_SRR6684602;NODE_47020_length_564_cov_7.959267	cmsearch	ribozyme	193	241	39.7	+	.	ID=ribozy_SRR6684602;NODE_47020_length_564_cov_7.959267_rbz7;Name=hhr_all_270322;evalue=3.7e-08
+ribozy_SRR6684602;NODE_47020_length_564_cov_7.959267	cmsearch	ribozyme	316	420	52.7	-	.	ID=ribozy_SRR6684602;NODE_47020_length_564_cov_7.959267_rbz8;Name=hairpin-meta;evalue=1.5e-07
+uncvir_NV_19f112a69edff2a9	cmsearch	ribozyme	194	242	42.6	+	.	ID=uncvir_NV_19f112a69edff2a9_rbz9;Name=hhr_all_270322;evalue=4.1e-09
+uncvir_NV_19f112a69edff2a9	cmsearch	ribozyme	303	397	56.1	-	.	ID=uncvir_NV_19f112a69edff2a9_rbz10;Name=hairpin-meta;evalue=2.6e-08
+uncvir_NV_1eccc10b610c500f	cmsearch	ribozyme	195	243	39.7	+	.	ID=uncvir_NV_1eccc10b610c500f_rbz11;Name=hhr_all_270322;evalue=3.7e-08
+uncvir_NV_1eccc10b610c500f	cmsearch	ribozyme	379	473	56.1	-	.	ID=uncvir_NV_1eccc10b610c500f_rbz12;Name=hairpin-meta;evalue=2.6e-08
+uncvir_NV_710b611efc806d73	cmsearch	ribozyme	232	280	39.7	+	.	ID=uncvir_NV_710b611efc806d73_rbz13;Name=hhr_all_270322;evalue=3.7e-08
+uncvir_NV_710b611efc806d73	cmsearch	ribozyme	343	447	52.5	-	.	ID=uncvir_NV_710b611efc806d73_rbz14;Name=hairpin-meta;evalue=1.7e-07
+uncvir_NV_71cc1b71481c30ec	cmsearch	ribozyme	316	364	39.7	+	.	ID=uncvir_NV_71cc1b71481c30ec_rbz15;Name=hhr_all_270322;evalue=3.7e-08
+uncvir_NV_71cc1b71481c30ec	cmsearch	ribozyme	427	531	48.4	-	.	ID=uncvir_NV_71cc1b71481c30ec_rbz16;Name=hairpin-meta;evalue=1.4e-06

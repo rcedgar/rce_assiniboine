@@ -1,0 +1,51 @@
+>pospi_PV364056.1
+CUGGGGAAUACACUACGUGACUUACCUGUAUGGUGGCAAGGGCUCGAAGAGGGAUCCCCGGGGAAACCUACUCGAGCGAGGCGGAGAUCGAGCGCCAGUUCGUGCGCGGCGACCUGAAGUUGCUUCGGCUUCUUCUUGUUCGCGUCCUGCGUGGAACGGCUCCUUCUUCACACCAGCCGGAGUUGGGAACUACCCGGUGGAUACAACUCUUGAGCGCCGAGCUUUACCUGCAGAAGUUCACAUAAAAAGUGCCCCU
+..((((..........(((((((..(((((.((((((..((((((.(((((..(((((((((....(((((((..(((..(.(((((..((((.(..((((..((((((((((..((((..((....))..))))..).))))....))))).)))))))))..))))).)..).))..))).)))).....))))).))))....))))))))).))..)))..))))))))))).))))..........)))). (-95.70)
+>pospi_MK795559.1
+CUGGGGAAUACACUACGUGUCUUACCUGUAUGGUGGCUAGGGCUCGAAGAGGGAUCCCCGGGGAAACCUACUCGAGCUCGGCGGAGAUCGAGCGCCAGUUCGUGCGCGGCGACCUGAAGUUUCUUCGGCUUCUUAUUGUUCGCGUCCUGCGUGGAACGGCUCCUUCUUCAAACCAUCCGGUGUUUGAAACUACCCUGUGGAUACAACUCUUGAGCGCCGAGCUUAACCUGCAUAAUAGGUGCCGCU
+...(((((.((((...)))).)).)))....((((((..((((((.(((((..((((.(((((.......(((((.(((....))).))))).(((.((((..((((((.(((((((((...))))))...............))))))))).)))))))......(((((((........)))))))....))))).))))....))))))))).)).......(((((.....))))))))))) (-79.40)
+>pospi_MK795608.1
+CUGGGGAAUACACUACGUGACUUACCUGUAUGGAGGCAAGGGCUCGAACAGGGAUCCCCGGGGAAACCUACUCUAGCUAGGCGGAGAUCGAGCGCCAGUUCGUGCGCGGCUAACUGAAGUUGCUACGGCUUCAUCUUGUUCGCGUCCUGCGUGGAACGGCUCCUUCUUCACACCAGCCGGAGUUGGAAACUACAGAUCGGAAGAGCGUGGAGUUCAGAAUUGUGCUCUUCCGAUCUUGCCGAAGUUCACAUAAAAAGGGCCCCU
+(((((((...(((...))).....(((((.(.(((.(...).))).))))))..)))))))((...((.(((((.(((.((.(((((..((((.......((((((((((....((((((((...))))))))....).))))))...))).......))))..)))))...))))).))))).)).......((((((((((((((..((........)).)))))))))))))).(((.................)))..)) (-89.90)
+>pospi_MK795551.1
+CUGGGCAAUACACUACGUGACUUACCUGUAUGGUGGCAAGGGCUCGAAGAGGGAUCCCCGGGGAAACCUACUCGAGCGAGGCGGAGAUCGAGCGCCUGUGCGUGCGCGGCGACCUGAAGUUGCUUCGGCUUCUUCUAGUUAGCGUCCAGAGUGGAACGGCUCCUUCUUCACACCACCCGGAGAACGGCUCCUUCUUCACACCAGCCUGAGUUGGAAACUACCCGUUGGAUACAACUCUUGAUCGCCGAGCUUAACCUGCAGAAGUUCACAUAAAAAGUGACCCU
+..(((((.........(((((((..(((((.((((((....((((((..(((..(((....)))..)))..))))))....(((.((((((((((....)))((.(((..(((..((((..((....))..))))..)))..))).))..(((((..((..((((((((.........)))))).))..))...))))).(((((....))))).........((((....)))).))))))).))).)))..))))))))))).))))........)).))). (-83.10)
+>pospi_MK795602.1
+GAAUUACAGGUAUGUUGGCAAGGGCUAGAAGAGUGCUCCCCGGGGAAACAUACUCGAGCGAGGCGGAGAUCGAGCGCCAGUUCGUGCGCGGCGACCUGAAGAUGCUUCGGCUUCUUCGUGUGCGCGUCCUGCGUGGAACGGCUCCUUCUUCACCCCAGCCGGAGUUGGAAACUACCCGGUGGAUACAACUCUUGAGCGCCGAGCUUAACCUGCUAGAUAG
+...(..(((((.....(((..(((((..((((((..((((((((....(..((((..((..((.(((((..((((.(..((((..((((((((((.((((((.((....)).)))))).)).)))....))))).)))))))))..))))).))...))..))))..)......))))).)))....)))))).))).))..)))..)))))..)..... (-77.60)
+>pospi_NV_636c4a64a844ac34
+CUGGGGAAUACACUACGUUACUUACCUGUAUGGUGGCAAGUGCUCUAAGAGGGAUCCCCGGGGAAACCUACUCGAGCGAGGCGGAUAUCGAGCGCCAGUUCGUGCGCCGCGCCCUGAAGUAGCUACGGCUUCUUCUUGUUCGCGUUCUUCACACCAGCCGUAGUUGGAAACUACCCGGUGGAUACAACUCUUGAGCGCCGAGCUUAACCUGCAGAAGUUCAAAUAAAAAGUGCCCCU
+..((((.............((((..(((((.((((((..((((((.(((((..((((((((((((....((.(((((((.((((....(((((....)))))....)))).....((((.(((....))).))))))))))).))..)))...(((((....)))))......))))).))))....)))))))))))...)))..))))))))))))..............)))). (-77.50)
+>pospi_MK795637.1
+CGGGGGAAUACACUACGUGACUUACCUGUAUGGUGGCAAGGGCUCGAAGAGGGAUCCCCGGGGAACCCUACUCGAGCGCGGCGGAGAUCGCGCGCCAGUUCGUGCGCGGCGACCUGAAGUUGCUUCGGCUACUUCUUCUUCGCGUCCUGCGUGGAACGGCUCCUUCUUCACACCAGCCGGAGUUGGACACGACCCGGGGGAUACAACUCUUGCGCGCCGCGCUGCGCGCUGGCGCGCCGCGCGUACCCGGCAGAAGUUCACAUAAAACGGGCCCCG
+..((((..........(((((((.((.((((((((((..(.((((((..((((.(((....))).))))..)))))).).(((.....)))((((((((.(((((((((((....(((((.((....)).))))).....((((((((.((.((..((..(((..((((.........))))..)))..)).)))).))))).........))))))))))).))).))))))))))))).)))))..))...))).))))..........)))). (-114.10)
+>pospi_MK795639.1
+CUGGGGAAUACACUACUGUGCUCUACCGAUGUGCUCGAUCAGGGAUCCCCGGUGAAACCUACUGGAGCGAGGCGUUGAUCGAGCGCCAGUUCGUGCGCGGCGACCUGAAGUUGCUUGGGGUUCUUCUUGUUCGCGUCCUGCGUGGAACGGCUCCUUCUUCACACUAGCCGGAGUUGGAAACUACCCGGUGGAUACAACUCUUGAGCGCCGAGCUUAACCUGCAGCAGUUCACAUAAAAAGUGCCACU
+(((.((....(((....)))..........((((((((((((.(.(((((((((.....)))))).).))..).))))))))))))(((.((((.....)))).))).....((((((.((((......(((((((...))))))).(((((.............)))))((((((....((((...))))...))))))..)))).)))))).....)).))).(((.(((.......)))..))) (-79.30)
+>pospi_NV_431c18a7d5dcd643
+CUGUGGAAUACACUACGUGACUUACAUGUAUGGUGGCAAGGGCUCGAAGAGGUAUCCCCGGGGAAACCUACUCGAGCGAGGCGGAGAUCGAGCGACAGUUCGUGAGCGGCGACCUGAAGUUGCUUCGGCUUCUUCUUGUUCGCGUCCUGCUUGUAACGGCUCCUUCUUCACACCAGCCGGAGUUGGAAACUACCCGGUUGAUACAACUCUUGAGAGGAAAGUGACCCU
+((..(((...(((((((((.....)))))..))))......((((((..((((.(((....))).))))..))))))((((.((((.(((.(((((((..(((((((((.((...(((((((...))))))).)))))))))))..))).))))..)))))))..))))....(((((((.((.(....).))))))))).......)))..))(((........))) (-78.40)
+>pospi_MK795633.1
+CUGGGGAAUACACUACGUGACUUACCUGUAUGGUGGCAAGGGCUCGAAGAGGGAUCCCCGGGUAAACCUACUCGAGCGAGGCGGAGAUCGAGCGCCAGUUCGUGCGCGGCGCCCUGAAGUUGCUUCGGCUGGUUGUUGUUCGCGUCCUGCGUGGACCGGAUCAUUCUUCACACCAGAGAGCGGAAACCCGGUGGAUACACCUCUUGCGCGCCGAGCUUAACCUGCAGAAGUUCACAUAAAAAGUGCCCCU
+..((((..........(((((((..(((((.((((((...(((.(((((((((((((((((((.((((..((.((((((((((..(..(((((....)))))..)....))))......)))))).))..))))....(((((.(((((.(((((..(((....))))).)))))).))))))).)))))).)))).).)))))).)).)))..)))..))))))))))).))))..........)))). (-89.60)
+>pospi_MK791745.1
+CUGGGGAAUACACUACGUGACUUACCUGUAUGGUGGCAAGGGCUCGAAGAGGGAUCCCCGGGGAAACCUAGGGCGCCNGUUCGUGCGCGGCGACCUGAAGUUGCUUCGGCUUCUUCUUGUUCGCGUCCUGCGUGGAACGGCUCCUUCUUCACACCAGCCGGAGUUGGAAACUACCCGGUGGAUACAACUCUUGAGCGCCGAGCUUAACCUGCAGAAGUUCACAUAAAAAGUGCCCCU
+..((((..........(((((((..(((((.((((((..((((((.(((((..(((((((((.......((((.(((.((((..((((((((((..((((..((....))..))))..).))))....))))).))))))).)))).......(((((....)))))......))))).))))....))))))))).))..)))..))))))))))).))))..........)))). (-85.10)
+>pospi_MK795631.1
+CUGGGGAAUAGACUACGUGACAUUCCUGUUUGGUGGCAAGGGCUCGUAGAGGGAUCCCCGGGGAAACCUACUCGAGCGAGGGGGAGUUCGAGCGCCAGUUCGUGCGCGGCGACCUGAAGUUGCUUCGGCUUCGUGUUGUUCGCGUCCUGCGUGGAACGGCUCCUUCUUCACACCAGCCGGAGUUGGAAACUACCCGGUGGAUACAACUCUUGAGCGCCGAGCAUAACCUGCAGAAGUUGUGCUUAACCUGCAGAAGUUCAGAUAUAAAGUCCCCCU
+..(((((......((..(((.(((.((((..((((((....(((((.((((..(((((((((....((.((((..((((((((((((((((((....))))).((((((((((.((((((((...)))))))).)))).))))))((.....))...))))))))))).......))..)))).))......))))).))))....))))))))))))(((((((((........))))))))).))).)))).))))))..)).....))))).. (-99.70)
+>pospi_MK795632.1
+GGGGCGAAAACACUACGUGACGUACCUGAAUGGUGGCAAGGCCUCGAAGAGGGAUCACCGGGGAAACCUACUCGAGCGAGGCGCAGAUCGCGCGCCAGUUCGUGCGCGGCGACCUGAAGUUGCUUCGGCUUGUUGUUGUUCGCGUCCUGCGUGGAACGGCUCCUUCUUCACACCAGCCGGAGUUGGAAACUACCCGGUGGAUACAACUCUAGAGCCCCGAACAGAACGGAAUAGCGUCAUGAA
+(((((.....(((...)))....(((.....)))(((..((....(((((((((.....(((....)))...((((((((((((((.((((((((........)))).)))).)))....)))))).)))))..(((((((((((...)))).))))))))))))))))...)).)))(((((((....((((...))))...)))))))...)))))...((..(((......)))..)).. (-81.00)
+>pospi_MK795581.1
+CUGGGGAAUCCACUACGAGGCUUACCUUGCUUUCUGGCUUGGGCUCGACGUGGGAUCCGCGGGGAUUGCUACUCGAGCGAGGCGGAGAUCGAGCGCCAGUUCGUGCGCGGCGACCUGAUGUUGCUUGGGCUUCUUCUUGUUCGCGUCCUGCGUGGAACGGCUCCUUCUUCACACCAUCCUGAGUUGGAAACUACCCGGUGGAUACAACUCUUGAGCGCCGAGCUUAACCUGCAGAAGUUCACAUAAAAAGUGCCCCU
+..((((....((((.(((((....))))).((((((((((((((((((.((...((((((.(((...((.((.(((((((((.((((..((((((((((.((((.....)))).)))..).))))))..)))).))))))))).))...))(((((..((...))..)))))....(((......))).....))).))))))...))..)))))).))))))........))))))...........)))))))). (-81.90)
+>pospi_MK795576.1
+CUGGGGAAUACACUACGUGACUUACCUGUAUGGAGGCAAGGCAUCGAAGAGGGAUCCCCGGGGAAACCUACUCGAGCGAGGCGGAGAUCGAGCGCCAGUUCGUGCGCGGCGCACUGAAGUUGCUUCGGCUUCUUCUUGUUCUCGUCCUGCGUGGAACGGCUCGUUCUUCACACAAGCCGGAGUUGGAAACUACCCGGUGGAUACAAAUAUUGAGCGCCUAGAUUAAACUCAAGAGAUCUUAAGAGGGCCGCU
+(((((((...(.((.((((.(((.(((......))).))).)).)).)).)...)))))))((..........((((((((.((((.(((((.((.(.((((((((...))))).))).).))))))))))).)))))))).(((((.....)).)))(((((............(((((.((.(....).)))))))............)))))((((...((((..((....))..))))..))))..)) (-77.30)
+>pospi_NV_19ad39474df3414c
+GGGGAAUACACUACGUGACUUACCUGUAUGGUGGCAAGGGCUCGAAGAGGGCUCCCCGGGGAAACCUACUCGUGCGGGGCGGAGAUCGGGCGCCAGUUCGUGCGCGGCGUCCUGAAGUUGCUUCGGCUUCGUCUUGUUCGCGUCCUGCGUGGAACGGCUCCUUCUUCACACCAGCCGGAGUUGGAAACUACCCGGGGGAUACAACUCAUGAGCGCC
+..(.......((((...((......))...)))))..(((((((..(((...((((((((....((.((((..((.(((.(((((..(((.(((.((((..(((((((((..((((((((...))))))))........))).)).)))).))))))).)))))))).).)).))..)))).))......))))))))......))).))))).)) (-73.30)
+>pospi_MK795606.1
+CUGGGGAAUACACUACGUGACUUGCCUGUAGGGUGGCAAGGGCUCGAAGAGGGAUCCCCGGGGAAGCCUGCUCGAGCGAGGCGGAGAUCGAGCGCCAGUUCGUGCGCGGCGGCCUGAAGUUGCUUCGGGUUGUUCUUGUUCGCGUCCUCGUGGAGCGGCUCCUUCUUCACCGGAAACUACCCGGUGGAUACAACUCUUGAGCGCCGAGCUUAACCUGCGGAAGUUCACAUAAAAAGUGCCCCU
+..((((..........(((((((.((.(((((..(((..((((((.(((((((....))(((((.(((.((((..((((((((..((.(((((((((.....)).)))(((((((((((...))))))))))).)))).)).)).)))))).)))))))))))).((((((((.......)))))))).....))))))))).))..)))...)))))))))).))))..........)))). (-98.00)

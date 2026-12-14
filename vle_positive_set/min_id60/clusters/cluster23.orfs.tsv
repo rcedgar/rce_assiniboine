@@ -1,0 +1,3 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster23.afa	43	ribozy_SRR7004590;NODE_2310_length_653_cov_3.060345	ORF - 161-223, 168 codons, 74%, 5 stops	-	161	223	168	74.4	5	0.0386	0.135	551	ORF + 340-305, 100 codons, 56%, 6 stops	93	no	83	no
+cluster23.afa	43	ribozy_SRR7004590;NODE_2310_length_653_cov_3.060345	ORF + 340-305, 100 codons, 56%, 6 stops	+	340	305	100	55.8	6	0.0388	1.91	29.2	ORF - 161-223, 168 codons, 74%, 5 stops	89	yes	84	no

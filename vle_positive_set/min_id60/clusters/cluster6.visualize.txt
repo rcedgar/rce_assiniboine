@@ -1,0 +1,9 @@
+cluster6.png: 80 sequences, x axis is obelisk_Ga0401332_004484, 1004 nt (2.8% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	140 annotations
+ORF - 716-132, 195 codons, 81%, 12 stops	#009900	65 ORFs in 65 sequences
+ORF + 868-91, 75 codons, 88%, 5 stops	#002bff	70 ORFs in 70 sequences
+other ORF	#a0a0a0	56 ORFs
+pairing: 129 columns with consensus, 88 paired, 84 in 3 blocks
+block	103-185	762-844	26 pairs
+block	241-248	253-260	8 pairs
+block	326-379	569-625	8 pairs

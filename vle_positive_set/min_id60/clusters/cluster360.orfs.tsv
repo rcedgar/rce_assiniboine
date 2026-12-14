@@ -1,0 +1,3 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster360.afa	10	ambi_SRR8202186;NODE_336_length_4804_cov_10.598605	ORF + 916-2296, 1100 codons, 100%, 10 stops	+	916	2296	1100	100.0	10	0.0489	1.17e-22	8.58e+23	ORF - 2448-3953, 1112 codons, 100%, 9 stops	100	yes	41	no
+cluster360.afa	10	ambi_SRR8202186;NODE_336_length_4804_cov_10.598605	ORF - 2448-3953, 1112 codons, 100%, 9 stops	-	2448	3953	1112	100.0	9	0.0499	1.91e-23	5.23e+24	ORF + 916-2296, 1100 codons, 100%, 10 stops	43	no	33	no

@@ -1,0 +1,56 @@
+##gff-version 3
+# ORFs of cluster167.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region ribozy_SRR11541433;NODE_2272_length_588_cov_778.100186 1 539
+##sequence-region ribozy_SRR11541438;NODE_7223_length_591_cov_53.684502 1 542
+##sequence-region ribozy_SRR8551049;NODE_20776_length_609_cov_6.369403 1 536
+##sequence-region ribozy_SRR9015778;NODE_7717_length_619_cov_3.342491 1 546
+##sequence-region ribozy_SRR9016625;NODE_11945_length_617_cov_4.536765 1 544
+ribozy_SRR9015778;NODE_7717_length_619_cov_3.342491	reorf	CDS	423	546	.	-	0	ID=ribozy_SRR9015778;NODE_7717_length_619_cov_3.342491_orf1;Name=orf1;orf_length=87;frame=-2;genetic_code=1;Note=spans circular origin
+ribozy_SRR9015778;NODE_7717_length_619_cov_3.342491	reorf	CDS	1	137	.	-	0	ID=ribozy_SRR9015778;NODE_7717_length_619_cov_3.342491_orf1;Name=orf1;orf_length=87;frame=-2;genetic_code=1;Note=spans circular origin
+ribozy_SRR11541438;NODE_7223_length_591_cov_53.684502	reorf	CDS	515	542	.	+	0	ID=ribozy_SRR11541438;NODE_7223_length_591_cov_53.684502_orf1;Name=orf1;orf_length=90;frame=+1;genetic_code=1;Note=spans circular origin
+ribozy_SRR11541438;NODE_7223_length_591_cov_53.684502	reorf	CDS	1	242	.	+	0	ID=ribozy_SRR11541438;NODE_7223_length_591_cov_53.684502_orf1;Name=orf1;orf_length=90;frame=+1;genetic_code=1;Note=spans circular origin
+ribozy_SRR8551049;NODE_20776_length_609_cov_6.369403	reorf	CDS	509	536	.	+	0	ID=ribozy_SRR8551049;NODE_20776_length_609_cov_6.369403_orf1;Name=orf1;orf_length=62;frame=+1;genetic_code=1;Note=spans circular origin
+ribozy_SRR8551049;NODE_20776_length_609_cov_6.369403	reorf	CDS	1	158	.	+	0	ID=ribozy_SRR8551049;NODE_20776_length_609_cov_6.369403_orf1;Name=orf1;orf_length=62;frame=+1;genetic_code=1;Note=spans circular origin
+ribozy_SRR11541433;NODE_2272_length_588_cov_778.100186	reorf	CDS	401	539	.	-	0	ID=ribozy_SRR11541433;NODE_2272_length_588_cov_778.100186_orf1;Name=orf1;orf_length=60;frame=-1;genetic_code=1;Note=spans circular origin
+ribozy_SRR11541433;NODE_2272_length_588_cov_778.100186	reorf	CDS	1	41	.	-	0	ID=ribozy_SRR11541433;NODE_2272_length_588_cov_778.100186_orf1;Name=orf1;orf_length=60;frame=-1;genetic_code=1;Note=spans circular origin
+ribozy_SRR9016625;NODE_11945_length_617_cov_4.536765	reorf	CDS	368	544	.	-	0	ID=ribozy_SRR9016625;NODE_11945_length_617_cov_4.536765_orf1;Name=orf1;orf_length=73;frame=-1;genetic_code=1;Note=spans circular origin
+ribozy_SRR9016625;NODE_11945_length_617_cov_4.536765	reorf	CDS	1	42	.	-	0	ID=ribozy_SRR9016625;NODE_11945_length_617_cov_4.536765_orf1;Name=orf1;orf_length=73;frame=-1;genetic_code=1;Note=spans circular origin
+##gff-version 3
+# ribozyme CM hits of cluster167.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+ribozy_SRR10428168;NODE_48785_length_611_cov_22.817844	cmsearch	ribozyme	14	66	41.6	-	.	ID=ribozy_SRR10428168;NODE_48785_length_611_cov_22.817844_rbz1;Name=hhr_all_270322;evalue=9.1e-09
+ribozy_SRR10428168;NODE_48785_length_611_cov_22.817844	cmsearch	ribozyme	222	276	45.8	+	.	ID=ribozy_SRR10428168;NODE_48785_length_611_cov_22.817844_rbz2;Name=hhr_all_270322;evalue=3.6e-10
+ribozy_SRR11364878;NODE_74898_length_582_cov_46.420263	cmsearch	ribozyme	15	69	37.6	-	.	ID=ribozy_SRR11364878;NODE_74898_length_582_cov_46.420263_rbz3;Name=hhr_all_270322;evalue=1.9e-07
+ribozy_SRR11364878;NODE_74898_length_582_cov_46.420263	cmsearch	ribozyme	219	271	45.4	+	.	ID=ribozy_SRR11364878;NODE_74898_length_582_cov_46.420263_rbz4;Name=hhr_all_270322;evalue=4.8e-10
+ribozy_SRR11364882;NODE_60744_length_587_cov_4.275093	cmsearch	ribozyme	15	68	40.2	-	.	ID=ribozy_SRR11364882;NODE_60744_length_587_cov_4.275093_rbz5;Name=hhr_all_270322;evalue=2.5e-08
+ribozy_SRR11364882;NODE_60744_length_587_cov_4.275093	cmsearch	ribozyme	223	275	45	+	.	ID=ribozy_SRR11364882;NODE_60744_length_587_cov_4.275093_rbz6;Name=hhr_all_270322;evalue=6.7e-10
+ribozy_SRR11364882;NODE_61219_length_583_cov_450.979401	cmsearch	ribozyme	14	66	40.2	-	.	ID=ribozy_SRR11364882;NODE_61219_length_583_cov_450.979401_rbz7;Name=hhr_all_270322;evalue=2.5e-08
+ribozy_SRR11364882;NODE_61219_length_583_cov_450.979401	cmsearch	ribozyme	218	272	45.8	+	.	ID=ribozy_SRR11364882;NODE_61219_length_583_cov_450.979401_rbz8;Name=hhr_all_270322;evalue=3.6e-10
+ribozy_SRR11364890;NODE_57382_length_622_cov_13.469459	cmsearch	ribozyme	16	68	39.1	-	.	ID=ribozy_SRR11364890;NODE_57382_length_622_cov_13.469459_rbz9;Name=hhr_all_270322;evalue=6.1e-08
+ribozy_SRR11364890;NODE_57382_length_622_cov_13.469459	cmsearch	ribozyme	252	307	41	+	.	ID=ribozy_SRR11364890;NODE_57382_length_622_cov_13.469459_rbz10;Name=hhr_all_270322;evalue=1.4e-08
+ribozy_SRR11541433;NODE_2272_length_588_cov_778.100186	cmsearch	ribozyme	15	68	42	-	.	ID=ribozy_SRR11541433;NODE_2272_length_588_cov_778.100186_rbz11;Name=hhr_all_270322;evalue=6.7e-09
+ribozy_SRR11541433;NODE_2272_length_588_cov_778.100186	cmsearch	ribozyme	214	266	44.7	+	.	ID=ribozy_SRR11541433;NODE_2272_length_588_cov_778.100186_rbz12;Name=hhr_all_270322;evalue=8.2e-10
+ribozy_SRR11541435;NODE_6378_length_587_cov_5.994424	cmsearch	ribozyme	15	69	38	-	.	ID=ribozy_SRR11541435;NODE_6378_length_587_cov_5.994424_rbz13;Name=hhr_all_270322;evalue=1.3e-07
+ribozy_SRR11541435;NODE_6378_length_587_cov_5.994424	cmsearch	ribozyme	224	275	48.2	+	.	ID=ribozy_SRR11541435;NODE_6378_length_587_cov_5.994424_rbz14;Name=hhr_all_270322;evalue=5.8e-11
+ribozy_SRR11541438;NODE_7223_length_591_cov_53.684502	cmsearch	ribozyme	15	68	42.4	-	.	ID=ribozy_SRR11541438;NODE_7223_length_591_cov_53.684502_rbz15;Name=hhr_all_270322;evalue=4.7e-09
+ribozy_SRR11541438;NODE_7223_length_591_cov_53.684502	cmsearch	ribozyme	218	270	45.2	+	.	ID=ribozy_SRR11541438;NODE_7223_length_591_cov_53.684502_rbz16;Name=hhr_all_270322;evalue=5.8e-10
+ribozy_SRR8550004;NODE_9221_length_646_cov_4.221640	cmsearch	ribozyme	16	68	39.4	-	.	ID=ribozy_SRR8550004;NODE_9221_length_646_cov_4.221640_rbz17;Name=hhr_all_270322;evalue=4.8e-08
+ribozy_SRR8550004;NODE_9221_length_646_cov_4.221640	cmsearch	ribozyme	251	306	40.9	+	.	ID=ribozy_SRR8550004;NODE_9221_length_646_cov_4.221640_rbz18;Name=hhr_all_270322;evalue=1.5e-08
+ribozy_SRR8550005;NODE_14161_length_620_cov_11.213894	cmsearch	ribozyme	15	68	40.4	-	.	ID=ribozy_SRR8550005;NODE_14161_length_620_cov_11.213894_rbz19;Name=hhr_all_270322;evalue=2.2e-08
+ribozy_SRR8550005;NODE_14161_length_620_cov_11.213894	cmsearch	ribozyme	221	274	46.2	+	.	ID=ribozy_SRR8550005;NODE_14161_length_620_cov_11.213894_rbz20;Name=hhr_all_270322;evalue=2.6e-10
+ribozy_SRR8550006;NODE_12907_length_618_cov_3.271560	cmsearch	ribozyme	15	69	41	-	.	ID=ribozy_SRR8550006;NODE_12907_length_618_cov_3.271560_rbz21;Name=hhr_all_270322;evalue=1.4e-08
+ribozy_SRR8550006;NODE_12907_length_618_cov_3.271560	cmsearch	ribozyme	222	274	45.8	+	.	ID=ribozy_SRR8550006;NODE_12907_length_618_cov_3.271560_rbz22;Name=hhr_all_270322;evalue=3.7e-10
+ribozy_SRR8550141;NODE_20122_length_654_cov_4.170396	cmsearch	ribozyme	19	69	43.2	-	.	ID=ribozy_SRR8550141;NODE_20122_length_654_cov_4.170396_rbz23;Name=hhr_all_270322;evalue=2.5e-09
+ribozy_SRR8550141;NODE_20122_length_654_cov_4.170396	cmsearch	ribozyme	256	307	39.7	+	.	ID=ribozy_SRR8550141;NODE_20122_length_654_cov_4.170396_rbz24;Name=hhr_all_270322;evalue=3.7e-08
+ribozy_SRR8551049;NODE_20776_length_609_cov_6.369403	cmsearch	ribozyme	15	69	42.6	-	.	ID=ribozy_SRR8551049;NODE_20776_length_609_cov_6.369403_rbz25;Name=hhr_all_270322;evalue=4.2e-09
+ribozy_SRR8551049;NODE_20776_length_609_cov_6.369403	cmsearch	ribozyme	220	272	45.5	+	.	ID=ribozy_SRR8551049;NODE_20776_length_609_cov_6.369403_rbz26;Name=hhr_all_270322;evalue=4.7e-10
+ribozy_SRR9015778;NODE_7717_length_619_cov_3.342491	cmsearch	ribozyme	15	68	42	-	.	ID=ribozy_SRR9015778;NODE_7717_length_619_cov_3.342491_rbz27;Name=hhr_all_270322;evalue=6.7e-09
+ribozy_SRR9015778;NODE_7717_length_619_cov_3.342491	cmsearch	ribozyme	221	273	44.7	+	.	ID=ribozy_SRR9015778;NODE_7717_length_619_cov_3.342491_rbz28;Name=hhr_all_270322;evalue=8.2e-10
+ribozy_SRR9015820;NODE_12144_length_645_cov_10.951049	cmsearch	ribozyme	16	68	39.1	-	.	ID=ribozy_SRR9015820;NODE_12144_length_645_cov_10.951049_rbz29;Name=hhr_all_270322;evalue=6.1e-08
+ribozy_SRR9015820;NODE_12144_length_645_cov_10.951049	cmsearch	ribozyme	251	306	41	+	.	ID=ribozy_SRR9015820;NODE_12144_length_645_cov_10.951049_rbz30;Name=hhr_all_270322;evalue=1.4e-08
+ribozy_SRR9016290;NODE_23061_length_615_cov_3.162362	cmsearch	ribozyme	15	67	37.1	-	.	ID=ribozy_SRR9016290;NODE_23061_length_615_cov_3.162362_rbz31;Name=hhr_all_270322;evalue=2.6e-07
+ribozy_SRR9016290;NODE_23061_length_615_cov_3.162362	cmsearch	ribozyme	217	269	43.5	+	.	ID=ribozy_SRR9016290;NODE_23061_length_615_cov_3.162362_rbz32;Name=hhr_all_270322;evalue=2.1e-09
+ribozy_SRR9016625;NODE_11945_length_617_cov_4.536765	cmsearch	ribozyme	15	69	41.2	-	.	ID=ribozy_SRR9016625;NODE_11945_length_617_cov_4.536765_rbz33;Name=hhr_all_270322;evalue=1.2e-08
+ribozy_SRR9016625;NODE_11945_length_617_cov_4.536765	cmsearch	ribozyme	221	273	44.8	+	.	ID=ribozy_SRR9016625;NODE_11945_length_617_cov_4.536765_rbz34;Name=hhr_all_270322;evalue=8e-10

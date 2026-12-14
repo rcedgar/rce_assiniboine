@@ -1,0 +1,48 @@
+##gff-version 3
+# ORFs of cluster387.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region ribozy_AB015445.1 1 641
+##sequence-region ribozy_EF187181.1 1 642
+##sequence-region ribozy_JA417562.1 1 642
+##sequence-region ribozy_MF175312.1 1 645
+##sequence-region ribozy_MH447643.1 1 648
+##sequence-region ribozy_MK333205.1 1 645
+##sequence-region ribozy_MK333210.1 1 631
+##sequence-region ribozy_OL686075.1 1 481
+##sequence-region ribozy_OQ024362.1 1 645
+ribozy_EF187181.1	reorf	CDS	1	642	.	+	0	ID=ribozy_EF187181.1_orf1;Name=orf1;orf_length=214;frame=+1;genetic_code=1;reorf_flags=Cem
+ribozy_EF187181.1	reorf	CDS	134	340	.	+	0	ID=ribozy_EF187181.1_orf2;Name=orf2;orf_length=69;frame=+2;genetic_code=1
+ribozy_EF187181.1	reorf	CDS	482	642	.	+	0	ID=ribozy_EF187181.1_orf3;Name=orf3;orf_length=69;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_EF187181.1	reorf	CDS	1	46	.	+	0	ID=ribozy_EF187181.1_orf3;Name=orf3;orf_length=69;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_EF187181.1	reorf	CDS	61	642	.	-	0	ID=ribozy_EF187181.1_orf4;Name=orf4;orf_length=194;frame=-1;genetic_code=1
+ribozy_OL686075.1	reorf	CDS	384	403	.	-	0	ID=ribozy_OL686075.1_orf1;Name=orf1;orf_length=167;frame=-1;genetic_code=1
+ribozy_OQ024362.1	reorf	CDS	134	645	.	+	0	ID=ribozy_OQ024362.1_orf1;Name=orf1;orf_length=215;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_OQ024362.1	reorf	CDS	1	133	.	+	0	ID=ribozy_OQ024362.1_orf1;Name=orf1;orf_length=215;frame=+2;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+ribozy_OQ024362.1	reorf	CDS	4	645	.	-	0	ID=ribozy_OQ024362.1_orf2;Name=orf2;orf_length=214;frame=-1;genetic_code=1
+ribozy_MK333205.1	reorf	CDS	479	645	.	+	0	ID=ribozy_MK333205.1_orf1;Name=orf1;orf_length=101;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_MK333205.1	reorf	CDS	1	136	.	+	0	ID=ribozy_MK333205.1_orf1;Name=orf1;orf_length=101;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_MK333205.1	reorf	CDS	4	645	.	-	0	ID=ribozy_MK333205.1_orf2;Name=orf2;orf_length=214;frame=-1;genetic_code=1
+ribozy_JA417562.1	reorf	CDS	134	340	.	+	0	ID=ribozy_JA417562.1_orf1;Name=orf1;orf_length=69;frame=+2;genetic_code=1
+ribozy_JA417562.1	reorf	CDS	470	642	.	+	0	ID=ribozy_JA417562.1_orf2;Name=orf2;orf_length=81;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_JA417562.1	reorf	CDS	1	70	.	+	0	ID=ribozy_JA417562.1_orf2;Name=orf2;orf_length=81;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_JA417562.1	reorf	CDS	4	642	.	-	0	ID=ribozy_JA417562.1_orf3;Name=orf3;orf_length=213;frame=-1;genetic_code=1
+ribozy_AB015445.1	reorf	CDS	134	337	.	+	0	ID=ribozy_AB015445.1_orf1;Name=orf1;orf_length=68;frame=+1;genetic_code=1
+ribozy_AB015445.1	reorf	CDS	626	641	.	+	0	ID=ribozy_AB015445.1_orf2;Name=orf2;orf_length=98;frame=+1;genetic_code=1;Note=spans circular origin
+ribozy_AB015445.1	reorf	CDS	1	278	.	+	0	ID=ribozy_AB015445.1_orf2;Name=orf2;orf_length=98;frame=+1;genetic_code=1;Note=spans circular origin
+ribozy_AB015445.1	reorf	CDS	107	409	.	-	0	ID=ribozy_AB015445.1_orf3;Name=orf3;orf_length=101;frame=-1;genetic_code=1
+ribozy_MH447643.1	reorf	CDS	1	648	.	+	0	ID=ribozy_MH447643.1_orf1;Name=orf1;orf_length=216;frame=+1;genetic_code=1;reorf_flags=Cem
+ribozy_MH447643.1	reorf	CDS	488	648	.	+	0	ID=ribozy_MH447643.1_orf2;Name=orf2;orf_length=167;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_MH447643.1	reorf	CDS	1	340	.	+	0	ID=ribozy_MH447643.1_orf2;Name=orf2;orf_length=167;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_MH447643.1	reorf	CDS	61	648	.	-	0	ID=ribozy_MH447643.1_orf3;Name=orf3;orf_length=196;frame=-1;genetic_code=1
+ribozy_MF175312.1	reorf	CDS	1	645	.	+	0	ID=ribozy_MF175312.1_orf1;Name=orf1;orf_length=215;frame=+1;genetic_code=1;reorf_flags=Cem
+ribozy_MF175312.1	reorf	CDS	485	645	.	+	0	ID=ribozy_MF175312.1_orf2;Name=orf2;orf_length=167;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_MF175312.1	reorf	CDS	1	340	.	+	0	ID=ribozy_MF175312.1_orf2;Name=orf2;orf_length=167;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_MF175312.1	reorf	CDS	61	645	.	-	0	ID=ribozy_MF175312.1_orf3;Name=orf3;orf_length=195;frame=-1;genetic_code=1
+ribozy_MK333210.1	reorf	CDS	83	340	.	+	0	ID=ribozy_MK333210.1_orf1;Name=orf1;orf_length=86;frame=+1;genetic_code=1
+ribozy_MK333210.1	reorf	CDS	485	631	.	+	0	ID=ribozy_MK333210.1_orf2;Name=orf2;orf_length=295;frame=+1;genetic_code=1;Note=spans circular origin
+ribozy_MK333210.1	reorf	CDS	1	107	.	+	0	ID=ribozy_MK333210.1_orf2;Name=orf2;orf_length=295;frame=+1;genetic_code=1;Note=spans circular origin
+ribozy_MK333210.1	reorf	CDS	4	567	.	-	0	ID=ribozy_MK333210.1_orf3;Name=orf3;orf_length=188;frame=-1;genetic_code=1
+##gff-version 3
+# ribozyme CM hits of cluster387.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.

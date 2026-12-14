@@ -1,0 +1,10 @@
+cluster188.png: 17 sequences, x axis is avsun_PQ683294.1, 435 nt (0.5% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	42 annotations
+pairing: 215 columns with consensus, 144 paired, 144 in 7 blocks
+block	1-15	292-306	13 pairs
+block	42-53	81-92	11 pairs
+block	58-62	73-77	5 pairs
+block	97-103	108-114	7 pairs
+block	127-132	137-142	6 pairs
+block	307-314	428-435	8 pairs
+block	321-351	390-423	22 pairs

@@ -1,0 +1,36 @@
+##gff-version 3
+# ORFs of cluster373.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region obelisk_Ob000624_S000003_N000037 1 915
+##sequence-region obelisk_Ob000624_S000019_N000004 1 934
+##sequence-region obelisk_Ob000624_S000028_N000003 1 934
+##sequence-region obelisk_Ob000624_S000034_N000002 1 968
+##sequence-region obelisk_Ob000624_S000041_N000006 1 895
+##sequence-region obelisk_Ob000624_S000065_N000001 1 962
+##sequence-region obelisk_Ob000624_S000068_N000001 1 898
+##sequence-region obelisk_Ob000624_S000069_N000001 1 897
+##sequence-region obelisk_Ob000624_S000070_N000001 1 892
+##sequence-region obelisk_Ob000624_S000071_N000001 1 888
+obelisk_Ob000624_S000028_N000003	reorf	CDS	495	845	.	+	0	ID=obelisk_Ob000624_S000028_N000003_orf1;Name=orf1;orf_length=117;frame=+1;genetic_code=1
+obelisk_Ob000624_S000068_N000001	reorf	CDS	432	836	.	+	0	ID=obelisk_Ob000624_S000068_N000001_orf1;Name=orf1;orf_length=135;frame=+1;genetic_code=1
+obelisk_Ob000624_S000034_N000002	reorf	CDS	493	834	.	+	0	ID=obelisk_Ob000624_S000034_N000002_orf1;Name=orf1;orf_length=114;frame=+1;genetic_code=1
+obelisk_Ob000624_S000034_N000002	reorf	CDS	32	475	.	+	0	ID=obelisk_Ob000624_S000034_N000002_orf2;Name=orf2;orf_length=148;frame=+1;genetic_code=1
+obelisk_Ob000624_S000065_N000001	reorf	CDS	277	498	.	+	0	ID=obelisk_Ob000624_S000065_N000001_orf1;Name=orf1;orf_length=74;frame=+1;genetic_code=1
+obelisk_Ob000624_S000065_N000001	reorf	CDS	516	860	.	+	0	ID=obelisk_Ob000624_S000065_N000001_orf2;Name=orf2;orf_length=115;frame=+1;genetic_code=1
+obelisk_Ob000624_S000065_N000001	reorf	CDS	209	517	.	-	0	ID=obelisk_Ob000624_S000065_N000001_orf3;Name=orf3;orf_length=103;frame=-1;genetic_code=1
+obelisk_Ob000624_S000065_N000001	reorf	CDS	13	219	.	-	0	ID=obelisk_Ob000624_S000065_N000001_orf4;Name=orf4;orf_length=69;frame=-1;genetic_code=1
+obelisk_Ob000624_S000003_N000037	reorf	CDS	490	747	.	+	0	ID=obelisk_Ob000624_S000003_N000037_orf1;Name=orf1;orf_length=86;frame=+1;genetic_code=1
+obelisk_Ob000624_S000003_N000037	reorf	CDS	137	481	.	+	0	ID=obelisk_Ob000624_S000003_N000037_orf2;Name=orf2;orf_length=115;frame=+2;genetic_code=1
+obelisk_Ob000624_S000041_N000006	reorf	CDS	459	800	.	+	0	ID=obelisk_Ob000624_S000041_N000006_orf1;Name=orf1;orf_length=114;frame=+1;genetic_code=1
+obelisk_Ob000624_S000070_N000001	reorf	CDS	32	436	.	+	0	ID=obelisk_Ob000624_S000070_N000001_orf1;Name=orf1;orf_length=135;frame=+1;genetic_code=1
+obelisk_Ob000624_S000070_N000001	reorf	CDS	497	892	.	+	0	ID=obelisk_Ob000624_S000070_N000001_orf2;Name=orf2;orf_length=157;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000624_S000070_N000001	reorf	CDS	1	75	.	+	0	ID=obelisk_Ob000624_S000070_N000001_orf2;Name=orf2;orf_length=157;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob000624_S000019_N000004	reorf	CDS	480	830	.	+	0	ID=obelisk_Ob000624_S000019_N000004_orf1;Name=orf1;orf_length=117;frame=+1;genetic_code=1
+obelisk_Ob000624_S000019_N000004	reorf	CDS	521	739	.	-	0	ID=obelisk_Ob000624_S000019_N000004_orf2;Name=orf2;orf_length=73;frame=-1;genetic_code=1
+obelisk_Ob000624_S000019_N000004	reorf	CDS	20	274	.	-	0	ID=obelisk_Ob000624_S000019_N000004_orf3;Name=orf3;orf_length=85;frame=-1;genetic_code=1
+obelisk_Ob000624_S000071_N000001	reorf	CDS	833	888	.	+	0	ID=obelisk_Ob000624_S000071_N000001_orf1;Name=orf1;orf_length=158;frame=+2;genetic_code=1;Note=spans circular origin
+obelisk_Ob000624_S000071_N000001	reorf	CDS	1	418	.	+	0	ID=obelisk_Ob000624_S000071_N000001_orf1;Name=orf1;orf_length=158;frame=+2;genetic_code=1;Note=spans circular origin
+obelisk_Ob000624_S000071_N000001	reorf	CDS	459	815	.	+	0	ID=obelisk_Ob000624_S000071_N000001_orf2;Name=orf2;orf_length=119;frame=+3;genetic_code=1
+obelisk_Ob000624_S000069_N000001	reorf	CDS	28	402	.	+	0	ID=obelisk_Ob000624_S000069_N000001_orf1;Name=orf1;orf_length=125;frame=+1;genetic_code=1
+obelisk_Ob000624_S000069_N000001	reorf	CDS	461	808	.	+	0	ID=obelisk_Ob000624_S000069_N000001_orf2;Name=orf2;orf_length=116;frame=+2;genetic_code=1

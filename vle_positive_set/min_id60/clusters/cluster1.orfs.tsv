@@ -1,0 +1,6 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster1.afa	191	ribozy_MN984457.1	ORF + 894-1494, 209 codons, 30%, 3 stops	+	894	1494	209	30.4	3	0.0319	0.115	265	ORF - 1601-1017, 213 codons, 92%, 2 stops	80	yes	84	no
+cluster1.afa	191	ribozy_MN984457.1	ORF + 998-1210, 73 codons, 46%, 4 stops	+	998	1210	73	46.1	4	0.0319	9.4	4.9	ORF - 1601-1017, 213 codons, 92%, 2 stops	91	yes	82	no
+cluster1.afa	191	ribozy_MN984457.1	ORF + 1090-1296, 69 codons, 60%	+	1090	1296	69	60.2	1	0.0319	10.7	5.63	ORF - 1601-1017, 213 codons, 92%, 2 stops	100	yes	81	no
+cluster1.afa	191	ribozy_MN984457.1	ORF + 1441-1644, 68 codons, 40%, 3 stops	+	1441	1644	68	39.8	3	0.0319	11	3.6	ORF - 1601-1017, 213 codons, 92%, 2 stops	79	yes	97	no
+cluster1.afa	191	ribozy_MN984457.1	ORF - 1601-1017, 213 codons, 92%, 2 stops	-	1601	1017	213	91.6	2	0.0334	0.0716	1.28e+03	ORF + 894-1494, 209 codons, 30%, 3 stops	82	no	83	yes

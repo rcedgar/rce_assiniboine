@@ -1,0 +1,8 @@
+cluster191.png: 18 sequences, x axis is uncsat_NV_6cd7d19323133657, 1257 nt (4.0% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	36 annotations
+ORF + 602-1139, 202 codons, 94%, 9 stops	#009900	19 ORFs in 17 sequences
+other ORF	#a0a0a0	2 ORFs
+whole-circle ORFs dropped	.	1 ORFs covering > 95% of their sequence
+pairing: 123 columns with consensus, 54 paired, 54 in 2 blocks
+block	240-258	266-287	17 pairs
+block	498-509	515-525	10 pairs

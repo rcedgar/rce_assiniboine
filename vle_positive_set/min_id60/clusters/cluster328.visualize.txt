@@ -1,0 +1,7 @@
+cluster328.png: 11 sequences, x axis is uncvir_DQ357616.1, 412 nt (3.1% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	33 annotations
+pairing: 233 columns with consensus, 176 paired, 170 in 4 blocks
+block	3-128	194-290	54 pairs
+block	162-167	176-181	6 pairs
+block	293-320	381-412	18 pairs
+block	354-360	367-373	7 pairs

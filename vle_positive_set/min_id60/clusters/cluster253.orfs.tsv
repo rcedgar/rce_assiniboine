@@ -1,0 +1,5 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster253.afa	12	mito_PP172557.1	ORF - 61-1484, 71 codons, 25%	-	61	1484	71	25.0	1	0.0582	1.42	17.6	ORF + 753-381, 375 codons, 42%, 5 stops	100	yes	27	no
+cluster253.afa	12	mito_PP172557.1	ORF + 753-381, 375 codons, 42%, 5 stops	+	753	381	375	41.7	5	0.0579	1.93e-08	2.16e+09	ORF - 61-1484, 71 codons, 25%	17	no	23	no
+cluster253.afa	12	mito_PP172557.1	ORF + 844-1026, 63 codons, 25%, 3 stops	+	844	1026	63	25.0	3	0.0579	2.33	10.7	ORF - 950-595, 91 codons, 25%, 4 stops	58	no	19	no
+cluster253.afa	12	mito_PP172557.1	ORF - 950-595, 91 codons, 25%, 4 stops	-	950	595	91	25.0	4	0.0582	0.428	58.4	ORF + 753-381, 375 codons, 42%, 5 stops	56	yes	13	no

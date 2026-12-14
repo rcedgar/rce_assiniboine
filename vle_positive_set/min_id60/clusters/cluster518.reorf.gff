@@ -1,0 +1,22 @@
+##gff-version 3
+# ORFs of cluster518.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region obelisk_Ob002799_S000001_N000007 1 866
+##sequence-region obelisk_Ob002799_S000001_N000009 1 721
+##sequence-region obelisk_Ob002799_S000003_N000001 1 926
+##sequence-region obelisk_Ob002799_S000003_N000002 1 870
+##sequence-region obelisk_Ob002799_S000004_N000001 1 651
+obelisk_Ob002799_S000003_N000001	reorf	CDS	748	926	.	+	0	ID=obelisk_Ob002799_S000003_N000001_orf1;Name=orf1;orf_length=209;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002799_S000003_N000001	reorf	CDS	1	448	.	+	0	ID=obelisk_Ob002799_S000003_N000001_orf1;Name=orf1;orf_length=209;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002799_S000001_N000009	reorf	CDS	543	721	.	+	0	ID=obelisk_Ob002799_S000001_N000009_orf1;Name=orf1;orf_length=223;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002799_S000001_N000009	reorf	CDS	1	490	.	+	0	ID=obelisk_Ob002799_S000001_N000009_orf1;Name=orf1;orf_length=223;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002799_S000001_N000009	reorf	CDS	205	411	.	-	0	ID=obelisk_Ob002799_S000001_N000009_orf2;Name=orf2;orf_length=69;frame=-1;genetic_code=1
+obelisk_Ob002799_S000004_N000001	reorf	CDS	635	651	.	+	0	ID=obelisk_Ob002799_S000004_N000001_orf1;Name=orf1;orf_length=155;frame=+2;genetic_code=1;Note=spans circular origin
+obelisk_Ob002799_S000004_N000001	reorf	CDS	1	448	.	+	0	ID=obelisk_Ob002799_S000004_N000001_orf1;Name=orf1;orf_length=155;frame=+2;genetic_code=1;Note=spans circular origin
+obelisk_Ob002799_S000003_N000002	reorf	CDS	83	448	.	+	0	ID=obelisk_Ob002799_S000003_N000002_orf1;Name=orf1;orf_length=122;frame=+2;genetic_code=1
+obelisk_Ob002799_S000003_N000002	reorf	CDS	796	870	.	-	0	ID=obelisk_Ob002799_S000003_N000002_orf2;Name=orf2;orf_length=65;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002799_S000003_N000002	reorf	CDS	1	120	.	-	0	ID=obelisk_Ob002799_S000003_N000002_orf2;Name=orf2;orf_length=65;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002799_S000001_N000007	reorf	CDS	688	866	.	+	0	ID=obelisk_Ob002799_S000001_N000007_orf1;Name=orf1;orf_length=223;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002799_S000001_N000007	reorf	CDS	1	490	.	+	0	ID=obelisk_Ob002799_S000001_N000007_orf1;Name=orf1;orf_length=223;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_Ob002799_S000001_N000007	reorf	CDS	450	689	.	-	0	ID=obelisk_Ob002799_S000001_N000007_orf2;Name=orf2;orf_length=80;frame=-1;genetic_code=1

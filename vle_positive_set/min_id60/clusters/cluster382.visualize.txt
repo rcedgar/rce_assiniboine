@@ -1,0 +1,20 @@
+cluster382.png: 10 sequences, x axis is obelisk_Ga0509085_005963, 1045 nt (1.4% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	6 annotations
+ORF + 143-920, 262 codons, 90%, 5 stops	#009900	9 ORFs in 9 sequences
+ORF - 144-805, 128 codons, 90%, 2 stops	#002bff	9 ORFs in 9 sequences
+ORF - 805-166, 214 codons, 80%, 4 stops	#ff2a00	8 ORFs in 8 sequences
+ORF + 920-123, 82 codons, 100%	#d4ff00	10 ORFs in 10 sequences
+other ORF	#a0a0a0	0 ORFs
+pairing: 371 columns with consensus, 242 paired, 204 in 12 blocks
+block	142-146	918-922	5 pairs
+block	180-184	189-193	5 pairs
+block	195-235	824-865	26 pairs
+block	253-263	798-807	5 pairs
+block	300-304	311-315	5 pairs
+block	328-349	710-733	12 pairs
+block	355-359	367-371	5 pairs
+block	517-526	531-540	8 pairs
+block	542-551	556-565	9 pairs
+block	682-691	699-708	9 pairs
+block	749-754	759-764	6 pairs
+block	1016-1024	1030-1038	7 pairs

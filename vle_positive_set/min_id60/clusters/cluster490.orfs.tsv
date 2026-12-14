@@ -1,0 +1,4 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster490.afa	8	mito_NC_076901.1	ORF + 226-867, 89 codons, 100%, 4 stops	+	226	867	89	100.0	4	0.0869	0.0307	3.25e+03	ORF - 1260-2124, 76 codons, 25%, 2 stops	100	no	19	no
+cluster490.afa	8	mito_NC_076901.1	ORF - 1260-2124, 76 codons, 25%, 2 stops	-	1260	2124	76	25.0	2	0.0757	0.252	99.1	ORF + 226-867, 89 codons, 100%, 4 stops	41	no	15	no
+cluster490.afa	8	mito_NC_076901.1	ORF + 1651-1947, 99 codons, 25%	+	1651	1947	99	25.0	1	0.0869	0.0124	2.02e+03		0	no	37	no

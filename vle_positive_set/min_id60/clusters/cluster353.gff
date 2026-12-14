@@ -1,0 +1,17 @@
+##gff-version 3
+# ORFs of cluster353.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region obelisk_hhrObelisk_000017_000031_000001 1 151
+##sequence-region obelisk_hhrObelisk_001214_000004_000001 1 179
+obelisk_hhrObelisk_000017_000031_000001	reorf	CDS	5	57	.	-	0	ID=obelisk_hhrObelisk_000017_000031_000001_orf1;Name=orf1;orf_length=68;frame=-1;genetic_code=1
+obelisk_hhrObelisk_001214_000004_000001	reorf	CDS	172	172	.	-	0	ID=obelisk_hhrObelisk_001214_000004_000001_orf1;Name=orf1;orf_length=60;frame=-1;genetic_code=1
+##gff-version 3
+# ribozyme CM hits of cluster353.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+obelisk_hhrObelisk_000017_000014_000001	cmsearch	ribozyme	60	133	38.5	+	.	ID=obelisk_hhrObelisk_000017_000014_000001_rbz1;Name=hhr_all_270322;evalue=9.6e-08
+obelisk_hhrObelisk_000018_000001_000157	cmsearch	ribozyme	60	130	39.3	+	.	ID=obelisk_hhrObelisk_000018_000001_000157_rbz2;Name=hhr_all_270322;evalue=5.2e-08
+obelisk_hhrObelisk_000336_000004_000001	cmsearch	ribozyme	52	124	39.7	+	.	ID=obelisk_hhrObelisk_000336_000004_000001_rbz3;Name=hhr_all_270322;evalue=3.7e-08
+obelisk_hhrObelisk_000914_000001_000006	cmsearch	ribozyme	53	126	43.6	+	.	ID=obelisk_hhrObelisk_000914_000001_000006_rbz4;Name=hhr_all_270322;evalue=1.9e-09
+obelisk_hhrObelisk_001214_000004_000001	cmsearch	ribozyme	76	149	30.9	+	.	ID=obelisk_hhrObelisk_001214_000004_000001_rbz5;Name=hhr_all_270322;evalue=3e-05
+obelisk_hhrObelisk_004024_000001_000001	cmsearch	ribozyme	65	138	36.6	+	.	ID=obelisk_hhrObelisk_004024_000001_000001_rbz6;Name=hhr_all_270322;evalue=4e-07

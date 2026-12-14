@@ -1,0 +1,9 @@
+real motifs ranked: 29017
+instances loaded
+N=30 done: 31366 de novo loci, coverage 3.1%
+N=100 done: 42198 de novo loci, coverage 3.8%
+N=300 done: 60417 de novo loci, coverage 5.9%
+N=1000 done: 95785 de novo loci, coverage 9.9%
+N=3000 done: 153986 de novo loci, coverage 19.4%
+N=10000 done: 240509 de novo loci, coverage 36.4%
+N=29017 done: 251596 de novo loci, coverage 61.8%

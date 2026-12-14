@@ -1,0 +1,5 @@
+WARNING: no ribozyme annotations for this MSA
+WARNING: --draw-on-top: no ribozyme annotations for this MSA
+cluster67.png: 26 sequences, x axis is ribozy_MG722946.1, 225 nt (2.1% of the letters of the other sequences are in insertions, not shown), 3 sequences without annotations
+whole-circle ORFs dropped	.	26 ORFs covering > 95% of their sequence
+pairing: 6 columns with consensus, 0 paired, 0 in 0 blocks

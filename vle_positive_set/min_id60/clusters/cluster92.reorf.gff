@@ -1,0 +1,21 @@
+##gff-version 3
+# ORFs of cluster92.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region obelisk_hhrObelisk_000037_000002_000009 1 186
+##sequence-region obelisk_hhrObelisk_000075_000006_000003 1 157
+##sequence-region obelisk_hhrObelisk_000132_000003_000005 1 198
+##sequence-region obelisk_hhrObelisk_000132_000013_000001 1 160
+##sequence-region obelisk_hhrObelisk_000449_000001_000012 1 184
+##sequence-region obelisk_hhrObelisk_000759_000004_000001 1 160
+##sequence-region obelisk_hhrObelisk_000762_000004_000001 1 151
+obelisk_hhrObelisk_000449_000001_000012	reorf	CDS	13	65	.	+	0	ID=obelisk_hhrObelisk_000449_000001_000012_orf1;Name=orf1;orf_length=79;frame=+1;genetic_code=1
+obelisk_hhrObelisk_000132_000003_000005	reorf	CDS	13	198	.	+	0	ID=obelisk_hhrObelisk_000132_000003_000005_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+obelisk_hhrObelisk_000132_000003_000005	reorf	CDS	1	12	.	+	0	ID=obelisk_hhrObelisk_000132_000003_000005_orf1;Name=orf1;orf_length=66;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+obelisk_hhrObelisk_000037_000002_000009	reorf	CDS	13	186	.	+	0	ID=obelisk_hhrObelisk_000037_000002_000009_orf1;Name=orf1;orf_length=62;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+obelisk_hhrObelisk_000037_000002_000009	reorf	CDS	1	12	.	+	0	ID=obelisk_hhrObelisk_000037_000002_000009_orf1;Name=orf1;orf_length=62;frame=+1;genetic_code=1;reorf_flags=Ce;Note=spans circular origin
+obelisk_hhrObelisk_000762_000004_000001	reorf	CDS	13	71	.	+	0	ID=obelisk_hhrObelisk_000762_000004_000001_orf1;Name=orf1;orf_length=70;frame=+1;genetic_code=1
+obelisk_hhrObelisk_000075_000006_000003	reorf	CDS	144	157	.	+	0	ID=obelisk_hhrObelisk_000075_000006_000003_orf1;Name=orf1;orf_length=64;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000075_000006_000003	reorf	CDS	1	21	.	+	0	ID=obelisk_hhrObelisk_000075_000006_000003_orf1;Name=orf1;orf_length=64;frame=+1;genetic_code=1;Note=spans circular origin
+obelisk_hhrObelisk_000759_000004_000001	reorf	CDS	13	110	.	+	0	ID=obelisk_hhrObelisk_000759_000004_000001_orf1;Name=orf1;orf_length=86;frame=+1;genetic_code=1
+obelisk_hhrObelisk_000132_000013_000001	reorf	CDS	13	38	.	+	0	ID=obelisk_hhrObelisk_000132_000013_000001_orf1;Name=orf1;orf_length=62;frame=+1;genetic_code=1

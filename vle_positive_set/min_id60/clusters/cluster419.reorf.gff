@@ -1,0 +1,20 @@
+##gff-version 3
+# ORFs of cluster419.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region obelisk_Ob000983_S000003_N000002 1 699
+##sequence-region obelisk_Ob001009_S000006_N000008 1 429
+##sequence-region obelisk_Ob001009_S000006_N000011 1 650
+##sequence-region obelisk_Ob001009_S000006_N000017 1 734
+##sequence-region obelisk_Ob001009_S000010_N000001 1 711
+##sequence-region obelisk_Ob001009_S000011_N000001 1 697
+obelisk_Ob001009_S000006_N000011	reorf	CDS	140	442	.	-	0	ID=obelisk_Ob001009_S000006_N000011_orf1;Name=orf1;orf_length=101;frame=-1;genetic_code=1
+obelisk_Ob001009_S000011_N000001	reorf	CDS	356	577	.	+	0	ID=obelisk_Ob001009_S000011_N000001_orf1;Name=orf1;orf_length=74;frame=+1;genetic_code=1
+obelisk_Ob001009_S000011_N000001	reorf	CDS	185	697	.	-	0	ID=obelisk_Ob001009_S000011_N000001_orf2;Name=orf2;orf_length=177;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob001009_S000011_N000001	reorf	CDS	1	18	.	-	0	ID=obelisk_Ob001009_S000011_N000001_orf2;Name=orf2;orf_length=177;frame=-1;genetic_code=1;Note=spans circular origin
+obelisk_Ob001009_S000006_N000008	reorf	CDS	9	317	.	-	0	ID=obelisk_Ob001009_S000006_N000008_orf1;Name=orf1;orf_length=103;frame=-2;genetic_code=1
+obelisk_Ob000983_S000003_N000002	reorf	CDS	401	592	.	-	0	ID=obelisk_Ob000983_S000003_N000002_orf1;Name=orf1;orf_length=64;frame=-3;genetic_code=1
+obelisk_Ob001009_S000006_N000017	reorf	CDS	415	654	.	+	0	ID=obelisk_Ob001009_S000006_N000017_orf1;Name=orf1;orf_length=80;frame=+1;genetic_code=1
+obelisk_Ob001009_S000006_N000017	reorf	CDS	426	644	.	-	0	ID=obelisk_Ob001009_S000006_N000017_orf2;Name=orf2;orf_length=73;frame=-1;genetic_code=1
+obelisk_Ob001009_S000006_N000017	reorf	CDS	140	445	.	-	0	ID=obelisk_Ob001009_S000006_N000017_orf3;Name=orf3;orf_length=102;frame=-1;genetic_code=1
+obelisk_Ob001009_S000010_N000001	reorf	CDS	201	503	.	-	0	ID=obelisk_Ob001009_S000010_N000001_orf1;Name=orf1;orf_length=101;frame=-2;genetic_code=1

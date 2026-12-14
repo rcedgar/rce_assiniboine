@@ -1,0 +1,52 @@
+##gff-version 3
+# ORFs of cluster39.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region uncsat_AB570294.1 1 398
+##sequence-region uncsat_AJ236904.1 1 392
+##sequence-region uncsat_AJ457164.1 1 394
+##sequence-region uncsat_D00542.1 1 369
+##sequence-region uncsat_D10036.1 1 370
+##sequence-region uncsat_D10039.1 1 384
+##sequence-region uncsat_D11052.1 1 368
+##sequence-region uncsat_D28559.1 1 405
+##sequence-region uncsat_JF918973.1 1 339
+##sequence-region uncsat_KC985210.1 1 339
+##sequence-region uncsat_KT382265.1 1 299
+##sequence-region uncsat_KT382266.1 1 299
+##sequence-region uncsat_OP583746.1 1 314
+##sequence-region uncsat_PP620862.1 1 339
+##sequence-region uncsat_X54066.1 1 337
+uncsat_KT382265.1	reorf	CDS	101	299	.	+	0	ID=uncsat_KT382265.1_orf1;Name=orf1;orf_length=69;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_KT382265.1	reorf	CDS	1	8	.	+	0	ID=uncsat_KT382265.1_orf1;Name=orf1;orf_length=69;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_AJ457164.1	reorf	CDS	379	394	.	-	0	ID=uncsat_AJ457164.1_orf1;Name=orf1;orf_length=80;frame=-1;genetic_code=1;Note=spans circular origin
+uncsat_AJ457164.1	reorf	CDS	1	224	.	-	0	ID=uncsat_AJ457164.1_orf1;Name=orf1;orf_length=80;frame=-1;genetic_code=1;Note=spans circular origin
+uncsat_D28559.1	reorf	CDS	211	390	.	-	0	ID=uncsat_D28559.1_orf1;Name=orf1;orf_length=60;frame=-1;genetic_code=1
+uncsat_D00542.1	reorf	CDS	151	330	.	+	0	ID=uncsat_D00542.1_orf1;Name=orf1;orf_length=60;frame=+1;genetic_code=1
+uncsat_D00542.1	reorf	CDS	84	369	.	-	0	ID=uncsat_D00542.1_orf2;Name=orf2;orf_length=113;frame=-2;genetic_code=1;Note=spans circular origin
+uncsat_D00542.1	reorf	CDS	1	53	.	-	0	ID=uncsat_D00542.1_orf2;Name=orf2;orf_length=113;frame=-2;genetic_code=1;Note=spans circular origin
+uncsat_KT382266.1	reorf	CDS	276	299	.	+	0	ID=uncsat_KT382266.1_orf1;Name=orf1;orf_length=81;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_KT382266.1	reorf	CDS	1	219	.	+	0	ID=uncsat_KT382266.1_orf1;Name=orf1;orf_length=81;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_KT382266.1	reorf	CDS	21	227	.	-	0	ID=uncsat_KT382266.1_orf2;Name=orf2;orf_length=69;frame=-1;genetic_code=1
+uncsat_OP583746.1	reorf	CDS	187	314	.	-	0	ID=uncsat_OP583746.1_orf1;Name=orf1;orf_length=60;frame=-1;genetic_code=1;Note=spans circular origin
+uncsat_OP583746.1	reorf	CDS	1	52	.	-	0	ID=uncsat_OP583746.1_orf1;Name=orf1;orf_length=60;frame=-1;genetic_code=1;Note=spans circular origin
+uncsat_D11052.1	reorf	CDS	89	368	.	-	0	ID=uncsat_D11052.1_orf1;Name=orf1;orf_length=111;frame=-1;genetic_code=1;Note=spans circular origin
+uncsat_D11052.1	reorf	CDS	1	53	.	-	0	ID=uncsat_D11052.1_orf1;Name=orf1;orf_length=111;frame=-1;genetic_code=1;Note=spans circular origin
+uncsat_PP620862.1	reorf	CDS	298	339	.	+	0	ID=uncsat_PP620862.1_orf1;Name=orf1;orf_length=76;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_PP620862.1	reorf	CDS	1	186	.	+	0	ID=uncsat_PP620862.1_orf1;Name=orf1;orf_length=76;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_PP620862.1	reorf	CDS	314	339	.	+	0	ID=uncsat_PP620862.1_orf2;Name=orf2;orf_length=64;frame=+2;genetic_code=1;Note=spans circular origin
+uncsat_PP620862.1	reorf	CDS	1	166	.	+	0	ID=uncsat_PP620862.1_orf2;Name=orf2;orf_length=64;frame=+2;genetic_code=1;Note=spans circular origin
+uncsat_JF918973.1	reorf	CDS	255	339	.	+	0	ID=uncsat_JF918973.1_orf1;Name=orf1;orf_length=110;frame=+3;genetic_code=1;Note=spans circular origin
+uncsat_JF918973.1	reorf	CDS	1	245	.	+	0	ID=uncsat_JF918973.1_orf1;Name=orf1;orf_length=110;frame=+3;genetic_code=1;Note=spans circular origin
+uncsat_D10039.1	reorf	CDS	84	269	.	-	0	ID=uncsat_D10039.1_orf1;Name=orf1;orf_length=62;frame=-2;genetic_code=1
+uncsat_D10036.1	reorf	CDS	223	370	.	-	0	ID=uncsat_D10036.1_orf1;Name=orf1;orf_length=67;frame=-1;genetic_code=1;Note=spans circular origin
+uncsat_D10036.1	reorf	CDS	1	53	.	-	0	ID=uncsat_D10036.1_orf1;Name=orf1;orf_length=67;frame=-1;genetic_code=1;Note=spans circular origin
+uncsat_AB570294.1	reorf	CDS	372	398	.	+	0	ID=uncsat_AB570294.1_orf1;Name=orf1;orf_length=91;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_AB570294.1	reorf	CDS	1	246	.	+	0	ID=uncsat_AB570294.1_orf1;Name=orf1;orf_length=91;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_KC985210.1	reorf	CDS	313	339	.	+	0	ID=uncsat_KC985210.1_orf1;Name=orf1;orf_length=64;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_KC985210.1	reorf	CDS	1	165	.	+	0	ID=uncsat_KC985210.1_orf1;Name=orf1;orf_length=64;frame=+1;genetic_code=1;Note=spans circular origin
+uncsat_KC985210.1	reorf	CDS	297	339	.	+	0	ID=uncsat_KC985210.1_orf2;Name=orf2;orf_length=76;frame=+3;genetic_code=1;Note=spans circular origin
+uncsat_KC985210.1	reorf	CDS	1	185	.	+	0	ID=uncsat_KC985210.1_orf2;Name=orf2;orf_length=76;frame=+3;genetic_code=1;Note=spans circular origin
+uncsat_AJ236904.1	reorf	CDS	11	304	.	+	0	ID=uncsat_AJ236904.1_orf1;Name=orf1;orf_length=98;frame=+1;genetic_code=1
+uncsat_AJ236904.1	reorf	CDS	55	276	.	-	0	ID=uncsat_AJ236904.1_orf2;Name=orf2;orf_length=74;frame=-1;genetic_code=1
+uncsat_X54066.1	reorf	CDS	56	322	.	-	0	ID=uncsat_X54066.1_orf1;Name=orf1;orf_length=89;frame=-1;genetic_code=1

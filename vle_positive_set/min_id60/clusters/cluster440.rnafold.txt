@@ -1,0 +1,27 @@
+>obelisk_hhrObelisk_000060_000003_000007
+GGCGAACCAAUUUCAAACAGGGAGCGAUAUCAAGGAUACAAGAGGAUUCGCAUCGAAAUCCAAAAGGAAACUAGAAGGCUUCCCAAACCUACAAAAUUUAGUGGCUAUGUAAGAAAUAUCUCAGCCAUCGGAUCGAAAUCCAGAAAGACUCGAUUUCUCGAGACGGUAACUGAACAGAUUUACUUAAGUGAGAAACAGUUUGAUUGGGAACUGGCCCU
+..(((((...((((..((.((((((....((.((.........(((((((...)).))))).........)).))..)))))).....((((........)))).....((((((((...((((..((((..((((((((.((.....)).))))..))))..))))..))))....)))).)))).))..))))..)))))...(((......))). (-39.90)
+>obelisk_hhrObelisk_000091_000005_000001
+GUCGGUGGAAUCUCCGAACAGGAGUAAUUUCAUCCUGAAGAGAACUAAUAAGUUCGAAACGGUGAACUCUAUCAACUCAAUUCUUUUUGAGUGAUUUUGAAAUUAUCUCUAGAAAUCCAGAAAGACCCGAUUUCUCGAGACGAUAACUGAACAGAUUUACUUAGAUGAGAAACAGUUUGAUUGGGAACUGGCCCUCACC
+((.((((((((((((.....))))..)))))))).......(((((....)))))...))(((((.....(((((((...((((((((((((((.((((...(((((((((((((((...........)))))))..))).))))).....)))).))))))))).)))))..)).))))).(((......)))))))) (-46.60)
+>obelisk_hhrObelisk_001217_000001_000004
+GCCGACAGCAGAUCCAAAUACACAGGUUAUAAGAGAAUGCGCAUCGAAAUCCAAAGGAUUACUCGAAGGCUUCCAAAACCUAAGAAAUUUUCUGGCUACGUUAGAAAUAUCUCCUCACUUGGAACUAAAAAUAGAAAGACUCGAAGGAUCGAGACGAUGACCAAAGCGGAAUUCAUUAUGAAAGAUGAAUUU
+.(((...(((..((.....((....)).....))...)))((.(((((((((...)))))..))))..))((((((......(((...((((((((...))))))))..)))......))))))(((....))).....(((((....))))).............)))((((((((......)))))))). (-31.90)
+>obelisk_hhrObelisk_000098_000001_000034
+GGAGAAAAGAUCUCUAGUCGUGAAAGCUAUAAUGGAACCAAAAGAAUACGCAUCGAAAUCCGAAAGGAAACUCGAAAGCUUCCAAAACCCACAAAAUACAGUGGUUACGUACGUACCCCCUCAAGCGUAGGAACGAAGAGCAGAAAGACUCGAGUUAUCGAGACGGUAUAGUACUAGCAUCAAAUACUCUCCGUAAGAAAGAAAUUAGGAGAAGAAUCAACAUUCUCGAGGACUUACGC
+(((((.....))))).(.(((((..((((...(((((............((.((((..(((....)))...))))..)))))))....((((........))))....(((((((((..(((...(((....)))..)))........(((((....)))))..))))).)))))))).........(((((.(((........))))))))(((((....))))).......)))))) (-43.00)
+>obelisk_hhrObelisk_000060_000006_000003
+GGAGAAAAAGAAUCUUCAAGAAUACGAUACCAAGGUUACAAAAGAAUCCGUGUCGAAAUCCAAAAGGAAACUAGAAGACUUCCAAAACCUAAAAAGUUUUCAGGAUACGUAAGAAAUAUAUCAGCCAUCGGAAGUAAAUCCAGAAAGACCCCUCCGAGAUAAGUUAAUAAAGAUUGAAUCUCAAAUA
+(((((.......))))).......((((((...((((.......)))).))))))...(((....)))..((.((((((((............))))))))))((((.((.....)).)))).......(((......)))..............(((((.((((......))))..)))))..... (-22.30)
+>obelisk_hhrObelisk_000060_000001_000027
+GUCGGUGGAAUCUCCGAACAGGAGUAAUUUCAUCCUGAAGAGAACUAAAAAGUUCGAAACGGACCUCUAUUUCUUUUUACUUGAAAGAGAAGUUGAUAGCUUUUCGAAAGCUUCAGACUCAGUAAGUUGAACAAUUCUGUUUUCAGGCUACGUUAGAAACAUCUCUGCCAUAGGAUCGAAAUCCAGAAAGACCCGAUUUCUCGAGACGAUAACUGAACAGAUUUACUUAGAUGAGAAACAGUUUGAUUGGGAACUGGCUCUCACC
+...((((((((((((.....))))..))))))))((((((............(((((((.((...((.((((((((((.....)))))))))).))...)))))))))..)))))).((.((((((.........(((((..((((....((((((((((...(((..(...((((....)))).)..)))...).)))))...))))....))))))))))))))).)).(((((..((((((......))))))..))))).. (-59.20)
+>obelisk_hhrObelisk_000060_000006_000005
+CUCGAAAUCCAAAAGGAAACUAGAAGACUUCCAAAACCUACAAAGUUUUCAGGAUACGUAAGAAAUAUAUCAGCCAUCGGAAGUAAAUCCAGAAAGACCCGAUUUCUCGAGACGAUAACUGAAUCCGUUAACUUAGAUGAGAAACAGUUUAAUUGGGAACUGGCUCU
+(((....(((....))).....((((((((............)))))))).((((..............((((..((((........((.(((((.......))))).))..))))..)))))))).........)).)(((..((((((......))))))..))) (-25.40)
+>obelisk_hhrObelisk_000091_000001_000058
+GUAGGUGAAAUCUCCGAACAGGAGUAACUUCCCCCUGAAGAGACCUAAAGAGGUCGAAACGGUGAACAUUCUAUAUUAUUUCUUACGCAGUUUAUUAGUAAGGGAUUCUCAGGCUAUGUUAGAAGUAUUUCUACCAUCGGAUCAAAAUCCAAAAAGACUCGAUUACUCGAGACGAUGACUGAAGAGAUAUACUUAGAUGAGAAACAGUUUGAUUGGGAACUGGCCCUCACC
+((.((.(((..((((.....))))....)))))........(((((....)))))...))(((((............(((((((((...........)))))))))(((((..(((.((.....((((((((.(((((((((....)))).......(((((....)))))..))))...).)))))))))).))).)))))..((((((......))))))....))))) (-52.00)
+>obelisk_hhrObelisk_000091_000001_000064
+GGUGAACAGGUUUCAUCCAGAGAACGAUACCAAGGCUACAAGAGAGUACGUAUCGAAAUCCAAAAGGAAACUAGAAGACUUCCUCAGCCUACAAAAUUCUCAGGCUAUGUUAGAAGUAUUUCUGCCAUCGGAUCAAAAUCCAAAAAGACUCGAUUACUCGAGACGAUGACUGAAGAGAUAUACUUAGAUGAGGUUGAAUCAGAUAGAAUUCCGAAUC
+((((((.....)))))).......((((((....(((.......)))..))))))...(((....)))........((((((.(((((((...........))))).........((((((((..((((((((....)))).......(((((....)))))..)))).....)))))))).....)).))))))((.((.((......)).)).)) (-34.80)

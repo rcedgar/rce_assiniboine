@@ -1,0 +1,5 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster338.afa	10	mito_MW454887.1	ORF + 299-853, 185 codons, 100%, 2 stops	+	299	853	185	100.0	2	0.0691	0.000176	5.68e+05		0	no	14	yes
+cluster338.afa	10	mito_MW454887.1	ORF + 866-1177, 104 codons, 100%, 2 stops	+	866	1177	104	100.0	2	0.0691	0.0582	1.72e+03		0	no	51	yes
+cluster338.afa	10	mito_MW454887.1	ORF + 1352-1588, 79 codons, 70%	+	1352	1588	79	70.0	1	0.0691	0.349	201		0	no	70	no
+cluster338.afa	10	mito_MW454887.1	ORF + 2046-2245, 66 codons, 60%	+	2046	2245	66	60.0	1	0.0691	0.885	67.8		0	no	38	no

@@ -1,0 +1,15 @@
+##gff-version 3
+# ribozyme CM hits of cluster540.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+obelisk_hhrObelisk_000043_000003_000003	cmsearch	ribozyme	144	217	37.3	+	.	ID=obelisk_hhrObelisk_000043_000003_000003_rbz1;Name=hhr_all_270322;evalue=2.3e-07
+obelisk_hhrObelisk_000109_000001_000012	cmsearch	ribozyme	266	339	42.7	+	.	ID=obelisk_hhrObelisk_000109_000001_000012_rbz2;Name=hhr_all_270322;evalue=3.8e-09
+obelisk_hhrObelisk_000109_000001_000012	cmsearch	ribozyme	624	658	35.7	-	.	ID=obelisk_hhrObelisk_000109_000001_000012_rbz3;Name=hhr_all_270322;evalue=7.9e-07
+obelisk_hhrObelisk_000109_000001_000012	cmsearch	ribozyme	1	15	35.7	-	.	ID=obelisk_hhrObelisk_000109_000001_000012_rbz3;Name=hhr_all_270322;evalue=7.9e-07
+obelisk_hhrObelisk_000109_000006_000001	cmsearch	ribozyme	144	217	42.4	+	.	ID=obelisk_hhrObelisk_000109_000006_000001_rbz4;Name=hhr_all_270322;evalue=4.8e-09
+obelisk_hhrObelisk_000861_000001_000001	cmsearch	ribozyme	144	217	42.1	+	.	ID=obelisk_hhrObelisk_000861_000001_000001_rbz5;Name=hhr_all_270322;evalue=6.1e-09
+obelisk_hhrObelisk_001636_000001_000001	cmsearch	ribozyme	144	217	42.3	+	.	ID=obelisk_hhrObelisk_001636_000001_000001_rbz6;Name=hhr_all_270322;evalue=5e-09
+obelisk_hhrObelisk_001642_000001_000001	cmsearch	ribozyme	144	217	39.8	+	.	ID=obelisk_hhrObelisk_001642_000001_000001_rbz7;Name=hhr_all_270322;evalue=3.4e-08
+obelisk_hhrObelisk_001642_000001_000001	cmsearch	ribozyme	519	567	41.6	-	.	ID=obelisk_hhrObelisk_001642_000001_000001_rbz8;Name=hhr_all_270322;evalue=8.8e-09
+obelisk_hhrObelisk_001995_000001_000001	cmsearch	ribozyme	165	239	38.1	+	.	ID=obelisk_hhrObelisk_001995_000001_000001_rbz9;Name=hhr_all_270322;evalue=1.3e-07
+obelisk_hhrObelisk_001995_000001_000001	cmsearch	ribozyme	537	574	29.2	-	.	ID=obelisk_hhrObelisk_001995_000001_000001_rbz10;Name=hhr_all_270322;evalue=0.00012
+obelisk_hhrObelisk_001995_000001_000001	cmsearch	ribozyme	1	14	29.2	-	.	ID=obelisk_hhrObelisk_001995_000001_000001_rbz10;Name=hhr_all_270322;evalue=0.00012

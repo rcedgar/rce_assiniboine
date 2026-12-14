@@ -1,0 +1,4 @@
+##gff-version 3
+# ORFs of cluster322.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.

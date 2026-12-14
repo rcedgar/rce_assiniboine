@@ -1,0 +1,150 @@
+>obelisk_hhrObelisk_001997_000001_000002
+CUCAAGAUCAUCUGAAGUUUUCACUUCAUUCCGAGGUCCUUUGAUCCAAUUUCCCAUAGUAAUUUCGGUAAACAGAGAAAAGGGGACUUUACGGCGCUGGAUCGUAUUCUCGCAAGGGAAGCGAUCUACACUAGUCCGAUAUCUAUUUGGUAAAGUACUCUGGGAUGAAUUGAAUUCUAUUGAAUUAAAGGUCUUUUGGACCCUCUCUGAGAUAACCUCCGAUACCACUAUAUUUCUGAGUUUAAAAGCU
+((((.((.....((((((....))))))....(((((((...((((((((((((((.((((.(((.(.((((.(((.......(((((....((.(.((((((((.(((((....)))))))))))))).)))))))....))).)))).).))))))).)))))..)))))(((((....)))))...))))....))).))))))))))((((.(((.((............)).))).))).....) (-57.00)
+>obelisk_hhrObelisk_000468_000003_000003
+CUCGAAUCAGUCUGAUCUAAUAAGAUCAUAUCGGGGACCUUUACUAACUUUUCCAAUAGUGAAAAGUGUAGAUAGAGAAAAAGGGCUUUUACGCAGAUGGGUCGUCUUUUCGCAAGGGAAGCGACCAACUUUGGUCAAGUAUCUAUUUGGAAAGCUGCUUUGGGAUAACCUAAAUAGCUUCGAAAUGAACGUUUUCUGGCAUCUACGUGAAAUCACGGAUGAUCCCUUUUUUCUGGU
+(((..((.....((((((....)))))).))..)))((((((((..((((((((....).))))))))))))...((((((((((..((((((.((((((((((.((((((....))))))))))).((((.....))))...(((((.(((.((((.((((((....))))))))))))).)))))............))))).))))))((((....)))).))))))))))))) (-62.90)
+>obelisk_hhrObelisk_000481_000001_000006
+CACCAGACCAUCUGAGGUUUUCACCUCAUUUCGAGGACCUCUGAAAUCCUUUCCCAUAGUGCAGUAUAUAAACAGAGACAAGGGGACUUUACGGCGUUGGAUCGUCUUCUCACAAGGGAAGCGAUCAACUCUUGGACUCAUCAGAAGGGUGAGAAUCAACCCUUUACCGGAGGAGGAAGCUACGUGGGGUAAGAUAUGUCGAGAAAGAACCUCAAUUCUUCCGUCUUUCUGGU
+(....)((((((.(((((((((..........))))))))).))..............................(((.(((((((((........))).(((((.((((((....)))))))))))..))))))..)))....(((((((........)))))))...(((((((((((.....((((((........((......))))))))...))))).)))))))))) (-63.30)
+>obelisk_hhrObelisk_000657_000001_000006
+CUGAAUCAGACGUGUGCUCUUCCGAUCUGCGAAAGGUAAUUUAUGGAGAAUUCUUCUUCUAUUUUUCUGGUUUCUAAACCAUCUGAGGUAUUCACCUCAUUUCGUGGACCGUUAUUGCACUUUCCCAUAGUGAAAAGUAUAAACAGAGAAAUAGGGAUUUUACGUCGUUGGAUCGUAUUCUCGCAAGGGAAGCGAUCAACAUUGGUCAAGUAUCUAUUUGCAAAGUUGCUUUGGGAUGAAUUAAAUUCAAUAGAAAGACAGGUAUUCUGGUAUCUAUCUGAAAUCACUUCCGAUGUUACUAUAUUUCUGAGUUUAAAAGCU
+(.(((...(((((((((.....((.(((((((((..........((((((...))))))........(((((....)))))..((((((....))))))))))))))).)).....))))..((((.((.......((....)).......))))))....)))))....((((((.(((((....)))))))))))((((((((..((((((((....(((....)))....))))........(((((((((....(((.....)))...))))).))))...)))))))))))).......))).)((((....)))) (-70.30)
+>obelisk_hhrObelisk_000409_000004_000001
+CUCUAGACCAUCGGAGGUAUAUACCUCCUUCCGAGGCCCGAUGCUAUCCUUUCCUAUAGUGCAGUGGAUCAACAGAGAUCAAGGAACUUUACGUCGCUGGAUCGUAUUCUCGCAAGGGAAACGACAAACAUUGGUCCGUUAUCUGUUUGGUAAAUUGCUUUGGGAUAAUCUUAAUGCAGAAGAAAGUCGAAUCUUUCCGGAGGGGAGAAUAACACCUGGGUUAAGAUAUGACGAAUAAACUUCCAUCUGGUUUCAUUUCGGU
+(....)(((...((((((....))))))....((((((.((((........(((((....(((((..(((((((((((((.((..((.....))..)).))))((.(((((....)))))))(((........))).....)))).)))))..)))))..)))))..((((((((.(((......((....(((((((...))))))).....))))).))))))))................)))).)))))).....))) (-63.60)
+>obelisk_hhrObelisk_000900_000001_000005
+CGAGUAUUAGGACUUUCCAAGCGAAUCUUAAGGCCCUUUAAUCCAAUAUCCUAUAGUGCGAGACAUCAAUCUAAACAAAGGGGUCUUACGCAGAUGGAUCGUCCUCUCCAAUGGGAGACGAUCAGUCCUGGUCAAGUAUCUAUAUGGUAAGUGGCUGUGGGACGAACUUAAUGAAAUGGAGAGUAUUAUCUUCUUUUCUCUUCCAGAGAUCACUAAGAAUGUUACUAUAUACUUGAGUUUAAAAGCU
+(((((((((((((.(((..((.(((((((((((((((((......................................)))))))))))...)))).((((((((((......))).))))))).((((((((((..((((.....))))..)))))..))))).........((((.(((((......))))).))))((((...)))))).))..))).))).))).)))))))((((....)))) (-64.95)
+>obelisk_hhrObelisk_000394_000003_000001
+UUCAACCCCAAGUGAAGCUUUCGCUUCAAUCCGAGGUCCUUUAAACCAGUUCAAAAUAGUGAGAGAAGUAAACCGAACAAAGGGGUACAUGCGCCGUUGGACCGUAUUUUCGCAAGGGAAGCGGCCAAUUCUUUCCAAAUUCCUCUUUGGAAAACUACUCUGGGAAUCUCUGUCUAGAACAGAAAUGGAAAUUUUUCUUUCCUUACCUGAGGCAAUUGGAGGUACUAUGAUUAAAAAUCUCCAGAAUUUCAUAAGGAU
+(((.........((((((....))))))....)))((((((......(((((...............(((..((.......))..)))....((((((((.((((.(((((....))))))))))))))..((((((((......)))))))).....((((((........)))))).(((....(((((......)))))....))).)))...(((((((.............))))))))))))....)))))) (-58.50)
+>obelisk_hhrObelisk_000657_000002_000001
+UUUGAAUUUUGGAGUUUCUAAGAAGGAUCUCAGAAAUCGACUAGAACAUAGUCCUUUCGUAGAAUUAAAAUUCAUCACGAGACAACAAUACAUUUCAACCUACGACAACGAUCUGCGUUGGAUCGUUUUCUCGCAAGGGAAGCGAUCUUCACUGGUCAAAUAUCUAUUUGGAAAGUUACUCUGGGAUGAACUAAACUCUUUUGAAGUAAACGUGUUCUGGUUCCUUACUGAAGUCACUUCCGAUUCUACCAUCUUUCUAAGCUUAAAAGC
+((.(((...(((((..((...(((((((.((((.((..(((((((((((.((..((((((.((((....))))...))))))..)).......((((.((((.(((((((.....)))))(((((((((((.....)))))))))))...(((..((((((....))))))..)))...)))))).))))....((((....).)))....)))))))))))..)).)))).))).)))).))..)).)))...))).))(((....))) (-65.90)
+>obelisk_hhrObelisk_003354_000001_000001
+AUCAAAGCCAUCGGAGGUCUUUACCUCCUUGAAGGGACCCCUGAACUCCUUUACCGUAGUCUUGAGUGUAGACCGAAACAAGGGACUUUUACGUCGUUUCACCGUAUUCUCGCAAGGGAAGCGGUCCAAUCUCCACCGAUUUCUGUUCGGUAAGUGGCUCUGGGAUGAACUCAGUUCCUUUUAAACCAAAGUGUUUUAGGGAACUAUGAAUAACAUUCAACAGAAUUUCAUUUUGGC
+......((((..((((((....))))))..((((.(((....(((.((((((......((((.......))))......)))))).)))...))).))))(((((.(((((....)))))))))).........(((((.......)))))((((((.(((((((((...((((((((((..((((......)))).)))))))..)))....)))))..))))...)))))))))) (-61.80)
+>obelisk_hhrObelisk_003318_000001_000001
+AACUAACCUAUCGGAGGUUUUCACCUCCUUCCGUGGACCUUUGAAACAGUUCAUAAUUGUGAAGUCUAUAGACCGAAAUAAUGGAACCUUGAGCCGCUGGACCGUUCUCUCGCAAGGGAAGCGGUCUACUCUCGUCAGAUAUCUGUGGGGGAAGCUGCUCUGGGAUAACUUAACUCGAAAAGAGGCAUCGGUCUUUGGCUAAAGUAUCUUUUAUGAAAAAUCUAUCGGGACUCGAGACGGU
+.....(((....((((((....)))))).((((.(..((..........(((((((..(..(((((...(((((((..........(((.((((.(((((((((((.((((....)))))))))))).((((((.(((....))))))))).))).)))).))).........(((.....)))...)))))))..))))....)..)..))))))).........))..).)).)).))) (-65.90)
+>obelisk_hhrObelisk_000505_000001_000006
+UUAACAUUAGGUUUACCAAAAAAGAGACAUCACCAUCGUUCUCCGGGUGAAGUGUUAACCUCAUUCCGAGGCCCUUUAAUCCGAUUCCGAAUAGUGAAGUACAUAAACCGAGAAUCAGGAGUUCUAAGUCGUUGGACCGUUUUCUCACAAGGGAGGCGGCCUACAUUAGUCCGAUAUCUCUGGGGUAAGUUACUCUGGGACGAAUUAAAUGCUUUUGAAAAGAAAAUCUUCUUUUCUUUGUCAGAAGUAACAAAUGGAAAUUCUAUAUAUUUAGGUUUAAAAGCC
+(.......)((((((((......((.((.(((((..((.....))))))).)).))..((((.....))))...((((((.((.(((((...(((((..(((.....(((((((((.(((...((((...((.((.(((((((((.....))))))))))).)).)))))))))).)))).)).)))..))))).))))))).))))))(((((((((((((((((.....)))))))).)))))))))....(((((...))))).......)))....))))) (-67.70)
+>obelisk_hhrObelisk_000883_000001_000002
+UUCAAGACCAUCUGAGGCUUUCACCUCAUUCUCUGGUCCCUUGUUCCAGUUUCCAAUAAUGAUCAGUAUAGAUCGAAACACAGGAACUUUACGUCGUUGGAUUUGUUUCUCUUCUGGGAAACGGUCUACUCUCGUCCAAUUUCUAUUUGGUAAGUGGCUAUGGGAUGAAUUAACUAGGAAAGAACAAGAAAUCUUCUUGAUGCUUCCUGAAAUCACUCAAAAUACUACUAUAUAUUCUUGUUUACGGAUAUGUUUAUCAUAGACAAACUGAC
+.....(((((..(((((......))))).....)))))....(((((.(((((.......((((......)))))))))...))))).....(..((((((((((((((((....))))))))).........)))))))..)(((.(((((.(((....((((.(((.((...((((((..(.((((((...)))))).)..)))))))).)))))))...)))))))).)))...(((((((..((((....)))).)))))))...... (-59.30)
+>obelisk_hhrObelisk_003276_000001_000001
+UUAGCAUUAGGUGUGCCUAAGCGAUUACUCAGAGAGAGGCUUCAAGACGGAGAGUUCUUAGGUCUUAAGAACAUAACACGGCAGAAAUACCGGUGGAUCGUAUUCUCGCAAGGGAAGCGAUCAACUCUAGUCCAAUAUCUAUUUGGUAAACUACUAUGGGAUGAACUAAAUUCCCUCGAACGAACCAUCUUUUGGCAUCUCAAUGAGAUCACGAAGGAUACAACUAUAUACUUAAGCUUAAAAGCU
+(.((...(((.(((((((..(.(((..((((..((((.(((..((((.((...(((((((.....)))))))...((.(((........))))).((((((.(((((....))))))))))).....((((((((.......))))...))))....((((..........)))).........)).))))..))).))))..))))))).)..))).)))).)))....)).)((((....)))) (-61.70)
+>obelisk_hhrObelisk_000130_000005_000001
+UUCCAAACGGUCUGAAGUUUUAUCUUCAUUCCAGGGACCUUUACUCUCAUAUCCUGUAGUUGUUUCAAUAGACAGGGAAAAAUCAGUAUUGCGUCGCUGGAUCGUUUUCUCACAAGGGAAGCGUUCCACGCUCAUCCGAUAUUUGUUCGGAAAACUAUUAUGGGAUGAAUUAAAUUUAACUUGGGAAAGUGUAUGAAAUCUGAAUUUCCUUCUGCCAUUUUACUGGU
+((((((..((..(((((......)))))..))...((((..((((......((((((.((((...))))..)))))).......))))..).)))((((((.((((((((.....)))))))).)))).))((((((.(((...(((.....)))...))).))))))............))))))(...(((........(((.....)))........)))...) (-52.50)
+>obelisk_hhrObelisk_000767_000003_000001
+CGUCCUUUAUUAUCCUUUCCUAUAAUACAAAGUAUAAACCGAACAAAAGGAAUUUUACGGCGUUGGAUUGUCUUCUCUCAAGGGAAGCGAUCAACUCUAACUAAAUAUCUUUUUGGAAAGUUACUUUGGGAUGAAUUAAAUUCAAAAGAAUGGGAGGUUUUCUACUCAAUGACUGAAAUAACUAAAGAUCUAACUAUAUUUCUGAGUUUAAAAGCU
+(((((..((((((........))))))(((((((...((....((((((((..((((.((.((((.((((.((((((....)))))))))))))).))...))))..))))))))....))))))))))))))(.(((((((((.(((.((((.(((((((.......................)))))))..)))).))).)))))))))....) (-40.10)
+>obelisk_hhrObelisk_000457_000004_000001
+GUCAAAAACAUCGGAAGUUUUCACUUCCUUUCGAGGAUCUCUUAUCCAAUAUCAAGUAAUAAAAAGUAUAGACCGAAACAAAGGUACUAUGCGUUUUUGGACCGUCUUUUCGCAAGGGAAGCGGUCGACUUUGGUCAGAUAUCUUUGGGGAAAACUUCUAUGGGAUGAACUAAAUCACAUAGAAAGAAACAUUUUUUAUCAUCUCACAGAAGGAGGGAUUGCCUGGGUUAAGAUAUGAGAGAUAAUAUUCUAUCUGGUUUUCACACGGU
+((.....))(((((((((....))))))((((((((((.(((...((((..((......(((((((((((((((........))).)))))).))))))(((((.((((((....)))))))))))))..))))..))).))))))))))....(((((.((((((((...........(((((((.....))))))))))))))).))))).(((.....)))..((.(((((..((.(((......))).))..))))).))..))) (-68.60)
+>obelisk_hhrObelisk_000042_000001_000075
+CUACUGGUAUCAAGGCCAUCCGAAGUAUUCACUUCGUUUCGUGGUCCUAUGAAGUCGUUUCCAAUAGUGAAAACAGUAGACCGAAAUAAAGGGACCUUACGUCGCUGGAUCUGCUUCUCGCAAGGGAAGCGAUCGGUUCUCGUCCGAUUCUUGUAUGGAAAGCUGCUAUGGGACGAGCUAAACUCAUUGGAGAAAGAGGUAUUCUGGCACCUCUCUGGGGAGUCCUACCCGGGAUGAAGGUAAAUCAUUAUGUACUUAUCAUCUAACACU
+(((.((...((((((((((.((((((....))))))....)))).))).))).(((((((((....((((....((((((((.......((.(((.....))).)))).))))))..))))...))))))))).(((((((((((.((....((.......))....)).)))))))...)))))).)))((..((((((........))))))(((((........)))))((((((((((..........))))).))))).....)) (-75.70)
+>obelisk_hhrObelisk_000578_000002_000005
+CUGAAUUUGGGUACUAAUAAGAGACUUGUCCGAGAACGCCCUAUGUUCCGUUAUCCCAUAACGCUAAGUAUAGAUCACCAAAAUGGAGUCCUCCGUCGUUGGAUCGUCAUCUCGCAAGGGAGGCGAUCAACUCUUACCAAAUAUCUGUUCGGAAAGUUACUUUGGGAUAACCUUAGUUCAGAUGAAAGUCAGGUCUUCUGGAGACUUCCGGAGGUCCUUAAUAAUACUUCAAUAUUCUUGAGUUUAAAAGCU
+(.(((((((((((.((.((((.((((..((((.(((((.....))))).(((((((((((((.....(.((((((.......(((((....))))).((((.((((((.((((....))))))))))))))...........)))))).).....))))...))))))))).........(((....)))(((((((...))))))).)))))))))))).)).))).)))).))))..)((((....)))) (-62.60)
+>obelisk_hhrObelisk_001139_000001_000002
+CAAAUCGAGGUCUGAGAUUAAAAAUCUCAUACGUUCAGGUCCCUUGCAUCAAUAUCAAAUAGUUUUCAGUAUCAACAGAGAAAAAGGAACUUUACGGCGCUGGAUCGUUUUCUCACAAGGGAAGCGAUCAGCAUUAACCAAAUAUCUCUGGGGUAAAUUCUUAUGGGAUGAGUUAAACCAGUAUGAAAGGAAAAUCCUUCUAAGUCUUCCUGAAGCAACUUCGAGAUUAGAAAAUCUUUCUGGUAUUCAACUGGU
+............(((((((...)))))))..(((..((((.((((...((...........................))....)))).)))).)))..((((.((((((((((.....)))))))))))))).(((((....(((((((((((.....))))).)))))).)))))((((((.((((.(((((....((((((.((((...((((...))))))))))))))....)))))....)))))))))) (-52.00)
+>obelisk_hhrObelisk_003185_000001_000001
+CUGCAUUGUACAAUAAGUUUUCACUUCCUUCAAAGGACCUCUGAUCAAUUAUCAAAUAGUGAUCAGUAUAGACCGAAAUAAAGGAAUUUUACGUCGCUGGAAUGUCUUUUCGCAAGGGAAGCGUUCUACUCUUGUCAAGUAUUUAUGGGGUAAGUUACUUUGGGAUGAACUAAAUGCACAAGAAGCAAAAAUCUUCUGGUCUUUAUCGGAAAUCACUAAUAAAAGUGAUUUGAGAAAGAGGUUAGAAAUAAUUU
+.(((.((((.((...(((..(((..(((..((((((((..(((((((.((((...))))))))))).....(((...(((((...((((.(((....(((((((.((((((....)))))))))))))....))).)))).)))))..)))..))).))))))))))))))...)).))))...))).((((.(((((((((((.((..((((((((......))))))))..)).)))))))))))...)))) (-51.80)
+>obelisk_hhrObelisk_000007_000004_000004
+UUCCACCCGGUCUGAGGUUUUCACCUCAUUCCGAGGUCCAUUGAUCCAAUAUUCCAUAGUGGAAAGUGUAAAUCGAGACAAAUCUACUCUCCGUCGUUUCAUCGUUUUCUCACAAGGGAAGCGAUCGACACUCAUUCGAUAUUUGUUUGGUAAGUUGCUCUGGGACGAGUUAAACAAGGAGGAAAAGAAGAUACUUUUCCCUGGGACAAGGUUAUGAAGCGUAAGCCUCCUUCAGAUAACUUUCUACUGGU
+(...((((((..((((((....))))))..))).))).....)(((...........((((((((((.......((((.........)))).((((....((((((((((.....))))))))))))))............(((((((((...(((.(...).)))...)))))))))..(((((((......)))))))(((((...((((((((...))).)))))..)))))...))))))))))))) (-60.20)
+>obelisk_hhrObelisk_000150_000007_000001
+AUCUCGGCCAUCGGAGGUUUUAUCCUCCUUCCGGGGACCUUUAAUCCAAUACCGAAUUCUGCAAAGUGUAGAUCACGAAAAAGGGAUCGCUCGUCGGUGGACCGUUUUCUCGCAAGGGAAACGGUCAACUCUAGUCCGAUACUUGUUCGGUAAGCUGAUCUGGGACGAACUGAAUACCACCGAAAGCCGGGUAUUCUGGGUUCUUCCGGAAGUAACGACGGAUUUAACCUCCAGAAUUUCAACUUGGU
+......(((((((((((((..((((((((((((((..((....(((...((((((((((((((...)))))).........(((..(((..(...(((.(((((((((((.....))))))))))).)))...)..)))..)))))))))))....)))..))..)((((((((((((..((.....)))))))))..)))))..)))))))....)).))))..))))))).)).........)))) (-76.10)
+>obelisk_hhrObelisk_000004_000050_000001
+AUCUAGGCGGUCUGAGGUAUUAACCUCAUUUCGGGGACCAUUGAUCACAUAUCCAAUAGUGAUUGAUGUAGACCAUGAAAAGGCAGUCCUUCGUCGCUGGAUCGUGUUCUCACAAGGGAAGCGAUCGGUUCUCGUCCGAUAUCUGUUCGGAAAGAUGCUAUGGGAUGAAUUAAGUUCUUUUGAGAAGAGGAUUCUUUUCGGGGAGGAAGACUUGCCAAAGGAUGAGAUAUGAAAUUAGAAUCAUCUUCUGCAGUUCUAACGGU
+...(((((((..((((((....))))))(((((((...((((((((((..........))))))))))....)).))))).(((((((.(((.((.(((((((((.(((((....))))))))))).....((((((.((((((........)))...))).))))))....(((((((((...))))))))).....))).)).)))))).))))..(((((((..((......))...)))))))))))....)))..... (-72.80)
+>obelisk_hhrObelisk_000153_000006_000001
+UCUUAAUCUAGGAGUACCUAAGAAGUUACUUCGAGAAAGAUUACAAAAUUCCCCGUUCACUGAGUUAAAAUUCAUAUCCAGCGCUGGAUCGUCUUCUCGCAAGGGAAGCGAUCUACUCUGGUCCGAUAUCUAUUCGGAAAGUUGCUAUGGGAUGAAUUAAACAAAGAAGAAUCGAGAAUAUUUUGGUCUUUAUCUGAAGUUACUUCAGAUACAACUAUAUUUUUGAGUUUAAAAGC
+((..(((.(((..(((.((..(((((.(((((((.((((((((.((.((((.(.((((.((..(((..(((((((.((((..(((((((((.((((((....)))))))))))))......(((((.......))))).....))..))))))))))).)))..))..)))).).)))).)).)))))))).)).))))).))))))).)))..))).)))...))(((....))) (-60.90)
+>obelisk_hhrObelisk_000083_000001_000033
+CUCAAGAUCAUCUGAAGUUUUCACUUCAUUUCGAGGACCUCUACUUUCUUACCACAUAGUGAAAAGUAUAGAUCGAGAAAAAGGAGUCUGUCGUCGUUGGACUGUCUUCUCGCAAGGGAAGCGGUCGGUCCUGGUCCGUUAUAUGUUUGGAAAGUUACUUUGGGACAAUCUUAACUCGAAUGAGUCAAGGAGGAGAGACUAAUCCAGGAUAAGGUAAUGUCAAAAGAAUAUCUUCCAAAUUUCAACAUGGU
+(....)(((((.((((((((...(((..((((((....((.((((((.((((......)))))))))).)).))))))..))).(((((.((.((.((((((((.((((((....))))))))))).(((((((((((.........))))........))))))).......((((....))))))).)).)).)))))......(((..(((((...((....)).))))))))))))))))..))))) (-61.70)
+>obelisk_hhrObelisk_000634_000002_000001
+AUUAGGAAUAUCUAAAAUGUUCACCUUGCCCAUUGAUCCACUUUCCAGUAGUGCAAAGUAUUAAUCGAGAAAAAGGGACCUUACGUCGCUGGAUCGUCUUCUCUAACGGGAAACGAUCAACUCUAGUCUCCUACUUGUUUGGUAAAUGGCUCUGGGAUGAACUUUCAAACAUUGAACAGAAACUAUUCUGGUCCCUUAACGAGGUAACUAAGGAUACUUCUAUAUACUUAAGCUUAAAAGCUUAUGU
+(((((((.(((((.....(((.((((((.(.((((((..(((((.((....)).))))))))))).).....((((((((....((..(((((((((.(((((....)))))))))))..(((.((((...((((.....))))...))))..))).......(((((...))))))))..))......))))))))..)))))))))...))))).))))).))((.((((((....)))))).)) (-59.20)
+>obelisk_hhrObelisk_003258_000001_000001
+UUGAAUUAUGGAAUUUCAAAAUCAACUCUACGAAGACGUCUGAGUCACGCUGAGACAUUAGGACUUUGGAACGAGAAACUGGACUUUUACGUCGUUGGACGGUAUUCUCGCAAGGGAAGCGGUCUACACUCGUCCGAUAUUUGUUUGGUAAGUUACUUUGGGAUGAACUAAAUUCUUUUGAAAUCAAUGUGUUCUUUCAUCUAAGUGAAGUUGUUAAUGAUAAAACUAUAUUUCUAAGCUUAAAAGCU
+(.(((.(((((....(((....(((((.(((..(((.(...(((.((((.(((..((..(((...(((((.((((....((((((....((((....))))((.(((((....)))))))))))))..))))))))).....(((((((..(((.......)))..))))))))))..))...))).)))))))...).)))..))).)))))....))).....))))).))).)((((....)))) (-52.90)
+>obelisk_hhrObelisk_000827_000003_000001
+GACACCAACCUAUCGGAGGUAUUAACCUCCUUCCGAGGUCCUUUGGUUACCUUUCCAGUAGUGAAAAGUAUAGACCGGAAUAAAGGGACCCUUCGUCGGUGGGUCGUAUUCUCGCAAGGGAAACGGCCAACCCUUGUCCGAUUUCUGUUUGGUAAAUUGCUCUGGGAUGAGCUUAAUACCAUUGAAAGGGACGUAUUCUGGCAGAUAUGAACUCAAGCAAUUUCAAUCGGAUAGUCAUUUCG
+((((..........((((((....))))))...(((((((((((.(((.((..((..(((.(....).))).))..))))).))))))))..)))..(((.((((((.(((((....))))))))))).)))..))))(((...(((((((((((((((((.((((((..(((.(((((.............)))))..)))..)).....))))))))))))..))))))))).....))) (-69.80)
+>obelisk_hhrObelisk_000160_000004_000001
+UUCCAGACAAUCUGAGGUAUUUACCUCAUUCCGGGGCCCGAUGCUCUCUUUUCCCAUAGUGAAAAGUAUAAACAGAGAAACUGGUGUUUUACGUCGUUGGAUCGUAUUCUCCCAGGGGAAACGAUCUAUCCUCGUCAAAUAUUUGUUUGGUAAGUUACUCUGGGAUGAACUAAAUUCACAAGAAAAGCUUGUGUUUUGGCACCUUCCGGAGAUCACGAAGGAUCUCACUAUAUACUUAAGUUUAAAAGCUUUAGUAUUAGGUGGAAUCUUCUAACUUCAUAACGGU
+..((((((((..((((((....))))))....(((((.....)))))(((((((....).))))))......(((.....)))((((((.(((..(.((((((((.(((((....))))))))))))).)..))).))))))))))))))...((((((((((((.(..(((((..((((((.....)))))).)))))..).)))))))).....(((((.((.((((..(((((.(((((....))))).)))))..)))))).)))))........))))... (-81.00)
+>obelisk_hhrObelisk_000570_000003_000001
+CUCUAGAUCAUCUGAGGUUUUAUCCUCAUUUCGAGGACCAUUGAUCCAGUUUCCUGUAAUGCAGUAUAUCAACAGAGACAAGGGAACUUUGCGCCGUUGGAUCGUCUUCUCACAAGGGAAGCGAUCAACUCUCCUAAAAUAUCUAUAUGGAAAGUUGCUCUGGGAUGAAUUAAACGGGAGAGCUCCUGGGCGAGAUAUGAAGAAGAAAUCUCUAUCAUCACAAAUUCUACUGGC
+(((.(((.....(((((......)))))))).)))(.((((((.(((((((((((((.....(((.((((..(((((.(((.((.........)).)))(((((.((((((....)))))))))))((((.(((..............))).)))).))))).)))).)))..))))))))....))))))))((((.((.((.....))))))))..............)))) (-55.90)
+>obelisk_hhrObelisk_001772_000001_000002
+CUCGAAGCCAUCGGAAGUCUUUACUUCCUUUCGAGGUCCAUUGAUCAAGUAUCCCGUAGUUUUGAGUGUAGACCGAAACAAAGGGACUCUCCGUCGCUUGAUCGUCUUCUCGCAAGGGAAGCGAUCCACGCUUGUCAAAUAUCUGUUUGGUAAGCUACUUUGGGAUGAGCUCAAUAAACAAGGGGGAGUUUAACCCGAGUCAGAGAAUAUGAUACGUAAACCAAUUGGACUCACUUCGGU
+(((((((.....((((((....)))))))))))))(.((..((((..((..((((...((((((.((....))))))))...))))..))..))))...(((((.((((((....)))))))))))...(((((((((((....)))))))))))......(((.(((((((.............))))))).)))(((((.((...((((...))))......)).))))).....))) (-68.90)
+>obelisk_hhrObelisk_000584_000001_000004
+GUCAAGACCAUCGGAAGCAAUUACUUCCUUCCGGGGUCCCCUGGUCCAAUUCCGAAUACUGCAGAGUGUAGACCGAGAAAAAGGAGUCGCACGGCGGUGGAUCGUAUUCUCGCAAGGGAAACGAUCAACUCUAGUCCGAUAUCUUUUUGGUAAGUUACUUUGGGAUGAACUGAAUUCCAUUGAAUCCAAGGUAUUUUGGUCUCUUUCUGAAGUAACUUCUGACCUUACUAUAUACUUAAGCUUAAAGUGGAGGUAAUAUAUGAAAAACCUUCAGAAUUUCAACUUAGU
+((...((((.(((((((.((....)).)))))))))))...(((((..((((.(.......).))))...)))))..(((((((.((((.((...(((.((((((.(((((....))))))))))).)))...)).)))).)))))))(((((((((((((((((.((((((((.(((.(((....))))).).)))))).)).))))))))))))))...))).......))(((.(((.......(((((((............))))))).........)))))) (-75.40)
+>obelisk_hhrObelisk_003247_000001_000001
+CUCAAGACCGUCUGAAGUUUUCACUUCAUUUCGAGGUCCUCUUACCAGUUAUCCAAUAGUACAAUUUAUAAACCGAAACAAAGGAACUUUACGUCGCUGGAUCGUCUUCUCGCAAGGGAAGCGAGGAUAUUUUGGUCUUUAUCUGAAGUAACUACAGAUACAACUAUAUUUCUGAGUUUAAAAGCUCUGAAUUUAGGAGUAUGGAAAAGAUAAUAUGAGAAAGAAUAUCUCUUCAUCAAUCUUUCUGGU
+.....((((.((((((((....))))))....)))))).....(((((..(((((...(.((..........((........))........)))..)))))((.((((((....))))))))(((((......)))))((((((.((...)).))))))...(((((((((((((((((.......))))))))))))))))).((((((....(((..((((.....))))..)))))))))))))) (-54.10)
+>obelisk_hhrObelisk_000498_000001_000002
+CUGAAUCUAGGGGUGUCUAAAAGAGACGAGGUGUUAACCUCAUUCCACGGACCUUUGAUCCAGUUUCCCAUAGUACAAAGUAUAGAUCGUGAAAAGUCUGUUCUUCGUCGUUGGAUCGUCUUCUCGCAAGGGAAGCGAUCUACAUUAGUCCGAUAUUUGUUCGGUAAGCUGUUAUGGGAUGAACUUAAUUUCAAAGAAAAGGAGAUUCUUUUCAGUCUACCUGAAGUAACUAAUGACAUAACUAUAUUUCUGAGUUUAAAAGCU
+(.(((..(((..(((((....((..(((((((....)))))...........((((((...((((((((((((.((.(((.((((((........)))))).))).))...(((((((.((((((....)))))))))))))...((((((((.......))))...))))))))))))..)))).....))))))...((((((((......))))).)))...))..))...)))))..)))...))).)((((....)))) (-65.20)
+>obelisk_hhrObelisk_003268_000001_000001
+AUCACAACGAUCCGAAGUUUUCACUUCGUUCCGUGGUCCUUUAAUCCAGUUCAAGAUUGAUUUAACAAUCAACCGAGAAAAAUCAGAGAUACGUCGGUGGAUCGUCUUCUCAAACGGGAAGCGAUCUAAUCUAGUCCGAUAUCUGUUUGGUAAGUGGCUUUGGGAUGAACUUAAUACUUUUGAGGCCAAGGUUUUCUGGCGACUUUCGGAAGUAACGAACAAUCCUGAAAAUCUAGUUAAUCUGGA
+(((((...((..((((((....)))))).)).))))).......(((((.....(((((......))))).(((((........(.((((..((((((((((((.((((((....))))))))))))).......))))))))).))))))...(((((((((((............)))))))))))((((((((.((.....((((.......))))....)).)))))))).......))))) (-60.00)
+>obelisk_hhrObelisk_000397_000004_000001
+AGGACAAUCGGAGGUAUUAACCUCCUUCCGGGGACCAUUAAUCCAGUAUCCUGUGGUGCAGUAUAUCAACAGAGAAAAAGGUAUUCUCCGUCGUUGGAUCGUCUUUUCACAAGGGAAGCGAUCUAUUUUGGUCAAGUACCUAUUUGGAAAGUUGCUAUGGGAUGAACUUAAUUCUUUGGAAAGAAGAAUCUUCUUUUCUUUAUCUGAAGUGACCUCUAAUACAUCUAUAUUUCUGAGUUUAA
+((((.....((((((....))))))(((((((((..(((((.....((((((((((..........((((....(((.(((((((..(((....(((((((.((((((....)))))))))))))...)))...))))))).))).....))))))))))))))...))))))))))))))(((((...))))).))))(((((.((((((................)))))).))...))) (-56.10)
+>obelisk_hhrObelisk_000170_000001_000004
+UUGAAAACGAGUCUGUAGUUUAUAAAAACUUCAUACGUUUGGGACCCUUGCACCGAUUUCCUAUAGUUUUCAGUAUCAACAGAGAUAAAGGGACGUUACGGCGUUGGAUCGUAUUCUCGCAAGGGAAACGAUCAACACUAGUCAAGUAUCUUUUUGGUAAAAUGCUCUGGGAUGAACUGUCAAGCUUCGAGAGAUCCGUGUUCUUUAGCCUUCCCGAGGUUACGAAAAGAGUAUGACAUUCGUAUCUGGUAUUCAAUUAG
+(((((.((.((..((.(((((....))))).)).....((((..........))))...((((.(((......((((((.(((((((....(((.....((.((((.(((((.(((((....)))))))))))))).)).)))...)))))))))))))....))).))))(((((.(((((.((((...((((.......))))(((((((...)))))))......)))).))))))))))..)).)).))))).... (-54.80)
+>obelisk_hhrObelisk_000070_000005_000005
+AUCUAAACAAUCGGAGGCAUUAACCUCCUUCCGGGGACCUUUGAUCCAGUUCAAAGUAAUAAAAAGUAUAAACCGAAACAAAGGGACAAUGCGCUUCUGGAUCGUCUUUUCGCAAGGAAAGCGAUCUACUCUUCUCCGGUAUCUCUGGGGAAAGUUACUCUGGGAUGAACUUAAUUCCAUUGAAAGGAACGUAUUUUGGUCUCUCGAUGAAAUUACAAAGGACAAAACUAUAUUCUUAGGUUUAAAAGGGGU
+(.((.......(((((((......((((....))))..((((((......)))))).........((((...((........))....)))))))))))(((((.((((((....))))))))))).....((((((((.....)))))))))).)(((((....(((((((((((((.......)))).(((.(((.(((....))).))).)))...................)))))))))...))))) (-59.10)
+>obelisk_hhrObelisk_000737_000001_000005
+UUCAAAGCCAUCGGAAGCUUUCACCUCCUUGAAAGGACCCCUAAAGUCUUUUUCCCUAGUUCGGAGUGUAGAUCGAGAAAGAGGUCUUUUACGUCGCUUUACCGUAUUCUCGCAAGGGAAGCGGAGGACACUAUUCCAAUAUAUGUUCGGAAAGUGGCUUUGGGAUGAACUAAAUACUUUUGAAAUGAAGGUAUUUUGGACUCUUCCAGGGGAGUCUCAUCCUAGUCUAGGUACUUAUGAAUAGAUCUCAACAGAAUUUCAUUUUGGU
+(....)((((..((...((((((......))))))..))(((((((((.((((((......(((.(((.(((((........)))))..))).))).....((((.(((((....))))))))).(((((.(((......)))))))))))))).))))))))).......((((((((((.....)))))))))).((((((((....))))))))...((((...)))).....(((((....(((....)))..)))))..)))) (-64.00)
+>obelisk_hhrObelisk_000153_000001_000009
+CUCAAGACCAUCUGAAGUUUUCACUUCAUUUCGAGGUCCACUUACCAGUUAUCCAAUAGUACAAAGUAUAAACAGAGAAAAAGGGACUUUACGUCGCUGGAUUGUCUUCUCGCAAGGGAAGCGAUCUACACUUGUCCGAUAUCUCUACGGAAAGUUACUAUGGGAUGAACUUAAUGCUCUUGAAACAAAGAUAUUUUGGUCUCUAUCUGAAGUUACCAAUGAUACCUCUAUCUUUUUGAGUUUAAAAAUAUGAGAAAGAAUAUCUCUUCAUCAUUCUUACUGGU
+.....((((.((((((((....))))))....)))))).....((((((.((((.((((((....................((.(((.....))).))((((((.((((((....))))))))))))..((((.((((.........)))))))))))))).))))((((((((...((((......))))....(((((..((......))..))))).((((....))))...))))))))......((((..((((.....))))..))))....)))))) (-61.30)
+>obelisk_hhrObelisk_001188_000001_000003
+CUCUAGACCAUCUGAGGUUUUCACCUCAUUCCGUGGUCCAAUGCUAACUUAUCAAAUUGUGAAAAGUAUAGAUCGUGAAAAAGGACUCUUACGUCGCUGGACCGUAUUUUCGCAAGGGAAACGGUCGGUCCUGGUCGAUUACUUGUUUGGAAAGUUACUUUGGGAUGAACUGAACUCUUUCGAGAGGGAGAUCUUCUGGCACUUAAGUAUGAAUAAUCAACAGAAUUUCACUUCGGU
+((((.((((((.((((((....))))))....))))))......((((((.((((((......(((((...((((......((((((............((((((.(((((....)))))))))))))))))...))))))))))))))).))))))((((.(((.((.......)).))).))))))))((((((((......................))))).........))) (-52.90)
+>obelisk_hhrObelisk_000349_000003_000001
+UUCCAGACCAUCUGAAGUAUUAACUUCAUUUCGGGGACCUUUAAUCUCUUUUCCAUUAGUGGAAAGUAUAGAUCGUGAAAAGGCAGUCAUACGUCGUUGGAUCGUUUUCUCACAAGGGAAGCGUUCCACGCUCAUCCGAUAUUUGUUCGGCAAGCUGCUGUGGGAUGAACUUAAUACUCUGGAAAGAAGGAUUCUCUUCAUUCUUCCCGAGUUGAGGUAUGAUACAUAAGUCUCCUUCCAACUUUCUUCUGGU
+..(((((.....((((((....))))))....((((((.....((((.(((((((....)))))))...)))).((......)).(((((((.((((((((.((((((((.....)))))))).)))).))((((((.((((((((...)))))....))).)))))).......((((.((((.(((.((......)).))))))).)))).)).)))))))......))))))............))))). (-64.40)
+>obelisk_hhrObelisk_000468_000004_000002
+UUGAAUCUAGGAGUAUCAAAACGUGAUCUGAGGAGACGACUAGAAAACAAGUCCUGUCGAGAAAAAGGGCUUUUACGCAGGUGGAUCGUCUUUUCGCAAGGGAAGCGGUCAACUUUAGUCAGAUACCUAUUUGGUAAGUUGUUAUGGGAUAACCUUAAUAGCUUCGAGAUGAACGUAUUCUGGCAUCUCCGUGAGAUAACGGAUGAUCCCUCUAUAUUUCUAAGUUUAAAAGCU
+(.(((....((((.((((...(((.((((.((((((............(((((((..........)))))))......((((.(((((.((((((....))))))))))).))))..(((((((((.(((((.(.(((((((((.((.....)).)))))))))).)))))...))).)))))).))))).).)))).)))..))))..))))....))).)((((....)))) (-64.20)
+>obelisk_hhrObelisk_000004_000037_000001
+CUGAAUGUCUGAGGUAUUAACCUCAUUCCGGGGACCAUUGAUCACUUUCCCACUGAUACAAAGUAUAGAUCGUGAACAUGCAAUCUUACGUCGCUGGAUCGUAUUCUCACAAGGGAAACGAUCGGUUCUCGUACGAUAUUUGUUUGGUAAGCUUCUCUGGGAUGAAUUAAGUGGUUUUGAAAAGAGGAUAUUAUUCAGCUUACCUGAAGUAACAAAUGACUUAACUAUGUUUCUGAGUUUAAAAGCU
+(.(((((((((((((....))))))...((((((((...((((..(((((((((.......))).......((((..((((.((((.........)))).))))..))))..)))))).))))))))))))...)))))))....(((((((((((((.....(((((....))))).....))))).........))))))))..((((........))))............)((((....)))) (-54.20)
+>obelisk_hhrObelisk_000153_000007_000001
+UCUGAAUUUAGGAAUCUCUUACCAGUUACCCCAUAGUGCAAUAUAUAAAUCGAAACAAGGGGACUUUACGUCGCUGGAUUGUCUUCUCGCAAGGGAAGCGAUCCACUCUAGUCCGAUAUCUAUUCGCAAAGUUACUAUGGGAUGAACUUAACAAAGAAGAAUUGAAGAUUUUCUGGUCUCUUUCUGAAGUCACCUCAGAUACAACUAUAUUUCUGAGUUUAAAAGC
+..(((((((((((((........((((..((((((((((((((.(((..(((..((.(((((((.....)))..(((((((.((((((....))))))))))))))))).)).)))))).)))).))......))))))))...)))).....((((.((...(((....)))...))))))(((((.......))))).........)))))))))))))..... (-47.40)
+>obelisk_hhrObelisk_000153_000002_000009
+UUCAAGACCAUCUGAAGUGUUUGCUUCAUUUCGAGGUCCUCUUACCAGUUAUCCAAUAGUACAAUAUAUAAACAGGAACAAGGGGACUUUACGUCGCUGGAUUGUCUUCUCGCAAGGGAAGCGAUCUACUCUUGUCAGAUAUCUAUUCGGAAAGCUGUUAUGGGAUGAAUUAAACAGGGAAGAAUCGAAGAUUUUUUGGUCCCUGGAGAAUCAUAACCUGGAAAAGAUAAUAUGAGACAGAAUAUCUCUUCGUCUAUCUUUCUGGU
+(....((((.((.((((((.......))))))))))))(((.((.(((((.((((((((....((((....((((((....((.(((.....))).))((((((.((((((....))))))))))))..))))))...))))))))).))).))))).)).)))((((.((...((((((((((((...))))))....))))))...)))))))(((.(((((.((((....((((.......))))......)))))))))))) (-66.20)
+>obelisk_hhrObelisk_000498_000002_000002
+CUCUAAACCAUCUGAGGCGUUAACCUCAUUUCGUGGACCAUUGAUCCAAUUUCCCAUAGUACAAAGUAUAGAUCGUGAAAAGUCUGUUCUUCGUCGUUGGAUCGUAUUCUCACAAGGGAAGCGAUCUACACUUGUCCGAUAUCUAUUUGGCAAGUUACUUUGGGAUGAAUUAAAUUUCAAAGAAAAGGAGAUUCUGUUCAGUCUACCCGGGAACCAAACCUGGGAUGAAGGUAUGAUUUCAAAAUCUCUAUCUGCCAUUUUUCUGGU
+((....((.(..(((((......)))))..).))))((((...........(((((.((((..(((.((((((........)))))).)))......((((((((.(((((....))))))))))))).(((((.((((.......))))))))))))).)))))((((......)))).(((...(((((((.((.(((..((.((((((.......)))))).....))..)))...)).))))))).)))..........)))) (-65.30)
+>obelisk_hhrObelisk_000159_000009_000001
+UUCAGGAUCAUCUGAGGUUUUCACCUCAUUUCGUGGCCCUUUAAUCCAAUUUCCUGUGGUGCAGUUUAUCAACCGAGAAAAGGGUACUUUACGUCGUUGGAUUGUCUUCUCACAAGGGAAGCGAUCUACUUUGGUCAAAUACCUAUUUGGAAAGUUGUUGUGGGAUGAAUUAAAUUCUUUAGAACGAAAAAUCUUCUUUUCUCAAAAGAAAUAAUUCUUCAUCAAACUUUCUACUGGU
+.....(((((..((((((....))))))..((((..((((((((((((((..(.((.(((((..(((.((....))..)))..))))).)).)..))))))))).........)))))..)))).......)))))....(((....(((((((((...(((((..((((((..((((((.((..(((((......))))))).)))))).)))))))))))..)))))))))..))) (-54.80)
+>obelisk_hhrObelisk_000259_000004_000002
+CUCUAGACCAUCGGAGGUAUAUACCUCCUUUCGAGGACCAAUGAUUUCCUUUCCCAUAGUGCAAUAUAUCGAUAGAGAAAAAGGAACUUUACGUCGUUGGAUCGUAUUCUCGCAAGGGAAGCGACGGACUCUGGUCUCUUAUCUGUUUGGUAAGUUACUUUGGGACAACCUAAAUACAGAGGAAACUCGAAUCUUCGAAUAACACCAGGGUUUAUGAUAGGGAAGAAUAAACAUCUAACUGGAAUCAUUUCGGU
+(....)(((...((((((....)))))).........(((((((((((((((..(.....................)..)))))))......)))))))).((((.(((((....))))))))).((((((((((..((((((.....))))))....((((((....))))))....(((((........))))).......))))))))))(((((.((..(((.......)))..))...)))))...))) (-57.80)
+>obelisk_hhrObelisk_001735_000002_000001
+CUCCAAUCUAUCGGAGGUUUUAACCUCCUUCCGUGGUCCAUUGAUUUCCUUUCCUGUAGUGAAAAGUAUAGACCGGAAUAAAGGAACUCUCCGUCGAUGGGUCGUCUUCUCGCAAGGGAAACGGCCAACUCUUGUCCGAUUUCUGUUUGGUAAGUUACUCUGGGAUGAACUAAAUUCCAGAUCUCUCCUUAACGGGGAGUGAAAAUCCCGACUGGGUGAAUGUACUCUAGUAAUUUCAAUCGGAUAGUCAUUUCGGA
+(.(((.......((((((....)))))).....)))..(((((((((((....(((((.(....).)))))...))))....(((....))))))))))((((((.(((((....))))))))))).......)(((((...(((((((((.......((((((((.......)))))))).((((((.....)))))).......(((....)))((((..(((....)))..))))))))))))).....))))) (-73.10)

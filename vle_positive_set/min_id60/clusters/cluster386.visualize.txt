@@ -1,0 +1,14 @@
+cluster386.png: 11 sequences, x axis is uncvir_NV_1d8b9c0c9e039047, 867 nt (5.1% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	29 annotations
+pairing: 298 columns with consensus, 172 paired, 172 in 11 blocks
+block	5-16	854-865	10 pairs
+block	17-24	285-292	8 pairs
+block	293-343	824-849	15 pairs
+block	345-349	384-388	5 pairs
+block	432-442	453-463	9 pairs
+block	467-472	564-569	6 pairs
+block	474-481	489-497	8 pairs
+block	541-546	551-556	6 pairs
+block	571-577	582-588	7 pairs
+block	607-613	622-628	7 pairs
+block	665-669	679-683	5 pairs

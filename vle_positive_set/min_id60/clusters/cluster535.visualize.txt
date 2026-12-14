@@ -1,0 +1,25 @@
+cluster535.png: 8 sequences, x axis is ambi_SRR5237178;NODE_165_length_4357_cov_25.434076, 4308 nt (1.9% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	16 annotations
+ORF + 2214-313, 877 codons, 25%	#009900	2 ORFs in 2 sequences
+ORF + 2675-858, 901 codons, 75%, 5 stops	#002bff	6 ORFs in 6 sequences
+ORF - 4099-1252, 997 codons, 100%, 6 stops	#ff2a00	8 ORFs in 8 sequences
+other ORF	#a0a0a0	0 ORFs
+pairing: 876 columns with consensus, 414 paired, 366 in 18 blocks
+block	162-167	2112-2118	5 pairs
+block	407-431	1848-1873	7 pairs
+block	556-568	1718-1729	9 pairs
+block	673-688	1526-1542	9 pairs
+block	699-746	1458-1512	12 pairs
+block	772-778	1428-1434	7 pairs
+block	974-980	1215-1221	6 pairs
+block	990-1003	1198-1211	12 pairs
+block	2319-2342	4243-4267	20 pairs
+block	2359-2490	4096-4224	29 pairs
+block	2591-2633	3949-3993	5 pairs
+block	2694-2717	3866-3890	7 pairs
+block	2744-2772	3811-3839	11 pairs
+block	2808-2829	3758-3779	14 pairs
+block	2847-2859	3732-3742	7 pairs
+block	2884-2934	3651-3705	13 pairs
+block	3065-3098	3454-3487	5 pairs
+block	3190-3195	3363-3368	5 pairs

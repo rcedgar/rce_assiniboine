@@ -1,0 +1,45 @@
+##gff-version 3
+# ribozyme CM hits of cluster188.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+avsun_NV_91ba417eacfd77d2	cmsearch	ribozyme	266	316	36.9	+	.	ID=avsun_NV_91ba417eacfd77d2_rbz1;Name=hhr_all_270322;evalue=3.2e-07
+avsun_NV_91ba417eacfd77d2	cmsearch	ribozyme	396	419	38.3	-	.	ID=avsun_NV_91ba417eacfd77d2_rbz2;Name=hhr_all_270322;evalue=1.1e-07
+avsun_NV_91ba417eacfd77d2	cmsearch	ribozyme	1	25	38.3	-	.	ID=avsun_NV_91ba417eacfd77d2_rbz2;Name=hhr_all_270322;evalue=1.1e-07
+avsun_NV_d01f6fe95ed0bf30	cmsearch	ribozyme	281	331	28	+	.	ID=avsun_NV_d01f6fe95ed0bf30_rbz3;Name=hhr_all_270322;evalue=0.00028
+avsun_NV_d01f6fe95ed0bf30	cmsearch	ribozyme	411	434	38.3	-	.	ID=avsun_NV_d01f6fe95ed0bf30_rbz4;Name=hhr_all_270322;evalue=1.1e-07
+avsun_NV_d01f6fe95ed0bf30	cmsearch	ribozyme	1	25	38.3	-	.	ID=avsun_NV_d01f6fe95ed0bf30_rbz4;Name=hhr_all_270322;evalue=1.1e-07
+avsun_OK272503.1	cmsearch	ribozyme	280	330	37.5	+	.	ID=avsun_OK272503.1_rbz5;Name=hhr_all_270322;evalue=2e-07
+avsun_OK272503.1	cmsearch	ribozyme	352	376	35.3	-	.	ID=avsun_OK272503.1_rbz6;Name=hhr_all_270322;evalue=1e-06
+avsun_OK272503.1	cmsearch	ribozyme	1	25	35.3	-	.	ID=avsun_OK272503.1_rbz6;Name=hhr_all_270322;evalue=1e-06
+avsun_ON564298.1	cmsearch	ribozyme	280	330	36.9	+	.	ID=avsun_ON564298.1_rbz7;Name=hhr_all_270322;evalue=3.2e-07
+avsun_ON564298.1	cmsearch	ribozyme	410	433	38.3	-	.	ID=avsun_ON564298.1_rbz8;Name=hhr_all_270322;evalue=1.1e-07
+avsun_ON564298.1	cmsearch	ribozyme	1	25	38.3	-	.	ID=avsun_ON564298.1_rbz8;Name=hhr_all_270322;evalue=1.1e-07
+avsun_ON593759.1	cmsearch	ribozyme	281	331	31.5	+	.	ID=avsun_ON593759.1_rbz9;Name=hhr_all_270322;evalue=1.9e-05
+avsun_ON593759.1	cmsearch	ribozyme	410	433	38.3	-	.	ID=avsun_ON593759.1_rbz10;Name=hhr_all_270322;evalue=1.1e-07
+avsun_ON593759.1	cmsearch	ribozyme	1	25	38.3	-	.	ID=avsun_ON593759.1_rbz10;Name=hhr_all_270322;evalue=1.1e-07
+avsun_ON593778.1	cmsearch	ribozyme	243	293	36.9	+	.	ID=avsun_ON593778.1_rbz11;Name=hhr_all_270322;evalue=3.2e-07
+avsun_OR832281.1	cmsearch	ribozyme	283	333	36.9	+	.	ID=avsun_OR832281.1_rbz12;Name=hhr_all_270322;evalue=3.2e-07
+avsun_OR832281.1	cmsearch	ribozyme	410	433	37.1	-	.	ID=avsun_OR832281.1_rbz13;Name=hhr_all_270322;evalue=2.7e-07
+avsun_OR832281.1	cmsearch	ribozyme	1	25	37.1	-	.	ID=avsun_OR832281.1_rbz13;Name=hhr_all_270322;evalue=2.7e-07
+avsun_PP915795.1	cmsearch	ribozyme	283	333	36.9	+	.	ID=avsun_PP915795.1_rbz14;Name=hhr_all_270322;evalue=3.2e-07
+avsun_PP915795.1	cmsearch	ribozyme	410	433	37.1	-	.	ID=avsun_PP915795.1_rbz15;Name=hhr_all_270322;evalue=2.7e-07
+avsun_PP915795.1	cmsearch	ribozyme	1	25	37.1	-	.	ID=avsun_PP915795.1_rbz15;Name=hhr_all_270322;evalue=2.7e-07
+avsun_PQ683294.1	cmsearch	ribozyme	282	332	36.9	+	.	ID=avsun_PQ683294.1_rbz16;Name=hhr_all_270322;evalue=3.2e-07
+avsun_PQ683294.1	cmsearch	ribozyme	412	435	38.3	-	.	ID=avsun_PQ683294.1_rbz17;Name=hhr_all_270322;evalue=1.1e-07
+avsun_PQ683294.1	cmsearch	ribozyme	1	25	38.3	-	.	ID=avsun_PQ683294.1_rbz17;Name=hhr_all_270322;evalue=1.1e-07
+avsun_PQ683311.1	cmsearch	ribozyme	282	332	37.6	+	.	ID=avsun_PQ683311.1_rbz18;Name=hhr_all_270322;evalue=1.9e-07
+avsun_PQ683311.1	cmsearch	ribozyme	410	433	38.3	-	.	ID=avsun_PQ683311.1_rbz19;Name=hhr_all_270322;evalue=1.1e-07
+avsun_PQ683311.1	cmsearch	ribozyme	1	25	38.3	-	.	ID=avsun_PQ683311.1_rbz19;Name=hhr_all_270322;evalue=1.1e-07
+avsun_PQ683318.1	cmsearch	ribozyme	282	332	36.9	+	.	ID=avsun_PQ683318.1_rbz20;Name=hhr_all_270322;evalue=3.2e-07
+avsun_PQ683318.1	cmsearch	ribozyme	410	433	38.3	-	.	ID=avsun_PQ683318.1_rbz21;Name=hhr_all_270322;evalue=1.1e-07
+avsun_PQ683318.1	cmsearch	ribozyme	1	25	38.3	-	.	ID=avsun_PQ683318.1_rbz21;Name=hhr_all_270322;evalue=1.1e-07
+avsun_PQ876912.1	cmsearch	ribozyme	283	333	36.9	+	.	ID=avsun_PQ876912.1_rbz22;Name=hhr_all_270322;evalue=3.2e-07
+avsun_PZ236493.1	cmsearch	ribozyme	283	333	36.9	+	.	ID=avsun_PZ236493.1_rbz23;Name=hhr_all_270322;evalue=3.2e-07
+avsun_PZ236493.1	cmsearch	ribozyme	411	434	38.3	-	.	ID=avsun_PZ236493.1_rbz24;Name=hhr_all_270322;evalue=1.1e-07
+avsun_PZ236493.1	cmsearch	ribozyme	1	25	38.3	-	.	ID=avsun_PZ236493.1_rbz24;Name=hhr_all_270322;evalue=1.1e-07
+avsun_PZ236496.1	cmsearch	ribozyme	412	435	38.3	-	.	ID=avsun_PZ236496.1_rbz25;Name=hhr_all_270322;evalue=1.1e-07
+avsun_PZ236496.1	cmsearch	ribozyme	1	25	38.3	-	.	ID=avsun_PZ236496.1_rbz25;Name=hhr_all_270322;evalue=1.1e-07
+avsun_PZ236497.1	cmsearch	ribozyme	408	431	38.3	-	.	ID=avsun_PZ236497.1_rbz26;Name=hhr_all_270322;evalue=1.1e-07
+avsun_PZ236497.1	cmsearch	ribozyme	1	25	38.3	-	.	ID=avsun_PZ236497.1_rbz26;Name=hhr_all_270322;evalue=1.1e-07
+uncvir_NV_28d806b15bf1dbbe	cmsearch	ribozyme	282	332	36.8	+	.	ID=uncvir_NV_28d806b15bf1dbbe_rbz27;Name=hhr_all_270322;evalue=3.3e-07
+uncvir_NV_28d806b15bf1dbbe	cmsearch	ribozyme	412	435	26.8	-	.	ID=uncvir_NV_28d806b15bf1dbbe_rbz28;Name=hhr_all_270322;evalue=0.00072
+uncvir_NV_28d806b15bf1dbbe	cmsearch	ribozyme	1	25	26.8	-	.	ID=uncvir_NV_28d806b15bf1dbbe_rbz28;Name=hhr_all_270322;evalue=0.00072

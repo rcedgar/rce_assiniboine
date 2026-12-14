@@ -1,0 +1,17 @@
+cluster305.png: 11 sequences, x axis is mito_NV_e6fbb2e86bb51b5f, 1057 nt (1.8% of the letters of the other sequences are in insertions, not shown), 0 sequences without annotations
+ribozyme	#ff00ff	29 annotations
+ORF - 53-859, 82 codons, 36%	#009900	4 ORFs in 4 sequences
+ORF + 435-31, 217 codons, 91%, 7 stops	#002bff	10 ORFs in 10 sequences
+ORF + 498-438, 138 codons, 55%, 2 stops	#ff2a00	6 ORFs in 6 sequences
+ORF - 498-344, 64 codons, 27%, 3 stops	#d4ff00	3 ORFs in 3 sequences
+ORF - 526-85, 103 codons, 100%, 11 stops	#00ffd4	19 ORFs in 11 sequences
+other ORF	#a0a0a0	0 ORFs
+whole-circle ORFs dropped	.	1 ORFs covering > 95% of their sequence
+pairing: 232 columns with consensus, 156 paired, 142 in 7 blocks
+block	10-174	202-364	7 pairs
+block	378-475	954-1050	31 pairs
+block	482-486	493-497	5 pairs
+block	502-538	889-926	10 pairs
+block	561-567	858-865	5 pairs
+block	618-686	741-810	8 pairs
+block	707-711	716-720	5 pairs

@@ -1,0 +1,21 @@
+##gff-version 3
+# ORFs of cluster189.reorf.faa, from reorf -getorfs, as CDS features.
+# The terminal stop codon is not included. An ORF that crosses the
+# origin of a circular sequence is two lines with one ID.
+##sequence-region ribozy_SRR11828594;NODE_46807_length_513_cov_21.202273 1 440
+##sequence-region ribozy_SRR11829103;NODE_65088_length_498_cov_29.084706 1 425
+##sequence-region ribozy_SRR11829144;NODE_39745_length_511_cov_8.598174 1 438
+##sequence-region ribozy_SRR5343989;NODE_7248_length_484_cov_12.420690 1 435
+ribozy_SRR11828594;NODE_46807_length_513_cov_21.202273	reorf	CDS	167	373	.	-	0	ID=ribozy_SRR11828594;NODE_46807_length_513_cov_21.202273_orf1;Name=orf1;orf_length=69;frame=-1;genetic_code=1
+ribozy_SRR5343989;NODE_7248_length_484_cov_12.420690	reorf	CDS	359	435	.	+	0	ID=ribozy_SRR5343989;NODE_7248_length_484_cov_12.420690_orf1;Name=orf1;orf_length=64;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_SRR5343989;NODE_7248_length_484_cov_12.420690	reorf	CDS	1	115	.	+	0	ID=ribozy_SRR5343989;NODE_7248_length_484_cov_12.420690_orf1;Name=orf1;orf_length=64;frame=+2;genetic_code=1;Note=spans circular origin
+ribozy_SRR11829103;NODE_65088_length_498_cov_29.084706	reorf	CDS	133	327	.	-	0	ID=ribozy_SRR11829103;NODE_65088_length_498_cov_29.084706_orf1;Name=orf1;orf_length=65;frame=-1;genetic_code=1
+ribozy_SRR11829144;NODE_39745_length_511_cov_8.598174	reorf	CDS	297	438	.	+	0	ID=ribozy_SRR11829144;NODE_39745_length_511_cov_8.598174_orf1;Name=orf1;orf_length=67;frame=+3;genetic_code=1;Note=spans circular origin
+ribozy_SRR11829144;NODE_39745_length_511_cov_8.598174	reorf	CDS	1	59	.	+	0	ID=ribozy_SRR11829144;NODE_39745_length_511_cov_8.598174_orf1;Name=orf1;orf_length=67;frame=+3;genetic_code=1;Note=spans circular origin
+ribozy_SRR11829144;NODE_39745_length_511_cov_8.598174	reorf	CDS	290	438	.	-	0	ID=ribozy_SRR11829144;NODE_39745_length_511_cov_8.598174_orf2;Name=orf2;orf_length=67;frame=-3;genetic_code=1;Note=spans circular origin
+ribozy_SRR11829144;NODE_39745_length_511_cov_8.598174	reorf	CDS	1	52	.	-	0	ID=ribozy_SRR11829144;NODE_39745_length_511_cov_8.598174_orf2;Name=orf2;orf_length=67;frame=-3;genetic_code=1;Note=spans circular origin
+##gff-version 3
+# ribozyme CM hits of cluster189.fna, from cmsearch of the doubled
+# sequences. A hit crossing the origin is two lines with one ID.
+ribozy_SRR11827440;NODE_31963_length_512_cov_17.218679	cmsearch	ribozyme	341	394	26.6	-	.	ID=ribozy_SRR11827440;NODE_31963_length_512_cov_17.218679_rbz1;Name=hhr_all_270322;evalue=0.00084
+ribozy_SRR11828594;NODE_46807_length_513_cov_21.202273	cmsearch	ribozyme	341	394	26.6	-	.	ID=ribozy_SRR11828594;NODE_46807_length_513_cov_21.202273_rbz2;Name=hhr_all_270322;evalue=0.00084

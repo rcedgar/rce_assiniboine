@@ -1,0 +1,4 @@
+msa	seqs	reference	name	strand	start	end	codons	intact_pct	n_ends	p_stop	null_pct	enrichment	opp_overlap	opp_overlap_pct	shadow	paired_pct	candidate
+cluster476.afa	8	obelisk_Ga0527515_003356	ORF - 47-440, 201 codons, 100%, 7 stops	-	47	440	201	100.0	7	0.0634	0.000194	5.17e+05	ORF + 568-921, 120 codons, 88%, 2 stops	57	no	31	no
+cluster476.afa	8	obelisk_Ga0527515_003356	ORF + 199-435, 77 codons, 75%, 2 stops	+	199	435	77	75.0	2	0.0586	0.954	78.6		0	no	6	no
+cluster476.afa	8	obelisk_Ga0527515_003356	ORF + 568-921, 120 codons, 88%, 2 stops	+	568	921	120	87.5	2	0.0586	0.071	1.23e+03	ORF - 47-440, 201 codons, 100%, 7 stops	100	yes	44	no
