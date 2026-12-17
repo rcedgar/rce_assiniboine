@@ -1,0 +1,882 @@
+C	ribozy_NC_076417.1 Chinese fire belly newt virus 1, complete genome.	.	.
+H	ribozy_MN031239.1 Chinese fire belly newt virus 1, complete genome.	ribozy_NC_076417.1 Chinese fire belly newt virus 1, complete genome.	+	100.0	0
+C	ribozy_NC_139531.1 Marmota monax deltavirus RNA, complete genome.	.	.
+H	ribozy_BR001661.1 TPA_asm: Marmota monax deltavirus RNA, complete genome.	ribozy_NC_139531.1 Marmota monax deltavirus RNA, complete genome.	+	100.0	0
+C	ribozy_MH988742.1 Swiss snake colony virus 1 isolate F18-5, complete genome.	.	.
+H	ribozy_NC_040729.1 Snake deltavirus F18-5, complete genome.	ribozy_MH988742.1 Swiss snake colony virus 1 isolate F18-5, complete genome.	+	100.0	0
+C	ribozy_LC575944.1 Lonchura striata deltavirus L.striata/Japan/SWH1/2020 RNA, complete genome.	.	.
+H	ribozy_BR001663.1 TPA_asm: Pardaliparus venustulus deltavirus RNA, complete genome.	ribozy_LC575944.1 Lonchura striata deltavirus L.striata/Japan/SWH1/2020 RNA, complete genome.	+	98.5	0
+H	ribozy_NC_139533.1 Taeniopygia guttata deltavirus RNA, complete genome.	ribozy_LC575944.1 Lonchura striata deltavirus L.striata/Japan/SWH1/2020 RNA, complete genome.	+	98.2	0
+C	ribozy_MH824555.1 Dabbling duck virus 1, complete genome.	.	.
+H	ribozy_BR001665.1 TPA_asm: Taeniopygia guttata deltavirus RNA, complete genome.	ribozy_LC575944.1 Lonchura striata deltavirus L.striata/Japan/SWH1/2020 RNA, complete genome.	+	98.2	0
+H	ribozy_NC_040845.1 Avian HDV-like agent, complete genome.	ribozy_MH824555.1 Dabbling duck virus 1, complete genome.	+	100.0	0
+C	ribozy_OR613647.1 Hepatitis delta virus isolate dFr278i, complete genome.	.	.
+H	ribozy_OR613646.1 Hepatitis delta virus isolate dFr389f, complete genome.	ribozy_OR613647.1 Hepatitis delta virus isolate dFr278i, complete genome.	+	97.5	0
+C	ribozy_OR613642.1 Hepatitis delta virus isolate dFr2034, complete genome.	.	.
+C	ribozy_OR613640.1 Hepatitis delta virus isolate dFr55, complete genome.	.	.
+C	ribozy_OR613643.1 Hepatitis delta virus isolate dFr4352, complete genome.	.	.
+C	ribozy_OR428249.1 Hepatitis delta virus isolate SN_PT_GT5, complete genome.	.	.
+C	ribozy_OR613632.1 Hepatitis delta virus isolate dFr265j, complete genome.	.	.
+C	ribozy_NC_116500.1 Perideltavirus desmodi isolate DesRot/Peru/AYA14_DrDV-A, complete genome.	.	.
+C	ribozy_MT649209.1 Bat deltavirus isolate DesRot/Peru/LMA6_DrDV-B, complete genome.	.	.
+H	ribozy_MT649207.1 Perideltavirus desmodi isolate DesRot/Peru/AYA14_DrDV-A, complete genome.	ribozy_NC_116500.1 Perideltavirus desmodi isolate DesRot/Peru/AYA14_DrDV-A, complete genome.	+	100.0	0
+C	ribozy_OR613659.1 Hepatitis delta virus isolate dFr866, complete genome.	.	.
+C	ribozy_OR613653.1 Hepatitis delta virus isolate dFr1161c, complete genome.	.	.
+C	ribozy_OR613652.1 Hepatitis delta virus isolate dFr3029, complete genome.	.	.
+C	ribozy_OR613648.1 Hepatitis delta virus isolate dFr4701, complete genome.	.	.
+C	ribozy_OR613645.1 Hepatitis delta virus isolate dFr2317, complete genome.	.	.
+C	ribozy_OR613644.1 Hepatitis delta virus isolate dFr1083d, complete genome.	.	.
+C	ribozy_OR613641.1 Hepatitis delta virus isolate dFr489, complete genome.	.	.
+C	ribozy_OR613636.1 Hepatitis delta virus isolate dFr6804, complete genome.	.	.
+C	ribozy_OR613624.1 Hepatitis delta virus isolate dFr707, complete genome.	.	.
+C	ribozy_OR613623.1 Hepatitis delta virus isolate dFr1972, complete genome.	.	.
+C	ribozy_OQ863060.1 Hepatitis delta virus isolate AF04, complete genome.	.	.
+C	ribozy_OQ863057.1 Hepatitis delta virus isolate AF01, complete genome.	.	.
+C	ribozy_OR613656.1 Hepatitis delta virus isolate dFr1575i, complete genome.	.	.
+C	ribozy_OR613649.1 Hepatitis delta virus isolate dFr20137, complete genome.	.	.
+C	ribozy_OR613639.1 Hepatitis delta virus isolate dFr1111i, complete genome.	.	.
+C	ribozy_OR613635.1 Hepatitis delta virus isolate dFr4609, complete genome.	.	.
+C	ribozy_OQ863059.1 Hepatitis delta virus isolate AF03, complete genome.	.	.
+C	ribozy_OQ863058.1 Hepatitis delta virus isolate AF02, complete genome.	.	.
+C	ribozy_OK349688.1 Hepatitis delta virus isolate dFr2102, complete genome.	.	.
+H	ribozy_NC_139440.1 Thurisazvirus desmodi isolate DesRot/Peru/AYA11_DrDV-B, complete genome.	ribozy_MT649209.1 Bat deltavirus isolate DesRot/Peru/LMA6_DrDV-B, complete genome.	+	97.6	0
+C	ribozy_MT649208.1 Bat deltavirus isolate DesRot/Peru/CAJ1_DrDV-B, complete genome.	.	.
+H	ribozy_MT649206.1 Thurisazvirus desmodi isolate DesRot/Peru/AYA11_DrDV-B, complete genome.	ribozy_MT649209.1 Bat deltavirus isolate DesRot/Peru/LMA6_DrDV-B, complete genome.	+	97.6	0
+C	ribozy_OR613637.1 Hepatitis delta virus isolate dFr957j, complete genome.	.	.
+C	ribozy_OR613634.1 Hepatitis delta virus isolate dFr1099h, complete genome.	.	.
+C	ribozy_OR613633.1 Hepatitis delta virus isolate dFr382, complete genome.	.	.
+C	ribozy_OR613662.1 Hepatitis delta virus isolate dFr478, complete genome.	.	.
+C	ribozy_OR613661.1 Hepatitis delta virus isolate dFr1015i, complete genome.	.	.
+C	ribozy_OR613655.1 Hepatitis delta virus isolate dFr409412, complete genome.	.	.
+C	ribozy_OR613629.1 Hepatitis delta virus isolate dFr3391, complete genome.	.	.
+C	ribozy_OR613626.1 Hepatitis delta virus isolate dFr5888, complete genome.	.	.
+C	ribozy_OR613625.1 Hepatitis delta virus isolate dFr230892, complete genome.	.	.
+C	ribozy_OR613615.1 Hepatitis delta virus isolate dFr3103, complete genome.	.	.
+C	ribozy_KY463677.1 Hepatitis delta virus isolate ETH2170-1, complete genome.	.	.
+C	ribozy_NC_139532.1 Odocoileus virginianus deltavirus RNA, complete genome.	.	.
+C	ribozy_OR613638.1 Hepatitis delta virus isolate dFr6739, complete genome.	.	.
+C	ribozy_OR613631.1 Hepatitis delta virus isolate dFr4540, complete genome.	.	.
+C	ribozy_OR613622.1 Hepatitis delta virus isolate dFr5969, complete genome.	.	.
+C	ribozy_OR613612.1 Hepatitis delta virus isolate dFr1075i, complete genome.	.	.
+H	ribozy_BR001662.1 TPA_asm: Odocoileus virginianus deltavirus RNA, complete genome.	ribozy_NC_139532.1 Odocoileus virginianus deltavirus RNA, complete genome.	+	100.0	0
+C	ribozy_OK349690.1 Hepatitis delta virus isolate dFr109, complete genome.	.	.
+C	ribozy_PP271995.1 Hepatitis delta virus isolate 3051, complete genome.	.	.
+C	ribozy_OR613658.1 Hepatitis delta virus isolate dFr7945, complete genome.	.	.
+C	ribozy_OR613650.1 Hepatitis delta virus isolate dFr4679, complete genome.	.	.
+C	ribozy_OR613620.1 Hepatitis delta virus isolate dFr2055, complete genome.	.	.
+C	ribozy_OR613617.1 Hepatitis delta virus isolate dFr90, complete genome.	.	.
+C	ribozy_OR613616.1 Hepatitis delta virus isolate dFr1870, complete genome.	.	.
+C	ribozy_OK349693.1 Hepatitis delta virus isolate dFr1446e, complete genome.	.	.
+C	ribozy_OK349689.1 Hepatitis delta virus isolate dFr1689, complete genome.	.	.
+C	ribozy_OR613665.1 Hepatitis delta virus isolate dFr240, complete genome.	.	.
+C	ribozy_OR613664.1 Hepatitis delta virus isolate dFr836f, complete genome.	.	.
+C	ribozy_OR613660.1 Hepatitis delta virus isolate dFr4635, complete genome.	.	.
+H	ribozy_OR613651.1 Hepatitis delta virus isolate dFr6807, complete genome.	ribozy_OR613650.1 Hepatitis delta virus isolate dFr4679, complete genome.	+	98.3	0
+C	ribozy_OR613621.1 Hepatitis delta virus isolate dFr348e, complete genome.	.	.
+C	ribozy_OR613614.1 Hepatitis delta virus isolate dFr1250d, complete genome.	.	.
+C	ribozy_OR613610.1 Hepatitis delta virus isolate dFr642071, complete genome.	.	.
+C	ribozy_OR613605.1 Hepatitis delta virus isolate dFr8094, complete genome.	.	.
+C	ribozy_OR613603.1 Hepatitis delta virus isolate dFr282408, complete genome.	.	.
+C	ribozy_MZ671231.1 Hepatitis delta virus isolate Viet_HDV128, complete genome.	.	.
+C	ribozy_MN984470.1 Hepatitis delta virus isolate HDV_Kyr43, complete genome.	.	.
+C	ribozy_MN984468.1 Hepatitis delta virus isolate HDV_Kyr41, complete genome.	.	.
+C	ribozy_MN984462.1 Hepatitis delta virus isolate HDV_Kyr35, complete genome.	.	.
+C	ribozy_MK890224.1 Hepatitis delta virus isolate P-04, complete genome.	.	.
+C	ribozy_MG711671.1 Hepatitis delta virus isolate D2198, complete genome.	.	.
+C	ribozy_NC_139403.1 Cat Tien Odontotermes delta-like virus isolate hdv-like, complete genome.	.	.
+C	ribozy_PQ673680.1 Hepatitis delta virus isolate HDV06_GE_T0, complete genome.	.	.
+C	ribozy_OR613630.1 Hepatitis delta virus isolate dFr2020b, complete genome.	.	.
+C	ribozy_OR613619.1 Hepatitis delta virus isolate dFr369, complete genome.	.	.
+H	ribozy_OR613618.1 Hepatitis delta virus isolate dFr832j, complete genome.	ribozy_OR613619.1 Hepatitis delta virus isolate dFr369, complete genome.	+	98.5	0
+C	ribozy_OR613601.1 Hepatitis delta virus isolate dFr970j, complete genome.	.	.
+C	ribozy_OR613600.1 Hepatitis delta virus isolate dFr37336, complete genome.	.	.
+C	ribozy_OR613597.1 Hepatitis delta virus isolate dFr4063, complete genome.	.	.
+C	ribozy_OK349692.1 Hepatitis delta virus isolate dFr5725, complete genome.	.	.
+H	ribozy_ON082765.1 Cat Tien Odontotermes delta-like virus isolate hdv-like, complete genome.	ribozy_NC_139403.1 Cat Tien Odontotermes delta-like virus isolate hdv-like, complete genome.	+	100.0	0
+C	ribozy_MN984463.1 Hepatitis delta virus isolate HDV_Kyr36, complete genome.	.	.
+C	ribozy_MG711777.1 Hepatitis delta virus isolate SUE1032A, complete genome.	.	.
+C	ribozy_MG711710.1 Hepatitis delta virus isolate K1572, complete genome.	.	.
+C	ribozy_OR613657.1 Hepatitis delta virus isolate dFr655g, complete genome.	.	.
+C	ribozy_OR613654.1 Hepatitis delta virus isolate dFr1268g, complete genome.	.	.
+C	ribozy_OR613628.1 Hepatitis delta virus isolate dFr2493, complete genome.	.	.
+C	ribozy_OR613611.1 Hepatitis delta virus isolate dFr4474, complete genome.	.	.
+C	ribozy_OR613608.1 Hepatitis delta virus isolate dFr551h, complete genome.	.	.
+C	ribozy_OR613596.1 Hepatitis delta virus isolate dFr723668, complete genome.	.	.
+C	ribozy_OR613595.1 Hepatitis delta virus isolate dFr526710, complete genome.	.	.
+C	ribozy_OK349691.1 Hepatitis delta virus isolate dFr2257, complete genome.	.	.
+C	ribozy_MG711780.1 Hepatitis delta virus isolate SUE22D, complete genome.	.	.
+C	ribozy_MG711730.1 Hepatitis delta virus isolate K6805, complete genome.	.	.
+C	ribozy_PZ211825.1 Hepatitis delta virus isolate Participant212_BL_HDV-FG, complete genome.	.	.
+C	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	.	.
+C	ribozy_OR613663.1 Hepatitis delta virus isolate dFr2049, complete genome.	.	.
+C	ribozy_OR613613.1 Hepatitis delta virus isolate dFr467, complete genome.	.	.
+C	ribozy_OR613607.1 Hepatitis delta virus isolate dFr3383, complete genome.	.	.
+C	ribozy_OR613602.1 Hepatitis delta virus isolate dFr3795, complete genome.	.	.
+C	ribozy_OR613599.1 Hepatitis delta virus isolate dFr3777, complete genome.	.	.
+C	ribozy_OR613557.1 Hepatitis delta virus isolate dFr348f, complete genome.	.	.
+C	ribozy_OR613524.1 Hepatitis delta virus isolate dFr2448, complete genome.	.	.
+C	ribozy_MZ671230.1 Hepatitis delta virus isolate Viet_HDV151, complete genome.	.	.
+C	ribozy_MN984456.1 Hepatitis delta virus isolate HDV_Kyr24, complete genome.	.	.
+C	ribozy_MN984442.1 Hepatitis delta virus isolate HDV_Kyr6, complete genome.	.	.
+C	ribozy_MN984422.1 Hepatitis delta virus isolate HDV_Kyr683, complete genome.	.	.
+C	ribozy_MK234594.1 Hepatitis delta virus isolate TN15, complete genome.	.	.
+H	ribozy_MH457154.1 Hepatitis delta virus isolate I11, complete genome.	ribozy_MN984442.1 Hepatitis delta virus isolate HDV_Kyr6, complete genome.	+	98.6	0
+C	ribozy_MG711800.1 Hepatitis delta virus isolate U22731, complete genome.	.	.
+C	ribozy_MG711774.1 Hepatitis delta virus isolate S993, complete genome.	.	.
+C	ribozy_MG711767.1 Hepatitis delta virus isolate S5519, complete genome.	.	.
+C	ribozy_MG711748.1 Hepatitis delta virus isolate S3046, complete genome.	.	.
+H	ribozy_HQ005367.1 Hepatitis delta virus isolate 8, complete genome.	ribozy_MN984422.1 Hepatitis delta virus isolate HDV_Kyr683, complete genome.	+	98.5	1456
+C	ribozy_AB118835.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M20).	.	.
+H	ribozy_AB118834.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M19).	ribozy_AB118835.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M20).	+	100.0	0
+H	ribozy_OM169240.1 Hepatitis delta virus isolate HDV-LS_IB_49, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	97.6	0
+H	ribozy_OM169237.1 Hepatitis delta virus isolate HDV-LS_IB_24, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	98.0	0
+C	ribozy_OR613627.1 Hepatitis delta virus isolate dFr4235, complete genome.	.	.
+C	ribozy_OR613598.1 Hepatitis delta virus isolate dFr396113, complete genome.	.	.
+C	ribozy_OR613561.1 Hepatitis delta virus isolate dFr2, complete genome.	.	.
+C	ribozy_OR613529.1 Hepatitis delta virus isolate dFr1276e, complete genome.	.	.
+C	ribozy_OR613515.1 Hepatitis delta virus isolate 2368b, complete genome.	.	.
+C	ribozy_OR613490.1 Hepatitis delta virus isolate dFr601h, complete genome.	.	.
+C	ribozy_NC_059682.1 Hepatitis D virus 2 strain TW2476, complete genome.	.	.
+H	ribozy_OK349696.1 Hepatitis delta virus isolate dFr5786, complete genome.	ribozy_OR613602.1 Hepatitis delta virus isolate dFr3795, complete genome.	+	99.1	0
+C	ribozy_OK349695.1 Hepatitis delta virus isolate dFr8840, complete genome.	.	.
+H	ribozy_AF104264.1 Hepatitis D virus 2 strain TW2476, complete genome.	ribozy_NC_059682.1 Hepatitis D virus 2 strain TW2476, complete genome.	+	100.0	0
+C	ribozy_MN984465.1 Hepatitis delta virus isolate HDV_Kyr38, complete genome.	.	.
+C	ribozy_MN984445.1 Hepatitis delta virus isolate HDV_Kyr9, complete genome.	.	.
+C	ribozy_MN984421.1 Hepatitis delta virus isolate HDV_Kyr734, complete genome.	.	.
+H	ribozy_MK890235.1 Hepatitis delta virus isolate QD-52, complete genome.	ribozy_MN984445.1 Hepatitis delta virus isolate HDV_Kyr9, complete genome.	+	98.6	0
+H	ribozy_MK890226.1 Hepatitis delta virus isolate QD-02, complete genome.	ribozy_MN984421.1 Hepatitis delta virus isolate HDV_Kyr734, complete genome.	+	97.9	0
+H	ribozy_MK890225.1 Hepatitis delta virus isolate QD-01, complete genome.	ribozy_MN984421.1 Hepatitis delta virus isolate HDV_Kyr734, complete genome.	+	97.7	0
+C	ribozy_MG711805.1 Hepatitis delta virus isolate V73, complete genome.	.	.
+C	ribozy_MG711797.1 Hepatitis delta virus isolate U20635, complete genome.	.	.
+C	ribozy_MG711784.1 Hepatitis delta virus isolate SUE574A, complete genome.	.	.
+C	ribozy_MG711709.1 Hepatitis delta virus isolate K1370, complete genome.	.	.
+C	ribozy_MG711678.1 Hepatitis delta virus isolate D3703, complete genome.	.	.
+C	ribozy_KY463682.1 Hepatitis delta virus isolate ETH4100-1, complete genome.	.	.
+C	ribozy_KM110801.1 Hepatitis delta virus isolate SOG, complete genome.	.	.
+C	ribozy_KJ744241.1 Hepatitis delta virus isolate D33, complete genome.	.	.
+C	ribozy_HQ005369.1 Hepatitis delta virus isolate 4, complete genome.	.	.
+C	ribozy_AB118838.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M24).	.	.
+C	ribozy_AB118825.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M10).	.	.
+H	ribozy_AB118821.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M5).	ribozy_AB118825.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M10).	+	97.2	0
+C	ribozy_OR613717.1 Hepatitis delta virus isolate dFr1294d, complete genome.	.	.
+H	ribozy_OR613609.1 Hepatitis delta virus isolate dFr1053f, complete genome.	ribozy_OK349695.1 Hepatitis delta virus isolate dFr8840, complete genome.	+	98.5	0
+C	ribozy_OR613606.1 Hepatitis delta virus isolate dFr441713, complete genome.	.	.
+C	ribozy_OR613604.1 Hepatitis delta virus isolate dFr442043, complete genome.	.	.
+C	ribozy_OR613584.1 Hepatitis delta virus isolate dFr434g, complete genome.	.	.
+C	ribozy_OR613565.1 Hepatitis delta virus isolate dFr6119, complete genome.	.	.
+C	ribozy_OR613562.1 Hepatitis delta virus isolate dFr1324c, complete genome.	.	.
+C	ribozy_OR613533.1 Hepatitis delta virus isolate dFr2095b, complete genome.	.	.
+C	ribozy_OR613521.1 Hepatitis delta virus isolate dFr3812, complete genome.	.	.
+C	ribozy_OR613493.1 Hepatitis delta virus isolate dFr407e, complete genome.	.	.
+C	ribozy_OK349694.1 Hepatitis delta virus isolate dFr375d, complete genome.	.	.
+C	ribozy_MN984457.1 Hepatitis delta virus isolate HDV_Kyr28, complete genome.	.	.
+H	ribozy_MN984448.1 Hepatitis delta virus isolate HDV_Kyr12, complete genome.	ribozy_MN984457.1 Hepatitis delta virus isolate HDV_Kyr28, complete genome.	+	99.8	0
+H	ribozy_MN984419.1 Hepatitis delta virus isolate HDV_Kyr850, complete genome.	ribozy_MN984421.1 Hepatitis delta virus isolate HDV_Kyr734, complete genome.	+	98.7	0
+C	ribozy_MT583812.1 Hepatitis delta virus isolate HD1-2001228-cg, complete genome.	.	.
+C	ribozy_MT583808.1 Hepatitis delta virus isolate HD1-2001190-cg, complete genome.	.	.
+C	ribozy_MT649286.1 Hepatitis delta virus isolate 17500188, complete genome.	.	.
+C	ribozy_MH457150.1 Hepatitis delta virus isolate H29-10701, complete genome.	.	.
+C	ribozy_MH457148.1 Hepatitis delta virus isolate E38-18159, complete genome.	.	.
+C	ribozy_MH457142.1 Hepatitis delta virus isolate B01, complete genome.	.	.
+C	ribozy_MG711753.1 Hepatitis delta virus isolate S3446, complete genome.	.	.
+C	ribozy_MG711717.1 Hepatitis delta virus isolate K2885, complete genome.	.	.
+C	ribozy_MG711700.1 Hepatitis delta virus isolate J2142, complete genome.	.	.
+C	ribozy_KM110795.1 Hepatitis delta virus isolate MBA, complete genome.	.	.
+C	ribozy_KJ744253.1 Hepatitis delta virus isolate D60, complete genome.	.	.
+C	ribozy_KJ744245.1 Hepatitis delta virus isolate D39-A, complete genome.	.	.
+H	ribozy_HQ005366.1 Hepatitis delta virus isolate 6, complete genome.	ribozy_MN984457.1 Hepatitis delta virus isolate HDV_Kyr28, complete genome.	+	98.3	1455
+H	ribozy_AB118839.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M27).	ribozy_AB118838.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M24).	+	97.7	0
+C	ribozy_AB118830.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M15).	.	.
+H	ribozy_AB118819.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M3).	ribozy_AB118835.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M20).	+	98.0	0
+C	ribozy_PZ211838.1 Hepatitis delta virus isolate Participant364_Unknown_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211822.1 Hepatitis delta virus isolate Participant197_BL_HDV-FG, complete genome.	.	.
+H	ribozy_OM169253.1 Hepatitis delta virus isolate HDV-LS_IB_83, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	97.8	0
+C	ribozy_OM169244.1 Hepatitis delta virus isolate HDV-YN_14, complete genome.	.	.
+H	ribozy_OM169243.1 Hepatitis delta virus isolate HDV-YN_12_, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	97.3	0
+H	ribozy_OM169241.1 Hepatitis delta virus isolate HDV-LS_IB_76, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	98.2	0
+H	ribozy_OM169239.1 Hepatitis delta virus isolate HDV-LS_IB_46, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	97.9	0
+H	ribozy_OM169238.1 Hepatitis delta virus isolate HDV-LS_IB_36, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	98.0	0
+H	ribozy_OM169236.1 Hepatitis delta virus isolate HDV-LS_IB_23, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	98.2	0
+H	ribozy_OM169235.1 Hepatitis delta virus isolate HDV-LS_IB_7, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	97.5	0
+H	ribozy_OM169233.1 Hepatitis delta virus isolate HDV-LS_IB_4, complete genome.	ribozy_OM169244.1 Hepatitis delta virus isolate HDV-YN_14, complete genome.	+	97.6	1
+C	ribozy_PQ673667.1 Hepatitis delta virus isolate HDV012_BG_T0, complete genome.	.	.
+C	ribozy_OR613581.1 Hepatitis delta virus isolate dFr4764, complete genome.	.	.
+C	ribozy_OR613555.1 Hepatitis delta virus isolate dFr2978b, complete genome.	.	.
+H	ribozy_OR613530.1 Hepatitis delta virus isolate dFr6731, complete genome.	ribozy_OR613529.1 Hepatitis delta virus isolate dFr1276e, complete genome.	+	97.8	0
+H	ribozy_OR613528.1 Hepatitis delta virus isolate dFr6949, complete genome.	ribozy_OR613529.1 Hepatitis delta virus isolate dFr1276e, complete genome.	+	97.4	0
+C	ribozy_OR613525.1 Hepatitis delta virus isolate dFr51, complete genome.	.	.
+C	ribozy_OR613518.1 Hepatitis delta virus isolate dFr297f, complete genome.	.	.
+C	ribozy_OR613514.1 Hepatitis delta virus isolate dFr2035, complete genome.	.	.
+H	ribozy_OR613506.1 Hepatitis delta virus isolate dFr805h, complete genome.	ribozy_PZ211838.1 Hepatitis delta virus isolate Participant364_Unknown_HDV-FG, complete genome.	+	97.5	0
+C	ribozy_OR613505.1 Hepatitis delta virus isolate dFr1776c, complete genome.	.	.
+C	ribozy_MW556199.1 Hepatitis delta virus isolate Nsk-71189-mut1, complete genome.	.	.
+H	ribozy_MW556198.1 Hepatitis delta virus isolate Nsk-71189, complete genome.	ribozy_MW556199.1 Hepatitis delta virus isolate Nsk-71189-mut1, complete genome.	+	97.8	0
+H	ribozy_NC_001653.2 Hepatitis delta virus, complete genome.	ribozy_OR613529.1 Hepatitis delta virus isolate dFr1276e, complete genome.	+	97.3	0
+C	ribozy_OK349702.1 Hepatitis delta virus isolate dFr1274, complete genome.	.	.
+C	ribozy_MN984464.1 Hepatitis delta virus isolate HDV_Kyr37, complete genome.	.	.
+C	ribozy_MN984415.1 Hepatitis delta virus isolate HDV_Kyr675, complete genome.	.	.
+C	ribozy_MN984411.1 Hepatitis delta virus isolate HDV_Kyr445, complete genome.	.	.
+H	ribozy_MN984408.1 Hepatitis delta virus isolate HDV_Kyr1564, complete genome.	ribozy_MN984411.1 Hepatitis delta virus isolate HDV_Kyr445, complete genome.	+	99.8	0
+C	ribozy_MK890233.1 Hepatitis delta virus isolate QD-34, complete genome.	.	.
+H	ribozy_MH457151.1 Hepatitis delta virus isolate I01, complete genome.	ribozy_MN984415.1 Hepatitis delta virus isolate HDV_Kyr675, complete genome.	+	98.0	0
+C	ribozy_MH457144.1 Hepatitis delta virus isolate E08-42059, complete genome.	.	.
+C	ribozy_MG711793.1 Hepatitis delta virus isolate SUS325, complete genome.	.	.
+C	ribozy_MG711734.1 Hepatitis delta virus isolate K7554, complete genome.	.	.
+C	ribozy_MG711704.1 Hepatitis delta virus isolate J2329, complete genome.	.	.
+C	ribozy_MG711701.1 Hepatitis delta virus isolate J2183, complete genome.	.	.
+C	ribozy_MG711690.1 Hepatitis delta virus isolate D9236, complete genome.	.	.
+C	ribozy_MG711688.1 Hepatitis delta virus isolate D8929, complete genome.	.	.
+C	ribozy_MG711683.1 Hepatitis delta virus isolate D7616, complete genome.	.	.
+C	ribozy_MG711666.1 Hepatitis delta virus isolate A912, complete genome.	.	.
+C	ribozy_KY463680.1 Hepatitis delta virus isolate ETH4060-1, complete genome.	.	.
+C	ribozy_KM110790.1 Hepatitis delta virus isolate ASS, complete genome.	.	.
+C	ribozy_KJ744255.1 Hepatitis delta virus isolate D66, complete genome.	.	.
+C	ribozy_KJ744230.1 Hepatitis delta virus isolate D15, complete genome.	.	.
+C	ribozy_HQ005365.1 Hepatitis delta virus isolate 7, complete genome.	.	.
+C	ribozy_AY261459.1 Hepatitis D virus isolate TW2479-13, complete genome.	.	.
+H	ribozy_AF425645.1 Hepatitis D virus isolate TWD2476-38 genotype IIa, complete genome.	ribozy_NC_059682.1 Hepatitis D virus 2 strain TW2476, complete genome.	+	98.3	0
+H	ribozy_D01075.1 Hepatitis delta virus genomic RNA, complete genome.	ribozy_OR613529.1 Hepatitis delta virus isolate dFr1276e, complete genome.	+	97.3	0
+C	ribozy_PZ211805.1 Hepatitis delta virus isolate Participant081_BL_HDV-FG, complete genome.	.	.
+H	ribozy_OM169252.1 Hepatitis delta virus isolate HDV-LS_IB_27, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	97.6	0
+C	ribozy_OM169245.1 Hepatitis delta virus isolate HDV-GX1015M, complete genome.	.	.
+C	ribozy_OM169234.1 Hepatitis delta virus isolate HDV-LS_IB_5, complete genome.	.	.
+C	ribozy_PQ673673.1 Hepatitis delta virus isolate OHDV02_CL_T0, complete genome.	.	.
+H	ribozy_PQ673672.1 Hepatitis delta virus isolate OHDV01_AMD_T0, complete genome.	ribozy_PZ211822.1 Hepatitis delta virus isolate Participant197_BL_HDV-FG, complete genome.	+	97.0	0
+H	ribozy_PQ673668.1 Hepatitis delta virus isolate HDV013_IDM_T0, complete genome.	ribozy_PQ673673.1 Hepatitis delta virus isolate OHDV02_CL_T0, complete genome.	+	99.9	0
+C	ribozy_PQ673663.1 Hepatitis delta virus isolate HDV08_ZYJ_T0, complete genome.	.	.
+C	ribozy_OR613719.1 Hepatitis delta virus isolate dFr362762, complete genome.	.	.
+C	ribozy_OR613718.1 Hepatitis delta virus isolate dFr2665, complete genome.	.	.
+C	ribozy_OR613679.1 Hepatitis delta virus isolate dFr291063, complete genome.	.	.
+C	ribozy_OR613590.1 Hepatitis delta virus isolate dFr1993b, complete genome.	.	.
+C	ribozy_OR613589.1 Hepatitis delta virus isolate dFr708422, complete genome.	.	.
+C	ribozy_OR613583.1 Hepatitis delta virus isolate dFr1504d, complete genome.	.	.
+C	ribozy_OR613566.1 Hepatitis delta virus isolate dFr4590, complete genome.	.	.
+C	ribozy_OR613563.1 Hepatitis delta virus isolate dFr1095, complete genome.	.	.
+C	ribozy_OR613552.1 Hepatitis delta virus isolate dFr7249, complete genome.	.	.
+C	ribozy_OR613537.1 Hepatitis delta virus isolate dFr1292c, complete genome.	.	.
+C	ribozy_OR613534.1 Hepatitis delta virus isolate dFr2316, complete genome.	.	.
+H	ribozy_OR613531.1 Hepatitis delta virus isolate dFr5621, complete genome.	ribozy_OR613529.1 Hepatitis delta virus isolate dFr1276e, complete genome.	+	97.4	0
+C	ribozy_OR613523.1 Hepatitis delta virus isolate dFr4573, complete genome.	.	.
+C	ribozy_OR613522.1 Hepatitis delta virus isolate dFr6369, complete genome.	.	.
+C	ribozy_OR613519.1 Hepatitis delta virus isolate dFr886g, complete genome.	.	.
+C	ribozy_OR613513.1 Hepatitis delta virus isolate dFr4843, complete genome.	.	.
+C	ribozy_OR428250.1 Hepatitis delta virus isolate OL_PT_GT1, complete genome.	.	.
+C	ribozy_OK349703.1 Hepatitis delta virus isolate dFr367e, complete genome.	.	.
+C	ribozy_MN984427.1 Hepatitis delta virus isolate HDV_Kyr893, complete genome.	.	.
+H	ribozy_MN984418.1 Hepatitis delta virus isolate HDV_Kyr476, complete genome.	ribozy_KJ744255.1 Hepatitis delta virus isolate D66, complete genome.	+	98.2	0
+C	ribozy_MT649260.1 Hepatitis delta virus isolate 17500011, complete genome.	.	.
+C	ribozy_MK890229.1 Hepatitis delta virus isolate QD-15, complete genome.	.	.
+C	ribozy_MH844625.1 Hepatitis delta virus isolate Z-01, complete genome.	.	.
+C	ribozy_MG711764.1 Hepatitis delta virus isolate S5404, complete genome.	.	.
+C	ribozy_MG711762.1 Hepatitis delta virus isolate S5299, complete genome.	.	.
+H	ribozy_MG711752.1 Hepatitis delta virus isolate S3327, complete genome.	ribozy_MN984427.1 Hepatitis delta virus isolate HDV_Kyr893, complete genome.	+	98.6	377
+C	ribozy_MG711750.1 Hepatitis delta virus isolate S3157, complete genome.	.	.
+C	ribozy_MG711747.1 Hepatitis delta virus isolate S1273, complete genome.	.	.
+C	ribozy_MG711725.1 Hepatitis delta virus isolate K6275, complete genome.	.	.
+C	ribozy_MG711712.1 Hepatitis delta virus isolate K2000, complete genome.	.	.
+C	ribozy_MG711693.1 Hepatitis delta virus isolate F665, complete genome.	.	.
+C	ribozy_MG711684.1 Hepatitis delta virus isolate D7710, complete genome.	.	.
+C	ribozy_MG711668.1 Hepatitis delta virus isolate B583, complete genome.	.	.
+C	ribozy_MG711667.1 Hepatitis delta virus isolate A923, complete genome.	.	.
+C	ribozy_KM110799.1 Hepatitis delta virus isolate NAD, complete genome.	.	.
+C	ribozy_KM110797.1 Hepatitis delta virus isolate Mebak61, complete genome.	.	.
+C	ribozy_KJ744257.1 Hepatitis delta virus isolate D70, complete genome.	.	.
+C	ribozy_HQ005368.1 Hepatitis delta virus isolate 9, complete genome.	.	.
+C	ribozy_HQ005364.1 Hepatitis delta virus isolate 5, complete genome.	.	.
+C	ribozy_AB118824.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M8).	.	.
+C	ribozy_PZ211836.1 Hepatitis delta virus isolate Participant336_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211834.1 Hepatitis delta virus isolate Participant318_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211819.1 Hepatitis delta virus isolate Participant156_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211798.1 Hepatitis delta virus isolate Participant057_BL_HDV-FG, complete genome.	.	.
+H	ribozy_OM169251.1 Hepatitis delta virus isolate HDV-LS_IB_1, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	97.4	0
+H	ribozy_OM169249.1 Hepatitis delta virus isolate HDV-XJ_A_55, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	97.2	0
+C	ribozy_OM169247.1 Hepatitis delta virus isolate HDV-GZ_25, complete genome.	.	.
+H	ribozy_OM169246.1 Hepatitis delta virus isolate HDV-YN_2, complete genome.	ribozy_OM169242.1 Hepatitis delta virus isolate HDV-LS_IB_45, complete genome.	+	98.0	0
+C	ribozy_OR613711.1 Hepatitis delta virus isolate dFr601870, complete genome.	.	.
+C	ribozy_OR613676.1 Hepatitis delta virus isolate dAu16, complete genome.	.	.
+C	ribozy_OR613675.1 Hepatitis delta virus isolate dFr1143j, complete genome.	.	.
+C	ribozy_OR613571.1 Hepatitis delta virus isolate dFr3424, complete genome.	.	.
+C	ribozy_OR613570.1 Hepatitis delta virus isolate dFr323h, complete genome.	.	.
+C	ribozy_OR613560.1 Hepatitis delta virus isolate dFr1524h, complete genome.	.	.
+C	ribozy_OR613535.1 Hepatitis delta virus isolate dFr376d, complete genome.	.	.
+H	ribozy_OR613527.1 Hepatitis delta virus isolate dFr5, complete genome.	ribozy_OR613529.1 Hepatitis delta virus isolate dFr1276e, complete genome.	+	97.5	0
+H	ribozy_OR613520.1 Hepatitis delta virus isolate dFr970e, complete genome.	ribozy_OR613521.1 Hepatitis delta virus isolate dFr3812, complete genome.	+	98.7	0
+C	ribozy_OR613512.1 Hepatitis delta virus isolate dFr1423i, complete genome.	.	.
+H	ribozy_MW556200.1 Hepatitis delta virus isolate Nsk-71189-mut2, complete genome.	ribozy_MW556199.1 Hepatitis delta virus isolate Nsk-71189-mut1, complete genome.	+	97.6	0
+C	ribozy_MZ671233.1 Hepatitis delta virus isolate Viet_HDV252, complete genome.	.	.
+H	ribozy_MZ671232.1 Hepatitis delta virus isolate Viet_HDV279, complete genome.	ribozy_AY261459.1 Hepatitis D virus isolate TW2479-13, complete genome.	+	99.0	0
+C	ribozy_MN984461.1 Hepatitis delta virus isolate HDV_Kyr34, complete genome.	.	.
+H	ribozy_MN984455.1 Hepatitis delta virus isolate HDV_Kyr19, complete genome.	ribozy_OM169247.1 Hepatitis delta virus isolate HDV-GZ_25, complete genome.	+	98.0	1
+C	ribozy_MN984447.1 Hepatitis delta virus isolate HDV_Kyr11, complete genome.	.	.
+H	ribozy_MN984430.1 Hepatitis delta virus isolate HDV_Kyr656, complete genome.	ribozy_OM169247.1 Hepatitis delta virus isolate HDV-GZ_25, complete genome.	+	97.9	1
+H	ribozy_MN984417.1 Hepatitis delta virus isolate HDV_Kyr1009, complete genome.	ribozy_OM169247.1 Hepatitis delta virus isolate HDV-GZ_25, complete genome.	+	98.5	1
+C	ribozy_MN984416.1 Hepatitis delta virus isolate HDV_Kyr393, complete genome.	.	.
+C	ribozy_MT649267.1 Hepatitis delta virus isolate 17500073, complete genome.	.	.
+H	ribozy_MK890231.1 Hepatitis delta virus isolate QD-18, complete genome.	ribozy_MN984447.1 Hepatitis delta virus isolate HDV_Kyr11, complete genome.	+	98.0	0
+C	ribozy_MK890228.1 Hepatitis delta virus isolate QD-11, complete genome.	.	.
+C	ribozy_MK234593.1 Hepatitis delta virus isolate TN14-11, complete genome.	.	.
+H	ribozy_MK234592.1 Hepatitis delta virus isolate TN14-10, complete genome.	ribozy_MK234593.1 Hepatitis delta virus isolate TN14-11, complete genome.	+	99.0	0
+H	ribozy_MK234591.1 Hepatitis delta virus isolate TN14-5, complete genome.	ribozy_MK234593.1 Hepatitis delta virus isolate TN14-11, complete genome.	+	99.0	0
+C	ribozy_MG557658.1 Hepatitis delta virus isolate TN1, complete genome.	.	.
+C	ribozy_MG711803.1 Hepatitis delta virus isolate U24119, complete genome.	.	.
+C	ribozy_MG711801.1 Hepatitis delta virus isolate U22973, complete genome.	.	.
+C	ribozy_MG711798.1 Hepatitis delta virus isolate U20694, complete genome.	.	.
+C	ribozy_MG711794.1 Hepatitis delta virus isolate SUS363, complete genome.	.	.
+C	ribozy_MG711775.1 Hepatitis delta virus isolate S996, complete genome.	.	.
+C	ribozy_MG711763.1 Hepatitis delta virus isolate S5339, complete genome.	.	.
+C	ribozy_MG711749.1 Hepatitis delta virus isolate S3141, complete genome.	.	.
+C	ribozy_MG711731.1 Hepatitis delta virus isolate K6904, complete genome.	.	.
+C	ribozy_MG711726.1 Hepatitis delta virus isolate K6401, complete genome.	.	.
+C	ribozy_MG711716.1 Hepatitis delta virus isolate K2663, complete genome.	.	.
+C	ribozy_MG711706.1 Hepatitis delta virus isolate K1224, complete genome.	.	.
+C	ribozy_MG711703.1 Hepatitis delta virus isolate J2309, complete genome.	.	.
+C	ribozy_MG711698.1 Hepatitis delta virus isolate J2001, complete genome.	.	.
+C	ribozy_MG711681.1 Hepatitis delta virus isolate D5604, complete genome.	.	.
+C	ribozy_MG926378.1 Hepatitis delta virus isolate 2000056_243099, complete genome.	.	.
+C	ribozy_KY861354.1 Hepatitis delta virus isolate 1038-64, complete genome.	.	.
+H	ribozy_KY495779.1 Hepatitis delta virus, complete genome.	ribozy_HQ005369.1 Hepatitis delta virus isolate 4, complete genome.	+	98.8	227
+C	ribozy_KM110800.1 Hepatitis delta virus isolate PYM16, complete genome.	.	.
+H	ribozy_KT722840.1 Hepatitis delta virus isolate GZ37, complete genome.	ribozy_OM169247.1 Hepatitis delta virus isolate HDV-GZ_25, complete genome.	+	99.5	1
+C	ribozy_KJ744254.1 Hepatitis delta virus isolate D64, complete genome.	.	.
+C	ribozy_KJ744249.1 Hepatitis delta virus isolate D51, complete genome.	.	.
+C	ribozy_KJ744233.1 Hepatitis delta virus isolate D21, complete genome.	.	.
+C	ribozy_KJ744229.1 Hepatitis delta virus isolate D13, complete genome.	.	.
+C	ribozy_KJ744220.1 Hepatitis delta virus isolate D7-A, complete genome.	.	.
+C	ribozy_KJ744216.1 Hepatitis delta virus isolate D2-B, complete genome.	.	.
+H	ribozy_KF660599.1 Hepatitis delta virus isolate C06, complete genome.	ribozy_MZ671233.1 Hepatitis delta virus isolate Viet_HDV252, complete genome.	+	98.3	1679
+H	ribozy_AY261460.1 Hepatitis D virus isolate TW2479-18, complete genome.	ribozy_AY261459.1 Hepatitis D virus isolate TW2479-13, complete genome.	+	99.2	0
+H	ribozy_AY261457.1 Hepatitis D virus isolate TW2479-12s, complete genome.	ribozy_AY261459.1 Hepatitis D virus isolate TW2479-13, complete genome.	+	99.4	0
+C	ribozy_AB118829.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M14).	.	.
+C	ribozy_AB118822.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M6).	.	.
+C	ribozy_PZ280004.1 Hepatitis delta virus isolate US-HDV-001_GT1e, complete genome.	.	.
+C	ribozy_PZ211831.1 Hepatitis delta virus isolate Participant253_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211817.1 Hepatitis delta virus isolate Participant150_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211807.1 Hepatitis delta virus isolate Participant094_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211803.1 Hepatitis delta virus isolate Participant071_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211797.1 Hepatitis delta virus isolate Participant056_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211796.1 Hepatitis delta virus isolate Participant041_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PQ673678.1 Hepatitis delta virus isolate OHDV07_RG_T0, complete genome.	.	.
+C	ribozy_PQ673675.1 Hepatitis delta virus isolate OHDV04_MP_T0, complete genome.	.	.
+C	ribozy_PQ673670.1 Hepatitis delta virus isolate HDV015_GS_T0, complete genome.	.	.
+C	ribozy_PP271992.1 Hepatitis delta virus isolate 3351, complete genome.	.	.
+C	ribozy_OR613682.1 Hepatitis delta virus isolate dFr86742, complete genome.	.	.
+C	ribozy_OR613681.1 Hepatitis delta virus isolate dFr4035, complete genome.	.	.
+C	ribozy_OR613674.1 Hepatitis delta virus isolate dAu13NH, complete genome.	.	.
+C	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	.	.
+C	ribozy_OR613588.1 Hepatitis delta virus isolate dFr5745, complete genome.	.	.
+C	ribozy_OR613587.1 Hepatitis delta virus isolate dFr3738, complete genome.	.	.
+C	ribozy_OR613586.1 Hepatitis delta virus isolate dFr818h, complete genome.	.	.
+C	ribozy_OR613585.1 Hepatitis delta virus isolate dFr3234, complete genome.	.	.
+C	ribozy_OR613582.1 Hepatitis delta virus isolate dFr1243j, complete genome.	.	.
+C	ribozy_OR613580.1 Hepatitis delta virus isolate dFr659f, complete genome.	.	.
+C	ribozy_OR613578.1 Hepatitis delta virus isolate dFr654f, complete genome.	.	.
+C	ribozy_OR613577.1 Hepatitis delta virus isolate dFr44, complete genome.	.	.
+C	ribozy_OR613575.1 Hepatitis delta virus isolate dFr1127c, complete genome.	.	.
+C	ribozy_OR613564.1 Hepatitis delta virus isolate dFr4615, complete genome.	.	.
+C	ribozy_OR613553.1 Hepatitis delta virus isolate dFr5724, complete genome.	.	.
+C	ribozy_OR613536.1 Hepatitis delta virus isolate dFr359g, complete genome.	.	.
+C	ribozy_OR613526.1 Hepatitis delta virus isolate dFr9800, complete genome.	.	.
+C	ribozy_OR613511.1 Hepatitis delta virus isolate dFr75g, complete genome.	.	.
+C	ribozy_OR613494.1 Hepatitis delta virus isolate dFr3160, complete genome.	.	.
+C	ribozy_OR613491.1 Hepatitis delta virus isolate dFr4606, complete genome.	.	.
+C	ribozy_PP209532.1 Hepatitis delta virus isolate IN63, complete genome.	.	.
+H	ribozy_MZ671229.1 Hepatitis delta virus isolate Viet_HDV48, complete genome.	ribozy_MZ671233.1 Hepatitis delta virus isolate Viet_HDV252, complete genome.	+	97.2	0
+C	ribozy_MZ671223.1 Hepatitis delta virus isolate Viet_HDV289, complete genome.	.	.
+H	ribozy_MT050453.1 Hepatitis delta virus isolate TN10, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.4	0
+C	ribozy_MN984459.1 Hepatitis delta virus isolate HDV_Kyr31, complete genome.	.	.
+C	ribozy_MN984452.1 Hepatitis delta virus isolate HDV_Kyr16, complete genome.	.	.
+C	ribozy_MN984450.1 Hepatitis delta virus isolate HDV_Kyr14, complete genome.	.	.
+H	ribozy_MN984449.1 Hepatitis delta virus isolate HDV_Kyr13, complete genome.	ribozy_MN984459.1 Hepatitis delta virus isolate HDV_Kyr31, complete genome.	+	97.4	0
+H	ribozy_MN984443.1 Hepatitis delta virus isolate HDV_Kyr7, complete genome.	ribozy_KJ744249.1 Hepatitis delta virus isolate D51, complete genome.	+	98.2	0
+C	ribozy_MN984436.1 Hepatitis delta virus isolate HDV_Kyr1281, complete genome.	.	.
+H	ribozy_MN984432.1 Hepatitis delta virus isolate HDV_Kyr857, complete genome.	ribozy_KJ744220.1 Hepatitis delta virus isolate D7-A, complete genome.	+	98.2	0
+C	ribozy_MN984425.1 Hepatitis delta virus isolate HDV_Kyr467, complete genome.	.	.
+H	ribozy_MN984414.1 Hepatitis delta virus isolate HDV_Kyr127, complete genome.	ribozy_KJ744216.1 Hepatitis delta virus isolate D2-B, complete genome.	+	98.2	0
+C	ribozy_MN984413.1 Hepatitis delta virus isolate HDV_Kyr914, complete genome.	.	.
+H	ribozy_MN984412.1 Hepatitis delta virus isolate HDV_Kyr599, complete genome.	ribozy_MN984416.1 Hepatitis delta virus isolate HDV_Kyr393, complete genome.	+	97.6	0
+C	ribozy_MN984409.1 Hepatitis delta virus isolate HDV_Kyr660, complete genome.	.	.
+C	ribozy_MK890232.1 Hepatitis delta virus isolate QD-22, complete genome.	.	.
+C	ribozy_MK890227.1 Hepatitis delta virus isolate QD-07, complete genome.	.	.
+C	ribozy_MH791030.1 Hepatitis delta virus isolate 63, complete genome.	.	.
+H	ribozy_MH791029.1 Hepatitis delta virus isolate 56, complete genome.	ribozy_MN984425.1 Hepatitis delta virus isolate HDV_Kyr467, complete genome.	+	98.1	0
+C	ribozy_MH791028.1 Hepatitis delta virus isolate 54, complete genome.	.	.
+H	ribozy_MH791027.1 Hepatitis delta virus isolate 52, complete genome.	ribozy_MN984450.1 Hepatitis delta virus isolate HDV_Kyr14, complete genome.	+	98.1	0
+C	ribozy_MH457149.1 Hepatitis delta virus isolate H07-10501, complete genome.	.	.
+C	ribozy_MH457143.1 Hepatitis delta virus isolate B04, complete genome.	.	.
+H	ribozy_MK124579.1 Hepatitis delta virus clone DC-1, complete genome.	ribozy_MN984452.1 Hepatitis delta virus isolate HDV_Kyr16, complete genome.	+	97.9	0
+C	ribozy_MG711770.1 Hepatitis delta virus isolate S5659, complete genome.	.	.
+C	ribozy_MG711755.1 Hepatitis delta virus isolate S3893, complete genome.	.	.
+C	ribozy_MG711727.1 Hepatitis delta virus isolate K6658, complete genome.	.	.
+C	ribozy_MG711697.1 Hepatitis delta virus isolate J153, complete genome.	.	.
+C	ribozy_MG711694.1 Hepatitis delta virus isolate F886, complete genome.	.	.
+C	ribozy_MG711672.1 Hepatitis delta virus isolate D2240, complete genome.	.	.
+C	ribozy_KY861353.1 Hepatitis delta virus isolate 886-24, complete genome.	.	.
+C	ribozy_KY861350.1 Hepatitis delta virus isolate 220-01, complete genome.	.	.
+C	ribozy_KM110792.1 Hepatitis delta virus isolate Bobak66, complete genome.	.	.
+C	ribozy_KM110791.1 Hepatitis delta virus isolate BAL, complete genome.	.	.
+C	ribozy_KJ744256.1 Hepatitis delta virus isolate D69, complete genome.	.	.
+C	ribozy_KJ744248.1 Hepatitis delta virus isolate D49, complete genome.	.	.
+C	ribozy_KJ744235.1 Hepatitis delta virus isolate D24, complete genome.	.	.
+C	ribozy_KJ744234.1 Hepatitis delta virus isolate D23, complete genome.	.	.
+H	ribozy_KJ744221.1 Hepatitis delta virus isolate D7-B, complete genome.	ribozy_KJ744220.1 Hepatitis delta virus isolate D7-A, complete genome.	+	98.5	0
+H	ribozy_KJ744214.1 Hepatitis delta virus isolate D1, complete genome.	ribozy_MN984409.1 Hepatitis delta virus isolate HDV_Kyr660, complete genome.	+	98.6	0
+H	ribozy_HQ005371.1 Hepatitis delta virus isolate 2, complete genome.	ribozy_MN984413.1 Hepatitis delta virus isolate HDV_Kyr914, complete genome.	+	98.6	1453
+C	ribozy_HQ005370.1 Hepatitis delta virus isolate 1, complete genome.	.	.
+C	ribozy_GU177114.1 Hepatitis delta virus isolate HDV-DN79, complete genome.	.	.
+C	ribozy_U81989.1 Hepatitis delta virus from Ethiopia genotype IC, complete genome.	.	.
+H	ribozy_M21012.1 Hepatitis delta virus RNA, complete genome.	ribozy_MN984459.1 Hepatitis delta virus isolate HDV_Kyr31, complete genome.	+	97.0	0
+H	ribozy_AJ307077.1 Hepatitis delta virus complete genome, isolate W5.	ribozy_MN984459.1 Hepatitis delta virus isolate HDV_Kyr31, complete genome.	+	97.8	0
+C	ribozy_AB118842.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M32).	.	.
+C	ribozy_AB118833.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M18).	.	.
+C	ribozy_AB118832.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M17).	.	.
+C	ribozy_AB118831.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M16).	.	.
+C	ribozy_AB118823.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M7).	.	.
+C	ribozy_AB118820.1 Hepatitis D virus DNA, complete genome, strain:Miyako(JA-M4).	.	.
+C	ribozy_PZ211828.1 Hepatitis delta virus isolate Participant228_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211827.1 Hepatitis delta virus isolate Participant227_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211808.1 Hepatitis delta virus isolate Participant103_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211806.1 Hepatitis delta virus isolate Participant084_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211795.1 Hepatitis delta virus isolate Participant037_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PQ673677.1 Hepatitis delta virus isolate OHDV06_PG_T0, complete genome.	.	.
+C	ribozy_PQ673664.1 Hepatitis delta virus isolate HDV09_IN_T0, complete genome.	.	.
+C	ribozy_PQ673662.1 Hepatitis delta virus isolate HDV07_BL_T0, complete genome.	.	.
+C	ribozy_PQ514005.1 Hepatitis delta virus isolate HDV01_SR_T0, complete genome.	.	.
+C	ribozy_OR613720.1 Hepatitis delta virus isolate dFr503g, complete genome.	.	.
+C	ribozy_OR613714.1 Hepatitis delta virus isolate dFr708i, complete genome.	.	.
+C	ribozy_OR613713.1 Hepatitis delta virus isolate dFr1530h, complete genome.	.	.
+H	ribozy_OR613712.1 Hepatitis delta virus isolate dFr92366, complete genome.	ribozy_OR613711.1 Hepatitis delta virus isolate dFr601870, complete genome.	+	97.4	0
+C	ribozy_OR613680.1 Hepatitis delta virus isolate dFr601393, complete genome.	.	.
+C	ribozy_OR613678.1 Hepatitis delta virus isolate dFr337180, complete genome.	.	.
+H	ribozy_OR613677.1 Hepatitis delta virus isolate dAu15ND, complete genome.	ribozy_OR613676.1 Hepatitis delta virus isolate dAu16, complete genome.	+	98.3	0
+H	ribozy_OR613673.1 Hepatitis delta virus isolate PHD10800087, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.8	0
+H	ribozy_OR613672.1 Hepatitis delta virus isolate F12693, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.8	0
+H	ribozy_OR613671.1 Hepatitis delta virus isolate RS12992, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.6	0
+H	ribozy_OR613670.1 Hepatitis delta virus isolate PHD10800621, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.6	0
+H	ribozy_OR613668.1 Hepatitis delta virus isolate RS04325, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.3	0
+H	ribozy_OR613667.1 Hepatitis delta virus isolate PHD10800300, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.6	0
+C	ribozy_OR613573.1 Hepatitis delta virus isolate dFr1186g, complete genome.	.	.
+C	ribozy_OR613568.1 Hepatitis delta virus isolate dFr676e, complete genome.	.	.
+C	ribozy_OR613559.1 Hepatitis delta virus isolate dFr989f, complete genome.	.	.
+C	ribozy_OR613554.1 Hepatitis delta virus isolate dFr7602, complete genome.	.	.
+C	ribozy_OR613551.1 Hepatitis delta virus isolate dFr1589i, complete genome.	.	.
+C	ribozy_OR613538.1 Hepatitis delta virus isolate dFr1917c, complete genome.	.	.
+C	ribozy_OR613532.1 Hepatitis delta virus isolate dFr647h, complete genome.	.	.
+C	ribozy_OR613508.1 Hepatitis delta virus isolate dFr1014d, complete genome.	.	.
+C	ribozy_OR613507.1 Hepatitis delta virus isolate dFr4770, complete genome.	.	.
+C	ribozy_OR613501.1 Hepatitis delta virus isolate KA, complete genome.	.	.
+C	ribozy_OR613492.1 Hepatitis delta virus isolate dFr1165i, complete genome.	.	.
+C	ribozy_OR613489.1 Hepatitis delta virus isolate dFr4499, complete genome.	.	.
+C	ribozy_OL825606.1 Hepatitis delta virus isolate HDV-1p-Hamburg, complete genome.	.	.
+C	ribozy_MZ671224.1 Hepatitis delta virus isolate Viet_HDV273, complete genome.	.	.
+C	ribozy_MZ671222.1 Hepatitis delta virus isolate Viet_HDV30, complete genome.	.	.
+C	ribozy_MN984466.1 Hepatitis delta virus isolate HDV_Kyr39, complete genome.	.	.
+C	ribozy_MN984454.1 Hepatitis delta virus isolate HDV_Kyr18, complete genome.	.	.
+C	ribozy_MN984441.1 Hepatitis delta virus isolate HDV_Kyr5, complete genome.	.	.
+H	ribozy_MN984435.1 Hepatitis delta virus isolate HDV_Kyr1528, complete genome.	ribozy_MN984416.1 Hepatitis delta virus isolate HDV_Kyr393, complete genome.	+	97.3	0
+C	ribozy_MN984431.1 Hepatitis delta virus isolate HDV_Kyr669, complete genome.	.	.
+C	ribozy_MN984410.1 Hepatitis delta virus isolate HDV_Kyr436, complete genome.	.	.
+C	ribozy_MT649278.1 Hepatitis delta virus isolate 17500144, complete genome.	.	.
+C	ribozy_MT649259.1 Hepatitis delta virus isolate 17500008, complete genome.	.	.
+H	ribozy_MN401236.1 Hepatitis delta virus strain HDV4, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	98.3	0
+C	ribozy_MK890234.1 Hepatitis delta virus isolate QD-39, complete genome.	.	.
+C	ribozy_MG711759.1 Hepatitis delta virus isolate S4910, complete genome.	.	.
+C	ribozy_MG711743.1 Hepatitis delta virus isolate N821, complete genome.	.	.
+C	ribozy_MG711736.1 Hepatitis delta virus isolate K8176, complete genome.	.	.
+C	ribozy_MG711728.1 Hepatitis delta virus isolate K6726, complete genome.	.	.
+C	ribozy_MG711705.1 Hepatitis delta virus isolate J2374, complete genome.	.	.
+C	ribozy_MG711664.1 Hepatitis delta virus isolate A492, complete genome.	.	.
+H	ribozy_MG926382.1 Hepatitis delta virus isolate 2000356_243558, complete genome.	ribozy_MN984431.1 Hepatitis delta virus isolate HDV_Kyr669, complete genome.	+	98.1	0
+C	ribozy_KY463681.1 Hepatitis delta virus isolate ETH2056-1, complete genome.	.	.
+C	ribozy_KM110798.1 Hepatitis delta virus isolate MNN, complete genome.	.	.
+C	ribozy_KM110794.1 Hepatitis delta virus isolate Bobak118, complete genome.	.	.
+H	ribozy_KM110793.1 Hepatitis delta virus isolate Bobak115, complete genome.	ribozy_MN984454.1 Hepatitis delta virus isolate HDV_Kyr18, complete genome.	+	98.4	0
+C	ribozy_KJ744250.1 Hepatitis delta virus isolate D52, complete genome.	.	.
+C	ribozy_KJ744231.1 Hepatitis delta virus isolate D17, complete genome.	.	.
+H	ribozy_KJ744223.1 Hepatitis delta virus isolate D7-D, complete genome.	ribozy_KJ744220.1 Hepatitis delta virus isolate D7-A, complete genome.	+	98.8	0
+H	ribozy_KJ744222.1 Hepatitis delta virus isolate D7-C, complete genome.	ribozy_MN984410.1 Hepatitis delta virus isolate HDV_Kyr436, complete genome.	+	98.5	0
+H	ribozy_KJ744215.1 Hepatitis delta virus isolate D2-A, complete genome.	ribozy_KJ744216.1 Hepatitis delta virus isolate D2-B, complete genome.	+	98.6	0
+H	ribozy_AY648955.1 Hepatitis delta virus isolate TW3038#25, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.6	1
+H	ribozy_AY648954.1 Hepatitis delta virus isolate TW1025#14, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.4	1
+H	ribozy_AY648953.1 Hepatitis delta virus isolate 2621#56, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.5	1
+H	ribozy_AY648952.1 Hepatitis delta virus isolate TWD62#16, complete genome.	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.6	1
+H	ribozy_AJ000558.1 Hepatitis D Virus complete genome.	ribozy_MN984459.1 Hepatitis delta virus isolate HDV_Kyr31, complete genome.	+	97.1	0
+H	ribozy_AB118848.1 Hepatitis delta virus DNA, complete genome, strain:Nagasaki(JA-N1).	ribozy_MN984441.1 Hepatitis delta virus isolate HDV_Kyr5, complete genome.	+	98.7	0
+H	ribozy_AB118847.1 Hepatitis delta virus DNA, complete genome, strain:Tokyo(JA-T).	ribozy_OR613669.1 Hepatitis delta virus isolate PHD10800375, complete genome.	+	97.6	1
+C	ribozy_AB118846.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M37).	.	.
+C	ribozy_AB118837.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M23).	.	.
+C	ribozy_AB118836.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M44).	.	.
+C	ribozy_AB118826.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M11).	.	.
+H	ribozy_AB118828.1 Hepatitis D virus DNA, complete genome, strain:Miyako(JA-M13).	ribozy_AB118835.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M20).	+	97.1	0
+C	ribozy_PZ211826.1 Hepatitis delta virus isolate Participant225_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211824.1 Hepatitis delta virus isolate Participant203_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211809.1 Hepatitis delta virus isolate Participant105_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211789.1 Hepatitis delta virus isolate Participant003_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PP271996.1 Hepatitis delta virus isolate 0158, complete genome.	.	.
+C	ribozy_OR613721.1 Hepatitis delta virus isolate dFr6048, complete genome.	.	.
+C	ribozy_OR613716.1 Hepatitis delta virus isolate dFr5506, complete genome.	.	.
+C	ribozy_OR613594.1 Hepatitis delta virus isolate dFr725c, complete genome.	.	.
+C	ribozy_OR613572.1 Hepatitis delta virus isolate dFr882b, complete genome.	.	.
+C	ribozy_OR613567.1 Hepatitis delta virus isolate dFr891e, complete genome.	.	.
+C	ribozy_OR613497.1 Hepatitis delta virus isolate dFr6022, complete genome.	.	.
+C	ribozy_OR613495.1 Hepatitis delta virus isolate dFr3496, complete genome.	.	.
+C	ribozy_OK349701.1 Hepatitis delta virus isolate dFr6493, complete genome.	.	.
+C	ribozy_OK349684.1 Hepatitis delta virus isolate dFr7103, complete genome.	.	.
+C	ribozy_MN984460.1 Hepatitis delta virus isolate HDV_Kyr33, complete genome.	.	.
+H	ribozy_MN984453.1 Hepatitis delta virus isolate HDV_Kyr17, complete genome.	ribozy_MN984452.1 Hepatitis delta virus isolate HDV_Kyr16, complete genome.	+	98.0	0
+C	ribozy_MN984437.1 Hepatitis delta virus isolate HDV_Kyr1, complete genome.	.	.
+H	ribozy_MN984428.1 Hepatitis delta virus isolate HDV_Kyr1290, complete genome.	ribozy_MN984437.1 Hepatitis delta virus isolate HDV_Kyr1, complete genome.	+	98.6	0
+H	ribozy_MN984424.1 Hepatitis delta virus isolate HDV_Kyr1279, complete genome.	ribozy_MN984437.1 Hepatitis delta virus isolate HDV_Kyr1, complete genome.	+	99.4	0
+C	ribozy_MT583806.1 Hepatitis delta virus isolate HD1-2001167-cg, complete genome.	.	.
+C	ribozy_MT583805.1 Hepatitis delta virus isolate HD1-2001149-cg, complete genome.	.	.
+C	ribozy_MT649289.1 Hepatitis delta virus isolate 17500394, complete genome.	.	.
+C	ribozy_MT649280.1 Hepatitis delta virus isolate 17500153, complete genome.	.	.
+C	ribozy_MT649277.1 Hepatitis delta virus isolate 17500141, complete genome.	.	.
+C	ribozy_MT649276.1 Hepatitis delta virus isolate 17500132, complete genome.	.	.
+H	ribozy_MT649275.1 Hepatitis delta virus isolate 17500118, complete genome.	ribozy_MT649289.1 Hepatitis delta virus isolate 17500394, complete genome.	+	97.3	0
+C	ribozy_MT649273.1 Hepatitis delta virus isolate 17500113, complete genome.	.	.
+C	ribozy_MT649270.1 Hepatitis delta virus isolate 17500098, complete genome.	.	.
+C	ribozy_MT649268.1 Hepatitis delta virus isolate 17500074, complete genome.	.	.
+C	ribozy_MT649262.1 Hepatitis delta virus isolate 17500014, complete genome.	.	.
+H	ribozy_MH457147.1 Hepatitis delta virus isolate E36-28269, complete genome.	ribozy_MN984437.1 Hepatitis delta virus isolate HDV_Kyr1, complete genome.	+	98.0	0
+C	ribozy_MH457145.1 Hepatitis delta virus isolate E23-34770, complete genome.	.	.
+C	ribozy_MG557659.1 Hepatitis delta virus isolate TN2, complete genome.	.	.
+C	ribozy_MG711787.1 Hepatitis delta virus isolate SUE635D, complete genome.	.	.
+C	ribozy_MG711766.1 Hepatitis delta virus isolate S5486, complete genome.	.	.
+C	ribozy_MG711745.1 Hepatitis delta virus isolate R96H, complete genome.	.	.
+H	ribozy_MG711744.1 Hepatitis delta virus isolate R757, complete genome.	ribozy_MG711745.1 Hepatitis delta virus isolate R96H, complete genome.	+	99.8	0
+C	ribozy_MG711737.1 Hepatitis delta virus isolate K8302, complete genome.	.	.
+C	ribozy_MG711718.1 Hepatitis delta virus isolate K3820, complete genome.	.	.
+C	ribozy_MG711691.1 Hepatitis delta virus isolate D9269, complete genome.	.	.
+C	ribozy_MG711675.1 Hepatitis delta virus isolate D2344, complete genome.	.	.
+C	ribozy_MG926381.1 Hepatitis delta virus isolate 2000320_243567, complete genome.	.	.
+C	ribozy_KJ744247.1 Hepatitis delta virus isolate D43, complete genome.	.	.
+C	ribozy_KJ744244.1 Hepatitis delta virus isolate D37-B, complete genome.	.	.
+C	ribozy_KJ744240.1 Hepatitis delta virus isolate D32, complete genome.	.	.
+C	ribozy_KJ744238.1 Hepatitis delta virus isolate D28, complete genome.	.	.
+C	ribozy_KJ744237.1 Hepatitis delta virus isolate D27, complete genome.	.	.
+C	ribozy_KJ744232.1 Hepatitis delta virus isolate D18, complete genome.	.	.
+C	ribozy_KJ744228.1 Hepatitis delta virus isolate D10-B, complete genome.	.	.
+C	ribozy_KJ744225.1 Hepatitis delta virus isolate D9-A, complete genome.	.	.
+H	ribozy_KJ744217.1 Hepatitis delta virus isolate D2-C, complete genome.	ribozy_KJ744216.1 Hepatitis delta virus isolate D2-B, complete genome.	+	99.1	0
+C	ribozy_HM046802.1 Hepatitis delta virus isolate JN, complete genome.	.	.
+C	ribozy_AB118845.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M36).	.	.
+H	ribozy_AB118844.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M34).	ribozy_AB118842.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M32).	+	98.7	0
+H	ribozy_AB118843.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M33).	ribozy_AB118842.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M32).	+	98.8	0
+H	ribozy_AB118841.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M31).	ribozy_AB118842.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M32).	+	97.7	0
+C	ribozy_AB118827.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M12).	.	.
+C	ribozy_AB118818.1 Hepatitis delta virus genomic RNA, complete genome, strain:Miyako(JA-M2).	.	.
+C	ribozy_PZ211835.1 Hepatitis delta virus isolate Participant326_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211832.1 Hepatitis delta virus isolate Participant269_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211829.1 Hepatitis delta virus isolate Participant237_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211821.1 Hepatitis delta virus isolate Participant189_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211813.1 Hepatitis delta virus isolate Participant128_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211812.1 Hepatitis delta virus isolate Participant125_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211811.1 Hepatitis delta virus isolate Participant124_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211804.1 Hepatitis delta virus isolate Participant073_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211802.1 Hepatitis delta virus isolate Participant070_BL_HDV-FG, complete genome.	.	.
+C	ribozy_OM169248.1 Hepatitis delta virus isolate HDV-XJ_A_83, complete genome.	.	.
+C	ribozy_PQ673671.1 Hepatitis delta virus isolate HDV016_PG_T0, complete genome.	.	.
+C	ribozy_PQ673660.1 Hepatitis delta virus isolate HDV04_OI_T0, complete genome.	.	.
+C	ribozy_PQ673659.1 Hepatitis delta virus isolate HDV03_GA_T0, complete genome.	.	.
+C	ribozy_PP271986.1 Hepatitis delta virus isolate 3361, complete genome.	.	.
+C	ribozy_OR613666.1 Hepatitis delta virus isolate PHD10800085, complete genome.	.	.
+H	ribozy_OR613556.1 Hepatitis delta virus isolate dFr995, complete genome.	ribozy_MG926378.1 Hepatitis delta virus isolate 2000056_243099, complete genome.	+	97.3	1675
+C	ribozy_OR613510.1 Hepatitis delta virus isolate dFr1467h, complete genome.	.	.
+C	ribozy_OR613509.1 Hepatitis delta virus isolate dFr5370, complete genome.	.	.
+C	ribozy_OR613499.1 Hepatitis delta virus isolate dFr130c, complete genome.	.	.
+C	ribozy_OQ200691.1 Hepatitis delta virus isolate s22_dLy2020, complete genome.	.	.
+C	ribozy_NC_059681.1 Hepatitis D virus 1 strain TW2667, complete genome.	.	.
+C	ribozy_OK349698.1 Hepatitis delta virus isolate dFr2158, complete genome.	.	.
+C	ribozy_OK349687.1 Hepatitis delta virus isolate dFr4350, complete genome.	.	.
+C	ribozy_MW556202.1 Hepatitis delta virus isolate Nsk-71402-2, complete genome.	.	.
+H	ribozy_AF104263.1 Hepatitis D virus 1 strain TW2667, complete genome.	ribozy_NC_059681.1 Hepatitis D virus 1 strain TW2667, complete genome.	+	100.0	0
+H	ribozy_MZ671227.1 Hepatitis delta virus isolate Viet_HDV127, complete genome.	ribozy_MZ671224.1 Hepatitis delta virus isolate Viet_HDV273, complete genome.	+	97.7	0
+H	ribozy_MN984429.1 Hepatitis delta virus isolate HDV_Kyr1296, complete genome.	ribozy_KJ744247.1 Hepatitis delta virus isolate D43, complete genome.	+	98.2	0
+C	ribozy_MN984423.1 Hepatitis delta virus isolate HDV_Kyr605, complete genome.	.	.
+C	ribozy_MN984407.1 Hepatitis delta virus isolate HDV_Kyr1376, complete genome.	.	.
+C	ribozy_MT583798.1 Hepatitis delta virus isolate HD1-2000570-cg, complete genome.	.	.
+C	ribozy_MT649274.1 Hepatitis delta virus isolate 17500115, complete genome.	.	.
+C	ribozy_MT649272.1 Hepatitis delta virus isolate 17500104, complete genome.	.	.
+C	ribozy_MT649271.1 Hepatitis delta virus isolate 17500103, complete genome.	.	.
+C	ribozy_MT649264.1 Hepatitis delta virus isolate 17500032, complete genome.	.	.
+C	ribozy_MK890230.1 Hepatitis delta virus isolate QD-16, complete genome.	.	.
+H	ribozy_MH457153.1 Hepatitis delta virus isolate I07, complete genome.	ribozy_MN984423.1 Hepatitis delta virus isolate HDV_Kyr605, complete genome.	+	98.0	0
+C	ribozy_MH457152.1 Hepatitis delta virus isolate I02, complete genome.	.	.
+C	ribozy_MG711802.1 Hepatitis delta virus isolate U23181, complete genome.	.	.
+C	ribozy_MG711761.1 Hepatitis delta virus isolate S5154, complete genome.	.	.
+C	ribozy_MG711746.1 Hepatitis delta virus isolate S1086, complete genome.	.	.
+C	ribozy_MG711692.1 Hepatitis delta virus isolate D9492, complete genome.	.	.
+C	ribozy_MG711663.1 Hepatitis delta virus isolate A176, complete genome.	.	.
+C	ribozy_MG926380.1 Hepatitis delta virus isolate 2000138_243520, complete genome.	.	.
+C	ribozy_MG926379.1 UNVERIFIED: Hepatitis delta virus isolate 2000074_243110, complete genome.	.	.
+H	ribozy_KJ744227.1 Hepatitis delta virus isolate D10-A, complete genome.	ribozy_KJ744228.1 Hepatitis delta virus isolate D10-B, complete genome.	+	97.6	0
+H	ribozy_KJ744224.1 Hepatitis delta virus isolate D8, complete genome.	ribozy_MN984407.1 Hepatitis delta virus isolate HDV_Kyr1376, complete genome.	+	99.0	0
+C	ribozy_HF679404.1 Hepatitis D Virus genotype 3, clone 010-OBCCl2, complete genome.	.	.
+C	ribozy_AY633627.1 Hepatitis delta virus isolate IR-1, complete genome.	.	.
+C	ribozy_EF514905.2 Hepatitis delta virus isolate OA, complete genome.	.	.
+H	ribozy_EF514907.1 Hepatitis delta virus isolate ZA, complete genome.	ribozy_EF514905.2 Hepatitis delta virus isolate OA, complete genome.	+	97.1	0
+C	ribozy_EF514906.1 Hepatitis delta virus isolate SO, complete genome.	.	.
+C	ribozy_EF514904.1 Hepatitis delta virus isolate NK, complete genome.	.	.
+H	ribozy_EF514903.1 Hepatitis delta virus isolate CB, complete genome.	ribozy_EF514906.1 Hepatitis delta virus isolate SO, complete genome.	+	97.5	0
+C	ribozy_X85253.1 Hepatitis D virus complete genome containing delta antigen ORF.	.	.
+C	ribozy_PZ211833.1 Hepatitis delta virus isolate Participant304_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211830.1 Hepatitis delta virus isolate Participant249_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211820.1 Hepatitis delta virus isolate Participant159_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211815.1 Hepatitis delta virus isolate Participant141_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211810.1 Hepatitis delta virus isolate Participant106_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211800.1 Hepatitis delta virus isolate Participant061_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211794.1 Hepatitis delta virus isolate Participant035_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211790.1 Hepatitis delta virus isolate Participant014_BL_HDV-FG, complete genome.	.	.
+C	ribozy_OM169231.1 Hepatitis delta virus isolate HDV-CDC_243, complete genome.	.	.
+C	ribozy_OM169228.1 Hepatitis delta virus isolate HDV-CDC_40, complete genome.	.	.
+C	ribozy_PQ673676.1 Hepatitis delta virus isolate OHDV05_MAA_T0, complete genome.	.	.
+C	ribozy_PP271993.1 Hepatitis delta virus isolate 2648, complete genome.	.	.
+C	ribozy_PP271991.1 Hepatitis delta virus isolate 3306, complete genome.	.	.
+C	ribozy_PP271988.1 Hepatitis delta virus isolate 3399, complete genome.	.	.
+C	ribozy_OR613592.1 Hepatitis delta virus isolate dFr903f, complete genome.	.	.
+C	ribozy_OR613569.1 Hepatitis delta virus isolate dFr6194, complete genome.	.	.
+C	ribozy_OR613548.1 Hepatitis delta virus isolate dFr1027i, complete genome.	.	.
+C	ribozy_OR613547.1 Hepatitis delta virus isolate dFr7089, complete genome.	.	.
+C	ribozy_OR613546.1 Hepatitis delta virus isolate dFr125e, complete genome.	.	.
+C	ribozy_OR613539.1 Hepatitis delta virus isolate dFr1025j, complete genome.	.	.
+C	ribozy_OR613500.1 Hepatitis delta virus isolate KC, complete genome.	.	.
+C	ribozy_OR613498.1 Hepatitis delta virus isolate dFr271, complete genome.	.	.
+C	ribozy_OR613496.1 Hepatitis delta virus isolate dFr3935, complete genome.	.	.
+C	ribozy_OK349700.1 Hepatitis delta virus isolate dFr1011e, complete genome.	.	.
+C	ribozy_OK349697.1 Hepatitis delta virus isolate dFr563, complete genome.	.	.
+H	ribozy_MW556201.1 Hepatitis delta virus isolate Nsk-71402-1, complete genome.	ribozy_MW556202.1 Hepatitis delta virus isolate Nsk-71402-2, complete genome.	+	99.0	0
+C	ribozy_MZ671228.1 Hepatitis delta virus isolate Viet_HDV89, complete genome.	.	.
+C	ribozy_MZ671226.1 Hepatitis delta virus isolate Viet_HDV107, complete genome.	.	.
+C	ribozy_MZ671218.1 Hepatitis delta virus isolate Viet_HDV188, complete genome.	.	.
+C	ribozy_MZ671216.1 Hepatitis delta virus isolate Viet_HDV246, complete genome.	.	.
+C	ribozy_MZ671213.1 Hepatitis delta virus isolate Viet_HDV277, complete genome.	.	.
+H	ribozy_MZ671212.1 Hepatitis delta virus isolate Viet_HDV44, complete genome.	ribozy_MZ671216.1 Hepatitis delta virus isolate Viet_HDV246, complete genome.	+	97.1	0
+C	ribozy_MZ671211.1 Hepatitis delta virus isolate Viet_HDV174, complete genome.	.	.
+C	ribozy_MN984438.1 Hepatitis delta virus isolate HDV_Kyr2, complete genome.	.	.
+C	ribozy_MN984434.1 Hepatitis delta virus isolate HDV_Kyr1026, complete genome.	.	.
+C	ribozy_MN984433.1 Hepatitis delta virus isolate HDV_Kyr1014, complete genome.	.	.
+C	ribozy_MT583804.1 Hepatitis delta virus isolate HD1-2001073-cg, complete genome.	.	.
+C	ribozy_MT583802.1 Hepatitis delta virus isolate HD1-2000999-cg, complete genome.	.	.
+C	ribozy_MT649288.1 Hepatitis delta virus isolate 17500389, complete genome.	.	.
+C	ribozy_MT649287.1 Hepatitis delta virus isolate 17500378, complete genome.	.	.
+C	ribozy_MT649284.1 Hepatitis delta virus isolate 17500175, complete genome.	.	.
+C	ribozy_MT649279.1 Hepatitis delta virus isolate 17500148, complete genome.	.	.
+C	ribozy_MT649266.1 Hepatitis delta virus isolate 17500070, complete genome.	.	.
+C	ribozy_MG711789.1 Hepatitis delta virus isolate SUE876A, complete genome.	.	.
+C	ribozy_MG711769.1 Hepatitis delta virus isolate S5570, complete genome.	.	.
+C	ribozy_MG711757.1 Hepatitis delta virus isolate S4268, complete genome.	.	.
+C	ribozy_MG711756.1 Hepatitis delta virus isolate S3925, complete genome.	.	.
+C	ribozy_MG711720.1 Hepatitis delta virus isolate K4928, complete genome.	.	.
+C	ribozy_MG711686.1 Hepatitis delta virus isolate D7975, complete genome.	.	.
+C	ribozy_MG711674.1 Hepatitis delta virus isolate D2313, complete genome.	.	.
+C	ribozy_MG711665.1 Hepatitis delta virus isolate A763, complete genome.	.	.
+C	ribozy_KY463679.1 Hepatitis delta virus isolate ETH3790-1, complete genome.	.	.
+C	ribozy_KM110796.1 Hepatitis delta virus isolate MBJ, complete genome.	.	.
+H	ribozy_KJ744243.1 Hepatitis delta virus isolate D37-A, complete genome.	ribozy_MN984433.1 Hepatitis delta virus isolate HDV_Kyr1014, complete genome.	+	98.6	0
+C	ribozy_KJ744226.1 Hepatitis delta virus isolate D9-B, complete genome.	.	.
+C	ribozy_KJ744218.1 Hepatitis delta virus isolate D5-A, complete genome.	.	.
+C	ribozy_KF660598.1 Hepatitis delta virus isolate C03, complete genome.	.	.
+H	ribozy_HF679405.1 Hepatitis D Virus genotype 3, clone 010-OBC Cl11, complete genome.	ribozy_HF679404.1 Hepatitis D Virus genotype 3, clone 010-OBCCl2, complete genome.	+	99.6	0
+H	ribozy_AY648957.1 Hepatitis delta virus isolate TW5132#24, complete genome.	ribozy_MN984438.1 Hepatitis delta virus isolate HDV_Kyr2, complete genome.	+	97.7	0
+H	ribozy_AY648956.1 Hepatitis delta virus isolate TW1435#47, complete genome.	ribozy_MN984438.1 Hepatitis delta virus isolate HDV_Kyr2, complete genome.	+	98.9	0
+H	ribozy_AB118849.1 Hepatitis delta virus DNA, complete genome, strain:Nagasaki(JA-N2).	ribozy_MZ671226.1 Hepatitis delta virus isolate Viet_HDV107, complete genome.	+	97.4	0
+H	ribozy_AB118840.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M29).	ribozy_AB118833.1 Hepatitis delta virus DNA, complete genome, strain:Miyako(JA-M18).	+	97.4	0
+C	ribozy_PZ211818.1 Hepatitis delta virus isolate Participant153_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211816.1 Hepatitis delta virus isolate Participant144_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211814.1 Hepatitis delta virus isolate Participant131_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211799.1 Hepatitis delta virus isolate Participant058_BL_HDV-FG, complete genome.	.	.
+C	ribozy_PZ211792.1 Hepatitis delta virus isolate Participant024_BL_HDV-FG, complete genome.	.	.
+C	ribozy_OM169232.1 Hepatitis delta virus isolate HDV-CDC_225, complete genome.	.	.
+C	ribozy_OM169230.1 Hepatitis delta virus isolate HDV-CDC_222, complete genome.	.	.
+C	ribozy_PQ673669.1 Hepatitis delta virus isolate HDV014_PN_T0, complete genome.	.	.
+C	ribozy_PQ673665.1 Hepatitis delta virus isolate HDV010_KI_T0, complete genome.	.	.
+C	ribozy_PQ673658.1 Hepatitis delta virus isolate HDV02_TV_T0, complete genome.	.	.
+C	ribozy_OR613715.1 Hepatitis delta virus isolate dFr255170, complete genome.	.	.
+C	ribozy_OR613683.1 Hepatitis delta virus isolate dFr508210, complete genome.	.	.
+C	ribozy_OR613579.1 Hepatitis delta virus isolate dFr619j, complete genome.	.	.
+C	ribozy_OR613576.1 Hepatitis delta virus isolate dFr954h, complete genome.	.	.
+C	ribozy_OR613574.1 Hepatitis delta virus isolate dFr1303h, complete genome.	.	.
+C	ribozy_OK349704.1 Hepatitis delta virus isolate dFr3895, complete genome.	.	.
+H	ribozy_MN984446.1 Hepatitis delta virus isolate HDV_Kyr10, complete genome.	ribozy_KJ744226.1 Hepatitis delta virus isolate D9-B, complete genome.	+	98.4	0
+H	ribozy_MN984444.1 Hepatitis delta virus isolate HDV_Kyr8, complete genome.	ribozy_NC_059681.1 Hepatitis D virus 1 strain TW2667, complete genome.	+	97.1	0
+C	ribozy_MT649285.1 Hepatitis delta virus isolate 17500185, complete genome.	.	.
+C	ribozy_MT649283.1 Hepatitis delta virus isolate 17500161, complete genome.	.	.
+C	ribozy_MT649282.1 Hepatitis delta virus isolate 17500160, complete genome.	.	.
+C	ribozy_MT649281.1 Hepatitis delta virus isolate 17500156, complete genome.	.	.
+C	ribozy_MT649269.1 Hepatitis delta virus isolate 17500095, complete genome.	.	.
+C	ribozy_MT649265.1 Hepatitis delta virus isolate 17500038, complete genome.	.	.
+C	ribozy_MT649263.1 Hepatitis delta virus isolate 17500023, complete genome.	.	.
+C	ribozy_MT649261.1 Hepatitis delta virus isolate 17500012, complete genome.	.	.
+C	ribozy_MG711771.1 Hepatitis delta virus isolate S6047, complete genome.	.	.
+C	ribozy_MG711732.1 Hepatitis delta virus isolate K6936, complete genome.	.	.
+H	ribozy_AY648959.1 Hepatitis delta virus isolate TW3678#25, complete genome.	ribozy_NC_059681.1 Hepatitis D virus 1 strain TW2667, complete genome.	+	98.2	0
+H	ribozy_AY648958.1 Hepatitis delta virus isolate TW1573#4, complete genome.	ribozy_NC_059681.1 Hepatitis D virus 1 strain TW2667, complete genome.	+	98.6	0
+C	ribozy_U81988.1 Hepatitis delta virus from Somalia genotype IC, complete genome.	.	.
+H	ribozy_AF425644.1 Hepatitis D virus isolate TWD2577-66 genotype I, complete genome.	ribozy_NC_059681.1 Hepatitis D virus 1 strain TW2667, complete genome.	+	98.3	0
+C	ribozy_AB037949.1 Hepatitis D virus genomic RNA, complete genome, isolate:VnzD8624.	.	.
+C	ribozy_PZ211791.1 Hepatitis delta virus isolate Participant017_BL_HDV-FG, complete genome.	.	.
+H	ribozy_PQ673666.1 Hepatitis delta virus isolate HDV011_KO_T0, complete genome.	ribozy_PQ673665.1 Hepatitis delta virus isolate HDV010_KI_T0, complete genome.	+	97.5	0
+C	ribozy_PP271990.1 Hepatitis delta virus isolate 3369, complete genome.	.	.
+C	ribozy_PP271987.1 Hepatitis delta virus isolate 2644, complete genome.	.	.
+C	ribozy_OR613710.1 Hepatitis delta virus isolate dFr657f, complete genome.	.	.
+C	ribozy_OR613709.1 Hepatitis delta virus isolate dFr2650, complete genome.	.	.
+C	ribozy_OR613708.1 Hepatitis delta virus isolate dFr9286, complete genome.	.	.
+C	ribozy_OR613700.1 Hepatitis delta virus isolate dFr326165, complete genome.	.	.
+C	ribozy_OR613695.1 Hepatitis delta virus isolate dFr642335, complete genome.	.	.
+C	ribozy_OR613686.1 Hepatitis delta virus isolate dFr2333, complete genome.	.	.
+C	ribozy_OR613593.1 Hepatitis delta virus isolate dFr1458f, complete genome.	.	.
+C	ribozy_OR613545.1 Hepatitis delta virus isolate dFr1967, complete genome.	.	.
+C	ribozy_OR613543.1 Hepatitis delta virus isolate R62543, complete genome.	.	.
+C	ribozy_OR613503.1 Hepatitis delta virus isolate dFr4269, complete genome.	.	.
+C	ribozy_OR613502.1 Hepatitis delta virus isolate KB, complete genome.	.	.
+C	ribozy_AB037948.1 Hepatitis D virus 3 genomic RNA, complete genome, isolate:VnzD8349.	.	.
+H	ribozy_NC_076103.1 Hepatitis D virus genomic RNA, complete genome, isolate:VnzD8349.	ribozy_AB037948.1 Hepatitis D virus 3 genomic RNA, complete genome, isolate:VnzD8349.	+	100.0	0
+C	ribozy_MZ671225.1 Hepatitis delta virus isolate Viet_HDV55, complete genome.	.	.
+C	ribozy_MZ671217.1 Hepatitis delta virus isolate Viet_HDV17, complete genome.	.	.
+C	ribozy_MZ671215.1 Hepatitis delta virus isolate Viet_HDV270, complete genome.	.	.
+C	ribozy_MZ671214.1 Hepatitis delta virus isolate Viet_HDV288, complete genome.	.	.
+C	ribozy_MN984469.1 Hepatitis delta virus isolate HDV_Kyr42, complete genome.	.	.
+C	ribozy_MN984467.1 Hepatitis delta virus isolate HDV_Kyr40, complete genome.	.	.
+C	ribozy_MN984458.1 Hepatitis delta virus isolate HDV_Kyr30, complete genome.	.	.
+H	ribozy_MN984451.1 Hepatitis delta virus isolate HDV_Kyr15, complete genome.	ribozy_MZ671214.1 Hepatitis delta virus isolate Viet_HDV288, complete genome.	+	98.3	0
+H	ribozy_MN984439.1 Hepatitis delta virus isolate HDV_Kyr3, complete genome.	ribozy_MZ671214.1 Hepatitis delta virus isolate Viet_HDV288, complete genome.	+	99.2	0
+H	ribozy_MN984420.1 Hepatitis delta virus isolate HDV_Kyr731, complete genome.	ribozy_MZ671214.1 Hepatitis delta virus isolate Viet_HDV288, complete genome.	+	98.8	0
+C	ribozy_MG711795.1 Hepatitis delta virus isolate SUS380, complete genome.	.	.
+C	ribozy_MG711785.1 Hepatitis delta virus isolate SUE584D, complete genome.	.	.
+C	ribozy_MG711765.1 Hepatitis delta virus isolate S5413, complete genome.	.	.
+C	ribozy_MG711760.1 Hepatitis delta virus isolate S5018, complete genome.	.	.
+C	ribozy_MG711738.1 Hepatitis delta virus isolate K911, complete genome.	.	.
+C	ribozy_MG711699.1 Hepatitis delta virus isolate J2112, complete genome.	.	.
+C	ribozy_MG711696.1 Hepatitis delta virus isolate J1030, complete genome.	.	.
+C	ribozy_MG711680.1 Hepatitis delta virus isolate D4068, complete genome.	.	.
+H	ribozy_MG926377.1 Hepatitis delta virus isolate 2000027_241471, complete genome.	ribozy_MZ671214.1 Hepatitis delta virus isolate Viet_HDV288, complete genome.	+	99.2	0
+C	ribozy_KF660600.1 Hepatitis delta virus isolate C15, complete genome.	.	.
+C	ribozy_HQ005372.1 Hepatitis delta virus isolate 3, complete genome.	.	.
+C	ribozy_KC590319.1 Hepatitis delta virus isolate Brazil-1, complete genome.	.	.
+C	ribozy_HF679406.1 Hepatitis D Virus genotype 3, clone BR2-ENB, complete genome.	.	.
+C	ribozy_PQ673679.1 Hepatitis delta virus isolate OHDV08_SY_T0, complete genome.	.	.
+C	ribozy_PQ673661.1 Hepatitis delta virus isolate HDV05_GC_T0, complete genome.	.	.
+C	ribozy_OR613704.1 Hepatitis delta virus isolate dFr6046, complete genome.	.	.
+C	ribozy_OR613702.1 Hepatitis delta virus isolate dFr701g, complete genome.	.	.
+C	ribozy_OR613699.1 Hepatitis delta virus isolate dFr176257, complete genome.	.	.
+C	ribozy_OR613694.1 Hepatitis delta virus isolate dFr4131, complete genome.	.	.
+C	ribozy_OR613692.1 Hepatitis delta virus isolate dFr6002, complete genome.	.	.
+C	ribozy_OR613591.1 Hepatitis delta virus isolate dFr4090, complete genome.	.	.
+C	ribozy_OR613550.1 Hepatitis delta virus isolate dFr845f, complete genome.	.	.
+C	ribozy_OR613544.1 Hepatitis delta virus isolate dFr3743, complete genome.	.	.
+C	ribozy_OR613540.1 Hepatitis delta virus isolate F11449, complete genome.	.	.
+H	ribozy_OK349699.1 Hepatitis delta virus isolate dFr7024, complete genome.	ribozy_OR613692.1 Hepatitis delta virus isolate dFr6002, complete genome.	+	99.6	0
+C	ribozy_MG711788.1 Hepatitis delta virus isolate SUE752A, complete genome.	.	.
+C	ribozy_MG711786.1 Hepatitis delta virus isolate SUE586D, complete genome.	.	.
+C	ribozy_MG711779.1 Hepatitis delta virus isolate SUE10D, complete genome.	.	.
+C	ribozy_MG711772.1 Hepatitis delta virus isolate S6095, complete genome.	.	.
+C	ribozy_MG711695.1 Hepatitis delta virus isolate F930, complete genome.	.	.
+C	ribozy_MG711682.1 Hepatitis delta virus isolate D6591, complete genome.	.	.
+C	ribozy_MG711676.1 Hepatitis delta virus isolate D2943, complete genome.	.	.
+C	ribozy_KJ744242.1 Hepatitis delta virus isolate D34, complete genome.	.	.
+H	ribozy_AB037947.1 Hepatitis D virus genomic RNA, complete genome, isolate:VnzD8375.	ribozy_AB037949.1 Hepatitis D virus genomic RNA, complete genome, isolate:VnzD8624.	+	98.4	0
+C	ribozy_AF098261.1 Hepatitis D virus from Canada, complete genome.	.	.
+C	ribozy_OR613707.1 Hepatitis delta virus isolate dFr850, complete genome.	.	.
+C	ribozy_OR613703.1 Hepatitis delta virus isolate dFr5694, complete genome.	.	.
+C	ribozy_OR613698.1 Hepatitis delta virus isolate dFr2415, complete genome.	.	.
+C	ribozy_OR613697.1 Hepatitis delta virus isolate dFr2202b, complete genome.	.	.
+C	ribozy_OR613688.1 Hepatitis delta virus isolate dFr353368, complete genome.	.	.
+C	ribozy_OR613549.1 Hepatitis delta virus isolate dFr808f, complete genome.	.	.
+C	ribozy_OR613541.1 Hepatitis delta virus isolate F45522, complete genome.	.	.
+C	ribozy_OR613516.1 Hepatitis delta virus isolate dFr4, complete genome.	.	.
+C	ribozy_MK598003.2 Tome's spiny-rat virus 1 isolate 1481, complete genome.	.	.
+H	ribozy_NC_076395.1 Rodent deltavirus isolate 1481, complete genome.	ribozy_MK598003.2 Tome's spiny-rat virus 1 isolate 1481, complete genome.	+	100.0	0
+C	ribozy_MZ671221.1 Hepatitis delta virus isolate Viet_HDV225, complete genome.	.	.
+C	ribozy_MZ671220.1 Hepatitis delta virus isolate Viet_HDV203, complete genome.	.	.
+C	ribozy_MZ671219.1 Hepatitis delta virus isolate Viet_HDV284, complete genome.	.	.
+C	ribozy_MK598011.2 Rodent deltavirus isolate 0946, complete genome.	.	.
+H	ribozy_MK598010.2 Rodent deltavirus isolate 1056, complete genome.	ribozy_MK598003.2 Tome's spiny-rat virus 1 isolate 1481, complete genome.	+	98.2	0
+H	ribozy_MN984426.1 Hepatitis delta virus isolate HDV_Kyr493, complete genome.	ribozy_MZ671219.1 Hepatitis delta virus isolate Viet_HDV284, complete genome.	+	97.9	0
+C	ribozy_MG711783.1 Hepatitis delta virus isolate SUE446, complete genome.	.	.
+C	ribozy_MG711773.1 Hepatitis delta virus isolate S6334, complete genome.	.	.
+C	ribozy_MG711758.1 Hepatitis delta virus isolate S4656, complete genome.	.	.
+C	ribozy_MG711751.1 Hepatitis delta virus isolate S3277, complete genome.	.	.
+C	ribozy_MG711735.1 Hepatitis delta virus isolate K7795, complete genome.	.	.
+C	ribozy_MG711733.1 Hepatitis delta virus isolate K7228, complete genome.	.	.
+C	ribozy_MG711724.1 Hepatitis delta virus isolate K6249, complete genome.	.	.
+C	ribozy_MG711685.1 Hepatitis delta virus isolate D7946, complete genome.	.	.
+H	ribozy_KF660602.1 Hepatitis delta virus isolate U18, complete genome.	ribozy_MZ671219.1 Hepatitis delta virus isolate Viet_HDV284, complete genome.	+	98.1	0
+H	ribozy_KF660601.1 Hepatitis delta virus isolate M18, complete genome.	ribozy_MZ671219.1 Hepatitis delta virus isolate Viet_HDV284, complete genome.	+	98.6	0
+C	ribozy_PZ211823.1 Hepatitis delta virus isolate Participant200_BL_HDV-FG, complete genome.	.	.
+C	ribozy_OM169250.1 Hepatitis delta virus isolate HDV-CDC_41, complete genome.	.	.
+C	ribozy_PX056658.1 Hepatitis delta virus isolate pSNUBH-HDV02, complete genome.	.	.
+C	ribozy_PV609804.1 Hepatitis delta virus isolate pSNUBH-HDV01, complete genome.	.	.
+C	ribozy_PP271994.1 Hepatitis delta virus isolate 2720, complete genome.	.	.
+C	ribozy_OR613706.1 Hepatitis delta virus isolate dFr2778, complete genome.	.	.
+C	ribozy_OR613705.1 Hepatitis delta virus isolate dFr189434, complete genome.	.	.
+C	ribozy_OR613684.1 Hepatitis delta virus isolate dCm6012, complete genome.	.	.
+C	ribozy_OR613504.1 Hepatitis delta virus isolate dFr2828, complete genome.	.	.
+C	ribozy_MN984440.1 Hepatitis delta virus isolate HDV_Kyr4, complete genome.	.	.
+H	ribozy_MH457146.1 Hepatitis delta virus isolate E24-20723, complete genome.	ribozy_MN984440.1 Hepatitis delta virus isolate HDV_Kyr4, complete genome.	+	98.5	0
+C	ribozy_MG711781.1 Hepatitis delta virus isolate SUE238, complete genome.	.	.
+C	ribozy_MG711768.1 Hepatitis delta virus isolate S5538, complete genome.	.	.
+C	ribozy_MG711754.1 Hepatitis delta virus isolate S3848, complete genome.	.	.
+C	ribozy_MG711729.1 Hepatitis delta virus isolate K6786, complete genome.	.	.
+C	ribozy_MG711711.1 Hepatitis delta virus isolate K1827, complete genome.	.	.
+C	ribozy_MG711687.1 Hepatitis delta virus isolate D8574, complete genome.	.	.
+C	ribozy_MG711670.1 Hepatitis delta virus isolate D2195, complete genome.	.	.
+C	ribozy_OM169229.1 Hepatitis delta virus isolate HDV-CDC_42, complete genome.	.	.
+C	ribozy_OR613701.1 Hepatitis delta virus isolate dFr1393c, complete genome.	.	.
+C	ribozy_OR613696.1 Hepatitis delta virus isolate dFr8364, complete genome.	.	.
+C	ribozy_OR613691.1 Hepatitis delta virus isolate dFr857f, complete genome.	.	.
+C	ribozy_OR613685.1 Hepatitis delta virus isolate dFr6833, complete genome.	.	.
+C	ribozy_OR613517.1 Hepatitis delta virus isolate dFr403, complete genome.	.	.
+C	ribozy_OK349686.1 Hepatitis delta virus isolate dFr4189, complete genome.	.	.
+C	ribozy_MK598012.2 Rodent deltavirus isolate 0354, complete genome.	.	.
+H	ribozy_MK598009.2 Rodent deltavirus isolate 0976, complete genome.	ribozy_MK598003.2 Tome's spiny-rat virus 1 isolate 1481, complete genome.	+	97.5	0
+H	ribozy_MK598008.2 Rodent deltavirus isolate 0034, complete genome.	ribozy_MK598003.2 Tome's spiny-rat virus 1 isolate 1481, complete genome.	+	97.5	0
+H	ribozy_MK598007.2 Rodent deltavirus isolate 0037, complete genome.	ribozy_MK598003.2 Tome's spiny-rat virus 1 isolate 1481, complete genome.	+	97.6	0
+H	ribozy_MK598006.2 Rodent deltavirus isolate 0377, complete genome.	ribozy_MK598003.2 Tome's spiny-rat virus 1 isolate 1481, complete genome.	+	97.7	0
+H	ribozy_MK598005.2 Rodent deltavirus isolate 0180, complete genome.	ribozy_MK598003.2 Tome's spiny-rat virus 1 isolate 1481, complete genome.	+	97.7	0
+H	ribozy_MK598004.2 Rodent deltavirus isolate 0183, complete genome.	ribozy_MK598003.2 Tome's spiny-rat virus 1 isolate 1481, complete genome.	+	97.5	0
+C	ribozy_MG711804.1 Hepatitis delta virus isolate V190, complete genome.	.	.
+C	ribozy_MG711799.1 Hepatitis delta virus isolate U20765, complete genome.	.	.
+C	ribozy_MG711790.1 Hepatitis delta virus isolate SUK243, complete genome.	.	.
+C	ribozy_MG711776.1 Hepatitis delta virus isolate SUE08D, complete genome.	.	.
+C	ribozy_MG711740.1 Hepatitis delta virus isolate N1733, complete genome.	.	.
+C	ribozy_MG711739.1 Hepatitis delta virus isolate K936, complete genome.	.	.
+C	ribozy_MG711679.1 Hepatitis delta virus isolate D4039, complete genome.	.	.
+C	ribozy_KM110805.1 Hepatitis delta virus isolate PYG65, complete genome.	.	.
+H	ribozy_KM110803.1 Hepatitis delta virus isolate PYG48, complete genome.	ribozy_KM110805.1 Hepatitis delta virus isolate PYG65, complete genome.	+	99.3	0
+C	ribozy_PQ673674.1 Hepatitis delta virus isolate OHDV03_GG_T0, complete genome.	.	.
+C	ribozy_OR613690.1 Hepatitis delta virus isolate dFr510910, complete genome.	.	.
+C	ribozy_OR613687.1 Hepatitis delta virus isolate dFr542g, complete genome.	.	.
+C	ribozy_OK349685.1 Hepatitis delta virus isolate dFr3234b, complete genome.	.	.
+C	ribozy_MG711741.1 Hepatitis delta virus isolate N557, complete genome.	.	.
+C	ribozy_MG711723.1 Hepatitis delta virus isolate K6236, complete genome.	.	.
+C	ribozy_KM110802.1 Hepatitis delta virus isolate MUM, complete genome.	.	.
+C	ribozy_PZ211837.1 Hepatitis delta virus isolate Participant360_Unknown_HDV-FG, complete genome.	.	.
+C	ribozy_OR613689.1 Hepatitis delta virus isolate dFr597560, complete genome.	.	.
+H	ribozy_MG711673.1 Hepatitis delta virus isolate D2248, complete genome.	ribozy_MG711687.1 Hepatitis delta virus isolate D8574, complete genome.	+	98.1	1645
+C	ribozy_KM110804.1 Hepatitis delta virus isolate PYG56, complete genome.	.	.
+C	ribozy_MG711791.1 Hepatitis delta virus isolate SUK74, complete genome.	.	.
+C	ribozy_PZ211793.1 Hepatitis delta virus isolate Participant034_BL_HDV-FG, complete genome.	.	.
+C	ribozy_OR613693.1 Hepatitis delta virus isolate dFr931210, complete genome.	.	.
+C	ribozy_OR613542.1 Hepatitis delta virus isolate RS18610, complete genome.	.	.
+C	ribozy_PX619211.1 Hepatitis delta virus isolate Yunnan-Bat-NJ49, complete genome.	.	.
+C	ribozy_KY463678.1 Hepatitis delta virus isolate ETH2280-1, complete genome.	.	.
+C	ribozy_KY861351.1 Hepatitis delta virus isolate 515-74, complete genome.	.	.
+C	ribozy_OR613558.1 Hepatitis delta virus isolate DRC13168, complete genome.	.	.
+C	ribozy_MG711713.1 Hepatitis delta virus isolate K2126, complete genome.	.	.
+C	ribozy_MG711778.1 Hepatitis delta virus isolate SUE1048A2, complete genome.	.	.
+C	ribozy_MG711721.1 Hepatitis delta virus isolate K5972, complete genome.	.	.
+C	ribozy_MG711722.1 Hepatitis delta virus isolate K6027, complete genome.	.	.
+C	ribozy_MG711689.1 Hepatitis delta virus isolate D9180, complete genome.	.	.
+C	ribozy_MG711714.1 Hepatitis delta virus isolate K2167, complete genome.	.	.
+C	ribozy_MT583796.1 Hepatitis delta virus isolate HD1-2000372-pg, complete genome.	.	.
+C	ribozy_MT583794.1 Hepatitis delta virus isolate HD1-2000322-pg, complete genome.	.	.
+C	ribozy_PP271989.1 Hepatitis delta virus isolate 2574, complete genome.	.	.
+C	ribozy_KY861355.1 Hepatitis delta virus isolate 1134, complete genome.	.	.
+C	ribozy_AY261458.1 Hepatitis D virus isolate TW2479-53, complete genome.	.	.
+C	ribozy_MN031240.1 Ray-finned fish virus 1, complete genome.	.	.
+H	ribozy_NC_076418.1 Fish HDV-like virus, complete genome.	ribozy_MN031240.1 Ray-finned fish virus 1, complete genome.	+	100.0	0
+C	ribozy_MT583791.1 Hepatitis delta virus isolate HD1-2000236-pg, complete genome.	.	.
+C	ribozy_MK962759.1 Rhinotermitid virus 1, complete genome.	.	.
+H	ribozy_NC_076410.1 Termite HDV-like virus, complete genome.	ribozy_MK962759.1 Rhinotermitid virus 1, complete genome.	+	100.0	0
+C	ribozy_NC_076411.1 Chusan Island toad virus 1, complete genome.	.	.
+H	ribozy_MK962760.1 Chusan Island toad virus 1, complete genome.	ribozy_NC_076411.1 Chusan Island toad virus 1, complete genome.	+	100.0	0

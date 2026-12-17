@@ -1,0 +1,272 @@
+# rnafold_msa_consensus_equator_pole.py
+# MSA        out/MG711750_cluster.muscle3.afa
+# PairProbs  big_rnafold/MG711750_cluster_pairprobs_T0
+# Seqs       239
+# Columns    1915
+# Positions and columns are 1-based.
+# Equator = argmax min(|i-j|, L-|i-j|) pair, NP = (i+j)//2, SP = (NP + L//2) % L
+
+Consensus iterations (iter, NP col, SP col, n flipped this iter):
+  iter=0  NP_col=1293  SP_col=310  flipped=0
+
+Inverted poles (NP<->SP swapped): 0 / 239
+
+Final consensus
+  NP  median_col=1293
+      column offset: max=18 mean=1.0 stddev=2.0
+      ungapped seq offset: max=11 mean=0.9 median=1.0
+      offset<=0   91 (38.1%)
+      offset<=5   238 (99.6%)
+      offset<=10  238 (99.6%)
+      offset<=25  239 (100.0%)
+      offset<=50  239 (100.0%)
+  SP  median_col=310
+      column offset: max=32 mean=2.4 stddev=4.1
+      ungapped seq offset: max=26 mean=1.6 median=1.0
+      offset<=0   62 (25.9%)
+      offset<=5   233 (97.5%)
+      offset<=10  233 (97.5%)
+      offset<=25  238 (99.6%)
+      offset<=50  239 (100.0%)
+
+Per-sequence (sorted by max(NP_off, SP_off) descending)
+acc	L	eq_i	eq_j	eq_prob	eq_span	NP	SP	NP_col	SP_col	cNP_pos	cSP_pos	NP_off	SP_off	inverted	label
+KY861355	1631	701	1517	0.8975	815	1109	293	1295	342	1107	267	2	26	no	KY861355.1 Hepatitis delta virus isolate 1134, complete genome. member12;rotated=63;strand=+;pctid=88.5;
+MT583796	1642	660	1480	0.6715	820	1070	249	1293	289	1070	267	0	18	no	MT583796.1 Hepatitis delta virus isolate HD1-2000372-pg, complete genome. member12;rotated=1332;strand=+;pctid=77.3;
+MG711713	1655	696	1524	0.9933	827	1110	282	1295	331	1108	267	2	15	no	MG711713.1 Hepatitis delta virus isolate K2126, complete genome. member12;rotated=58;strand=+;pctid=83.8;
+MG711722	1650	695	1521	0.8393	824	1108	283	1294	330	1107	269	1	14	no	MG711722.1 Hepatitis delta virus isolate K6027, complete genome. member12;rotated=58;strand=+;pctid=79.9;
+MG711721	1652	694	1520	0.8346	826	1107	281	1294	328	1106	268	1	13	no	MG711721.1 Hepatitis delta virus isolate K5972, complete genome. member12;rotated=56;strand=+;pctid=78.5;
+KY861351	1658	684	1512	0.9999	828	1098	269	1311	314	1087	267	11	2	no	KY861351.1 Hepatitis delta virus isolate 515-74, complete genome. member12;rotated=636;strand=+;pctid=88.6;
+MG711778	1653	693	1519	0.9941	826	1106	279	1295	326	1104	268	2	11	no	MG711778.1 Hepatitis delta virus isolate SUE1048A2, complete genome. member12;rotated=47;strand=+;pctid=80.5;
+KJ744242	1672	680	1518	0.9114	834	1099	263	1290	305	1101	268	2	5	no	KJ744242.1 Hepatitis delta virus isolate D34, complete genome. member12;rotated=1361;strand=+;pctid=79.5;
+MG711771	1674	691	1528	0.7123	837	1109	272	1293	317	1109	267	0	5	no	MG711771.1 Hepatitis delta virus isolate S6047, complete genome. member12;rotated=50;strand=+;pctid=90.4;
+OR613545	1673	680	1519	0.9724	834	1099	262	1289	305	1102	267	3	5	no	OR613545.1 Hepatitis delta virus isolate dFr1967, complete genome. member12;rotated=1363;strand=+;pctid=79.1;
+OK349684	1677	687	1527	0.9871	837	1107	268	1294	316	1106	264	1	4	no	OK349684.1 Hepatitis delta virus isolate dFr7103, complete genome. member12;rotated=1368;strand=+;pctid=77.5;
+KM110800	1680	690	1530	0.9843	840	1110	270	1293	315	1110	267	0	3	no	KM110800.1 Hepatitis delta virus isolate PYM16, complete genome. member12;rotated=1371;strand=+;pctid=90.3;
+MG711681	1680	684	1527	0.8320	837	1105	265	1294	307	1104	268	1	3	no	MG711681.1 Hepatitis delta virus isolate D5604, complete genome. member12;rotated=54;strand=+;pctid=79.4;
+MG711720	1675	690	1526	0.8258	836	1108	270	1293	315	1108	267	0	3	no	MG711720.1 Hepatitis delta virus isolate K4928, complete genome. member12;rotated=56;strand=+;pctid=90.4;
+MG711801	1680	690	1530	0.9800	840	1110	270	1294	315	1109	267	1	3	no	MG711801.1 Hepatitis delta virus isolate U22973, complete genome. member12;rotated=1677;strand=+;pctid=92.8;
+MT649259	1678	686	1526	0.8084	838	1106	267	1293	307	1106	270	0	3	no	MT649259.1 Hepatitis delta virus isolate 17500008, complete genome. member12;rotated=1365;strand=+;pctid=79.0;
+MT649261	1674	684	1522	0.8386	836	1103	266	1293	315	1103	263	0	3	no	MT649261.1 Hepatitis delta virus isolate 17500012, complete genome. member12;rotated=1368;strand=+;pctid=79.4;
+MT649272	1676	686	1519	0.5447	833	1102	264	1290	307	1104	267	2	3	no	MT649272.1 Hepatitis delta virus isolate 17500104, complete genome. member12;rotated=1366;strand=+;pctid=79.7;
+MT649273	1677	685	1524	0.7764	838	1104	265	1289	308	1107	267	3	2	no	MT649273.1 Hepatitis delta virus isolate 17500113, complete genome. member12;rotated=1367;strand=+;pctid=79.8;
+MT649274	1676	685	1519	0.5450	834	1102	264	1289	307	1105	267	3	3	no	MT649274.1 Hepatitis delta virus isolate 17500115, complete genome. member12;rotated=1366;strand=+;pctid=79.8;
+MT649276	1677	687	1520	0.5447	833	1103	264	1291	307	1105	267	2	3	no	MT649276.1 Hepatitis delta virus isolate 17500132, complete genome. member12;rotated=1367;strand=+;pctid=79.4;
+MT649279	1675	686	1518	0.5853	832	1102	264	1290	307	1104	267	2	3	no	MT649279.1 Hepatitis delta virus isolate 17500148, complete genome. member12;rotated=1365;strand=+;pctid=80.6;
+MT649287	1675	686	1518	0.5384	832	1102	264	1290	307	1104	267	2	3	no	MT649287.1 Hepatitis delta virus isolate 17500378, complete genome. member12;rotated=1365;strand=+;pctid=79.6;
+MZ671222	1678	685	1526	0.8474	837	1105	266	1289	309	1108	267	3	1	no	MZ671222.1 Hepatitis delta virus isolate Viet_HDV30, complete genome. member12;rotated=1368;strand=+;pctid=80.2;
+OR613503	1673	689	1526	0.5077	836	1107	270	1295	315	1105	267	2	3	no	OR613503.1 Hepatitis delta virus isolate dFr4269, complete genome. member12;rotated=1361;strand=+;pctid=79.1;
+OR613517	1669	685	1519	0.9839	834	1102	267	1287	310	1105	267	3	0	no	OR613517.1 Hepatitis delta virus isolate dFr403, complete genome. member12;rotated=1359;strand=+;pctid=80.3;
+OR613532	1678	687	1526	0.8453	839	1106	267	1294	307	1105	270	1	3	no	OR613532.1 Hepatitis delta virus isolate dFr647h, complete genome. member12;rotated=1364;strand=+;pctid=78.3;
+OR613535	1680	687	1533	0.9801	834	1110	270	1295	315	1108	267	2	3	no	OR613535.1 Hepatitis delta virus isolate dFr376d, complete genome. member12;rotated=1369;strand=+;pctid=79.0;
+OR613574	1674	687	1525	0.9982	836	1106	269	1296	313	1103	267	3	2	no	OR613574.1 Hepatitis delta virus isolate dFr1303h, complete genome. member12;rotated=1363;strand=+;pctid=80.3;
+OR613578	1679	688	1527	0.8452	839	1107	267	1289	310	1110	267	3	0	no	OR613578.1 Hepatitis delta virus isolate dFr654f, complete genome. member12;rotated=1367;strand=+;pctid=80.2;
+PQ673675	1679	687	1527	0.8333	839	1107	267	1296	310	1104	267	3	0	no	PQ673675.1 Hepatitis delta virus isolate OHDV04_MP_T0, complete genome. member12;rotated=1367;strand=+;pctid=78.3;
+PQ673677	1678	688	1528	0.9886	838	1108	269	1294	315	1107	266	1	3	no	PQ673677.1 Hepatitis delta virus isolate OHDV06_PG_T0, complete genome. member12;rotated=1369;strand=+;pctid=79.0;
+PZ211793	1665	684	1516	0.9993	832	1100	267	1305	310	1097	267	3	0	no	PZ211793.1 Hepatitis delta virus isolate Participant034_BL_HDV-FG, complete genome. member12;rotated=1354;strand=+;pctid=78.8;
+PZ211802	1676	683	1521	0.9710	838	1102	264	1289	307	1105	267	3	3	no	PZ211802.1 Hepatitis delta virus isolate Participant070_BL_HDV-FG, complete genome. member12;rotated=1365;strand=+;pctid=80.6;
+PZ211837	1667	684	1517	0.9923	833	1100	266	1287	308	1103	268	3	2	no	PZ211837.1 Hepatitis delta virus isolate Participant360_Unknown_HDV-FG, complete genome. member12;rotated=1356;strand=+;pctid=79.4;
+KJ744256	1679	689	1529	0.5445	839	1109	269	1295	314	1107	267	2	2	no	KJ744256.1 Hepatitis delta virus isolate D69, complete genome. member12;rotated=1369;strand=+;pctid=80.0;
+KM110794	1678	688	1528	0.9922	838	1108	269	1293	314	1108	267	0	2	no	KM110794.1 Hepatitis delta virus isolate Bobak118, complete genome. member12;rotated=1368;strand=+;pctid=83.7;
+KM110796	1675	687	1525	0.6913	837	1106	268	1295	313	1104	267	2	1	no	KM110796.1 Hepatitis delta virus isolate MBJ, complete genome. member12;rotated=1365;strand=+;pctid=90.0;
+KM110797	1681	690	1531	0.9922	840	1110	269	1292	314	1111	267	1	2	no	KM110797.1 Hepatitis delta virus isolate Mebak61, complete genome. member12;rotated=1371;strand=+;pctid=84.2;
+KM110798	1678	688	1528	0.9842	838	1108	269	1294	314	1107	267	1	2	no	KM110798.1 Hepatitis delta virus isolate MNN, complete genome. member12;rotated=1368;strand=+;pctid=89.3;
+KM110799	1681	689	1529	0.8344	840	1109	268	1290	313	1111	267	2	1	no	KM110799.1 Hepatitis delta virus isolate NAD, complete genome. member12;rotated=1371;strand=+;pctid=84.1;
+KY463679	1675	686	1523	0.8444	837	1104	266	1294	308	1103	268	1	2	no	KY463679.1 Hepatitis delta virus isolate ETH3790-1, complete genome. member12;rotated=1364;strand=+;pctid=80.8;
+KY861350	1679	689	1529	0.9918	839	1109	269	1295	314	1107	267	2	2	no	KY861350.1 Hepatitis delta virus isolate 220-01, complete genome. member12;rotated=68;strand=+;pctid=84.0;
+KY861354	1680	689	1530	0.9919	839	1109	269	1292	314	1110	267	1	2	no	KY861354.1 Hepatitis delta virus isolate 1038-64, complete genome. member12;rotated=1451;strand=+;pctid=83.9;
+MG711667	1681	689	1531	0.9896	839	1110	269	1294	314	1109	267	1	2	no	MG711667.1 Hepatitis delta virus isolate A923, complete genome. member12;rotated=49;strand=+;pctid=87.2;
+MG711668	1681	690	1531	0.9859	840	1110	269	1293	314	1110	267	0	2	no	MG711668.1 Hepatitis delta virus isolate B583, complete genome. member12;rotated=1371;strand=+;pctid=90.6;
+MG711684	1681	690	1531	0.9925	840	1110	269	1293	314	1110	267	0	2	no	MG711684.1 Hepatitis delta virus isolate D7710, complete genome. member12;rotated=84;strand=+;pctid=89.8;
+MG711687	1670	684	1520	0.9926	834	1102	267	1295	310	1100	267	2	0	no	MG711687.1 Hepatitis delta virus isolate D8574, complete genome. member12;rotated=81;strand=+;pctid=83.3;
+MG711703	1680	689	1530	0.9887	839	1109	269	1294	314	1108	267	1	2	no	MG711703.1 Hepatitis delta virus isolate J2309, complete genome. member12;rotated=84;strand=+;pctid=90.5;
+MG711706	1680	689	1530	0.9984	839	1109	269	1293	314	1109	267	0	2	no	MG711706.1 Hepatitis delta virus isolate K1224, complete genome. member12;rotated=52;strand=+;pctid=86.1;
+MG711712	1681	690	1531	0.9680	840	1110	269	1293	314	1110	267	0	2	no	MG711712.1 Hepatitis delta virus isolate K2000, complete genome. member12;rotated=1371;strand=+;pctid=90.6;
+MG711716	1680	686	1527	0.5024	839	1106	266	1290	309	1108	267	2	1	no	MG711716.1 Hepatitis delta virus isolate K2663, complete genome. member12;rotated=84;strand=+;pctid=90.6;
+MG711725	1681	689	1531	0.9896	839	1110	269	1294	314	1109	267	1	2	no	MG711725.1 Hepatitis delta virus isolate K6275, complete genome. member12;rotated=84;strand=+;pctid=86.3;
+MG711728	1678	688	1528	0.9922	838	1108	269	1292	314	1109	267	1	2	no	MG711728.1 Hepatitis delta virus isolate K6726, complete genome. member12;rotated=84;strand=+;pctid=89.7;
+MG711731	1680	688	1530	0.9926	838	1109	269	1294	314	1108	267	1	2	no	MG711731.1 Hepatitis delta virus isolate K6904, complete genome. member12;rotated=84;strand=+;pctid=85.4;
+MG711736	1678	689	1528	0.9978	839	1108	269	1294	314	1107	267	1	2	no	MG711736.1 Hepatitis delta virus isolate K8176, complete genome. member12;rotated=84;strand=+;pctid=90.5;
+MG711740	1669	684	1517	0.8406	833	1100	265	1294	308	1099	267	1	2	no	MG711740.1 Hepatitis delta virus isolate N1733, complete genome. member12;rotated=1359;strand=+;pctid=83.6;
+MG711743	1678	689	1528	0.9935	839	1108	269	1293	314	1108	267	0	2	no	MG711743.1 Hepatitis delta virus isolate N821, complete genome. member12;rotated=1368;strand=+;pctid=89.6;
+MG711747	1681	690	1531	0.9891	840	1110	269	1294	314	1109	267	1	2	no	MG711747.1 Hepatitis delta virus isolate S1273, complete genome. member12;rotated=1371;strand=+;pctid=86.4;
+MG711749	1680	688	1530	0.9802	838	1109	269	1294	314	1108	267	1	2	no	MG711749.1 Hepatitis delta virus isolate S3141, complete genome. member12;rotated=52;strand=+;pctid=91.6;
+MG711750	1681	690	1531	0.8496	840	1110	269	1294	314	1109	267	1	2	no	MG711750.1 Hepatitis delta virus isolate S3157, complete genome. centroid12;
+MG711763	1680	689	1530	0.9918	839	1109	269	1294	314	1108	267	1	2	no	MG711763.1 Hepatitis delta virus isolate S5339, complete genome. member12;rotated=45;strand=+;pctid=86.9;
+MG711769	1675	686	1523	0.8387	837	1104	266	1292	308	1105	268	1	2	no	MG711769.1 Hepatitis delta virus isolate S5570, complete genome. member12;rotated=51;strand=+;pctid=81.9;
+MG711776	1669	684	1517	0.8405	833	1100	265	1294	308	1099	267	1	2	no	MG711776.1 Hepatitis delta virus isolate SUE08D, complete genome. member12;rotated=47;strand=+;pctid=84.8;
+MG711785	1673	686	1521	0.8386	835	1103	266	1293	308	1103	268	0	2	no	MG711785.1 Hepatitis delta virus isolate SUE584D, complete genome. member12;rotated=41;strand=+;pctid=81.8;
+MG711788	1672	685	1520	0.8386	835	1102	266	1295	309	1100	267	2	1	no	MG711788.1 Hepatitis delta virus isolate SUE752A, complete genome. member12;rotated=84;strand=+;pctid=82.6;
+MG711794	1680	689	1530	0.9840	839	1109	269	1294	314	1108	267	1	2	no	MG711794.1 Hepatitis delta virus isolate SUS363, complete genome. member12;rotated=1675;strand=+;pctid=93.2;
+MG711798	1680	689	1530	0.9926	839	1109	269	1293	314	1109	267	0	2	no	MG711798.1 Hepatitis delta virus isolate U20694, complete genome. member12;rotated=1675;strand=+;pctid=92.8;
+MG926378	1680	688	1530	0.6827	838	1109	269	1290	314	1111	267	2	2	no	MG926378.1 Hepatitis delta virus isolate 2000056_243099, complete genome. member12;rotated=1370;strand=+;pctid=80.2;
+MK890228	1680	689	1530	0.9881	839	1109	269	1292	314	1110	267	1	2	no	MK890228.1 Hepatitis delta virus isolate QD-11, complete genome. member12;rotated=1370;strand=+;pctid=79.7;
+MN984458	1673	683	1521	0.8186	835	1102	265	1293	308	1102	267	0	2	no	MN984458.1 Hepatitis delta virus isolate HDV_Kyr30, complete genome. member12;rotated=1363;strand=+;pctid=79.4;
+MN984466	1678	688	1528	0.9870	838	1108	269	1295	309	1106	270	2	1	no	MN984466.1 Hepatitis delta virus isolate HDV_Kyr39, complete genome. member12;rotated=1365;strand=+;pctid=78.3;
+MN984469	1673	683	1521	0.8384	835	1102	265	1292	308	1103	267	1	2	no	MN984469.1 Hepatitis delta virus isolate HDV_Kyr42, complete genome. member12;rotated=1363;strand=+;pctid=79.9;
+MT649262	1677	685	1524	0.5413	838	1104	265	1292	308	1105	267	1	2	no	MT649262.1 Hepatitis delta virus isolate 17500014, complete genome. member12;rotated=1367;strand=+;pctid=80.2;
+MT649263	1674	687	1517	0.5447	830	1102	265	1290	308	1104	267	2	2	no	MT649263.1 Hepatitis delta virus isolate 17500023, complete genome. member12;rotated=1364;strand=+;pctid=79.8;
+MT649268	1677	686	1525	0.8347	838	1105	266	1295	309	1103	267	2	1	no	MT649268.1 Hepatitis delta virus isolate 17500074, complete genome. member12;rotated=1367;strand=+;pctid=79.4;
+MT649289	1677	688	1520	0.5462	832	1104	265	1292	308	1105	267	1	2	no	MT649289.1 Hepatitis delta virus isolate 17500394, complete genome. member12;rotated=1367;strand=+;pctid=80.6;
+MZ671225	1673	685	1520	0.7590	835	1102	265	1293	308	1102	267	0	2	no	MZ671225.1 Hepatitis delta virus isolate Viet_HDV55, complete genome. member12;rotated=1363;strand=+;pctid=78.5;
+OK349685	1668	682	1518	0.9921	832	1100	266	1295	309	1098	267	2	1	no	OK349685.1 Hepatitis delta virus isolate dFr3234b, complete genome. member12;rotated=1358;strand=+;pctid=82.9;
+OK349686	1669	684	1519	0.9925	834	1101	266	1295	313	1099	265	2	1	no	OK349686.1 Hepatitis delta virus isolate dFr4189, complete genome. member12;rotated=1361;strand=+;pctid=81.1;
+OM169232	1674	685	1522	0.8446	837	1103	266	1290	309	1105	267	2	1	no	OM169232.1 Hepatitis delta virus isolate HDV-CDC_225, complete genome. member12;rotated=1364;strand=+;pctid=79.6;
+OM169250	1670	682	1518	0.8384	834	1100	265	1294	308	1099	267	1	2	no	OM169250.1 Hepatitis delta virus isolate HDV-CDC_41, complete genome. member12;rotated=1362;strand=+;pctid=79.9;
+OR613491	1679	689	1529	0.8218	839	1109	269	1293	314	1109	267	0	2	no	OR613491.1 Hepatitis delta virus isolate dFr4606, complete genome. member12;rotated=1366;strand=+;pctid=81.2;
+OR613496	1675	686	1525	0.9850	836	1105	267	1290	308	1107	269	2	2	no	OR613496.1 Hepatitis delta virus isolate dFr3935, complete genome. member12;rotated=1364;strand=+;pctid=81.4;
+OR613497	1677	688	1527	0.9866	838	1107	268	1290	313	1109	267	2	1	no	OR613497.1 Hepatitis delta virus isolate dFr6022, complete genome. member12;rotated=1366;strand=+;pctid=81.9;
+OR613504	1670	687	1521	0.7722	834	1104	269	1295	313	1102	268	2	1	no	OR613504.1 Hepatitis delta virus isolate dFr2828, complete genome. member12;rotated=1357;strand=+;pctid=79.1;
+OR613509	1676	685	1524	0.8327	837	1104	266	1290	309	1106	267	2	1	no	OR613509.1 Hepatitis delta virus isolate dFr5370, complete genome. member12;rotated=1365;strand=+;pctid=80.8;
+OR613512	1680	689	1530	0.9921	839	1109	269	1293	314	1109	267	0	2	no	OR613512.1 Hepatitis delta virus isolate dFr1423i, complete genome. member12;rotated=1369;strand=+;pctid=80.0;
+OR613536	1679	689	1529	0.9918	839	1109	269	1293	314	1109	267	0	2	no	OR613536.1 Hepatitis delta virus isolate dFr359g, complete genome. member12;rotated=1368;strand=+;pctid=80.6;
+OR613538	1678	688	1528	0.9923	838	1108	269	1293	314	1108	267	0	2	no	OR613538.1 Hepatitis delta virus isolate dFr1917c, complete genome. member12;rotated=1367;strand=+;pctid=80.8;
+OR613539	1675	684	1523	0.8405	836	1103	265	1292	308	1104	267	1	2	no	OR613539.1 Hepatitis delta virus isolate dFr1025j, complete genome. member12;rotated=1364;strand=+;pctid=79.7;
+OR613549	1671	684	1519	0.8294	835	1101	265	1294	308	1100	267	1	2	no	OR613549.1 Hepatitis delta virus isolate dFr808f, complete genome. member12;rotated=1360;strand=+;pctid=80.2;
+OR613570	1680	688	1530	0.9871	838	1109	269	1294	313	1108	267	1	2	no	OR613570.1 Hepatitis delta virus isolate dFr323h, complete genome. member12;rotated=1369;strand=+;pctid=79.4;
+OR613580	1679	690	1529	0.9846	839	1109	269	1294	314	1108	267	1	2	no	OR613580.1 Hepatitis delta virus isolate dFr659f, complete genome. member12;rotated=1369;strand=+;pctid=88.5;
+OR613582	1679	689	1529	0.9924	839	1109	269	1294	314	1108	267	1	2	no	OR613582.1 Hepatitis delta virus isolate dFr1243j, complete genome. member12;rotated=1369;strand=+;pctid=87.8;
+OR613585	1679	690	1529	0.9922	839	1109	269	1293	314	1109	267	0	2	no	OR613585.1 Hepatitis delta virus isolate dFr3234, complete genome. member12;rotated=1369;strand=+;pctid=89.4;
+OR613593	1673	685	1521	0.8485	836	1103	266	1293	308	1103	268	0	2	no	OR613593.1 Hepatitis delta virus isolate dFr1458f, complete genome. member12;rotated=1362;strand=+;pctid=81.3;
+PQ673661	1672	685	1522	0.9844	835	1103	267	1295	310	1101	267	2	0	no	PQ673661.1 Hepatitis delta virus isolate HDV05_GC_T0, complete genome. member12;rotated=1359;strand=+;pctid=79.1;
+PZ211792	1674	684	1522	0.8368	836	1103	266	1293	308	1103	268	0	2	no	PZ211792.1 Hepatitis delta virus isolate Participant024_BL_HDV-FG, complete genome. member12;rotated=1363;strand=+;pctid=79.8;
+PZ211794	1675	684	1523	0.8452	836	1103	265	1292	308	1104	267	1	2	no	PZ211794.1 Hepatitis delta virus isolate Participant035_BL_HDV-FG, complete genome. member12;rotated=1364;strand=+;pctid=79.7;
+PZ211831	1679	689	1529	0.9895	839	1109	269	1293	314	1109	267	0	2	no	PZ211831.1 Hepatitis delta virus isolate Participant253_BL_HDV-FG, complete genome. member12;rotated=1363;strand=+;pctid=80.7;
+PZ211834	1680	688	1530	0.7905	838	1109	269	1293	314	1109	267	0	2	no	PZ211834.1 Hepatitis delta virus isolate Participant318_BL_HDV-FG, complete genome. member12;rotated=1369;strand=+;pctid=78.5;
+AF098261	1672	687	1522	0.9646	835	1104	268	1294	313	1103	267	1	1	no	AF098261.1 Hepatitis D virus from Canada, complete genome. member12;rotated=1362;strand=+;pctid=78.5;
+HQ005372	1673	689	1524	0.9930	835	1106	269	1294	313	1105	268	1	1	no	HQ005372.1 Hepatitis delta virus isolate 3, complete genome. member12;rotated=1132;strand=+;pctid=79.3;
+KJ744233	1680	688	1528	0.8240	840	1108	268	1292	313	1109	267	1	1	no	KJ744233.1 Hepatitis delta virus isolate D21, complete genome. member12;rotated=1370;strand=+;pctid=78.9;
+KJ744235	1679	690	1526	0.9067	836	1108	268	1293	313	1108	267	0	1	no	KJ744235.1 Hepatitis delta virus isolate D24, complete genome. member12;rotated=1369;strand=+;pctid=80.8;
+KJ744240	1677	687	1525	0.8427	838	1106	267	1294	309	1105	268	1	1	no	KJ744240.1 Hepatitis delta virus isolate D32, complete genome. member12;rotated=1366;strand=+;pctid=80.1;
+KM110791	1679	688	1529	0.9924	838	1108	268	1293	313	1108	267	0	1	no	KM110791.1 Hepatitis delta virus isolate BAL, complete genome. member12;rotated=1369;strand=+;pctid=89.0;
+KM110792	1679	688	1529	0.9426	838	1108	268	1292	313	1109	267	1	1	no	KM110792.1 Hepatitis delta virus isolate Bobak66, complete genome. member12;rotated=1369;strand=+;pctid=82.9;
+KY463681	1678	688	1526	0.8308	838	1107	268	1292	313	1108	267	1	1	no	KY463681.1 Hepatitis delta virus isolate ETH2056-1, complete genome. member12;rotated=1368;strand=+;pctid=82.2;
+MG711663	1676	687	1524	0.8448	837	1105	267	1292	309	1106	268	1	1	no	MG711663.1 Hepatitis delta virus isolate A176, complete genome. member12;rotated=1365;strand=+;pctid=81.1;
+MG711664	1678	688	1528	0.9925	838	1108	269	1293	313	1108	268	0	1	no	MG711664.1 Hepatitis delta virus isolate A492, complete genome. member12;rotated=84;strand=+;pctid=80.3;
+MG711665	1675	688	1525	0.9862	837	1106	268	1294	310	1105	268	1	0	no	MG711665.1 Hepatitis delta virus isolate A763, complete genome. member12;rotated=84;strand=+;pctid=81.0;
+MG711672	1679	688	1529	0.8931	838	1108	268	1294	313	1107	267	1	1	no	MG711672.1 Hepatitis delta virus isolate D2240, complete genome. member12;rotated=57;strand=+;pctid=86.5;
+MG711674	1675	686	1525	0.9873	836	1105	267	1292	309	1106	268	1	1	no	MG711674.1 Hepatitis delta virus isolate D2313, complete genome. member12;rotated=59;strand=+;pctid=81.2;
+MG711675	1677	688	1525	0.8448	837	1106	267	1292	309	1107	268	1	1	no	MG711675.1 Hepatitis delta virus isolate D2344, complete genome. member12;rotated=67;strand=+;pctid=82.8;
+MG711676	1672	685	1520	0.8448	835	1102	266	1293	313	1102	265	0	1	no	MG711676.1 Hepatitis delta virus isolate D2943, complete genome. member12;rotated=42;strand=+;pctid=84.2;
+MG711686	1675	686	1525	0.9873	836	1105	267	1293	309	1105	268	0	1	no	MG711686.1 Hepatitis delta virus isolate D7975, complete genome. member12;rotated=84;strand=+;pctid=80.3;
+MG711691	1677	688	1525	0.8388	837	1106	267	1294	310	1105	267	1	0	no	MG711691.1 Hepatitis delta virus isolate D9269, complete genome. member12;rotated=84;strand=+;pctid=85.8;
+MG711692	1676	686	1525	0.9473	837	1105	267	1293	309	1105	268	0	1	no	MG711692.1 Hepatitis delta virus isolate D9492, complete genome. member12;rotated=51;strand=+;pctid=81.9;
+MG711693	1681	690	1531	0.9873	840	1110	269	1294	313	1109	268	1	1	no	MG711693.1 Hepatitis delta virus isolate F665, complete genome. member12;rotated=1677;strand=+;pctid=84.1;
+MG711696	1673	685	1523	0.9871	835	1104	267	1294	309	1103	268	1	1	no	MG711696.1 Hepatitis delta virus isolate J1030, complete genome. member12;rotated=1362;strand=+;pctid=80.6;
+MG711697	1679	688	1529	0.9887	838	1108	268	1294	313	1107	267	1	1	no	MG711697.1 Hepatitis delta virus isolate J153, complete genome. member12;rotated=52;strand=+;pctid=87.5;
+MG711726	1680	688	1528	0.8386	840	1108	268	1293	313	1108	267	0	1	no	MG711726.1 Hepatitis delta virus isolate K6401, complete genome. member12;rotated=84;strand=+;pctid=78.9;
+MG711727	1679	689	1527	0.8327	838	1108	268	1294	313	1107	267	1	1	no	MG711727.1 Hepatitis delta virus isolate K6658, complete genome. member12;rotated=84;strand=+;pctid=89.5;
+MG711732	1674	686	1524	0.9873	836	1105	268	1294	310	1104	268	1	0	no	MG711732.1 Hepatitis delta virus isolate K6936, complete genome. member12;rotated=84;strand=+;pctid=81.3;
+MG711733	1671	684	1521	0.9923	834	1102	266	1294	309	1101	267	1	1	no	MG711733.1 Hepatitis delta virus isolate K7228, complete genome. member12;rotated=84;strand=+;pctid=83.3;
+MG711737	1677	688	1527	0.9924	838	1107	268	1293	313	1107	267	0	1	no	MG711737.1 Hepatitis delta virus isolate K8302, complete genome. member12;rotated=84;strand=+;pctid=89.8;
+MG711738	1673	688	1524	0.8178	836	1106	269	1293	313	1106	268	0	1	no	MG711738.1 Hepatitis delta virus isolate K911, complete genome. member12;rotated=56;strand=+;pctid=82.2;
+MG711746	1676	687	1524	0.8448	837	1105	267	1292	309	1106	268	1	1	no	MG711746.1 Hepatitis delta virus isolate S1086, complete genome. member12;rotated=50;strand=+;pctid=81.6;
+MG711756	1675	686	1525	0.9871	836	1105	267	1293	309	1105	268	0	1	no	MG711756.1 Hepatitis delta virus isolate S3925, complete genome. member12;rotated=84;strand=+;pctid=80.7;
+MG711757	1675	687	1523	0.7099	836	1105	267	1293	309	1105	268	0	1	no	MG711757.1 Hepatitis delta virus isolate S4268, complete genome. member12;rotated=51;strand=+;pctid=82.0;
+MG711759	1678	689	1528	0.9873	839	1108	269	1293	313	1108	268	0	1	no	MG711759.1 Hepatitis delta virus isolate S4910, complete genome. member12;rotated=84;strand=+;pctid=81.3;
+MG711766	1677	688	1525	0.8101	837	1106	267	1294	310	1105	267	1	0	no	MG711766.1 Hepatitis delta virus isolate S5486, complete genome. member12;rotated=84;strand=+;pctid=90.6;
+MG711770	1679	688	1529	0.9914	838	1108	268	1294	313	1107	267	1	1	no	MG711770.1 Hepatitis delta virus isolate S5659, complete genome. member12;rotated=84;strand=+;pctid=90.5;
+MG711787	1677	688	1525	0.8371	837	1106	267	1292	309	1107	268	1	1	no	MG711787.1 Hepatitis delta virus isolate SUE635D, complete genome. member12;rotated=46;strand=+;pctid=82.8;
+MH457149	1679	690	1529	0.9921	839	1109	269	1292	313	1110	268	1	1	no	MH457149.1 Hepatitis delta virus isolate H07-10501, complete genome. member12;rotated=1368;strand=+;pctid=79.5;
+MN984425	1679	688	1527	0.8386	839	1107	267	1292	310	1108	267	1	0	no	MN984425.1 Hepatitis delta virus isolate HDV_Kyr467, complete genome. member12;rotated=1369;strand=+;pctid=79.9;
+MT583798	1676	687	1524	0.8452	837	1105	267	1294	310	1104	267	1	0	no	MT583798.1 Hepatitis delta virus isolate HD1-2000570-cg, complete genome. member12;rotated=1365;strand=+;pctid=79.2;
+MT583804	1675	687	1523	0.8333	836	1105	267	1294	310	1104	267	1	0	no	MT583804.1 Hepatitis delta virus isolate HD1-2001073-cg, complete genome. member12;rotated=1362;strand=+;pctid=78.5;
+MT583805	1677	687	1525	0.8332	838	1106	267	1294	310	1105	267	1	0	no	MT583805.1 Hepatitis delta virus isolate HD1-2001149-cg, complete genome. member12;rotated=1366;strand=+;pctid=80.6;
+MT649264	1676	686	1524	0.8290	838	1105	267	1294	310	1104	267	1	0	no	MT649264.1 Hepatitis delta virus isolate 17500032, complete genome. member12;rotated=1366;strand=+;pctid=79.6;
+MT649265	1674	684	1524	0.5146	834	1104	267	1294	310	1103	267	1	0	no	MT649265.1 Hepatitis delta virus isolate 17500038, complete genome. member12;rotated=1364;strand=+;pctid=80.0;
+MT649266	1675	685	1523	0.8328	837	1104	266	1293	309	1104	267	0	1	no	MT649266.1 Hepatitis delta virus isolate 17500070, complete genome. member12;rotated=1365;strand=+;pctid=79.6;
+MT649267	1680	689	1528	0.5421	839	1108	268	1294	313	1107	267	1	1	no	MT649267.1 Hepatitis delta virus isolate 17500073, complete genome. member12;rotated=1370;strand=+;pctid=80.0;
+MT649270	1677	686	1525	0.6938	838	1105	266	1292	309	1106	267	1	1	no	MT649270.1 Hepatitis delta virus isolate 17500098, complete genome. member12;rotated=1367;strand=+;pctid=79.6;
+MT649277	1677	685	1527	0.5196	835	1106	267	1294	310	1105	267	1	0	no	MT649277.1 Hepatitis delta virus isolate 17500141, complete genome. member12;rotated=1367;strand=+;pctid=78.9;
+MT649280	1677	685	1525	0.7090	837	1105	266	1292	309	1106	267	1	1	no	MT649280.1 Hepatitis delta virus isolate 17500153, complete genome. member12;rotated=1367;strand=+;pctid=79.2;
+MT649281	1674	685	1522	0.8339	837	1103	266	1293	309	1103	267	0	1	no	MT649281.1 Hepatitis delta virus isolate 17500156, complete genome. member12;rotated=1364;strand=+;pctid=79.5;
+MT649283	1674	685	1522	0.8274	837	1103	266	1292	310	1104	266	1	0	no	MT649283.1 Hepatitis delta virus isolate 17500161, complete genome. member12;rotated=1365;strand=+;pctid=79.2;
+MT649285	1674	685	1522	0.7617	837	1103	266	1293	309	1103	267	0	1	no	MT649285.1 Hepatitis delta virus isolate 17500185, complete genome. member12;rotated=1364;strand=+;pctid=79.6;
+MT649288	1675	687	1523	0.9210	836	1105	267	1294	310	1104	267	1	0	no	MT649288.1 Hepatitis delta virus isolate 17500389, complete genome. member12;rotated=1365;strand=+;pctid=79.3;
+MW556202	1676	687	1526	0.9831	837	1106	268	1294	313	1105	267	1	1	no	MW556202.1 Hepatitis delta virus isolate Nsk-71402-2, complete genome. member12;rotated=1363;strand=+;pctid=78.6;
+MZ671218	1675	688	1520	0.8313	832	1104	266	1293	309	1104	267	0	1	no	MZ671218.1 Hepatitis delta virus isolate Viet_HDV188, complete genome. member12;rotated=1365;strand=+;pctid=78.7;
+NC_059681	1676	684	1524	0.8405	836	1104	266	1292	309	1105	267	1	1	no	NC_059681.1 Hepatitis D virus 1 strain TW2667, complete genome. member12;rotated=1366;strand=+;pctid=79.1;
+OM169228	1675	687	1523	0.8453	836	1105	267	1293	309	1105	268	0	1	no	OM169228.1 Hepatitis delta virus isolate HDV-CDC_40, complete genome. member12;rotated=1365;strand=+;pctid=78.4;
+OM169230	1674	686	1522	0.8452	836	1104	267	1294	310	1103	267	1	0	no	OM169230.1 Hepatitis delta virus isolate HDV-CDC_222, complete genome. member12;rotated=1364;strand=+;pctid=80.3;
+OR613489	1678	686	1526	0.8330	838	1106	267	1292	310	1107	267	1	0	no	OR613489.1 Hepatitis delta virus isolate dFr4499, complete genome. member12;rotated=1367;strand=+;pctid=78.5;
+OR613492	1678	687	1528	0.9757	837	1107	268	1294	313	1106	267	1	1	no	OR613492.1 Hepatitis delta virus isolate dFr1165i, complete genome. member12;rotated=1365;strand=+;pctid=79.6;
+OR613494	1679	689	1527	0.8386	838	1108	268	1292	313	1109	267	1	1	no	OR613494.1 Hepatitis delta virus isolate dFr3160, complete genome. member12;rotated=1366;strand=+;pctid=79.9;
+OR613495	1677	687	1527	0.9921	837	1107	268	1293	313	1107	267	0	1	no	OR613495.1 Hepatitis delta virus isolate dFr3496, complete genome. member12;rotated=1364;strand=+;pctid=79.8;
+OR613499	1676	685	1524	0.8384	837	1104	266	1293	309	1104	267	0	1	no	OR613499.1 Hepatitis delta virus isolate dFr130c, complete genome. member12;rotated=1366;strand=+;pctid=79.1;
+OR613500	1675	684	1523	0.8386	836	1103	265	1292	309	1104	266	1	1	no	OR613500.1 Hepatitis delta virus isolate KC, complete genome. member12;rotated=1365;strand=+;pctid=80.0;
+OR613502	1673	685	1521	0.8354	836	1103	266	1294	309	1102	267	1	1	no	OR613502.1 Hepatitis delta virus isolate KB, complete genome. member12;rotated=1362;strand=+;pctid=80.0;
+OR613507	1678	687	1528	0.9919	837	1107	268	1293	313	1107	267	0	1	no	OR613507.1 Hepatitis delta virus isolate dFr4770, complete genome. member12;rotated=1367;strand=+;pctid=80.3;
+OR613508	1678	687	1528	0.9837	837	1107	268	1293	313	1107	267	0	1	no	OR613508.1 Hepatitis delta virus isolate dFr1014d, complete genome. member12;rotated=1367;strand=+;pctid=80.1;
+OR613510	1676	686	1526	0.9919	836	1106	268	1293	313	1106	267	0	1	no	OR613510.1 Hepatitis delta virus isolate dFr1467h, complete genome. member12;rotated=1363;strand=+;pctid=80.2;
+OR613550	1672	685	1520	0.8453	835	1102	266	1293	309	1102	267	0	1	no	OR613550.1 Hepatitis delta virus isolate dFr845f, complete genome. member12;rotated=1361;strand=+;pctid=80.5;
+OR613560	1680	690	1530	0.9923	840	1110	270	1294	310	1109	270	1	0	no	OR613560.1 Hepatitis delta virus isolate dFr1524h, complete genome. member12;rotated=1366;strand=+;pctid=79.1;
+OR613571	1680	689	1528	0.8388	839	1108	268	1292	311	1109	267	1	1	no	OR613571.1 Hepatitis delta virus isolate dFr3424, complete genome. member12;rotated=1367;strand=+;pctid=78.0;
+OR613575	1679	690	1529	0.9923	839	1109	269	1292	309	1110	270	1	1	no	OR613575.1 Hepatitis delta virus isolate dFr1127c, complete genome. member12;rotated=1364;strand=+;pctid=78.9;
+OR613579	1674	686	1524	0.9851	836	1105	268	1294	313	1104	267	1	1	no	OR613579.1 Hepatitis delta virus isolate dFr619j, complete genome. member12;rotated=1364;strand=+;pctid=87.3;
+OR613586	1679	688	1529	0.9898	838	1108	268	1294	313	1107	267	1	1	no	OR613586.1 Hepatitis delta virus isolate dFr818h, complete genome. member12;rotated=1369;strand=+;pctid=89.9;
+OR613587	1679	688	1529	0.9196	838	1108	268	1294	313	1107	267	1	1	no	OR613587.1 Hepatitis delta virus isolate dFr3738, complete genome. member12;rotated=1369;strand=+;pctid=91.2;
+OR613588	1679	688	1529	0.9920	838	1108	268	1293	313	1108	267	0	1	no	OR613588.1 Hepatitis delta virus isolate dFr5745, complete genome. member12;rotated=1369;strand=+;pctid=90.1;
+OR613591	1672	685	1522	0.9924	835	1103	267	1293	309	1103	268	0	1	no	OR613591.1 Hepatitis delta virus isolate dFr4090, complete genome. member12;rotated=1360;strand=+;pctid=81.2;
+OR613592	1675	686	1525	0.9849	836	1105	267	1293	309	1105	268	0	1	no	OR613592.1 Hepatitis delta virus isolate dFr903f, complete genome. member12;rotated=1364;strand=+;pctid=80.9;
+PQ514005	1678	687	1526	0.8331	839	1106	267	1292	310	1107	267	1	0	no	PQ514005.1 Hepatitis delta virus isolate HDV01_SR_T0, complete genome. member12;rotated=1365;strand=+;pctid=78.4;
+PQ673662	1678	687	1526	0.8466	839	1106	267	1292	310	1107	267	1	0	no	PQ673662.1 Hepatitis delta virus isolate HDV07_BL_T0, complete genome. member12;rotated=1367;strand=+;pctid=79.8;
+PQ673665	1674	684	1522	0.8385	836	1103	266	1292	309	1104	267	1	1	no	PQ673665.1 Hepatitis delta virus isolate HDV010_KI_T0, complete genome. member12;rotated=1364;strand=+;pctid=79.9;
+PQ673669	1674	686	1522	0.8347	836	1104	267	1293	309	1104	268	0	1	no	PQ673669.1 Hepatitis delta virus isolate HDV014_PN_T0, complete genome. member12;rotated=1363;strand=+;pctid=79.4;
+PQ673670	1679	688	1527	0.8456	839	1107	267	1292	309	1108	268	1	1	no	PQ673670.1 Hepatitis delta virus isolate HDV015_GS_T0, complete genome. member12;rotated=1368;strand=+;pctid=79.5;
+PQ673671	1676	686	1526	0.9852	836	1106	268	1293	313	1106	267	0	1	no	PQ673671.1 Hepatitis delta virus isolate HDV016_PG_T0, complete genome. member12;rotated=1365;strand=+;pctid=79.5;
+PQ673676	1675	687	1523	0.8447	836	1105	267	1294	310	1104	267	1	0	no	PQ673676.1 Hepatitis delta virus isolate OHDV05_MAA_T0, complete genome. member12;rotated=1362;strand=+;pctid=79.1;
+PQ673678	1679	688	1527	0.8372	839	1107	267	1292	310	1108	267	1	0	no	PQ673678.1 Hepatitis delta virus isolate OHDV07_RG_T0, complete genome. member12;rotated=1368;strand=+;pctid=79.2;
+PZ211791	1673	686	1520	0.9953	834	1103	266	1294	309	1102	267	1	1	no	PZ211791.1 Hepatitis delta virus isolate Participant017_BL_HDV-FG, complete genome. member12;rotated=1363;strand=+;pctid=80.1;
+PZ211795	1678	689	1528	0.9922	839	1108	269	1293	313	1108	268	0	1	no	PZ211795.1 Hepatitis delta virus isolate Participant037_BL_HDV-FG, complete genome. member12;rotated=1366;strand=+;pctid=78.7;
+PZ211796	1679	686	1527	0.7053	838	1106	266	1292	309	1107	267	1	1	no	PZ211796.1 Hepatitis delta virus isolate Participant041_BL_HDV-FG, complete genome. member12;rotated=1368;strand=+;pctid=76.6;
+PZ211797	1679	687	1527	0.8739	839	1107	267	1292	309	1108	268	1	1	no	PZ211797.1 Hepatitis delta virus isolate Participant056_BL_HDV-FG, complete genome. member12;rotated=1367;strand=+;pctid=76.6;
+PZ211803	1679	688	1529	0.9960	838	1108	268	1294	313	1107	267	1	1	no	PZ211803.1 Hepatitis delta virus isolate Participant071_BL_HDV-FG, complete genome. member12;rotated=1365;strand=+;pctid=80.2;
+PZ211804	1676	686	1524	0.8416	838	1105	267	1292	310	1106	267	1	0	no	PZ211804.1 Hepatitis delta virus isolate Participant073_BL_HDV-FG, complete genome. member12;rotated=1366;strand=+;pctid=78.8;
+PZ211806	1678	688	1526	0.8466	838	1107	268	1293	313	1107	267	0	1	no	PZ211806.1 Hepatitis delta virus isolate Participant084_BL_HDV-FG, complete genome. member12;rotated=1367;strand=+;pctid=79.9;
+PZ211807	1679	689	1527	0.8317	838	1108	268	1293	309	1108	269	0	1	no	PZ211807.1 Hepatitis delta virus isolate Participant094_BL_HDV-FG, complete genome. member12;rotated=1366;strand=+;pctid=79.3;
+PZ211809	1677	686	1525	0.8453	838	1105	266	1292	309	1106	267	1	1	no	PZ211809.1 Hepatitis delta virus isolate Participant105_BL_HDV-FG, complete genome. member12;rotated=1366;strand=+;pctid=79.2;
+PZ211811	1676	686	1526	0.9923	836	1106	268	1293	313	1106	267	0	1	no	PZ211811.1 Hepatitis delta virus isolate Participant124_BL_HDV-FG, complete genome. member12;rotated=1365;strand=+;pctid=80.3;
+PZ211812	1676	686	1526	0.9916	836	1106	268	1293	313	1106	267	0	1	no	PZ211812.1 Hepatitis delta virus isolate Participant125_BL_HDV-FG, complete genome. member12;rotated=1365;strand=+;pctid=79.2;
+PZ211813	1676	684	1524	0.8452	836	1104	266	1292	309	1105	267	1	1	no	PZ211813.1 Hepatitis delta virus isolate Participant128_BL_HDV-FG, complete genome. member12;rotated=1366;strand=+;pctid=79.0;
+PZ211816	1674	686	1522	0.8453	836	1104	267	1294	310	1103	267	1	0	no	PZ211816.1 Hepatitis delta virus isolate Participant144_BL_HDV-FG, complete genome. member12;rotated=1363;strand=+;pctid=80.1;
+PZ211817	1679	689	1527	0.8331	838	1108	268	1294	313	1107	267	1	1	no	PZ211817.1 Hepatitis delta virus isolate Participant150_BL_HDV-FG, complete genome. member12;rotated=1368;strand=+;pctid=79.9;
+PZ211818	1674	684	1521	0.7787	837	1102	265	1293	309	1102	266	0	1	no	PZ211818.1 Hepatitis delta virus isolate Participant153_BL_HDV-FG, complete genome. member12;rotated=1364;strand=+;pctid=78.8;
+PZ211820	1675	686	1523	0.8347	837	1104	266	1293	309	1104	267	0	1	no	PZ211820.1 Hepatitis delta virus isolate Participant159_BL_HDV-FG, complete genome. member12;rotated=1364;strand=+;pctid=79.1;
+PZ211821	1676	686	1526	0.9845	836	1106	268	1294	313	1105	267	1	1	no	PZ211821.1 Hepatitis delta virus isolate Participant189_BL_HDV-FG, complete genome. member12;rotated=1363;strand=+;pctid=77.9;
+PZ211828	1678	688	1526	0.8483	838	1107	268	1292	313	1108	267	1	1	no	PZ211828.1 Hepatitis delta virus isolate Participant228_BL_HDV-FG, complete genome. member12;rotated=1368;strand=+;pctid=79.5;
+PZ211829	1676	686	1524	0.7944	838	1105	267	1292	310	1106	267	1	0	no	PZ211829.1 Hepatitis delta virus isolate Participant237_BL_HDV-FG, complete genome. member12;rotated=1366;strand=+;pctid=79.8;
+PZ211830	1675	687	1523	0.8452	836	1105	267	1294	310	1104	267	1	0	no	PZ211830.1 Hepatitis delta virus isolate Participant249_BL_HDV-FG, complete genome. member12;rotated=1364;strand=+;pctid=80.3;
+PZ211836	1680	688	1528	0.8347	840	1108	268	1292	313	1109	267	1	1	no	PZ211836.1 Hepatitis delta virus isolate Participant336_BL_HDV-FG, complete genome. member12;rotated=1369;strand=+;pctid=79.3;
+PZ280004	1679	688	1527	0.8332	839	1107	267	1292	309	1108	268	1	1	no	PZ280004.1 Hepatitis delta virus isolate US-HDV-001_GT1e, complete genome. member12;rotated=1368;strand=+;pctid=78.8;
+U81988	1674	686	1522	0.8325	836	1104	267	1294	310	1103	267	1	0	no	U81988.1 Hepatitis delta virus from Somalia genotype IC, complete genome. member12;rotated=1364;strand=+;pctid=79.1;
+MG711698	1680	687	1528	0.8466	839	1107	267	1293	310	1107	267	0	0	no	MG711698.1 Hepatitis delta virus isolate J2001, complete genome. member12;rotated=49;strand=+;pctid=79.6;
+MG711745	1677	688	1527	0.9873	838	1107	268	1293	310	1107	268	0	0	no	MG711745.1 Hepatitis delta virus isolate R96H, complete genome. member12;rotated=84;strand=+;pctid=81.0;
+MG711755	1679	688	1527	0.8453	839	1107	267	1293	310	1107	267	0	0	no	MG711755.1 Hepatitis delta virus isolate S3893, complete genome. member12;rotated=48;strand=+;pctid=79.4;
+MG711761	1676	686	1526	0.9871	836	1106	268	1293	310	1106	268	0	0	no	MG711761.1 Hepatitis delta virus isolate S5154, complete genome. member12;rotated=67;strand=+;pctid=80.3;
+MG711802	1676	686	1526	0.9869	836	1106	268	1293	310	1106	268	0	0	no	MG711802.1 Hepatitis delta virus isolate U23181, complete genome. member12;rotated=1365;strand=+;pctid=81.5;
+MG711803	1680	701	1543	0.8475	838	1122	282	1293	310	1122	282	0	0	no	MG711803.1 Hepatitis delta virus isolate U24119, complete genome. member12;rotated=31;strand=+;pctid=79.1;
+MG926380	1676	686	1524	0.8453	838	1105	267	1293	310	1105	267	0	0	no	MG926380.1 Hepatitis delta virus isolate 2000138_243520, complete genome. member12;rotated=1366;strand=+;pctid=79.7;
+MH457152	1676	687	1524	0.8332	837	1105	267	1293	310	1105	267	0	0	no	MH457152.1 Hepatitis delta virus isolate I02, complete genome. member12;rotated=1363;strand=+;pctid=79.8;
+MN984431	1678	689	1524	0.5208	835	1106	267	1293	310	1106	267	0	0	no	MN984431.1 Hepatitis delta virus isolate HDV_Kyr669, complete genome. member12;rotated=1369;strand=+;pctid=79.1;
+MN984454	1678	686	1526	0.8453	838	1106	267	1293	310	1106	267	0	0	no	MN984454.1 Hepatitis delta virus isolate HDV_Kyr18, complete genome. member12;rotated=1368;strand=+;pctid=79.1;
+MT583806	1677	688	1525	0.8415	837	1106	267	1293	310	1106	267	0	0	no	MT583806.1 Hepatitis delta virus isolate HD1-2001167-cg, complete genome. member12;rotated=1367;strand=+;pctid=80.2;
+MT649284	1675	685	1523	0.8386	837	1104	266	1293	310	1104	266	0	0	no	MT649284.1 Hepatitis delta virus isolate 17500175, complete genome. member12;rotated=1366;strand=+;pctid=79.8;
+OK349687	1676	687	1526	0.9922	837	1106	268	1293	310	1106	268	0	0	no	OK349687.1 Hepatitis delta virus isolate dFr4350, complete genome. member12;rotated=1364;strand=+;pctid=80.7;
+OM169248	1676	687	1524	0.8419	837	1105	267	1293	310	1105	267	0	0	no	OM169248.1 Hepatitis delta virus isolate HDV-XJ_A_83, complete genome. member12;rotated=1366;strand=+;pctid=80.6;
+OQ200691	1676	686	1526	0.9872	836	1106	268	1293	310	1106	268	0	0	no	OQ200691.1 Hepatitis delta virus isolate s22_dLy2020, complete genome. member12;rotated=1365;strand=+;pctid=80.9;
+OR613501	1678	687	1526	0.8339	839	1106	267	1293	310	1106	267	0	0	no	OR613501.1 Hepatitis delta virus isolate KA, complete genome. member12;rotated=1367;strand=+;pctid=79.2;
+OR613526	1679	689	1527	0.8072	838	1108	268	1293	310	1108	268	0	0	no	OR613526.1 Hepatitis delta virus isolate dFr9800, complete genome. member12;rotated=1368;strand=+;pctid=79.1;
+OR613546	1675	686	1523	0.8461	837	1104	266	1293	310	1104	266	0	0	no	OR613546.1 Hepatitis delta virus isolate dFr125e, complete genome. member12;rotated=1365;strand=+;pctid=79.6;
+OR613559	1678	687	1526	0.8396	839	1106	267	1293	310	1106	267	0	0	no	OR613559.1 Hepatitis delta virus isolate dFr989f, complete genome. member12;rotated=1366;strand=+;pctid=81.2;
+OR613572	1677	687	1525	0.8386	838	1106	267	1293	310	1106	267	0	0	no	OR613572.1 Hepatitis delta virus isolate dFr882b, complete genome. member12;rotated=1365;strand=+;pctid=79.4;
+OR613576	1674	685	1524	0.9921	835	1104	267	1293	310	1104	267	0	0	no	OR613576.1 Hepatitis delta virus isolate dFr954h, complete genome. member12;rotated=1362;strand=+;pctid=80.5;
+PP209532	1679	689	1527	0.7294	838	1108	268	1293	310	1108	268	0	0	no	PP209532.1 Hepatitis delta virus isolate IN63, complete genome. member12;rotated=1368;strand=+;pctid=79.1;
+PQ673658	1674	685	1524	0.9872	835	1104	267	1293	310	1104	267	0	0	no	PQ673658.1 Hepatitis delta virus isolate HDV02_TV_T0, complete genome. member12;rotated=1363;strand=+;pctid=79.7;
+PQ673659	1676	687	1524	0.7953	837	1105	267	1293	310	1105	267	0	0	no	PQ673659.1 Hepatitis delta virus isolate HDV03_GA_T0, complete genome. member12;rotated=1365;strand=+;pctid=79.9;
+PQ673679	1672	684	1522	0.9871	834	1103	267	1293	310	1103	267	0	0	no	PQ673679.1 Hepatitis delta virus isolate OHDV08_SY_T0, complete genome. member12;rotated=1361;strand=+;pctid=80.8;
+PZ211800	1675	686	1525	0.9922	836	1105	267	1293	310	1105	267	0	0	no	PZ211800.1 Hepatitis delta virus isolate Participant061_BL_HDV-FG, complete genome. member12;rotated=1365;strand=+;pctid=79.7;
+PZ211810	1675	687	1523	0.8453	836	1105	267	1293	310	1105	267	0	0	no	PZ211810.1 Hepatitis delta virus isolate Participant106_BL_HDV-FG, complete genome. member12;rotated=1364;strand=+;pctid=79.9;
+PZ211814	1674	686	1522	0.8475	836	1104	267	1293	310	1104	267	0	0	no	PZ211814.1 Hepatitis delta virus isolate Participant131_BL_HDV-FG, complete genome. member12;rotated=1363;strand=+;pctid=80.5;
+PZ211826	1677	688	1525	0.8453	837	1106	267	1293	310	1106	267	0	0	no	PZ211826.1 Hepatitis delta virus isolate Participant225_BL_HDV-FG, complete genome. member12;rotated=1366;strand=+;pctid=79.0;
+PZ211835	1676	687	1524	0.8427	837	1105	267	1293	310	1105	267	0	0	no	PZ211835.1 Hepatitis delta virus isolate Participant326_BL_HDV-FG, complete genome. member12;rotated=1363;strand=+;pctid=78.2;
+U81989	1679	687	1527	0.8483	839	1107	267	1293	310	1107	267	0	0	no	U81989.1 Hepatitis delta virus from Ethiopia genotype IC, complete genome. member12;rotated=1369;strand=+;pctid=81.7;
