@@ -1,0 +1,2 @@
+name	N	L_rep	n_cons_rbz	cons_rbz	frozen_source	frozen_pearson	frozen_auc	frozen_rbz_pctiles	fit_pearson	fit_auc	fit_W	fit_features	loo_pctiles
+MG711750_cluster	239	1679	2	+genomic_ribozyme:1568-1653:n238,-antigenomic_ribozyme:16-103:n239	.	.	.	.	0.858	0.990	85	Entropy,S,MS	99.7,91.7

@@ -1,0 +1,23 @@
+##gff-version 3
+# cmscan ribozyme hits, E <= 0.01, coordinates on the circle; end < start means the hit wraps the origin
+BK065550	circle	region	1	4861	.	+	.	ID=BK065550;Is_circular=true
+BK065550	cmscan	ribozyme	159	234	37.3	+	.	ID=BK065550_rz1;Name=HDV-type;model=dvr_rdva2;evalue=1.8e-05
+BK065550	cmscan	ribozyme	584	663	43.8	-	.	ID=BK065550_rz2;Name=HDV-type;model=dvr_rdva2;evalue=7.9e-07
+BK065547	circle	region	1	4861	.	+	.	ID=BK065547;Is_circular=true
+BK065547	cmscan	ribozyme	159	234	37.3	+	.	ID=BK065547_rz1;Name=HDV-type;model=dvr_rdva2;evalue=1.8e-05
+BK065547	cmscan	ribozyme	584	663	43.5	-	.	ID=BK065547_rz2;Name=HDV-type;model=dvr_rdva2;evalue=9e-07
+BK065546	circle	region	1	4861	.	+	.	ID=BK065546;Is_circular=true
+BK065546	cmscan	ribozyme	159	234	37.3	+	.	ID=BK065546_rz1;Name=HDV-type;model=dvr_rdva2;evalue=1.8e-05
+BK065546	cmscan	ribozyme	584	663	43.8	-	.	ID=BK065546_rz2;Name=HDV-type;model=dvr_rdva2;evalue=7.9e-07
+BK065329	circle	region	1	4861	.	+	.	ID=BK065329;Is_circular=true
+BK065329	cmscan	ribozyme	159	234	37.3	+	.	ID=BK065329_rz1;Name=HDV-type;model=dvr_rdva2;evalue=1.8e-05
+BK065329	cmscan	ribozyme	584	663	43.5	-	.	ID=BK065329_rz2;Name=HDV-type;model=dvr_rdva2;evalue=9e-07
+BK065328	circle	region	1	4861	.	+	.	ID=BK065328;Is_circular=true
+BK065328	cmscan	ribozyme	159	234	37.3	+	.	ID=BK065328_rz1;Name=HDV-type;model=dvr_rdva2;evalue=1.8e-05
+BK065328	cmscan	ribozyme	584	663	43.8	-	.	ID=BK065328_rz2;Name=HDV-type;model=dvr_rdva2;evalue=7.9e-07
+BK065327	circle	region	1	4861	.	+	.	ID=BK065327;Is_circular=true
+BK065327	cmscan	ribozyme	159	234	37.3	+	.	ID=BK065327_rz1;Name=HDV-type;model=dvr_rdva2;evalue=1.8e-05
+BK065327	cmscan	ribozyme	584	663	43.5	-	.	ID=BK065327_rz2;Name=HDV-type;model=dvr_rdva2;evalue=9e-07
+BK065560	circle	region	1	4829	.	+	.	ID=BK065560;Is_circular=true
+BK065560	cmscan	ribozyme	160	234	42.5	+	.	ID=BK065560_rz1;Name=HDV-type;model=dvr_rdva2;evalue=1.4e-06
+BK065560	cmscan	ribozyme	562	641	50.6	-	.	ID=BK065560_rz2;Name=HDV-type;model=dvr_rdva2;evalue=3.1e-08

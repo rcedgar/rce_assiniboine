@@ -13,4 +13,6 @@ conda run -n std python $REPO/py/rnafold_cluster_melt_corona_plot.py \
 	--gff ../deltavirus/Deltavirus.gff \
 	--name MG711750_cluster \
 	--rbzness_report out/MG711750_cluster_rbzness_fits.txt \
+	--model_out out/MG711750_cluster_rbzness_model.json \
+	--summary_out out/MG711750_cluster_rbzness_summary.tsv \
 	--out out/MG711750_cluster_melt_corona.png

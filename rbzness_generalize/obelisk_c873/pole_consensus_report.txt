@@ -1,0 +1,53 @@
+# rnafold_msa_consensus_equator_pole.py
+# MSA        /mnt/c/src/rce_assiniboine/rbzness_generalize/obelisk_c873/members.muscle3.afa
+# PairProbs  /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_pairprobs_T0
+# Seqs       18
+# Columns    1015
+# Positions and columns are 1-based.
+# Equator = argmax min(|i-j|, L-|i-j|) pair, NP = (i+j)//2, SP = (NP + L//2) % L
+
+Consensus iterations (iter, NP col, SP col, n flipped this iter):
+  iter=0  NP_col=250  SP_col=679  flipped=0
+  iter=1  NP_col=248  SP_col=751  flipped=8
+
+Inverted poles (NP<->SP swapped): 8 / 18
+  hhrObelisk_000239_000001_000001 hhrObelisk_000002_000009_000007 hhrObelisk_000539_000001_000007 hhrObelisk_000002_000005_000001 hhrObelisk_000002_000004_000035 hhrObelisk_000002_000001_000004 hhrObelisk_000002_000001_000001 hhrObelisk_000002_000002_000008
+
+Final consensus
+  NP  median_col=248
+      column offset: max=112 mean=9.8 stddev=27.3
+      ungapped seq offset: max=112 mean=9.8 median=1.5
+      offset<=0   6 (33.3%)
+      offset<=5   16 (88.9%)
+      offset<=10  16 (88.9%)
+      offset<=25  16 (88.9%)
+      offset<=50  17 (94.4%)
+  SP  median_col=751
+      column offset: max=72 mean=18.9 stddev=28.1
+      ungapped seq offset: max=72 mean=17.4 median=5.5
+      offset<=0   1 (5.6%)
+      offset<=5   9 (50.0%)
+      offset<=10  11 (61.1%)
+      offset<=25  12 (66.7%)
+      offset<=50  17 (94.4%)
+
+Per-sequence (sorted by max(NP_off, SP_off) descending)
+acc	L	eq_i	eq_j	eq_prob	eq_span	NP	SP	NP_col	SP_col	cNP_pos	cSP_pos	NP_off	SP_off	inverted	label
+hhrObelisk_000002_000001_000004	775	331	718	0.9978	387	136	524	136	753	248	522	112	2	yes	hhrObelisk_000002_000001_000004
+hhrObelisk_000002_000003_000009	839	3	413	0.5687	410	208	627	250	679	206	699	2	72	no	hhrObelisk_000002_000003_000009
+hhrObelisk_000002_000003_000007	885	42	459	0.6082	417	250	692	250	702	248	741	2	49	no	hhrObelisk_000002_000003_000007
+hhrObelisk_000002_000002_000008	900	429	879	0.5524	450	204	654	204	754	248	651	44	3	yes	hhrObelisk_000002_000002_000008
+hhrObelisk_000002_000004_000001	909	42	459	0.8296	417	250	704	250	714	248	741	2	37	no	hhrObelisk_000002_000004_000001
+hhrObelisk_000002_000002_000007	908	37	462	0.5994	425	249	703	249	715	248	739	1	36	no	hhrObelisk_000002_000002_000007
+hhrObelisk_000002_000002_000010	866	45	455	0.6609	410	250	683	250	814	248	647	2	36	no	hhrObelisk_000002_000002_000010
+hhrObelisk_000002_000001_000003	922	42	459	0.7477	417	250	711	250	719	248	743	2	32	no	hhrObelisk_000002_000001_000003
+hhrObelisk_000292_000001_000001	958	9	488	0.9412	479	248	727	248	734	248	744	0	17	no	hhrObelisk_000292_000001_000001
+hhrObelisk_000264_000001_000001	973	6	494	0.9922	485	250	736	250	743	248	744	2	8	no	hhrObelisk_000264_000001_000001
+hhrObelisk_000002_000003_000036	990	5	501	0.9791	494	253	748	253	758	248	741	5	7	no	hhrObelisk_000002_000003_000036
+hhrObelisk_000002_000002_000179	990	1	496	0.7856	495	248	743	248	755	248	739	0	4	no	hhrObelisk_000002_000002_000179
+hhrObelisk_000002_000001_000001	996	507	985	0.9994	478	248	746	248	754	248	743	0	3	yes	hhrObelisk_000002_000001_000001
+hhrObelisk_000002_000004_000035	993	497	993	1.0000	496	248	745	248	754	248	742	0	3	yes	hhrObelisk_000002_000004_000035
+hhrObelisk_000002_000009_000007	988	507	977	0.9314	470	248	742	248	753	248	740	0	2	yes	hhrObelisk_000002_000009_000007
+hhrObelisk_000002_000005_000001	991	507	980	0.7511	473	247	743	247	752	248	742	1	1	yes	hhrObelisk_000002_000005_000001
+hhrObelisk_000239_000001_000001	995	497	995	0.9766	497	248	746	248	750	248	747	0	1	yes	hhrObelisk_000239_000001_000001
+hhrObelisk_000539_000001_000007	988	513	970	0.9770	457	247	741	247	751	248	741	1	0	yes	hhrObelisk_000539_000001_000007

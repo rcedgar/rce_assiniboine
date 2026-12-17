@@ -1,0 +1,2 @@
+name	N	L_rep	n_cons_rbz	cons_rbz	frozen_source	frozen_pearson	frozen_auc	frozen_rbz_pctiles	fit_pearson	fit_auc	fit_W	fit_features	loo_pctiles	extra_models
+avsun_c1	22	435	2	+hammerhead:130-180:n22,-hammerhead:260-308:n21	MG711750_cluster	-0.193	0.608	52.4,65.1	0.943	0.998	85	Entropy,Bulge,S	89.0,99.8	MG711750_cluster_rbzness_model.json:W85:r=-0.193:auc=0.608:pct=52.4/65.1;MG711750_cluster_rbzness_model_W41.json:W41:r=-0.125:auc=0.627:pct=66.7/55.2

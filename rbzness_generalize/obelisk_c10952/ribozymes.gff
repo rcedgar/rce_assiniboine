@@ -1,0 +1,19 @@
+##gff-version 3
+# cmscan ribozyme hits, E <= 0.01, coordinates on the circle; end < start means the hit wraps the origin
+hhrObelisk_000002_000003_000020	circle	region	1	190	.	+	.	ID=hhrObelisk_000002_000003_000020;Is_circular=true
+hhrObelisk_000002_000004_000022	circle	region	1	190	.	+	.	ID=hhrObelisk_000002_000004_000022;Is_circular=true
+hhrObelisk_000002_000001_000016	circle	region	1	188	.	+	.	ID=hhrObelisk_000002_000001_000016;Is_circular=true
+hhrObelisk_000002_000002_000129	circle	region	1	187	.	+	.	ID=hhrObelisk_000002_000002_000129;Is_circular=true
+hhrObelisk_000002_000002_000131	circle	region	1	183	.	+	.	ID=hhrObelisk_000002_000002_000131;Is_circular=true
+hhrObelisk_000002_000003_000023	circle	region	1	180	.	+	.	ID=hhrObelisk_000002_000003_000023;Is_circular=true
+hhrObelisk_000002_000006_000007	circle	region	1	179	.	+	.	ID=hhrObelisk_000002_000006_000007;Is_circular=true
+hhrObelisk_000002_000004_000023	circle	region	1	177	.	+	.	ID=hhrObelisk_000002_000004_000023;Is_circular=true
+hhrObelisk_000002_000002_000132	circle	region	1	175	.	+	.	ID=hhrObelisk_000002_000002_000132;Is_circular=true
+hhrObelisk_000002_000003_000024	circle	region	1	172	.	+	.	ID=hhrObelisk_000002_000003_000024;Is_circular=true
+hhrObelisk_000002_000007_000003	circle	region	1	169	.	+	.	ID=hhrObelisk_000002_000007_000003;Is_circular=true
+hhrObelisk_000002_000002_000140	circle	region	1	168	.	+	.	ID=hhrObelisk_000002_000002_000140;Is_circular=true
+hhrObelisk_000002_000003_000026	circle	region	1	166	.	+	.	ID=hhrObelisk_000002_000003_000026;Is_circular=true
+hhrObelisk_000002_000004_000024	circle	region	1	166	.	+	.	ID=hhrObelisk_000002_000004_000024;Is_circular=true
+hhrObelisk_000002_000002_000144	circle	region	1	159	.	+	.	ID=hhrObelisk_000002_000002_000144;Is_circular=true
+hhrObelisk_000002_000002_000145	circle	region	1	159	.	+	.	ID=hhrObelisk_000002_000002_000145;Is_circular=true
+hhrObelisk_000002_000003_000033	circle	region	1	151	.	+	.	ID=hhrObelisk_000002_000003_000033;Is_circular=true

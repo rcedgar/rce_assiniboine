@@ -1,0 +1,10 @@
+circuclust v2.0.323637a 2026-12-10 19:11, 32.6Gb RAM, 128 cores
+(C) Copyright 2020 Robert C. Edgar, all rights reserved.
+https://drive5.com
+00:00 36Mb    0.0998% Reading /mnt/c/src/rce_assiniboine/rbzness_generalize/families/avsun/centroids97.fna00:00 36Mb    100.0% Reading /mnt/c/src/rce_assiniboine/rbzness_generalize/families/avsun/centroids97.fna 
+                                                                                                         
+Nucleotide sequences
+Sorting by decreasing length... done.
+00:00 4.8Gb     0.4% 0 clusters, 0 hits, largest 0, mean 0.0, len 000:00 4.8Gb   100.0% 6 clusters, 263 hits, largest 193, mean 44.8, len 120
+Index: 6 centroids, 0 M postings, 0.00 GB                                 
+Alignments: 263 banded (0 narrow-band rejects trusted), 0 full DP, 0 rejected by k-mer seed, 261 by HSP filter

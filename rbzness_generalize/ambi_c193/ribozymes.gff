@@ -1,0 +1,23 @@
+##gff-version 3
+# cmscan ribozyme hits, E <= 0.01, coordinates on the circle; end < start means the hit wraps the origin
+BK065511	circle	region	1	4621	.	+	.	ID=BK065511;Is_circular=true
+BK065511	cmscan	ribozyme	26	78	41.7	+	.	ID=BK065511_rz1;Name=hammerhead;model=hhr_all_270322;evalue=9e-11
+BK065511	cmscan	ribozyme	230	282	44.6	-	.	ID=BK065511_rz2;Name=hammerhead;model=hhr_all_270322;evalue=9.7e-12
+BK065590	circle	region	1	4610	.	+	.	ID=BK065590;Is_circular=true
+BK065590	cmscan	ribozyme	23	75	45.6	+	.	ID=BK065590_rz1;Name=hammerhead;model=hhr_all_270322;evalue=4.4e-12
+BK065590	cmscan	ribozyme	226	278	42.5	-	.	ID=BK065590_rz2;Name=hammerhead;model=hhr_all_270322;evalue=5.1e-11
+BK065577	circle	region	1	4600	.	+	.	ID=BK065577;Is_circular=true
+BK065577	cmscan	ribozyme	18	69	42.9	+	.	ID=BK065577_rz1;Name=hammerhead;model=hhr_all_270322;evalue=3.6e-11
+BK065577	cmscan	ribozyme	215	266	39.4	-	.	ID=BK065577_rz2;Name=hammerhead;model=hhr_all_270322;evalue=5e-10
+BK065554	circle	region	1	4600	.	+	.	ID=BK065554;Is_circular=true
+BK065554	cmscan	ribozyme	18	69	42.9	+	.	ID=BK065554_rz1;Name=hammerhead;model=hhr_all_270322;evalue=3.6e-11
+BK065554	cmscan	ribozyme	215	266	39.4	-	.	ID=BK065554_rz2;Name=hammerhead;model=hhr_all_270322;evalue=5e-10
+BK065553	circle	region	1	4600	.	+	.	ID=BK065553;Is_circular=true
+BK065553	cmscan	ribozyme	18	69	42.9	+	.	ID=BK065553_rz1;Name=hammerhead;model=hhr_all_270322;evalue=3.6e-11
+BK065553	cmscan	ribozyme	215	266	39.4	-	.	ID=BK065553_rz2;Name=hammerhead;model=hhr_all_270322;evalue=5e-10
+BK065471	circle	region	1	4600	.	+	.	ID=BK065471;Is_circular=true
+BK065471	cmscan	ribozyme	18	69	42.9	+	.	ID=BK065471_rz1;Name=hammerhead;model=hhr_all_270322;evalue=3.6e-11
+BK065471	cmscan	ribozyme	215	266	39.4	-	.	ID=BK065471_rz2;Name=hammerhead;model=hhr_all_270322;evalue=5e-10
+BK065362	circle	region	1	4600	.	+	.	ID=BK065362;Is_circular=true
+BK065362	cmscan	ribozyme	18	69	42.9	+	.	ID=BK065362_rz1;Name=hammerhead;model=hhr_all_270322;evalue=3.6e-11
+BK065362	cmscan	ribozyme	215	266	39.4	-	.	ID=BK065362_rz2;Name=hammerhead;model=hhr_all_270322;evalue=5e-10

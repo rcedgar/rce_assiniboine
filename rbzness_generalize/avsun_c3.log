@@ -1,0 +1,30 @@
+avsun_c3: 60 members, max length 354, RNAfold jobs 32
+60 sequences, 117 ribozyme hits
+avsun_c3: 60 / 60 members with a ribozyme hit
+60 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/circle_mfepairprobs_T0
+60 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/circle_mfepairprobs_T10
+60 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/circle_mfepairprobs_T20
+60 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/circle_mfepairprobs_T30
+60 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/circle_mfepairprobs_T40
+60 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/circle_mfepairprobs_T50
+60 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/circle_mfepairprobs_T60
+60 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/circle_mfepairprobs_T70
+60 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/circle_mfepairprobs_T80
+60 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/circle_mfepairprobs_T90
+60 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/circle_mfepairprobs_T100
+120 segments -> /mnt/c/src/rce_assiniboine/rbzness_generalize/avsun_c3/polecut.fna
+NP_col=176 SP_col=369 inverted=0/60 -> /mnt/c/src/rce_assiniboine/rbzness_generalize/avsun_c3/pole_consensus_report.txt
+120 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/polecut_mfepairprobs_T0
+120 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/polecut_mfepairprobs_T10
+120 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/polecut_mfepairprobs_T20
+120 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/polecut_mfepairprobs_T30
+120 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/polecut_mfepairprobs_T40
+120 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/polecut_mfepairprobs_T50
+120 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/polecut_mfepairprobs_T60
+120 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/polecut_mfepairprobs_T70
+120 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/polecut_mfepairprobs_T80
+120 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/polecut_mfepairprobs_T90
+120 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c3/polecut_mfepairprobs_T100
+avsun_c3: done
+name	N	L_rep	n_cons_rbz	cons_rbz	frozen_source	frozen_pearson	frozen_auc	frozen_rbz_pctiles	fit_pearson	fit_auc	fit_W	fit_features	loo_pctiles	extra_models
+avsun_c3	60	340	2	+hammerhead:117-164:n58,-hammerhead:176-223:n59	MG711750_cluster	-0.260	0.298	65.3,6.5	0.889	0.987	41	Entropy,MS	88.8,97.1	MG711750_cluster_rbzness_model.json:W85:r=-0.260:auc=0.298:pct=65.3/6.5;MG711750_cluster_rbzness_model_W41.json:W41:r=-0.092:auc=0.416:pct=64.7/27.9

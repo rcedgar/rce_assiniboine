@@ -1,0 +1,16 @@
+REP=AJ536615 gap_vs_majority_letter=0 letter_vs_majority_gap=0
+consensus + ribozyme hammerhead: x -103..-55 (REP pos 232..280), n=31, start IQR -103..-103, range -103..-103
+consensus - ribozyme hammerhead: x 56..104 (REP pos 57..105), n=31, start IQR 56..56, range 56..56
+Bulge REP-median genome_mean=28.323 rbz+=21.224 rbz-=20.408
+M REP-median genome_mean=0.163 rbz+=0.082 rbz-=0.076
+S REP-median genome_mean=0.477 rbz+=0.545 rbz-=0.534
+MS REP-median genome_mean=0.195 rbz+=0.141 rbz-=0.152
+Top_freq genome_mean=0.946 rbz+=0.981 rbz-=0.961
+Entropy genome_mean=0.201 rbz+=0.097 rbz-=0.156
+frozen model from MG711750_cluster: pearson=0.472 AUC=0.829 rbz0(+hammerhead)=0.78/pct96.7 rbz1(-hammerhead)=0.24/pct60.2
+extra models: MG711750_cluster_rbzness_model.json:W85:r=0.472:auc=0.829:pct=96.7/60.2;MG711750_cluster_rbzness_model_W41.json:W41:r=0.602:auc=0.870:pct=99.1/67.4
+rbzness: pearson=0.877 (best any model 0.885) W=85 features=Entropy,Bulge,S
+rbzness = 1 / (1 + exp(-z)),   z = +1.81 + 13.5*<Entropy> - 0.678*<Bulge_pct> + 25.7*<S>,   <f> = mean of f over a centred 85 nt window
+  leave-out + ribozyme: mean rbzness 0.594, percentile among windows 91.9
+  leave-out - ribozyme: mean rbzness 0.371, percentile among windows 81.1
+-> /mnt/c/src/rce_assiniboine/rbzness_generalize/avsun_c4/avsun_c4_melt_corona.png

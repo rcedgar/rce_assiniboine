@@ -1,0 +1,13 @@
+C	mito_NV_7c371645c144edb6 type=mitovirus species=Grapevine-associated_mitovirus_14 source=img len=3363 symmetric=0 rz=none	.	.
+H	mito_NV_e91b97e950d34781 type=mitovirus species=Grapevine-associated_mitovirus_14 source=img len=3363 symmetric=0 rz=none	mito_NV_7c371645c144edb6 type=mitovirus species=Grapevine-associated_mitovirus_14 source=img len=3363 symmetric=0 rz=none	+	100.0	0
+H	mito_NV_93877f2efb959c48 type=mitovirus species=Grapevine-associated_mitovirus_14 source=img len=3363 symmetric=0 rz=none	mito_NV_7c371645c144edb6 type=mitovirus species=Grapevine-associated_mitovirus_14 source=img len=3363 symmetric=0 rz=none	+	99.4	0
+C	mito_NV_d6d6da2a1c1214f7 type=mitovirus species=Grapevine-associated_mitovirus_13 source=img len=3283 symmetric=1 rz=Twister/Twister	.	.
+C	mito_NV_65c4163d3eec2992 type=mitovirus species=Grapevine-associated_mitovirus_13 source=img len=3058 symmetric=1 rz=HHR/Twister	.	.
+C	mito_NV_7c843ca4fbf74873 type=viroid species=Peach_latent_mosaic_viroid source=img len=1960 symmetric=0 rz=HHR	.	.
+C	mito_NV_1c9bebe938dbeff9 type=viroid species=Eggplant_latent_viroid source=img len=1057 symmetric=0 rz=HHR	.	.
+H	mito_NV_e6fbb2e86bb51b5f type=viroid species=Eggplant_latent_viroid source=img len=1057 symmetric=0 rz=HHR	mito_NV_1c9bebe938dbeff9 type=viroid species=Eggplant_latent_viroid source=img len=1057 symmetric=0 rz=HHR	+	99.8	0
+C	mito_NV_9b715e809318d925 type=viroid species=Eggplant_latent_viroid source=img len=1011 symmetric=0 rz=HHR	.	.
+H	mito_NV_1d9dcce421de89a5 type=viroid species=Eggplant_latent_viroid source=img len=1011 symmetric=0 rz=HHR	mito_NV_9b715e809318d925 type=viroid species=Eggplant_latent_viroid source=img len=1011 symmetric=0 rz=HHR	+	98.2	111
+C	mito_NV_ce97a22156a6caaa type=viroid species=Apple_hammerhead_viroid source=img len=639 symmetric=0 rz=none	.	.
+C	mito_NV_7f9fbe81a61dc2fd type=viroid species=Eggplant_latent_viroid source=img len=605 symmetric=1 rz=HHR/HHR	.	.
+C	mito_NV_136c8ad0ebc364c9 type=viroid species=Eggplant_latent_viroid source=img len=551 symmetric=1 rz=HHR/HHR	.	.

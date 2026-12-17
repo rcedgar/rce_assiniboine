@@ -1,0 +1,10 @@
+circuclust v2.0.323637a 2026-12-10 19:11, 32.6Gb RAM, 128 cores
+(C) Copyright 2020 Robert C. Edgar, all rights reserved.
+https://drive5.com
+00:00 36Mb    0.0998% Reading /mnt/c/src/rce_assiniboine/big_viroids_org/Benjamin-Lee-viroiddb-757a9e0/db/avsunviroidae.fasta00:01 36Mb     99.9% Reading /mnt/c/src/rce_assiniboine/big_viroids_org/Benjamin-Lee-viroiddb-757a9e0/db/avsunviroidae.fasta 00:01 38Mb    100.0% Reading /mnt/c/src/rce_assiniboine/big_viroids_org/Benjamin-Lee-viroiddb-757a9e0/db/avsunviroidae.fasta
+                                                                                                                            
+Nucleotide sequences
+Sorting by decreasing length... done.
+00:01 4.8Gb   0.0189% 0 clusters, 0 hits, largest 0, mean 0.0, len 000:01 4.8Gb   100.0% 269 clusters, 5015 hits, largest 3063, mean 19.6, len 120
+Index: 269 centroids, 0 M postings, 0.01 GB                                   
+Alignments: 8020 banded (0 narrow-band rejects trusted), 0 full DP, 256 rejected by k-mer seed, 0 by HSP filter

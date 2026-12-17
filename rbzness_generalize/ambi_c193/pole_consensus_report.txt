@@ -1,0 +1,40 @@
+# rnafold_msa_consensus_equator_pole.py
+# MSA        /mnt/c/src/rce_assiniboine/rbzness_generalize/ambi_c193/members.muscle3.afa
+# PairProbs  /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c193/circle_pairprobs_T0
+# Seqs       7
+# Columns    4676
+# Positions and columns are 1-based.
+# Equator = argmax min(|i-j|, L-|i-j|) pair, NP = (i+j)//2, SP = (NP + L//2) % L
+
+Consensus iterations (iter, NP col, SP col, n flipped this iter):
+  iter=0  NP_col=2480  SP_col=133  flipped=0
+
+Inverted poles (NP<->SP swapped): 0 / 7
+
+Final consensus
+  NP  median_col=2480
+      column offset: max=3 mean=0.9 stddev=1.4
+      ungapped seq offset: max=3 mean=0.9 median=0.0
+      offset<=0   5 (71.4%)
+      offset<=5   7 (100.0%)
+      offset<=10  7 (100.0%)
+      offset<=25  7 (100.0%)
+      offset<=50  7 (100.0%)
+  SP  median_col=133
+      column offset: max=7 mean=1.9 stddev=2.9
+      ungapped seq offset: max=6 mean=1.6 median=0.0
+      offset<=0   5 (71.4%)
+      offset<=5   6 (85.7%)
+      offset<=10  7 (100.0%)
+      offset<=25  7 (100.0%)
+      offset<=50  7 (100.0%)
+
+Per-sequence (sorted by max(NP_off, SP_off) descending)
+acc	L	eq_i	eq_j	eq_prob	eq_span	NP	SP	NP_col	SP_col	cNP_pos	cSP_pos	NP_off	SP_off	inverted	label
+BK065511	4621	1282	3592	0.9833	2310	2437	126	2477	127	2440	132	3	6	no	BK065511
+BK065590	4610	1275	3579	0.9993	2304	2427	122	2477	126	2430	127	3	5	no	BK065590
+BK065362	4600	1270	3569	0.9892	2299	2419	119	2480	133	2419	119	0	0	no	BK065362
+BK065471	4600	1270	3569	0.9863	2299	2419	119	2480	133	2419	119	0	0	no	BK065471
+BK065553	4600	1270	3569	0.9857	2299	2419	119	2480	133	2419	119	0	0	no	BK065553
+BK065554	4600	1270	3569	0.9857	2299	2419	119	2480	133	2419	119	0	0	no	BK065554
+BK065577	4600	1270	3569	0.8504	2299	2419	119	2480	133	2419	119	0	0	no	BK065577

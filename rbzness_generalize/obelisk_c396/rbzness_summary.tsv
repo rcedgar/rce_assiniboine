@@ -1,0 +1,2 @@
+name	N	L_rep	n_cons_rbz	cons_rbz	frozen_source	frozen_pearson	frozen_auc	frozen_rbz_pctiles	fit_pearson	fit_auc	fit_W	fit_features	loo_pctiles	extra_models
+obelisk_c396	15	1056	2	+hammerhead:288-358:n15,-hammerhead:699-747:n13	MG711750_cluster	0.528	0.869	95.6,85.8	0.780	0.973	41	Entropy,M,MS	95.7,94.7	MG711750_cluster_rbzness_model.json:W85:r=0.528:auc=0.869:pct=95.6/85.8;MG711750_cluster_rbzness_model_W41.json:W41:r=0.563:auc=0.890:pct=97.6/94.1

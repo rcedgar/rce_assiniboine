@@ -1,0 +1,63 @@
+~/rce_assiniboine/big_output/rod_vleness.tsv # S>=1
+
+~/rce_assiniboine/kitchen_sink_novel_ROD_2026-12-10/novel_contigs.tsv # already found, discard
+
+## ~/src/kitchen_sink/py/*novel*.py # don't need
+
+# tf ~/rce_assiniboine/kitchen_sink_novel_ROD_2026-12-10/novel_contigs.tsv
+     1  contig
+     2  rod_label
+     3  length_nt
+     4  status
+     5  families
+     6  best_hmm
+     7  best_hmm_kind
+     8  best_hmm_evalue
+     9  n_hit_orfs
+    10  n_orfs
+    11  best_orf
+    12  best_orf_len
+    13  prot_hit_family
+    14  prot_hit
+    15  prot_identity
+    16  prot_qcov
+    17  prot_evalue
+    18  rbz_plus
+    19  evalue_plus
+    21  evalue_minus
+
+cut -f 21 ~/rce_assiniboine/kitchen_sink_novel_ROD_2026-12-10/novel_contigs.tsv | sort -g | tail
+
+ambi_msa_AmRdRp_chong
+ambi_hmm_Ambi_RdRp
+
+/watson/rnalab/robedgar/rce_assiniboine/vle_positive_set/min_id60
+
+ribozymes.sorted_increasing_evalue.tsv
+
+106 hhr_all_270322 with E-value >= 0.0001
+
+small_cm_training_alignments nr. seqs
+=====================================
+9       twister_p3.sto twister-P3
+24      hhr_type2.sto
+45      pistol.sto
+56      DVR4.sto
+67      newhhr2_b.sto
+84      hairpin1_meta.sto
+112     twister_sister.sto
+153     hatchet.sto
+198     fusarihhr1_NCBI_2_10.sto
+201     mini_newhhr_FINAL.sto
+215     twister_p5.sto
+815     dvr_rdva2.sto
+1613    twister_p1.sto
+1622    hhr_all_270322.sto
+1976    vs4_serra_ref.sto
+
+Find contigs with S>=1 and hit to twister-P3 CM
+~/rce_assiniboine/big_output/rod_vleness.tsv # S is column 5
+ROD_v1.1_cmsearch_small-2026-11-06.tbl # output from cmsearch
+
+Marcos' discussion about psuedoknots:
+https://hackseq-rna.slack.com/archives/D01S4LNUEB1/p1797275286063639

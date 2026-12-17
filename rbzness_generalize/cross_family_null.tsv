@@ -1,0 +1,13 @@
+cluster	family	real_best_r	null_mean	null_95pct	null_max	p
+MG711750_cluster	Deltavirus	0.858	0.552	0.803	0.878	0.0588
+ambi_c193	ambi	0.286	0.287	0.611	0.689	0.353
+ambi_c228	ambi	0.350	0.318	0.519	0.679	0.353
+ambi_c68	ambi	0.504	0.317	0.594	0.719	0.137
+avsun_c1	avsun	0.946	0.689	0.891	0.917	0.0196
+avsun_c3	avsun	0.897	0.736	0.890	0.899	0.0392
+avsun_c4	avsun	0.885	0.753	0.930	0.952	0.176
+dez_c1	dez	0.761	0.685	0.881	0.911	0.314
+dez_c2	dez	0.895	0.714	0.903	0.910	0.098
+dez_c3	dez	0.619	0.620	0.854	0.880	0.49
+obelisk_c396	obelisk	0.787	0.547	0.857	0.913	0.118
+obelisk_c873	obelisk	0.718	0.599	0.877	0.926	0.196

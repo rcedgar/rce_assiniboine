@@ -1,0 +1,19 @@
+##gff-version 3
+# cmscan ribozyme hits, E <= 0.01, coordinates on the circle; end < start means the hit wraps the origin
+BK065728	circle	region	1	4508	.	+	.	ID=BK065728;Is_circular=true
+BK065728	cmscan	ribozyme	38	100	50.1	+	.	ID=BK065728_rz1;Name=HDV-type;model=dvr_rdva2;evalue=3.7e-08
+BK065671	circle	region	1	4508	.	+	.	ID=BK065671;Is_circular=true
+BK065671	cmscan	ribozyme	38	100	50.1	+	.	ID=BK065671_rz1;Name=HDV-type;model=dvr_rdva2;evalue=3.7e-08
+BK065495	circle	region	1	4508	.	+	.	ID=BK065495;Is_circular=true
+BK065495	cmscan	ribozyme	38	100	50.1	+	.	ID=BK065495_rz1;Name=HDV-type;model=dvr_rdva2;evalue=3.7e-08
+BK065463	circle	region	1	4508	.	+	.	ID=BK065463;Is_circular=true
+BK065463	cmscan	ribozyme	38	100	50.1	+	.	ID=BK065463_rz1;Name=HDV-type;model=dvr_rdva2;evalue=3.7e-08
+BK065698	circle	region	1	4506	.	+	.	ID=BK065698;Is_circular=true
+BK065698	cmscan	ribozyme	39	108	54.3	+	.	ID=BK065698_rz1;Name=HDV-type;model=dvr_rdva2;evalue=5e-09
+BK065698	cmscan	ribozyme	308	382	29.0	-	.	ID=BK065698_rz2;Name=HDV-type;model=dvr_rdva2;evalue=0.00082
+BK065584	circle	region	1	4506	.	+	.	ID=BK065584;Is_circular=true
+BK065584	cmscan	ribozyme	39	108	54.3	+	.	ID=BK065584_rz1;Name=HDV-type;model=dvr_rdva2;evalue=5e-09
+BK065584	cmscan	ribozyme	308	382	29.0	-	.	ID=BK065584_rz2;Name=HDV-type;model=dvr_rdva2;evalue=0.00082
+BK065486	circle	region	1	4506	.	+	.	ID=BK065486;Is_circular=true
+BK065486	cmscan	ribozyme	39	108	54.3	+	.	ID=BK065486_rz1;Name=HDV-type;model=dvr_rdva2;evalue=5e-09
+BK065486	cmscan	ribozyme	308	382	29.0	-	.	ID=BK065486_rz2;Name=HDV-type;model=dvr_rdva2;evalue=0.00082

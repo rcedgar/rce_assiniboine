@@ -1,0 +1,30 @@
+ambi_c68: 7 members, max length 4861, RNAfold jobs 8
+7 sequences, 14 ribozyme hits
+ambi_c68: 7 / 7 members with a ribozyme hit
+7 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/circle_mfepairprobs_T0
+7 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/circle_mfepairprobs_T10
+7 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/circle_mfepairprobs_T20
+7 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/circle_mfepairprobs_T30
+7 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/circle_mfepairprobs_T40
+7 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/circle_mfepairprobs_T50
+7 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/circle_mfepairprobs_T60
+7 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/circle_mfepairprobs_T70
+7 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/circle_mfepairprobs_T80
+7 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/circle_mfepairprobs_T90
+7 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/circle_mfepairprobs_T100
+14 segments -> /mnt/c/src/rce_assiniboine/rbzness_generalize/ambi_c68/polecut.fna
+NP_col=2774 SP_col=324 inverted=0/7 -> /mnt/c/src/rce_assiniboine/rbzness_generalize/ambi_c68/pole_consensus_report.txt
+14 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/polecut_mfepairprobs_T0
+14 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/polecut_mfepairprobs_T10
+14 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/polecut_mfepairprobs_T20
+14 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/polecut_mfepairprobs_T30
+14 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/polecut_mfepairprobs_T40
+14 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/polecut_mfepairprobs_T50
+14 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/polecut_mfepairprobs_T60
+14 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/polecut_mfepairprobs_T70
+14 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/polecut_mfepairprobs_T80
+14 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/polecut_mfepairprobs_T90
+14 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/ambi_c68/polecut_mfepairprobs_T100
+ambi_c68: done
+name	N	L_rep	n_cons_rbz	cons_rbz	frozen_source	frozen_pearson	frozen_auc	frozen_rbz_pctiles	fit_pearson	fit_auc	fit_W	fit_features	loo_pctiles	extra_models
+ambi_c68	7	4861	2	+HDV-type:2273-2348:n7,-HDV-type:2698-2777:n7	MG711750_cluster	-0.052	0.478	57.2,50.3	0.502	0.805	61	Entropy,M,S,MS	97.0,82.9	MG711750_cluster_rbzness_model.json:W85:r=-0.052:auc=0.478:pct=57.2/50.3;MG711750_cluster_rbzness_model_W41.json:W41:r=-0.028:auc=0.595:pct=60.8/62.0

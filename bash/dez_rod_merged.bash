@@ -26,10 +26,10 @@
 
 cd "$(dirname "$0")"
 
-MERGED=../dez_rod_merged.fa
+MERGED=../dez_rod_denovo/dez_rod_merged.fa
 OUT=../dez_rod_denovo
-TBL=../dez_rbz_background_null/rodfam_rbz.tbl
-ROD=../dez_rbz_background_null/rodfam_members.fa
+TBL=../dez_rod_denovo/dez_rbz_background_null/rodfam_rbz.tbl
+ROD=../dez_rod_denovo/dez_rbz_background_null/rodfam_members.fa
 mkdir -p $OUT
 
 ########## 1. The CM-positive ROD labels, from the answer-key search

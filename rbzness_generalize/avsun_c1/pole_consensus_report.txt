@@ -1,0 +1,57 @@
+# rnafold_msa_consensus_equator_pole.py
+# MSA        /mnt/c/src/rce_assiniboine/rbzness_generalize/avsun_c1/members.muscle3.afa
+# PairProbs  /mnt/c/src/rce_assiniboine/big_rbzness_generalize/avsun_c1/circle_pairprobs_T0
+# Seqs       22
+# Columns    440
+# Positions and columns are 1-based.
+# Equator = argmax min(|i-j|, L-|i-j|) pair, NP = (i+j)//2, SP = (NP + L//2) % L
+
+Consensus iterations (iter, NP col, SP col, n flipped this iter):
+  iter=0  NP_col=304  SP_col=87  flipped=0
+  iter=1  NP_col=305  SP_col=85  flipped=9
+
+Inverted poles (NP<->SP swapped): 9 / 22
+  MN786529 MN786530 MH643697 MK188695 MK188689 MK188699 MK188691 MT993976 MK188694
+
+Final consensus
+  NP  median_col=305
+      column offset: max=48 mean=6.5 stddev=16.3
+      ungapped seq offset: max=48 mean=6.5 median=1.0
+      offset<=0   9 (40.9%)
+      offset<=5   19 (86.4%)
+      offset<=10  19 (86.4%)
+      offset<=25  19 (86.4%)
+      offset<=50  22 (100.0%)
+  SP  median_col=85
+      column offset: max=49 mean=6.4 stddev=16.3
+      ungapped seq offset: max=49 mean=6.4 median=0.0
+      offset<=0   12 (54.5%)
+      offset<=5   19 (86.4%)
+      offset<=10  19 (86.4%)
+      offset<=25  19 (86.4%)
+      offset<=50  22 (100.0%)
+
+Per-sequence (sorted by max(NP_off, SP_off) descending)
+acc	L	eq_i	eq_j	eq_prob	eq_span	NP	SP	NP_col	SP_col	cNP_pos	cSP_pos	NP_off	SP_off	inverted	label
+MK188686	434	265	433	0.5248	168	349	132	353	134	301	83	48	49	no	MK188686
+MH049330	433	264	432	0.5480	168	348	131	353	133	300	83	48	48	no	MH049330
+MT993977	433	174	359	0.8776	185	266	49	268	49	302	85	36	36	no	MT993977
+MT127884	433	194	411	0.8677	216	302	85	307	87	300	83	2	2	no	MT127884
+MH643697	434	3	167	0.8261	164	302	85	304	85	303	85	1	0	yes	MH643697
+MK188689	433	4	165	0.5762	161	300	84	304	85	301	84	1	0	yes	MK188689
+MK188691	434	3	165	0.8356	162	301	84	305	86	301	83	0	1	yes	MK188691
+MK188692	433	184	417	0.5035	200	300	83	304	86	301	82	1	1	no	MK188692
+MK188696	435	190	415	0.8090	210	302	84	305	84	302	85	0	1	no	MK188696
+MK188699	433	3	166	0.5927	163	300	84	304	85	301	84	1	0	yes	MK188699
+MK188703	433	183	419	0.6582	197	301	84	306	86	300	83	1	1	no	MK188703
+MK947213	436	186	419	0.9928	203	302	84	304	84	303	85	1	1	no	MK947213
+MN786529	436	3	167	0.8579	164	303	85	306	85	302	85	1	0	yes	MN786529
+MT127883	433	188	415	0.9569	206	301	84	306	86	300	83	1	1	no	MT127883
+MT993976	435	3	167	0.7581	164	302	85	304	85	303	85	1	0	yes	MT993976
+MH643696	434	186	419	0.9928	201	302	85	305	85	302	85	0	0	no	MH643696
+MH643703	434	190	415	0.8023	209	302	85	305	85	302	85	0	0	no	MH643703
+MH643712	434	190	415	0.8420	209	302	85	305	85	302	85	0	0	no	MH643712
+MK188694	435	6	164	0.9985	158	302	85	305	85	302	85	0	0	yes	MK188694
+MK188695	434	3	167	0.5844	164	302	85	305	85	302	85	0	0	yes	MK188695
+MK188698	433	185	417	0.9589	201	301	84	305	85	301	84	0	0	no	MK188698
+MN786530	434	3	167	0.6829	164	302	85	305	85	302	85	0	0	yes	MN786530

@@ -1,0 +1,91 @@
+Clusters: 12, families: Deltavirus(1), ambi(3), avsun(3), dez(3), obelisk(2)
+
+1. Single-feature AUC (feature averaged over 41 nt; > 0.5 = higher in ribozymes)
+cluster          family   Top_freq  Entropy    Bulge        M        S       MS
+MG711750_cluster Deltavirus    0.958    0.018    0.396    0.237    0.935    0.573
+ambi_c193        ambi        0.490    0.467    0.370    0.155    0.556    0.301
+ambi_c228        ambi        0.668    0.319    0.436    0.149    0.673    0.227
+ambi_c68         ambi        0.556    0.400    0.542    0.228    0.352    0.217
+avsun_c1         avsun       0.903    0.111    0.079    0.304    0.274    0.229
+avsun_c3         avsun       0.233    0.765    0.160    0.047    0.320    0.049
+avsun_c4         avsun       0.656    0.350    0.088    0.246    0.705    0.315
+dez_c1           dez         0.741    0.262    0.423    0.070    0.399    0.150
+dez_c2           dez         0.737    0.278    0.620    0.076    0.696    0.175
+dez_c3           dez         0.776    0.217    0.664    0.417    0.402    0.362
+obelisk_c396     obelisk     0.703    0.198    0.099    0.054    0.801    0.172
+obelisk_c873     obelisk     0.357    0.432    0.310    0.175    0.789    0.294
+
+2. In-family best-fit Pearson r vs 50 random placements of the ribozyme spans (same search: 63 subsets x 5 windows)
+cluster          family      real null_mean   null_95  null_max       p
+MG711750_cluster Deltavirus   0.858     0.552     0.803     0.878  0.0588
+ambi_c193        ambi       0.286     0.287     0.611     0.689   0.353
+ambi_c228        ambi       0.350     0.318     0.519     0.679   0.353
+ambi_c68         ambi       0.504     0.317     0.594     0.719   0.137
+avsun_c1         avsun      0.946     0.689     0.891     0.917  0.0196
+avsun_c3         avsun      0.897     0.736     0.890     0.899  0.0392
+avsun_c4         avsun      0.885     0.753     0.930     0.952   0.176
+dez_c1           dez        0.761     0.685     0.881     0.911   0.314
+dez_c2           dez        0.895     0.714     0.903     0.910   0.098
+dez_c3           dez        0.619     0.620     0.854     0.880    0.49
+obelisk_c396     obelisk    0.787     0.547     0.857     0.913   0.118
+obelisk_c873     obelisk    0.718     0.599     0.877     0.926   0.196
+
+3. Leave-one-family-out: model chosen and fitted on the other families, applied unchanged to the held-out family
+  training = all, scaling = raw
+    held out Deltavirus W=61  M,MS                         train AUC 0.832 | MG711750_cluster test AUC 0.695 (null mean 0.50, 95% 0.79, p 0.170) r 0.195 rbz pctiles 81,70
+    held out ambi     W=61  Entropy,Bulge,M,MS           train AUC 0.863 | ambi_c193        test AUC 0.805 (null mean 0.50, 95% 0.79, p 0.044) r 0.146 rbz pctiles 92,78
+    held out ambi     W=61  Entropy,Bulge,M,MS           train AUC 0.863 | ambi_c228        test AUC 0.884 (null mean 0.49, 95% 0.83, p 0.010) r 0.293 rbz pctiles 78,99
+    held out ambi     W=61  Entropy,Bulge,M,MS           train AUC 0.863 | ambi_c68         test AUC 0.707 (null mean 0.49, 95% 0.76, p 0.098) r 0.143 rbz pctiles 97,54
+    held out avsun    W=61  M                            train AUC 0.835 | avsun_c1         test AUC 0.682 (null mean 0.50, 95% 0.85, p 0.220) r 0.213 rbz pctiles 51,81
+    held out avsun    W=61  M                            train AUC 0.835 | avsun_c3         test AUC 0.961 (null mean 0.51, 95% 0.89, p 0.004) r 0.770 rbz pctiles 86,93
+    held out avsun    W=61  M                            train AUC 0.835 | avsun_c4         test AUC 0.715 (null mean 0.51, 95% 0.86, p 0.204) r 0.368 rbz pctiles 70,69
+    held out dez      W=61  Top_freq,Entropy,Bulge,M     train AUC 0.889 | dez_c1           test AUC 0.825 (null mean 0.51, 95% 0.83, p 0.056) r 0.561 rbz pctiles 93,66
+    held out dez      W=61  Top_freq,Entropy,Bulge,M     train AUC 0.889 | dez_c2           test AUC 0.867 (null mean 0.51, 95% 0.78, p 0.002) r 0.567 rbz pctiles 88,94
+    held out dez      W=61  Top_freq,Entropy,Bulge,M     train AUC 0.889 | dez_c3           test AUC 0.498 (null mean 0.50, 95% 0.74, p 0.547) r 0.036 rbz pctiles 93,10
+    held out obelisk  W=61  M,MS                         train AUC 0.807 | obelisk_c396     test AUC 0.961 (null mean 0.50, 95% 0.83, p 0.008) r 0.636 rbz pctiles 93,91
+    held out obelisk  W=61  M,MS                         train AUC 0.807 | obelisk_c873     test AUC 0.839 (null mean 0.49, 95% 0.82, p 0.030) r 0.405 rbz pctiles 92,76
+  training = all, scaling = z
+    held out Deltavirus W=61  Entropy,Bulge,M,S            train AUC 0.863 | MG711750_cluster test AUC 0.856 (null mean 0.49, 95% 0.78, p 0.014) r 0.561 rbz pctiles 97,91
+    held out ambi     W=61  Entropy,Bulge,M,S            train AUC 0.871 | ambi_c193        test AUC 0.762 (null mean 0.50, 95% 0.81, p 0.092) r 0.120 rbz pctiles 87,69
+    held out ambi     W=61  Entropy,Bulge,M,S            train AUC 0.871 | ambi_c228        test AUC 0.881 (null mean 0.50, 95% 0.79, p 0.014) r 0.343 rbz pctiles 99,92
+    held out ambi     W=61  Entropy,Bulge,M,S            train AUC 0.871 | ambi_c68         test AUC 0.747 (null mean 0.50, 95% 0.77, p 0.070) r 0.223 rbz pctiles 99,60
+    held out avsun    W=61  Entropy,M,S                  train AUC 0.870 | avsun_c1         test AUC 0.697 (null mean 0.49, 95% 0.86, p 0.176) r 0.161 rbz pctiles 60,74
+    held out avsun    W=61  Entropy,M,S                  train AUC 0.870 | avsun_c3         test AUC 0.779 (null mean 0.51, 95% 0.87, p 0.104) r 0.390 rbz pctiles 78,69
+    held out avsun    W=61  Entropy,M,S                  train AUC 0.870 | avsun_c4         test AUC 0.845 (null mean 0.50, 95% 0.83, p 0.036) r 0.640 rbz pctiles 94,71
+    held out dez      W=61  Top_freq,Entropy,Bulge,M     train AUC 0.883 | dez_c1           test AUC 0.867 (null mean 0.50, 95% 0.84, p 0.036) r 0.632 rbz pctiles 93,77
+    held out dez      W=61  Top_freq,Entropy,Bulge,M     train AUC 0.883 | dez_c2           test AUC 0.885 (null mean 0.48, 95% 0.81, p 0.006) r 0.603 rbz pctiles 79,99
+    held out dez      W=61  Top_freq,Entropy,Bulge,M     train AUC 0.883 | dez_c3           test AUC 0.609 (null mean 0.49, 95% 0.76, p 0.250) r 0.129 rbz pctiles 91,20
+    held out obelisk  W=61  Entropy,Bulge,M,S            train AUC 0.847 | obelisk_c396     test AUC 0.965 (null mean 0.49, 95% 0.79, p 0.004) r 0.732 rbz pctiles 97,93
+    held out obelisk  W=61  Entropy,Bulge,M,S            train AUC 0.847 | obelisk_c873     test AUC 0.854 (null mean 0.48, 95% 0.78, p 0.010) r 0.441 rbz pctiles 83,94
+  training = noDV, scaling = raw
+    held out Deltavirus W=61  M,MS                         train AUC 0.832 | MG711750_cluster test AUC 0.695 (null mean 0.51, 95% 0.79, p 0.152) r 0.195 rbz pctiles 81,70
+    held out ambi     W=61  Entropy,Bulge,M,S            train AUC 0.875 | ambi_c193        test AUC 0.859 (null mean 0.51, 95% 0.80, p 0.014) r 0.177 rbz pctiles 92,93
+    held out ambi     W=61  Entropy,Bulge,M,S            train AUC 0.875 | ambi_c228        test AUC 0.888 (null mean 0.50, 95% 0.85, p 0.024) r 0.238 rbz pctiles 80,96
+    held out ambi     W=61  Entropy,Bulge,M,S            train AUC 0.875 | ambi_c68         test AUC 0.762 (null mean 0.50, 95% 0.74, p 0.038) r 0.184 rbz pctiles 98,67
+    held out avsun    W=61  M,MS                         train AUC 0.848 | avsun_c1         test AUC 0.691 (null mean 0.49, 95% 0.82, p 0.194) r 0.225 rbz pctiles 52,80
+    held out avsun    W=61  M,MS                         train AUC 0.848 | avsun_c3         test AUC 0.963 (null mean 0.49, 95% 0.89, p 0.012) r 0.773 rbz pctiles 86,92
+    held out avsun    W=61  M,MS                         train AUC 0.848 | avsun_c4         test AUC 0.712 (null mean 0.49, 95% 0.87, p 0.170) r 0.363 rbz pctiles 70,69
+    held out dez      W=61  Bulge,M,MS                   train AUC 0.878 | dez_c1           test AUC 0.753 (null mean 0.49, 95% 0.84, p 0.138) r 0.405 rbz pctiles 87,44
+    held out dez      W=61  Bulge,M,MS                   train AUC 0.878 | dez_c2           test AUC 0.711 (null mean 0.50, 95% 0.83, p 0.194) r 0.365 rbz pctiles 77,70
+    held out dez      W=61  Bulge,M,MS                   train AUC 0.878 | dez_c3           test AUC 0.473 (null mean 0.50, 95% 0.72, p 0.587) r -0.022 rbz pctiles 97,8
+    held out obelisk  W=61  M,MS                         train AUC 0.817 | obelisk_c396     test AUC 0.958 (null mean 0.50, 95% 0.83, p 0.010) r 0.629 rbz pctiles 93,91
+    held out obelisk  W=61  M,MS                         train AUC 0.817 | obelisk_c873     test AUC 0.832 (null mean 0.48, 95% 0.79, p 0.040) r 0.388 rbz pctiles 91,75
+  training = noDV, scaling = z
+    held out Deltavirus W=61  Entropy,Bulge,M,S            train AUC 0.863 | MG711750_cluster test AUC 0.856 (null mean 0.49, 95% 0.76, p 0.012) r 0.561 rbz pctiles 97,91
+    held out ambi     W=61  Entropy,Bulge,M,S            train AUC 0.877 | ambi_c193        test AUC 0.786 (null mean 0.50, 95% 0.80, p 0.070) r 0.140 rbz pctiles 88,75
+    held out ambi     W=61  Entropy,Bulge,M,S            train AUC 0.877 | ambi_c228        test AUC 0.899 (null mean 0.50, 95% 0.78, p 0.004) r 0.335 rbz pctiles 97,93
+    held out ambi     W=61  Entropy,Bulge,M,S            train AUC 0.877 | ambi_c68         test AUC 0.768 (null mean 0.50, 95% 0.79, p 0.064) r 0.259 rbz pctiles 100,64
+    held out avsun    W=61  Top_freq,Entropy,M,S         train AUC 0.870 | avsun_c1         test AUC 0.733 (null mean 0.49, 95% 0.84, p 0.162) r 0.241 rbz pctiles 60,79
+    held out avsun    W=61  Top_freq,Entropy,M,S         train AUC 0.870 | avsun_c3         test AUC 0.869 (null mean 0.50, 95% 0.86, p 0.052) r 0.515 rbz pctiles 76,79
+    held out avsun    W=61  Top_freq,Entropy,M,S         train AUC 0.870 | avsun_c4         test AUC 0.821 (null mean 0.51, 95% 0.81, p 0.050) r 0.606 rbz pctiles 92,73
+    held out dez      W=61  Top_freq,Entropy,Bulge,M,S   train AUC 0.890 | dez_c1           test AUC 0.838 (null mean 0.50, 95% 0.85, p 0.068) r 0.579 rbz pctiles 91,73
+    held out dez      W=61  Top_freq,Entropy,Bulge,M,S   train AUC 0.890 | dez_c2           test AUC 0.834 (null mean 0.49, 95% 0.80, p 0.026) r 0.508 rbz pctiles 76,89
+    held out dez      W=61  Top_freq,Entropy,Bulge,M,S   train AUC 0.890 | dez_c3           test AUC 0.551 (null mean 0.51, 95% 0.79, p 0.391) r 0.103 rbz pctiles 97,9
+    held out obelisk  W=61  Entropy,Bulge,M,S            train AUC 0.853 | obelisk_c396     test AUC 0.965 (null mean 0.49, 95% 0.81, p 0.008) r 0.712 rbz pctiles 94,93
+    held out obelisk  W=61  Entropy,Bulge,M,S            train AUC 0.853 | obelisk_c873     test AUC 0.843 (null mean 0.50, 95% 0.79, p 0.034) r 0.355 rbz pctiles 77,88
+
+4. LOFO summary per configuration: median test AUC over clusters, clusters with p < 0.05 vs random ribozyme placement, and Fisher's combined p over clusters
+  training=all  scale=raw median AUC 0.815, p<0.05 in 6/12 clusters, Fisher combined p 1.8e-07
+  training=all  scale=z   median AUC 0.850, p<0.05 in 7/12 clusters, Fisher combined p 3.2e-08
+  training=noDV scale=raw median AUC 0.757, p<0.05 in 6/12 clusters, Fisher combined p 8.8e-06
+  training=noDV scale=z   median AUC 0.836, p<0.05 in 6/12 clusters, Fisher combined p 1.6e-07

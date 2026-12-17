@@ -1,0 +1,10 @@
+circuclust v2.0.323637a 2026-12-10 19:11, 32.6Gb RAM, 128 cores
+(C) Copyright 2020 Robert C. Edgar, all rights reserved.
+https://drive5.com
+00:00 36Mb    0.0998% Reading /mnt/c/src/rce_assiniboine/big_vle_notgenbank_rce/Zheludev2024_obelisk/obelisk_genomes.circuclust_pctid90.fna00:00 50Mb    100.0% Reading /mnt/c/src/rce_assiniboine/big_vle_notgenbank_rce/Zheludev2024_obelisk/obelisk_genomes.circuclust_pctid90.fna 
+                                                                                                                                          
+Nucleotide sequences
+Sorting by decreasing length... done.
+00:00 4.8Gb   0.00303% 0 clusters, 0 hits, largest 0, mean 0.0, len 000:01 4.8Gb     0.1% 47 clusters, 1 hits, largest 2, mean 1.0, len 128600:02 4.9Gb     1.5% 375 clusters, 115 hits, largest 6, mean 1.3, len 106100:05 4.9Gb     1.8% 444 clusters, 145 hits, largest 10, mean 1.3, len 104700:06 4.9Gb     2.3% 567 clusters, 201 hits, largest 12, mean 1.4, len 103100:07 4.9Gb     5.8% 1187 clusters, 733 hits, largest 15, mean 1.6, len 91300:08 5.0Gb    11.3% 2113 clusters, 1599 hits, largest 18, mean 1.8, len 65300:09 5.0Gb    24.1% 4470 clusters, 3466 hits, largest 18, mean 1.8, len 37800:10 5.0Gb    54.4% 9589 clusters, 8340 hits, largest 18, mean 1.9, len 21300:10 5.0Gb   100.0% 16.9k clusters, 16.0k hits, largest 18, mean 1.9, len 48
+Index: 16935 centroids, 6 M postings, 0.08 GB                                
+Alignments: 115679 banded (0 narrow-band rejects trusted), 32 full DP, 0 rejected by k-mer seed, 50479 by HSP filter

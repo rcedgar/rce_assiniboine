@@ -1,0 +1,30 @@
+obelisk_c873: 18 members, max length 996, RNAfold jobs 32
+18 sequences, 31 ribozyme hits
+obelisk_c873: 18 / 18 members with a ribozyme hit
+18 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_mfepairprobs_T0
+18 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_mfepairprobs_T10
+18 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_mfepairprobs_T20
+18 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_mfepairprobs_T30
+18 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_mfepairprobs_T40
+18 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_mfepairprobs_T50
+18 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_mfepairprobs_T60
+18 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_mfepairprobs_T70
+18 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_mfepairprobs_T80
+18 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_mfepairprobs_T90
+18 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/circle_mfepairprobs_T100
+36 segments -> /mnt/c/src/rce_assiniboine/rbzness_generalize/obelisk_c873/polecut.fna
+NP_col=248 SP_col=751 inverted=8/18 -> /mnt/c/src/rce_assiniboine/rbzness_generalize/obelisk_c873/pole_consensus_report.txt
+36 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/polecut_mfepairprobs_T0
+36 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/polecut_mfepairprobs_T10
+36 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/polecut_mfepairprobs_T20
+36 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/polecut_mfepairprobs_T30
+36 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/polecut_mfepairprobs_T40
+36 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/polecut_mfepairprobs_T50
+36 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/polecut_mfepairprobs_T60
+36 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/polecut_mfepairprobs_T70
+36 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/polecut_mfepairprobs_T80
+36 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/polecut_mfepairprobs_T90
+36 sequences -> /mnt/c/src/rce_assiniboine/big_rbzness_generalize/obelisk_c873/polecut_mfepairprobs_T100
+obelisk_c873: done
+name	N	L_rep	n_cons_rbz	cons_rbz	frozen_source	frozen_pearson	frozen_auc	frozen_rbz_pctiles	fit_pearson	fit_auc	fit_W	fit_features	loo_pctiles	extra_models
+obelisk_c873	18	993	2	+hammerhead:305-379:n15,-hammerhead:622-671:n16	MG711750_cluster	0.455	0.887	95.3,81.2	0.718	0.955	85	Top_freq,Entropy,S,MS	78.7,68.2	MG711750_cluster_rbzness_model.json:W85:r=0.455:auc=0.887:pct=95.3/81.2;MG711750_cluster_rbzness_model_W41.json:W41:r=0.224:auc=0.834:pct=86.6/88.4
